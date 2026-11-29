@@ -1,5 +1,86 @@
 [
   {
+    "weekLabel": "Tuần 48/2026",
+    "fromDate": "2026-11-23",
+    "toDate": "2026-11-29",
+    "highlights": [
+      {
+        "title": "🤖 ChatGPT trên Android sắp biến thành trợ lý ảo toàn năng",
+        "desc": "OpenAI thử nghiệm trao quyền cho ChatGPT can thiệp trực tiếp hệ thống Android để hỗ trợ gọi điện, gửi tin nhắn và đọc nội dung màn hình. Đây là bước tiến lớn biến AI đàm thoại thành trợ lý điều khiển thiết bị thực thụ.",
+        "tag": "feature",
+        "tagLabel": "✨ FEATURE",
+        "url": "https://tinhte.vn/thread/openai-thu-nghiem-de-chatgpt-tren-android-goi-dien-nhan-tin-va-xem-man-hinh.4196455/"
+      },
+      {
+        "title": "💥 GTA 6 lập kỷ lục chấn động 683 triệu giờ chơi trên PS5",
+        "desc": "Cộng đồng console bùng nổ khi thiết lập mốc hơn 680 triệu giờ chơi Vice City chỉ trong vòng 4 ngày đầu tiên. Sức hút khủng khiếp này đang tạo nên cơn sốt giải trí quy mô toàn cầu.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzN6cnJuMXpLQ3lmX2JvVU43eEJVUVZUOUJDMGNQc25lUFh4Xzh0WDBOaWhtQzdaSHM5bDQwR0wzRjM1dWRnWWY3cjdPbjRkQmFTNTJuMlU1T21NUnotdUMzWkpBelU2RDlPbmlCdWJXQVVLWnlaM3ROaEZvQTJIQkFiZF9aSGNGNFhWMi13VGhzUQ?oc=5"
+      },
+      {
+        "title": "🚀 Microsoft lên tiếng về việc trì hoãn Windows 12",
+        "desc": "Đại diện phụ trách Windows khẳng định hãng vẫn tập trung tối ưu và hoàn thiện các tính năng cốt lõi trên Windows 11 thay vì vội vã ra mắt hệ điều hành mới. Kế hoạch này giúp đảm bảo tính ổn định cho toàn bộ hệ sinh thái PC hiện tại.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://genk.vn/microsoft-len-tieng-ve-ly-do-chua-co-windows-12-165261128162311676.chn"
+      },
+      {
+        "title": "📈 Trung tâm Tài chính Quốc tế TP.HCM nâng vốn lên 7,7 tỷ USD",
+        "desc": "VIFC-HCMC kết nạp thêm 7 thành viên mới, nâng tổng quy mô vốn cam kết và huy động lên mốc 7,7 tỷ USD. Động thái này đánh dấu bước phát triển vượt bậc cho hệ sinh thái tài chính khu vực.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://vneconomy.vn/vifc-hcmc-mo-rong-he-sinh-thai-voi-7-thanh-vien-moi-nang-tong-von-huy-dong-len-77-ty-usd.htm"
+      }
+    ],
+    "topRepos": [
+      {
+        "name": "htdt/godogen",
+        "url": "https://github.com/htdt/godogen",
+        "desc": "Bộ kỹ năng chuyên dụng cho Claude Code, Codex và Antigravity giúp tạo game hoàn chỉnh trên các engine dựng hình 3D/2D.",
+        "stars": "7.4K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "desc": "Nền tảng Super Game Agent biến hơn 20 agent AI như Claude Code, Codex, DeepSeek thành một studio làm game hoàn chỉnh.",
+        "stars": "2.6K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "EL4CTEO/blender-skills",
+        "url": "https://github.com/EL4CTEO/blender-skills",
+        "desc": "Workflow Blender 5.3 chuyên nghiệp được đóng gói thành Agent Skill tối ưu cho Claude Code, Codex và Cursor.",
+        "stars": "3.0K+",
+        "verdict": "yes"
+      }
+    ],
+    "topGaming": [
+      {
+        "title": "💥 GTA 6 thiết lập kỷ lục 683 triệu giờ chơi sau 4 ngày",
+        "desc": "Cộng đồng PlayStation 5 cán mốc thời gian cày cuốc không tưởng, kích hoạt làn sóng bùng nổ sang cả các phiên bản mobile tiền nhiệm.",
+        "tag": "chart",
+        "tagLabel": "📊 CHART",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzN6cnJuMXpLQ3lmX2JvVU43eEJVUVZUOUJDMGNQc25lUFh4Xzh0WDBOaWhtQzdaSHM5bDQwR0wzRjM1dWRnWWY3cjdPbjRkQmFTNTJuMlU1T21NUnotdUMzWkpBelU2RDlPbmlCdWJXQVVLWnlaM3ROaEZvQTJIQkFiZF9aSGNGNFhWMi13VGhzUQ?oc=5"
+      },
+      {
+        "title": "🦖 Monster Hunter Rise bất ngờ cập bến dịch vụ Netflix Games",
+        "desc": "Capcom chính thức mang siêu phẩm săn quái đình đám lên nền tảng di động thông qua gói thuê bao của Netflix.",
+        "tag": "gameplay",
+        "tagLabel": "🎮 GAMEPLAY",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGdqLW5udXVybFAwR2RkN2VtbU0yQzlac1RMQThKQkFGVWYwUW9ZcTlsRTkzMlBaWEpCVTBZX1RLS01zbjVzOElrdEtxX3RuMUh6MVZoNmR3NUxNV0lsdW1OR1JqOUl6d0VMdHd6X0d1NlFWUG50TEJtRkNfMGZsUjRwdmQ3ZDdTbUxCX2c5NGd2QWxGVUtiYlduZTNqRUstQnNTTkw3UlpkcU0?oc=5"
+      },
+      {
+        "title": "⚔️ Phantom Blade Zero gây tranh luận trái chiều sau trải nghiệm",
+        "desc": "Tựa game hành động phong cách võ hiệp u ám nhận nhiều phản hồi tích cực về cơ chế combat nhưng cốt truyện vẫn để lại nhiều dấu hỏi.",
+        "tag": "gameplay",
+        "tagLabel": "🎮 GAMEPLAY",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS2I2eUR5MUcwbHVMX2RFR0Q4ay1YS0ZWSUdMaGZOZlNscm5sbThsYkgyb05EY0JYbUoxV1ZkMzY3SW9jWExSSWtDekRXOXNjRkY0T09hdG9nYlFkZGV5RWJaU0taWlhnQzdyLUNiaFlYSmY4eWhaNjkycmc2WWxWT0QzX2xYNkFoSU1zRmRqWnA3S1o0dHY3SU1CYW9VZzdFU0F5Y1BhYlZxNXdFZG50OG9tYldTVENGa0RyQk1UcE81OVBhWUhlOGFwTUxhWmJLbDRVaVZvMWlySWVheXVQRXpra1VWZw?oc=5"
+      }
+    ]
+  },
+  {
     "weekLabel": "Tuần 47/2026",
     "fromDate": "2026-11-16",
     "toDate": "2026-11-22",
@@ -769,58 +850,6 @@
         "tag": "gameplay",
         "tagLabel": "🎮 GAMEPLAY",
         "url": "https://genk.vn/bom-tan-gta-6-gay-chan-dong-sau-tuyen-bo-hoan-toan-do-nguoi-lam-khong-dung-ai-165260901083801647.chn"
-      }
-    ]
-  },
-  {
-    "weekLabel": "Tuần 35/2026",
-    "fromDate": "2026-08-24",
-    "toDate": "2026-08-30",
-    "highlights": [
-      {
-        "title": "💔 Tỷ phú tiền ảo: \"Mong Cảnh Điềm sống tốt\"",
-        "desc": "Sau lùm xùm kiện đòi sính lễ, tỷ phú Tôn Vũ Thần bất ngờ lên tiếng, nói không muốn bạn gái cũ lo sợ mà chỉ mong cô sống tốt, gây chú ý dư luận.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://vnexpress.net/ty-phu-tien-ao-mong-canh-diem-song-tot-5115115.html"
-      },
-      {
-        "title": "🌐 4 tuyến cáp quang biển gặp sự cố",
-        "desc": "Bốn tuyến cáp quang biển chính kết nối Internet Việt Nam đi quốc tế đồng loạt gặp sự cố, ảnh hưởng nghiêm trọng đến tốc độ truy cập mạng trong nước.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://genk.vn/bon-tuyen-cap-quang-bien-ket-noi-internet-viet-nam-di-quoc-te-cung-gap-su-co-165260830080436316.chn"
-      },
-      {
-        "title": "🏆 Việt Nam vô địch ASEAN Cup 2026, biển người 'đi bão' xuyên đêm",
-        "desc": "Hàng chục nghìn người hâm mộ trên khắp cả nước đã đổ xuống đường 'đi bão' xuyên đêm, hò reo và vẫy cờ mừng tuyển Việt Nam vô địch ASEAN Cup 2026.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://vnexpress.net/di-bao-xuyen-dem-mung-viet-nam-vo-dich-5113851.html"
-      },
-      {
-        "title": "🍎 Apple sắp ra mắt kính thông minh AI không màn hình",
-        "desc": "Apple đang rục rịch phát triển mẫu kính thông minh AI đầu tiên dự kiến ra mắt vào năm sau, với cách tiếp cận thực tế và không có màn hình hiển thị.",
-        "tag": "feature",
-        "tagLabel": "✨ FEATURE",
-        "url": "https://tinhte.vn/thread/apple-sap-lam-kinh-thong-minh-ai-khong-co-man-hinh.4173291/"
-      },
-      {
-        "title": "📜 Quy định mới về lắp camera an ninh",
-        "desc": "Nghị định 330/2026/NĐ-CP về an ninh mạng và bảo vệ dữ liệu cá nhân đã có hiệu lực, quy định rõ về việc lắp đặt camera, vi phạm có thể bị phạt tiền lên đến 50 triệu đồng.",
-        "tag": "deadline",
-        "tagLabel": "⏰ DEADLINE",
-        "url": "https://genk.vn/tat-ca-nhung-ai-dang-lap-camera-can-luu-y-quy-dinh-moi-vua-duoc-ap-dung-vi-pham-co-the-bi-phat-tien-len-den-50-trieu-dong-165260830083156816.chn"
-      }
-    ],
-    "topRepos": [],
-    "topGaming": [
-      {
-        "title": "⚠️ Cảnh báo: Đừng dại cài GTA VI 113GB đang leak!",
-        "desc": "Một 'bộ cài' GTA VI dung lượng 113GB đang rò rỉ trên mạng nhưng thực chất là 'pha kè' chứa mã độc, anh em game thủ cần cẩn trọng để tránh bị lừa đảo.",
-        "tag": "gameplay",
-        "tagLabel": "🎮 GAMEPLAY",
-        "url": "https://tinhte.vn/thread/dung-dai-cai-gta-vi-113gb-dang-leak-pha-ke-ma-doc.4171563/"
       }
     ]
   }
