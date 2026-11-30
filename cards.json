@@ -37,9 +37,45 @@
     "lifestyle": [],
     "vietnam": [],
     "tech": [],
-    "finance": [],
+    "finance": [
+      {
+        "title": "📉 Thanh khoản HoSE tụt về đáy 19 tháng, dòng tiền thận trọng",
+        "desc": "Giá trị khớp lệnh trên sàn HoSE trong phiên cuối tháng 11 chỉ đạt hơn 8.100 tỷ đồng, mức thấp kỷ lục kể từ đầu năm 2025.",
+        "detail": "Dù định giá của nhiều nhóm cổ phiếu trụ cột đã rơi về vùng hấp dẫn sau các nhịp điều chỉnh, tâm lý bên mua vẫn cực kỳ dè dặt khiến thanh khoản sụt giảm mạnh. Thị trường thiếu vắng các nhóm ngành dẫn dắt rõ rệt, trong khi nhà đầu tư cá nhân có xu hướng giữ tỷ trọng tiền mặt cao để chờ đợi tín hiệu vĩ mô mới. Với anh chị đang tích lũy tài sản, giai đoạn thanh khoản kiệt quệ này là thời điểm phù hợp để quan sát, lên danh sách cổ phiếu cơ bản tốt thay vì vội vã lướt sóng ngắn hạn.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "30/11·CafeF",
+        "url": "https://cafef.vn/tien-vao-chung-khoan-mat-hut-thanh-khoan-roi-xuong-thap-nhat-19-thang-chuyen-gi-dang-xay-ra-188261130162236942.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1779719703514-17797197040682017799819-1796030333448140007191-0-0-399-638-crop-1796030337750583644615.jpg",
+        "addedEvening": true
+      },
+      {
+        "title": "🏠 Novaland tiếp tục bảo lãnh tín dụng gần 2.200 tỷ đồng cho hai công ty con",
+        "desc": "Novaland phê duyệt bảo lãnh cho BĐS Trường Tây vay tối đa hơn 1.532 tỷ đồng và Phát triển Đất Việt vay 645 tỷ đồng.",
+        "detail": "Động thái này nhằm đảm bảo nguồn vốn triển khai các dự án trọng điểm và tái cấu trúc dòng tiền cho các đơn vị thành viên trong hệ sinh thái. Sau giai đoạn tái cấu trúc gắt gao, việc tiếp tục thu xếp hạn mức tín dụng quy mô nghìn tỷ cho thấy các đối tác tài chính vẫn đang hỗ trợ doanh nghiệp duy trì vận hành. Đối với nhà đầu tư BĐS và cổ đông, diễn biến dòng tiền tại các doanh nghiệp địa ốc lớn vẫn là chỉ báo cốt lõi cần theo sát trước khi ra quyết định giải ngân.",
+        "tag": "realestate",
+        "tagLabel": "🏠 BĐS",
+        "source": "30/11·CafeF",
+        "url": "https://cafef.vn/novaland-bao-lanh-cho-hai-cong-ty-con-vay-gan-2200-ty-188261130201932446.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1796044741209-1796044741567760623393.webp",
+        "addedEvening": true
+      },
+      {
+        "title": "🪙 Vàng SJC ghìm giá quanh 136 triệu đồng dù giá thế giới áp sát 3.700 USD/oz",
+        "desc": "Giá vàng miếng SJC đi ngang 3 phiên liên tiếp ở mức 131 - 136 triệu đồng/lượng, duy trì chênh lệch với giá quốc tế tới gần 20 triệu đồng/lượng.",
+        "detail": "Trong khi giá vàng thế giới tiếp đà phục hồi mạnh và hướng tới mốc 3.700 USD/oz nhờ lực mua ròng của các ngân hàng trung ương, thị trường trong nước lại phản ứng khá trầm lắng. Tính chung từ đầu tháng 11, vàng miếng SJC đã hạ khoảng 4 triệu đồng/lượng ở chiều bán ra, thu hẹp một phần biên độ trước đó. Biên độ chênh lệch mua - bán và khoảng cách lớn với giá quốc tế tiếp tục là rủi ro cần tính toán kỹ nếu anh chị có ý định gom vàng vật chất lúc này.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "30/11·VnEconomy",
+        "url": "https://vneconomy.vn/gia-vang-sjc-dung-im-3-phien-trong-khi-gia-the-gioi-tang.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/08/11/024a47bd4cc74c00b94fafd2f8e1be6e-111489.jpg?w=1200&h=630&mode=crop",
+        "addedEvening": true
+      }
+    ],
     "sports": [],
-    "gamedev": []
+    "gamedev": [],
+    "eveningDone": true,
+    "eveningNotified": true
   },
   {
     "date": "2026-11-29",
