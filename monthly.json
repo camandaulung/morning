@@ -1,5 +1,265 @@
 [
   {
+    "monthLabel": "Tháng 11/2026",
+    "fromDate": "2026-11-01",
+    "toDate": "2026-11-30",
+    "topNews": [
+      {
+        "title": "🤖 Các nền tảng số đau đầu đối phó vấn nạn bội thực nhạc AI",
+        "desc": "Hàng chục nghìn ca khúc AI ra lò mỗi ngày khiến các nền tảng streaming lớn phải siết chặt thuật toán thanh lọc nội dung rác.",
+        "detail": "Nhiều ca sĩ ảo và bài hát do trí tuệ nhân tạo tạo ra đang thu hút hàng triệu lượt nghe trực tuyến. Tuy nhiên, sự bùng nổ quá mức này dẫn tới làn sóng spam âm nhạc kém chất lượng và vi phạm bản quyền giọng hát. Động thái siết chặt kiểm soát từ các nhà phát hành được kỳ vọng sẽ bảo vệ quyền lợi chính đáng cho giới nghệ sĩ sáng tạo thực thụ.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "01/11·VnExpress",
+        "url": "https://vnexpress.net/boi-thuc-nhac-ai-5139226.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/10/31/ca-si-a-o-ann-1793457469-8209-1793457510.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dEWyxRsu66MFQVXnNSYFDQ"
+      },
+      {
+        "title": "📺 Thượng Công Chúa nhận phản hồi hụt hẫng ngay ngày đầu phát sóng",
+        "desc": "Màn tái hợp được trông đợi giữa Mạnh Tử Nghĩa và Lý Quân Nhuệ chưa mang lại hiệu ứng bùng nổ như khán giả kỳ vọng.",
+        "detail": "Dự án cổ trang Thượng Công Chúa từng nhận được nhiều kỳ vọng khi đánh dấu màn bắt tay mới của cặp đôi ăn ý. Dẫu vậy, những tập mở màn lại vướng phản hồi trái chiều về kịch bản vội vàng cùng khâu tạo hình thiếu đột phá. Giới mọt phim Hoa ngữ đang chờ đợi xem liệu diễn biến tâm lý ở các chặng tiếp theo có đủ sức kéo nhiệt trở lại cho tác phẩm.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "31/10·Kênh14",
+        "url": "https://kenh14.vn/thuong-cong-chua-mo-man-gay-that-vong-215261031150413964.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/10/31/avatar1793433602218-17934336028911117762295-0-198-726-1360-crop-17934336799211698584854.jpg"
+      },
+      {
+        "title": "🎬 Dương Dương tái hợp Trần Đô Linh sau hơn một thập kỷ từ Tai Trái",
+        "desc": "Cặp đôi thanh xuân một thời chính thức xác nhận nên duyên trên màn ảnh nhỏ sau 11 năm kể từ dự án điện ảnh chung.",
+        "detail": "Thông tin Dương Dương và Trần Đô Linh đóng chung phim truyền hình mới lập tức leo thẳng top thảo luận mạng xã hội. Từng để lại nhiều tiếc nuối ở Tai Trái năm 2015, màn tái ngộ này được cộng đồng mọt phim Hoa ngữ kỳ vọng sẽ viết tiếp câu chuyện tình cảm trọn vẹn hơn. Visual đồng đều cùng độ chín trong diễn xuất của cả hai hiện là điểm tựa lớn nhất giúp phim hút nhiệt.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "01/11·Kênh14",
+        "url": "https://kenh14.vn/duong-duong-tai-hop-tran-do-linh-sau-11-nam-21526103119230164.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/10/31/avatar1793449215513-1793449216067975008543.jpg"
+      },
+      {
+        "title": "🎵 Uprize ra mắt mang làn gió mới vào phân khúc nhóm nhạc nam Việt",
+        "desc": "Đội hình bước ra từ show Tân binh toàn năng chính thức chào sân với thế mạnh tự sản xuất âm nhạc và vũ đạo bài bản.",
+        "detail": "Nhóm nam Uprize nhận được nhiều đánh giá tích cực nhờ tư duy làm nhạc hiện đại cùng kỹ năng trình diễn đồng đều. Thị trường nhạc Việt vốn thiếu vắng các mô hình boyband hoạt động bền bỉ, nên bước đi bài bản của nhóm thu hút sự chú ý lớn từ giới chuyên môn. Đây được kỳ vọng sẽ là nhân tố mới mẻ kích hoạt đường đua nhóm nhạc thần tượng trong nước dịp cuối năm.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "31/10·VnExpress",
+        "url": "https://vnexpress.net/uprize-nhom-nhac-the-he-moi-5138755.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/10/30/uprize-1793341020-9268-1793342270.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CPhNtR_q2-k4eWMZ18CAFQ"
+      },
+      {
+        "title": "⭐ Dàn sao hạng A tưng bừng hội ngộ chúc mừng bước ngoặt của Trúc Nhân",
+        "desc": "Đông đảo nghệ sĩ hàng đầu Vbiz tề tựu chung vui cùng nam ca sĩ trong sự kiện đặc biệt đánh dấu cột mốc làm nghề mới.",
+        "detail": "Sự kiện riêng của Trúc Nhân thu hút ống kính truyền thông khi quy tụ hàng loạt gương mặt đình đám của làng giải trí đến chúc mừng. Sau thời gian dài ấp ủ nhiều dự án nghệ thuật độc đáo, nam ca sĩ tiếp tục chứng minh sức hút cùng mối quan hệ thân thiết, gắn kết với các đồng nghiệp trong giới. Khán giả đang rất ngóng đợi sản phẩm âm nhạc tiếp theo mang dấu ấn châm biếm duyên dáng quen thuộc của anh.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "31/10·Kênh14",
+        "url": "https://kenh14.vn/dai-hoi-sao-hang-a-chuc-mung-tin-vui-cua-truc-nhan-21526103121425189.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/10/31/thumb-12-17934585425418069879.gif"
+      },
+      {
+        "title": "🎸 Bức Tường tái xuất với tour concert quảng bá album thứ 8",
+        "desc": "Ban nhạc rock kỳ cựu Bức Tường vừa công bố kế hoạch làm tour diễn tại hai đầu cầu Hà Nội và TP.HCM trong tháng 12 tới.",
+        "detail": "Đây là chuỗi concert đặc biệt nhằm giới thiệu các nhạc phẩm mới nhất nằm trong album phòng thu thứ tám của nhóm. Trải qua nhiều thăng trầm và thay đổi đội hình, Bức Tường vẫn giữ vững phong độ là biểu tượng bền bỉ hàng đầu của làng rock Việt. Người hâm mộ đang rất mong chờ setlist bùng nổ kết hợp giữa những bài hit kinh điển gắn liền với tên tuổi cố nhạc sĩ Trần Lập cùng các sáng tác hiện đại.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "01/11/2026·VnExpress",
+        "url": "https://vnexpress.net/buc-tuong-to-chuc-tour-concert-5139365.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/01/bu-c-tu-o-ng-jpeg-1793524075-8125-1793524293.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0dKixHsfYEAtSHT4TFe85g",
+        "addedEvening": true
+      },
+      {
+        "title": "🎬 Dương Mịch nhận cát-xê khủng, cân hai vai trong bom tấn cổ trang 300 triệu tệ",
+        "desc": "Nữ diễn viên Dương Mịch xác nhận đóng cùng lúc hai nhân vật trong dự án cổ trang quy mô lớn mang tên Giang sơn đại đồng.",
+        "detail": "Tác phẩm sở hữu kinh phí đầu tư lên đến 300 triệu nhân dân tệ và dự kiến sẽ ra mắt khán giả vào năm 2027. Việc đảm nhận hai vai diễn có tính cách và số phận đối lập được xem là thử thách lớn, đồng thời là cơ hội để hoa đán khẳng định lại thực lực diễn xuất sau thời gian phong độ trồi sụt. Dự án ngay khi công bố đã nhận được sự quan tâm đặc biệt từ truyền thông và cộng đồng mạng xứ Trung.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "01/11/2026·VnExpress",
+        "url": "https://vnexpress.net/duong-mich-dong-hai-vai-trong-phim-co-trang-5139321.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/01/v-m-1793510325-9352-1793510404.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Tqib57JK9AYhpK59A-0d0g",
+        "addedEvening": true
+      },
+      {
+        "title": "📺 Cô Sao gây bão Ca sĩ mặt nạ với kỹ thuật thanh nhạc đỉnh cao",
+        "desc": "Màn trình diễn của mascot Cô Sao tại Ca sĩ mặt nạ 2026 nhận cơn mưa lời khen từ hội đồng cố vấn và khán giả theo dõi.",
+        "detail": "Cố vấn Trấn Thành đã không tiếc lời ca ngợi giọng hát của Cô Sao đạt trình độ thượng thừa khi xử lý các nốt cao điêu luyện nhưng vẫn giữ được sự tinh tế, không hề phô trương. Tiết mục này nhanh chóng tạo làn sóng tranh luận sôi nổi trên mạng xã hội về danh tính thực sự của nghệ sĩ ẩn sau lớp mặt nạ. Nhiều cái tên thuộc hàng diva và giọng ca thực lực gạo cội đã được dân mạng đưa vào tầm ngắm.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "01/11/2026·VnExpress",
+        "url": "https://vnexpress.net/co-sao-nhan-mua-loi-khen-tai-ca-si-mat-na-5139313.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/01/CSao1-1793509801-4029-1793511583.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GH8Dd5K0lpkiirKL8f5ejQ",
+        "addedEvening": true
+      },
+      {
+        "title": "🍜 Siêu mẫu Hồ Đức Vĩnh giải nghệ, tự tay bưng bê mở quán phở",
+        "desc": "Rời xa ánh đèn sân khấu hào nhoáng, nam người mẫu Hồ Đức Vĩnh chọn cuộc sống bình dị với quán phở gia đình tại TP.HCM.",
+        "detail": "Quán ăn được mở ngay tại nhà riêng, nơi cựu siêu mẫu tự mình chuẩn bị nguyên liệu, nấu nướng và trực tiếp phục vụ thực khách mỗi ngày. Từng là gương mặt sáng giá của làng mốt Việt Nam, quyết định chuyển hướng sang kinh doanh ẩm thực truyền thống của anh nhận được nhiều sự ủng hộ từ đồng nghiệp lẫn bạn bè. Anh bày tỏ sự hài lòng với nhịp sống bận rộn nhưng thực tế và tự do ở thời điểm hiện tại.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "01/11/2026·VnExpress",
+        "url": "https://vnexpress.net/ho-duc-vinh-ban-pho-5138771.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/10/30/img-jpeg-1793348578-3841-1793348962.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BPmtfCuGfoAUY8uFQNsnLA",
+        "addedEvening": true
+      },
+      {
+        "title": "📊 Gia Nghiệp của Dương Tử chạm mốc gần 1 tỷ lượt xem nửa đầu năm",
+        "desc": "Dù không tạo bão truyền thông như một số đối thủ, phim truyền hình Gia Nghiệp do Dương Tử đóng chính vẫn thu về con số lượt xem ấn tượng.",
+        "detail": "Tác phẩm vừa chính thức cán mốc 941 triệu lượt xem tích lũy, qua đó lọt vào top 8 phim truyền hình Hoa ngữ được xem nhiều nhất nửa đầu năm 2026. Mặc dù gặp phải sự cạnh tranh gay gắt từ các dự án phát sóng cùng thời điểm, thành tích thương mại này tiếp tục củng cố danh xưng nữ hoàng gánh phim truyền hình của tiểu hoa 9x. Diễn xuất tròn vai của Dương Tử vẫn là yếu tố then chốt giữ chân lượng khán giả đại chúng ổn định.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "01/11/2026·Kênh14",
+        "url": "https://kenh14.vn/kem-nhiet-hon-phim-cua-luu-hao-ton-gia-nghiep-cua-duong-tu-van-can-moc-gan-1-ty-luot-xem-215261101163020674.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/1/avatar1793525120362-1793525121085377351874-0-72-628-1077-crop-17935252106391412173454.jpg",
+        "addedEvening": true
+      }
+    ],
+    "topRepos": [
+      {
+        "title": "🕹️ Donchitos/Claude-Code-Game-Studios",
+        "name": "Donchitos/Claude-Code-Game-Studios",
+        "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+        "stars": "40.4K+",
+        "desc": "Biến Claude Code thành một studio làm game hoàn chỉnh với hệ thống 49 AI agent và 75 kỹ năng workflow chuyên biệt.",
+        "detail": "Dự án mô phỏng chính xác cấu trúc phân tầng của một studio ngoài đời, từ đạo diễn game, lập trình gameplay đến thiết kế âm thanh. Các agent tự phối hợp nhịp nhàng qua Claude Code để giải quyết bài toán từ khâu concept đến triển khai code. Phù hợp cho solo dev hoặc nhóm nhỏ muốn tăng tốc độ prototyping vượt bậc mà không cần đội ngũ cồng kềnh.",
+        "reason": "Giải pháp toàn diện nhất hiện nay để tự động hóa quy trình làm game bằng mô hình phân quyền nhiều agent qua Claude.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 40.4K+ · GitHub"
+      },
+      {
+        "title": "🕹️ CoplayDev/unity-mcp",
+        "name": "CoplayDev/unity-mcp",
+        "url": "https://github.com/CoplayDev/unity-mcp",
+        "stars": "16.1K+",
+        "desc": "Cầu nối giao thức MCP giúp các trợ lý AI như Claude điều khiển trực tiếp Unity Editor để sửa script và quản lý scene.",
+        "detail": "Repo trang bị cho LLM bộ công cụ can thiệp sâu vào Unity Editor thông qua C#. AI có thể tự động tạo asset, chỉnh sửa phân cảnh, cập nhật mã nguồn và chạy các tác vụ automation phức tạp ngay trong giao diện làm việc. Rất thích hợp cho các lập trình viên Unity muốn tích hợp Claude hay Cursor vào workflow phát triển hàng ngày.",
+        "reason": "Cầu nối chuẩn MCP mượt mà nhất giữa các mô hình ngôn ngữ lớn và engine Unity, giúp tiết kiệm hàng giờ thao tác tay.",
+        "tag": "mcp",
+        "tagLabel": "🔌 MCP",
+        "source": "⭐ 16.1K+ · GitHub"
+      },
+      {
+        "title": "🕹️ rehan-remade/universal-modder",
+        "name": "rehan-remade/universal-modder",
+        "url": "https://github.com/rehan-remade/universal-modder",
+        "stars": "9.8K+",
+        "desc": "Bộ công cụ kết hợp Claude Code và fal MCP cho phép dịch ngược, tạo tài nguyên AI và mod hầu như mọi tựa game PC.",
+        "detail": "Hệ thống hỗ trợ toàn bộ chu trình modding từ trinh sát cấu trúc file, dịch ngược mã nguồn đến sinh tài nguyên 2D/3D/audio mới qua fal AI. Sau khi đóng gói bản mod, tool còn hỗ trợ kiểm thử trực tiếp trong game và tạo video showcase. Lựa chọn tuyệt vời cho cộng đồng modder và kỹ sư reverse engineering muốn rút ngắn thời gian mổ xẻ game.",
+        "reason": "Mở ra kỷ nguyên mod game tự động bằng AI từ khâu trích xuất mã đến tạo tài nguyên đồ họa mới.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 9.8K+ · GitHub"
+      },
+      {
+        "title": "🕹️ htdt/godogen",
+        "name": "htdt/godogen",
+        "url": "https://github.com/htdt/godogen",
+        "stars": "7.4K+",
+        "desc": "Bộ kỹ năng chuyên dụng cho Claude Code, Codex và Antigravity giúp tạo game hoàn chỉnh trên các engine dựng hình 3D/2D phổ biến.",
+        "detail": "Dự án cung cấp bộ skill tối ưu cho các coding agent tương tác trực tiếp với engine như Babylon.js, Bevy và Godot. Tool hỗ trợ sinh logic màn chơi, gắn vật lý và render asset mượt mà từ prompt tự nhiên. Cực kỳ thích hợp cho lập trình viên muốn thử nghiệm phong cách dev game bằng AI agent tự hành.",
+        "reason": "Repo hot nhất mảng Claude Code cho game dev hiện nay, giúp rút ngắn thời gian dựng prototype từ vài ngày xuống vài giờ.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 7.4K+ · GitHub"
+      },
+      {
+        "title": "🕹️ IvanMurzak/Unity-MCP",
+        "name": "IvanMurzak/Unity-MCP",
+        "url": "https://github.com/IvanMurzak/Unity-MCP",
+        "stars": "4.6K+",
+        "desc": "Bộ công cụ MCP và CLI kết nối AI trực tiếp vào Unity Engine để tự động hóa vòng lặp phát triển lẫn chạy thử nghiệm. 🚀",
+        "detail": "Repo cung cấp bộ AI Skills và CLI giúp thiết lập môi trường Unity cực nhanh, hỗ trợ kết nối với Claude Desktop và Claude Code. Điểm sáng là khả năng biến bất kỳ phương thức C# nào thành AI tool chỉ bằng một dòng code, đồng thời tối ưu lượng token tiêu thụ. Các lập trình viên Unity muốn tận dụng Claude để refactor code hoặc build công cụ editor tự động nên tích hợp ngay.",
+        "reason": "Giải pháp MCP toàn diện và trưởng thành bậc nhất hiện nay cho hệ sinh thái Unity.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 4.6K+ · GitHub",
+        "addedEvening": true
+      },
+      {
+        "title": "🕹️ aldegad/sprite-gen",
+        "name": "aldegad/sprite-gen",
+        "url": "https://github.com/aldegad/sprite-gen",
+        "stars": "4.0K+",
+        "desc": "Pipeline tự động tạo 2D sprite và animation atlas sạch đẹp, tích hợp sẵn dưới dạng kỹ năng cho Claude Code và Codex.",
+        "detail": "Bộ công cụ viết bằng Python giải quyết triệt để khâu xử lý asset 2D: phân loại hàng trạng thái, tách alpha, cắt frame và đóng gói runtime atlas. Nhờ hỗ trợ giao thức Claude Code skill, bạn có thể prompt trực tiếp để AI sinh bộ sprite hoàn chỉnh. Rất phù hợp cho các solo dev làm game pixel art hoặc team indie muốn rút ngắn pipeline đồ họa 2D.",
+        "reason": "Giải phóng dev khỏi khâu cắt ghép sprite thủ công tốn thời gian với hơn 4.000 sao bảo chứng chất lượng.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 4.0K+ · GitHub"
+      },
+      {
+        "title": "🕹️ EL4CTEO/blender-skills",
+        "name": "EL4CTEO/blender-skills",
+        "url": "https://github.com/EL4CTEO/blender-skills",
+        "stars": "3.0K+",
+        "desc": "Workflow Blender 5.3 chuyên nghiệp được đóng gói thành Agent Skill cho Claude Code, Codex và Cursor.",
+        "detail": "Tập hợp các script Python tự động hóa toàn bộ pipeline 3D từ tạo model, trải UV, nướng texture PBR đến gắn xương (rigging) và xuất file. Tương thích sâu với API của Blender 5.3 thông qua lệnh gọi từ Claude hoặc Cursor. Cực kỳ hữu ích cho technical artist và indie dev cần chuẩn hóa tài nguyên 3D nhanh gọn.",
+        "reason": "Cầu nối hoàn hảo giữa Claude Code và Blender 5.3, giải quyết nút thắt cổ chai lớn nhất trong khâu sản xuất asset 3D.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 3.0K+ · GitHub"
+      },
+      {
+        "title": "🕹️ nexu-io/opengame",
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "stars": "2.6K+",
+        "desc": "Nền tảng Super Game Agent biến hơn 20 agent như Claude Code, Codex hay DeepSeek thành một studio làm game hoàn chỉnh.",
+        "detail": "Hệ thống đi kèm hơn 100 template game viral có sẵn để phối lại (remix) và phát hành nhanh chóng. Hỗ trợ kết nối song song nhiều agent với từng vai trò riêng biệt từ lập trình gameplay đến cân bằng thông số. Lựa chọn tuyệt vời cho các team nhỏ hoặc solo dev muốn tối ưu năng suất làm game web và casual.",
+        "reason": "Giải pháp toàn diện biến Claude Code và DeepSeek thành một pipeline sản xuất game khép kín, đang tăng sao chóng mặt.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 2.6K+ · GitHub"
+      }
+    ],
+    "topGaming": [
+      {
+        "title": "💣 GTA 6 kích nổ tháng 11: Cơn sốt bom tấn sau 13 năm chờ đợi",
+        "desc": "Thị trường game tháng 11/2026 bùng nổ khi siêu phẩm GTA 6 của Rockstar Games chính thức dẫn đầu danh sách phát hành.",
+        "detail": "Kể từ thời điểm GTA 5 ra mắt vào năm 2013, cộng đồng game thủ toàn cầu đã phải kiên nhẫn chờ đợi hơn một thập kỷ. Sự xuất hiện của GTA 6 không chỉ kéo theo lượng đặt trước kỷ lục trên console thế hệ mới mà còn hâm nóng cả loạt bom tấn phát hành vào dịp cuối năm. Các chuỗi bán lẻ và nền tảng số đang chuẩn bị hạ tầng chịu tải cho đợt phát hành lớn nhất thập kỷ.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "01/11/2026 · 디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTlPV2F5N0tYNGk0dGpPMVUtcV9JNjBZMVM2UGFIMkx3MmRBNkQ0RlZ0VS1sRWVKRHM3UHRfTnNwSWxsREVYeDZsVkRpZnZHQU1FZ3dfX2pYYWdkVjlSUEpUWXgtenZvanNJZG1NbzFfclo4OEQ5YkRHM3lhSl9ERDl4RE9jNEdZOWNDbmdnS0w0ampBVWEyRUNNeVRudzItR3ZuVldzQXQtdmVF?oc=5"
+      },
+      {
+        "title": "👻 Steam phát tặng game kinh dị đồ họa ấn tượng mùa Halloween",
+        "desc": "Một tựa game kinh dị góc nhìn thứ nhất với đồ họa chi tiết bất ngờ mở nhận miễn phí 100% trên Steam đúng dịp cuối tuần.",
+        "detail": "Tựa game nhanh chóng thu hút hàng chục nghìn lượt tải và giữ mức đánh giá Rất Tích Cực từ cộng đồng trải nghiệm sớm. Bầu không khí u ám, thiết kế âm thanh sống động cùng lối giải đố sinh tồn nghẹt thở là điểm cộng lớn. Người chơi chỉ cần nhấn thêm vào tài khoản là sở hữu vĩnh viễn trong thư viện game PC mà không tốn một xu.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "31/10/2026 · m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaUEzQ25rNkJTcVJHZy1LTWtxMndJU2llY3pRc2d5dTFvaFptLUJ6c3dSUnJUempHWWRyQWlCdE1RN09IemlUWml5V3ROOXJ6YkQ4UkJPR3VuOTRoRElMYjAxdFNNZVFuS2pCOE9OTDZyRkFHQ1ZnbHZVMlRKOW8wWmJLNXdZNW9HcTZjUXdfdDJfMGxtNlp1TEp2c25jcEhjd3Nndk1OS3A4MldEanJVN1Zfa3lWTzU5ZVhSUDdkVXhiNkZ2TFFrR0hFVTZxQQ?oc=5"
+      },
+      {
+        "title": "⚔️ Gumayusi mổ xẻ pha giao tranh then chốt khiến đội nhà sẩy chân trước IG",
+        "desc": "Xạ thủ Gumayusi đã thẳng thắn phân tích tình huống mắc lỗi then chốt dẫn đến thất bại đáng tiếc trước đại diện Invictus Gaming.",
+        "detail": "Chia sẻ sau trận đấu căng thẳng, xạ thủ này chỉ ra sai lầm về khâu kiểm soát tầm nhìn và nhịp giao tranh ở khu vực Baron khiến đội hình tan vỡ. Áp lực cạnh tranh tại giải đấu quốc tế đang ngày càng khốc liệt khi khoảng cách trình độ giữa các khu vực bị thu hẹp đáng kể. Ban huấn luyện dự kiến sẽ điều chỉnh chiến thuật cấm chọn để chuẩn bị cho loạt trận sống còn tiếp theo.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "28/10/2026 · m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcDBfWmVYdS13NmhIM3F6SnFOZVAzWFlGVDYxSTFZMmNHX1JHMks5WUNCeTJuTjJ2TnZJTkJGQ0gwY3Z2Zmd3ZElRM3RPeVpMY2xqeFM5Ym9CNmJ5bWVGWnI4NURyZC1wN0xyaTJ2c1JlUzNfQkM0SXdhRER0TkpMVldfZ0JpY2lkS1ZubUdYQTc?oc=5"
+      },
+      {
+        "title": "🔥 Phân tích cơ chế thức tỉnh Haki Bá Vương của Sanji trong thế giới One Piece",
+        "desc": "Cộng đồng fan One Piece bùng nổ tranh luận sau diễn biến Sanji chính thức bộc lộ Haki Bá Vương. Chi tiết này tạo bước ngoặt lớn cho các dự án game chuyển thể ăn theo thương hiệu.",
+        "detail": "Chương truyện mới nhất đưa sức mạnh của Sanji lên nấc thang mới khi anh đảm nhận trọn vẹn vai trò chiếc khiên vững chãi cho Băng Mũ Rơm. Sự kiện này lập tức khiến cộng đồng game thủ các tựa game như One Piece: Pirate Warriors và Fighting Path kêu gọi nhà phát triển cập nhật bộ kỹ năng mới. Việc bổ sung hiệu ứng Haki Bá Vương cho Sanji hứa hẹn làm thay đổi hoàn toàn meta chiến đấu trong các bản game đối kháng sắp tới. Đây là đề tài thảo luận sôi nổi nhất trên các diễn đàn anime/manga và gaming cuối tuần này.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "29/10/2026 · GameK",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYnVZQTl0eG5MNDBkN0l3bXY4cWVVdWpDbi1WVjFkcGRPa0hPeTlKQUNqYjZMTERqeVgxREVPUjNIOEE4eS1ScXg1SjM5Y3VTelV6UmFOYlJUalFpWnptNjViWkJXTkp1WlBHTGM0M0tROHJhXzNmMDRmZlhyVXNORTc2QjRVMXQwTk1tYXc0X3BGX0NFbEduZFp5OFREUUxrVlFpb2NBVTBwRDdyZXh6ME5pLUtGYnQxLWFmS2xPTVVOZERfWHBlNDZoUGU2ektweEhjMGpB?oc=5",
+        "addedEvening": true
+      },
+      {
+        "title": "📱 Thử nghiệm sức mạnh Xiaomi 17 Ultra với các tựa game nặng đô",
+        "desc": "Flagship mới nhất nhà Xiaomi được đưa lên bàn cân với loạt game ngốn phần cứng nhất hiện nay. Khả năng duy trì khung hình và quản lý nhiệt độ là điểm mấu chốt được game thủ mobile quan tâm.",
+        "detail": "Với cấu hình vi xử lý hàng đầu cùng hệ thống tản nhiệt nâng cấp, Xiaomi 17 Ultra thể hiện khả năng giữ ổn định mức 60-120 FPS trên các tựa game thế giới mở đồ họa cao. Hiện tượng drop fps sau 30 phút chơi liên tục đã được hạn chế đáng kể so với thế hệ tiền nhiệm. Màn hình tần số quét cao mang lại trải nghiệm vuốt chạm mượt mà cho các tựa game bắn súng và MOBA. Đây hứa hẹn là cỗ máy giải trí đáng cân nhắc cho anh em đam mê mobile gaming muốn trải nghiệm thiết lập đồ họa tối đa.",
+        "tag": "mobile",
+        "tagLabel": "📱 MOBILE",
+        "source": "31/10/2026 · Báo Tuyên Quang",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmNpSEgwMEFyS1gtblhLcDNUaUZpT0RCZFc4SXpXVVFXUWFVMFBRS2diRUxQaWl4bndjVFVuVFowNk1SRVBDNW80V2tCWFhzbGdaTndQQjNVQzhkMzBmNzdlNFktNnpzUTVudXRTX1lFM2xhQ0Z0bjBBR3A4V1VPWmNqTXBqMko3SkFiRWhaUUI0Y3p3THpyakgtNkU1TEU2NC1XZzJFRnMxY1FtSzBZcEZRYW9VZWNMeFNZT0xfUi0zUF84cGc?oc=5",
+        "addedEvening": true
+      }
+    ]
+  },
+  {
     "monthLabel": "Tháng 10/2026",
     "fromDate": "2026-10-01",
     "toDate": "2026-10-31",
