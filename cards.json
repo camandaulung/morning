@@ -3,8 +3,107 @@
     "date": "2026-12-02",
     "dayLabel": "Thứ Tư",
     "dateLabel": "02/12/2026",
-    "entertainment": [],
-    "trending": [],
+    "entertainment": [
+      {
+        "title": "🎤 Hiếu Thứ Hai bùng nổ concert tại Mỹ sau 6 năm ấp ủ",
+        "desc": "Nam rapper chính thức hiện thực hóa giấc mơ đứng trên sân khấu nước Mỹ trước hàng nghìn khán giả quốc tế reo hò.",
+        "detail": "Sau 6 năm kiên trì theo đuổi con đường âm nhạc, Hiếu Thứ Hai vừa hoàn thành đêm diễn thăng hoa đánh dấu bước tiến lớn trong sự nghiệp. Đêm nhạc thu hút hàng nghìn người hâm mộ kiều bào lẫn khán giả bản địa, tạo nên bầu không khí cuồng nhiệt hiếm thấy cho một nghệ sĩ hip-hop trẻ của Việt Nam. Đây là cột mốc khẳng định sức hút vượt biên giới của dàn nghệ sĩ Gen Z bước ra từ các chương trình âm nhạc đình đám.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "02/12·VnExpress",
+        "url": "https://vnexpress.net/hieu-thu-hai-lam-concert-o-my-la-giac-mo-thanh-hien-thuc-5151290.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/02/concert-mat-nham-mat-mo-cua-hi-4308-1293-1796205473.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0BWli6xmO4-h6uQfnuAw-A",
+        "addedEvening": true
+      },
+      {
+        "title": "🕊️ Vĩnh biệt nhà thơ Lê Giang, tác giả 'Bài ca Đất phương Nam'",
+        "desc": "Nhà thơ Lê Giang - cây đại thụ của văn hóa dân gian Nam Bộ - vừa qua đời thanh thản ở tuổi 96.",
+        "detail": "Bà ra đi để lại kho tàng văn hóa dân gian đồ sộ cùng những lời ca bất hủ đi cùng năm tháng như 'Bài ca Đất phương Nam' hay 'Hãy yên lòng mẹ ơi'. Suốt hơn nửa thế kỷ qua, bà cùng người bạn đời là nhạc sĩ Lư Nhất Vũ đã lặn lội khắp mọi nẻo đường sông nước để sưu tầm, gìn giữ tinh hoa đờn ca tài tử. Sự ra đi của bà là khoảng trống lớn đối với nền thi ca và nghiên cứu âm nhạc dân tộc.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "02/12·VnExpress",
+        "url": "https://vnexpress.net/nha-tho-le-giang-qua-doi-5151321.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/02/chandungnhatholegiang-17961822-3746-4038-1796182534.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HjBgkTZW4Qb65TB00KtHdg",
+        "addedEvening": true
+      },
+      {
+        "title": "🎸 MC Anh Tuấn kéo cello tái hợp cùng Bức Tường sau 9 năm",
+        "desc": "Khán giả yêu rock thủ đô sắp được chứng kiến màn kết hợp đặc biệt giữa MC kỳ cựu và ban nhạc Bức Tường trong tour diễn tháng 12.",
+        "detail": "MC Anh Tuấn sẽ trực tiếp đảm nhận vị trí chơi đàn cello, hòa giọng cùng những bản phối kinh điển của ban nhạc rock huyền thoại. Lần gần nhất hai bên đứng chung sân khấu đã từ 9 năm trước, nên sự trở lại này khiến cộng đồng rock fan vô cùng chờ đón. Sự kết hợp giữa chất gai góc của rock và âm hưởng sâu lắng của cello hứa hẹn đem đến trải nghiệm cảm xúc bùng nổ tại các đêm diễn tới.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "02/12·VnExpress",
+        "url": "https://vnexpress.net/mc-anh-tuan-bieu-dien-trong-concert-buc-tuong-5149589.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/27/mc-anh-tuan-1795756347-1129-1795756446.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VHnVqxBbRrqGMYhdaetWAA",
+        "addedEvening": true
+      },
+      {
+        "title": "🏛️ Tạm biệt rạp Quốc Thanh sau hơn 60 năm lưu dấu ký ức Sài Gòn",
+        "desc": "Biểu tượng sân khấu và điện ảnh gắn liền với nhiều thế hệ người dân TP HCM chính thức đóng cửa để bàn giao mặt bằng chỉnh trang đô thị.",
+        "detail": "Khu đất rạp Quốc Thanh được thu hồi để phục vụ dự án cải tạo khu Mả Lạng và chợ Gà - Gạo tại Quận 1. Từng là tụ điểm giải trí sầm uất bậc nhất Sài Gòn xưa với những vở cải lương và phim chiếu bóng nức tiếng, nơi đây lưu giữ vô số ký ức tuổi thơ của người dân thành phố. Việc đóng cửa địa điểm này để lại nhiều nỗi bồi hồi, tiếc nuối xen lẫn hy vọng vào diện mạo hiện đại hơn của đô thị trung tâm.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "02/12·VnExpress",
+        "url": "https://vnexpress.net/rap-quoc-thanh-dong-cua-sau-hon-60-nam-5138207.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/10/29/3592fbe2-bfa7d361d7a9ba0-jfif-6644-7173-1793245656.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QS4jc2oPtE8d1yChmtAd2Q",
+        "addedEvening": true
+      },
+      {
+        "title": "💔 Mỹ nhân Amanda Seyfried đệ đơn ly hôn sau 9 năm chung sống",
+        "desc": "Ngôi sao 'Mamma Mia!' khiến công chúng bất ngờ khi quyết định đường ai nấy đi với tài tử Thomas Sadoski sau gần một thập kỷ gắn bó.",
+        "detail": "Cặp đôi từng được xem là một trong những gia đình kiểu mẫu, kín tiếng và êm ấm nhất nhì Hollywood với 2 thiên thần nhỏ. Quyết định chia tay được đưa ra trong văn minh, cả hai dự kiến sẽ cùng nhau chia sẻ quyền nuôi dạy các con để tránh làm xáo trộn tâm lý trẻ thơ. Người hâm mộ trên khắp các diễn đàn quốc tế hiện đang gửi nhiều lời động viên, tiếc nuối cho cuộc hôn nhân từng rất đẹp này.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "02/12·Kênh14",
+        "url": "https://kenh14.vn/sao-phim-mamma-mia-ly-hon-sau-9-nam-chung-song-215261202182617904.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/2/avatar1796210624632-17962106279361144621174.png",
+        "addedEvening": true
+      }
+    ],
+    "trending": [
+      {
+        "title": "🥑 Rộ trào lưu ăn 'botox ăn được' làm đẹp da gây sốt TikTok",
+        "desc": "Món thạch tráng miệng làm từ các nguyên liệu collagen tự nhiên bất ngờ viral với tên gọi 'botox ăn được', hút hàng triệu view.",
+        "detail": "Trào lưu này khởi xướng từ các video biến tấu món tráng miệng bổ sung collagen dẻo quánh, được người dùng TikTok ví von là thần dược trẻ hóa da không dao kéo. Dù nhận được hàng triệu lượt xem và nhiều lời khen ngợi về hình thức bắt mắt, hương vị của món ăn này vẫn đang tạo ra cuộc tranh luận trái chiều trên các diễn đàn ẩm thực. Nhiều chuyên gia cũng lên tiếng nhắc nhở người trẻ không nên thần thánh hóa thực phẩm thay thế liệu trình y khoa.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "02/12/2026 · CafeBiz",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaDF6REV3ZDB4eTRveWR0U2hYQ0pTTnRmTENUOUoyd1F2VFVpWFlIbXI4Q2ZlQkU4N1hIUEo5Y3Z6eXhrWldNSWNPb3ZxNlZLeGgtNTRPMWNxNDJVckNzLVZhLV9kdHFIQWh3V0ZJRjcwRTVJZmg0WkRLWkhjVDRuS3hiWkNuRERwdUhQMmM5OFhobUI5SDljWjNVVnFINTJLaFVaLTB4a29MMzAyY0wzcXlHcHgya0hBaXNSY3lqUlAyTGJs?oc=5",
+        "addedEvening": true
+      },
+      {
+        "title": "🎁 Tự làm Lịch mùa Vọng thủ công chi chục triệu tặng người thương",
+        "desc": "Trào lưu DIY Advent Calendar - hộp quà đếm ngược đến Giáng sinh - đang khiến giới trẻ mê mẩn và chịu chi mạnh tay.",
+        "detail": "Thay vì mua sẵn các set quà công nghiệp, nhiều bạn trẻ tự tay thiết kế từng ngăn quà với bánh kẹo, đồ trang sức hoặc đồ chơi độc bản cho 24 ngày đón Noel. Thậm chí có người đầu tư hơn 10 triệu đồng để gom trọn những món đồ ý nghĩa cho đối phương. Trào lưu này biến việc tặng quà dịp lễ hội thành trải nghiệm gắn kết tình cảm mang tính cá nhân hóa rất cao.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "02/12/2026 · Báo Thanh Niên",
+        "url": "https://thanhnien.vn/ban-tre-tu-tay-lam-qua-giang-sinh-hon-10-trieu-dong-tang-nguoi-yeu-185261202143834492.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/2/anh-1-24-17961968193142055801519-0-117-1440-2421-crop-17961970003941864626954.jpg",
+        "addedEvening": true
+      },
+      {
+        "title": "⚔️ Xếp hàng dài trải nghiệm mặc giáp trụ tướng lĩnh thời xưa",
+        "desc": "Giới trẻ hào hứng chờ hàng giờ để khoác lên mình những bộ giáp trụ cổ phong, tái hiện hình tượng danh tướng lịch sử.",
+        "detail": "Trào lưu chụp ảnh và trải nghiệm mặc trang phục chiến binh, tướng lĩnh cổ trang Việt Nam đang nở rộ và thu hút đông đảo bạn trẻ tham gia. Mỗi bộ giáp được phục dựng kỳ công với nhiều tầng lớp, nặng hàng chục ký, mang lại cảm giác oai phong và gần gũi với lịch sử nước nhà. Đây không chỉ là thú vui check-in thẩm mỹ mà còn phản ánh xu hướng tìm về các giá trị văn hóa truyền thống của thế hệ mới.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "02/12/2026 · Báo Thanh Niên",
+        "url": "https://thanhnien.vn/kien-nhan-cho-de-hoa-than-thanh-tuong-linh-thoi-xua-185261201144114897.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/1/img2696-17961115861771957287978-135-168-1280-2000-crop-17961120599011325242539.jpeg",
+        "addedEvening": true
+      },
+      {
+        "title": "📸 Trở lại những năm 80-90 qua phong cách chụp ảnh hoài niệm",
+        "desc": "Phong cách retro thập niên 80-90 với tông màu ấm và nét ảnh mờ xước đang được giới trẻ 'lăng xê' rầm rộ trên mạng.",
+        "detail": "Từ cách chọn trang phục áo khoác da, quần ống loe đến kỹ thuật chỉnh màu phim hạt cổ điển, phong cách chụp ảnh cuối thế kỷ trước đang chiếm trọn spotlight mạng xã hội tuần này. Nhiều bạn trẻ tận dụng cả máy ảnh số đời cũ lẫn ứng dụng giả lập film để tạo chất ảnh chân thực, đậm chất hoài niệm. Xu hướng này mang đến làn gió ấm áp, tách biệt khỏi những hình ảnh filter sắc sảo công nghiệp quen thuộc.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "02/12/2026 · Báo Hà Tĩnh",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ0JwSGFFOXBiQmNsb2N4UzF1U1R5N3piRFFESUxDM2s5NkhZOFdudDlFQU1uSUhGVVhRT2RTRDJ0V0xOUkZzNnB5THJkTzJTYUJGSThUSUVpNkNFRmdyVVJnem5CcEZ6b0lmNElocmxNVWV1V3l6Vzk0VlBEaWFySHFiUlVITV9OQkdlS0F2RlJzV3hmM3ZyYTJoWUVwcXI4OC1fdmJhTQ?oc=5",
+        "addedEvening": true
+      }
+    ],
     "gaming": [],
     "lifestyle": [
       {
@@ -103,7 +202,9 @@
     "tech": [],
     "finance": [],
     "sports": [],
-    "gamedev": []
+    "gamedev": [],
+    "eveningDone": true,
+    "eveningNotified": true
   },
   {
     "date": "2026-11-30",
