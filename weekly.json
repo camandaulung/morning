@@ -1,5 +1,86 @@
 [
   {
+    "weekLabel": "Tuần 49/2026",
+    "fromDate": "2026-11-30",
+    "toDate": "2026-12-06",
+    "highlights": [
+      {
+        "title": "⚡ GPT-6.2 Astra giải mã đề thi an ninh mạng trong 5 giờ chỉ với 50 USD",
+        "desc": "Mô hình mới của OpenAI giải quyết trọn vẹn bài kiểm tra bảo mật khó nhất nước Anh vốn mất 5 tháng thiết kế, chỉ tiêu tốn 50 USD chi phí tính toán. Cột mốc này cho thấy bước tiến vượt bậc của AI trong kiểm thử an ninh mạng và tự động hóa bảo mật.",
+        "tag": "model",
+        "tagLabel": "🧠 MODEL",
+        "url": "https://genk.vn/ai-cua-openai-pha-bai-thi-mang-kho-nhat-nuoc-anh-trong-5-gio-voi-50-usd-khien-chuyen-gia-bat-ngo-165261205080713483.chn"
+      },
+      {
+        "title": "🛰️ SpaceX định vị Việt Nam thành trung tâm sản xuất Starlink",
+        "desc": "Tập đoàn SpaceX hướng tới đưa Việt Nam trở thành trung tâm sản xuất thiết bị Internet vệ tinh Starlink quy mô khu vực và toàn cầu. Đồng thời, hãng cũng giảm 50% chi phí phần cứng ban đầu tại thị trường Việt Nam nhằm mở rộng độ phủ sóng.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://vnexpress.net/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-5152572.html"
+      },
+      {
+        "title": "🤖 Siri AI trên iOS 27.3 beta lộ giới hạn 20 lượt mỗi ngày",
+        "desc": "Bản thử nghiệm cho thấy Apple bắt đầu áp dụng chính sách giới hạn tính năng AI nâng cao, chỉ cung cấp 20 lượt dùng Siri AI miễn phí mỗi ngày. Người dùng muốn truy vấn nhiều hơn sẽ phải đăng ký gói trả phí, đánh dấu bước chuyển dịch sang mô hình monetization AI.",
+        "tag": "feature",
+        "tagLabel": "✨ FEATURE",
+        "url": "https://tinhte.vn/thread/lo-gioi-han-dung-siri-ai-tren-ios-27-3-beta-moi-may-20-luot-mot-ngay-muon-them-phai-nang-goi.4198167/"
+      },
+      {
+        "title": "₿ Cơn bão bán tháo quét sạch 200 tỷ USD thị trường crypto",
+        "desc": "Bitcoin sụt giảm gần 14% chỉ trong vòng 24 giờ, kéo tụt định giá toàn thị trường và đẩy mức chiết khấu lên tới 65% so với đỉnh lịch sử. Dòng tiền hoảng loạn lập tức dịch chuyển mạnh sang kim loại quý, đẩy giá vàng quốc tế áp sát mốc 3.800 USD/oz.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://cafef.vn/thi-truong-tien-ma-hoa-mat-200-ty-usd-trong-24-gio-18826120512075314.chn"
+      }
+    ],
+    "topRepos": [
+      {
+        "name": "patch-gg/pixelfx",
+        "url": "https://github.com/patch-gg/pixelfx",
+        "desc": "Kho thư viện 244 hiệu ứng pixel art bằng code siêu nhẹ, tích hợp kỹ năng cho Claude Code để tự tạo hiệu ứng đồ họa.",
+        "stars": "11.2K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "scenario-labs/skills",
+        "url": "https://github.com/scenario-labs/skills",
+        "desc": "Bộ kỹ năng MCP đa năng kết nối AI agent trực tiếp vào pipeline sản xuất asset game 2D, 3D, âm thanh và video.",
+        "stars": "4.8K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "jame581/GodotPrompter",
+        "url": "https://github.com/jame581/GodotPrompter",
+        "desc": "Bộ kỹ năng agentic chuyên biệt cho engine Godot 4.x, giúp Claude Code và Cursor sinh mã chuẩn xác và tối ưu hơn.",
+        "stars": "1.0K+",
+        "verdict": "yes"
+      }
+    ],
+    "topGaming": [
+      {
+        "title": "📉 Sức hút từ GTA 6 khiến doanh thu nền tảng Steam sụt giảm 2,7%",
+        "desc": "Cơn sốt bom tấn của Rockstar trên các hệ máy console đã hút cạn thời gian và chi tiêu của game thủ, khiến nền tảng phân phối game PC Steam ghi nhận sụt giảm doanh thu.",
+        "tag": "chart",
+        "tagLabel": "📊 CHART",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVRJM2hjV3AzdWhNcnhPdUg4d2lpWjRMcmdvVGtpTTk4bk9QTC01c0FrYXUzY0VfRzJZSXJMZk9OYmZwMjBscy1jTGx2RV9WelhLTlp4b0ZwZ045WnpoUHpaU2Z2NXhEZHpLcF9QUW1mdkVHbkJIZjhCTTFNdkxHNUxXX3VvVGs?oc=5"
+      },
+      {
+        "title": "📊 Doanh thu gacha tháng 11: miHoYo phục hồi ngoạn mục nhưng vẫn ngậm ngùi xếp sau tân binh",
+        "desc": "Thị trường game gacha tháng 11 chứng kiến sự trỗi dậy mạnh mẽ từ miHoYo, dù vậy ngôi vương doanh thu vẫn bị thâu tóm bởi đối thủ tân binh mới nổi.",
+        "tag": "monet",
+        "tagLabel": "💰 MONET",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSjE4YmVrMEczcy1Rb3ZfWVQ4RjRpaG9MWUhWLVlaSEtZd0J1d3Z3MjdxREpqX2p2VkVFb19QUGpWZUFvUjBmTFdBUDVHa1Q1dlgwaXNBWGNFQzBWUktwcHh4UTNzaHF5Mll2WVFpRXJFOUQ3VVlhejduTmxZSkNhRUVIWE15c3lzYTVqVnF2dzNMelRZNTZ1Q3oycEhib2REbGVWam0wVzJ4emFfWmttVVdTNC16M0FfR1dRZHhMZ1NyUFRBNzlXc2VQeWtnYk5Ra0IzTFBFY0F1SU1oYzFaNGJsa3JOaVE2ejNWeTdhcFplSXpq?oc=5"
+      },
+      {
+        "title": "🎯 Deadlock rục rịch kế hoạch cập bến hệ máy PS5 và Xbox Series X/S",
+        "desc": "Tựa game bắn súng MOBA đình đám của Valve lộ trình kế hoạch mở rộng sang thị trường console thế hệ mới, thu hút sự chú ý lớn từ cộng đồng game thủ.",
+        "tag": "gameplay",
+        "tagLabel": "🎮 GAMEPLAY",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWTlreVU0Y2loRzRzMDRmeXNGTFZJeDdya1NtM1oyRzM3NGh0Y3FzT0xWMjB5eTZvLXI4X1pmMmJqRU9uek1NdmxEa081ZDI5aF9XeERzZmRfeDZzLVBTLTdFYUN5cnBReF9tUldEWExIN3ZPWnBzTGhTaXNhUjVJQTZDSFExZGNYQTJjU2FJX0VuYTFhRzRvekdnc2xMQkdmeUVkcUFR?oc=5"
+      }
+    ]
+  },
+  {
     "weekLabel": "Tuần 48/2026",
     "fromDate": "2026-11-23",
     "toDate": "2026-11-29",
@@ -791,65 +872,6 @@
         "tag": "gameplay",
         "tagLabel": "🎮 GAMEPLAY",
         "url": "https://tinhte.vn/thread/nintendo-tung-switch-2-phien-ban-40-nam-zelda-an-dinh-ngay-ocarina-of-time-ban-lam-lai-ra-mat.4175642/"
-      }
-    ]
-  },
-  {
-    "weekLabel": "Tuần 36/2026",
-    "fromDate": "2026-08-31",
-    "toDate": "2026-09-06",
-    "highlights": [
-      {
-        "title": "🇻🇳 Bảo Ngọc lập kỷ lục Top 6 Miss World!",
-        "desc": "Đại diện Việt Nam Lê Nguyễn Bảo Ngọc đã có hành trình đáng tự hào, xuất sắc dừng chân ở Top 6 Miss World 2026, tạo nên kỷ lục mới cho nhan sắc Việt trên đấu trường quốc tế.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://kenh14.vn/hanh-trinh-cham-tay-den-top-6-miss-world-cua-le-nguyen-bao-ngoc-21526090606412585.chn"
-      },
-      {
-        "title": "🤖 Elon Musk dự báo 1 tỷ robot hình người trong 10 năm tới",
-        "desc": "Tại Hội nghị G20, Elon Musk gây sốc khi dự báo thế giới sẽ có 1 tỷ robot hình người trong 10 năm tới, tạo ra năng suất vượt toàn bộ nhân loại và mở ra kỷ nguyên mới cho công nghệ.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://genk.vn/elon-musk-du-bao-1-ty-robot-hinh-nguoi-se-xuat-hien-trong-10-nam-toi-tao-ra-nang-suat-vuot-toan-bo-nhan-loai-165260906082017939.chn"
-      },
-      {
-        "title": "💸 Cổ Thiên Lạc bị kiện đòi nợ 19 triệu USD",
-        "desc": "Tài tử Hong Kong Cổ Thiên Lạc đang đối mặt với vụ kiện đòi nợ gốc và lãi lên đến 149 triệu HKD (tương đương 19 triệu USD), gây xôn xao dư luận và giới giải trí.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://vnexpress.net/co-thien-lac-bi-kien-doi-no-5116793.html"
-      },
-      {
-        "title": "🚨 Bắt Thứ trưởng Bộ Y tế Trần Văn Thuấn",
-        "desc": "Thứ trưởng Bộ Y tế Trần Văn Thuấn bị khởi tố, bắt tạm giam liên quan đến Công ty CP đầu tư y tế Việt Mỹ, thu hút sự chú ý lớn từ công chúng và truyền thông.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://tuoitre.vn/vu-bat-thu-truong-bo-y-te-tran-van-thuan-diem-chu-y-o-tai-chinh-doanh-nghiep-trung-tam-vu-an-100260902173847159.htm"
-      },
-      {
-        "title": "🍎 Tim Cook rời ghế CEO Apple, John Ternus kế nhiệm",
-        "desc": "Ngày 1/9/2026, Tim Cook chính thức kết thúc 15 năm làm CEO Apple, chuyển giao vị trí cho John Ternus, đánh dấu một kỷ nguyên mới cho gã khổng lồ công nghệ.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://genk.vn/apple-chinh-thuc-co-ceo-moi-tu-hom-nay-khep-lai-15-nam-cua-tim-cook-16526090102003569.chn"
-      }
-    ],
-    "topRepos": [],
-    "topGaming": [
-      {
-        "title": "🎮 Acer giới thiệu máy chơi game cầm tay chạy chip Intel Arc",
-        "desc": "Tại IFA 2026, Acer gây bất ngờ khi ra mắt Project DualPlay Mini, máy chơi game cầm tay đầu tiên trên thị trường dùng chip Intel Arc, hứa hẹn trải nghiệm chơi game di động mạnh mẽ.",
-        "tag": "gameplay",
-        "tagLabel": "🎮 GAMEPLAY",
-        "url": "https://genk.vn/acer-ra-mat-may-choi-game-cam-tay-dau-tien-chay-chip-intel-arc-165260903074242383.chn"
-      },
-      {
-        "title": "🤖 GTA 6 tuyên bố 'không dùng AI', gây chấn động ngành game",
-        "desc": "Rockstar Games khẳng định chế độ chơi đơn của bom tấn GTA VI hoàn toàn do con người sáng tạo, không ứng dụng AI, đi ngược lại xu hướng chung của ngành game và gây chấn động dư luận.",
-        "tag": "gameplay",
-        "tagLabel": "🎮 GAMEPLAY",
-        "url": "https://genk.vn/bom-tan-gta-6-gay-chan-dong-sau-tuyen-bo-hoan-toan-do-nguoi-lam-khong-dung-ai-165260901083801647.chn"
       }
     ]
   }
