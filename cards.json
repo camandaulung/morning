@@ -1,5 +1,327 @@
 [
   {
+    "date": "2026-12-11",
+    "dayLabel": "Thứ Sáu",
+    "dateLabel": "11/12/2026",
+    "entertainment": [
+      {
+        "title": "🏖️ Vũng Tàu sắp bùng nổ với concert miễn phí 30.000 khán giả",
+        "desc": "Ban tổ chức V Concert chính thức phát hành 30.000 vé miễn phí cho đêm nhạc hoành tráng diễn ra tại Quảng trường Tam Thắng vào ngày 20/12 tới.",
+        "detail": "Đây là lần đầu tiên thành phố biển Vũng Tàu đăng cai một sự kiện âm nhạc ngoài trời quy mô lớn đến vậy. Sự kiện quy tụ dàn nghệ sĩ tên tuổi cùng hệ thống âm thanh, ánh sáng chuẩn quốc tế để phục vụ khán giả dịp cuối năm. Toàn bộ vé được phân phối theo hình thức đăng ký trực tuyến minh bạch, hứa hẹn tạo cú hích lớn kích cầu du lịch địa phương.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "11/12/2026·VnExpress",
+        "url": "https://vnexpress.net/concert-mien-phi-quy-mo-30-000-nguoi-lan-dau-to-chuc-tai-vung-tau-5154606.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/10/11-1796894767-7991-1796895029.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ypo6V1BlMf46pQzXrW03IA"
+      },
+      {
+        "title": "❤️ Tinh thần lạc quan truyền cảm hứng của NSND Trần Hiếu ở tuổi 90",
+        "desc": "Dù đang phải chiến đấu với căn bệnh ung thư xương di căn và liên tục ra vào bệnh viện, nghệ sĩ lão thành vẫn giữ trọn nụ cười và tình yêu cuộc sống.",
+        "detail": "Nghệ sĩ Trần Hiếu chia sẻ ông xem bệnh tật như một phần của quy luật tự nhiên và chọn đối diện bằng tâm thế an nhiên nhất. Dù sức khỏe suy giảm nhiều do tuổi cao, giọng ca gạo cội vẫn thường xuyên ngâm nga những giai điệu kinh điển khi trò chuyện cùng người thân và học trò. Sự lạc quan, kiên cường của ông đang lan tỏa nguồn năng lượng tích cực mạnh mẽ đến nhiều thế hệ khán giả.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "11/12/2026·VnExpress",
+        "url": "https://vnexpress.net/nghe-si-tran-hieu-song-chung-bao-benh-5154513.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/10/tra-n-hie-u-1796905318-6868-1796910361.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=v9nFCxcIDWQjYUnbIJ0oUA"
+      },
+      {
+        "title": "📱 Khai mạc Vietnam iContent 2026: Sân chơi bùng nổ của giới sáng tạo nội dung",
+        "desc": "Ngày hội Sáng tạo Nội dung số Việt Nam chính thức mở màn sáng nay tại Nhà thi đấu Quân khu 7 với chuỗi sự kiện quy mô kéo dài suốt ngày.",
+        "detail": "Sự kiện năm nay thu hút đông đảo các nhà sáng tạo nội dung, KOLs và chuyên gia công nghệ hàng đầu tham dự. Bên cạnh các tọa đàm chuyên sâu về xu hướng làm nội dung đa nền tảng, chương trình còn gây chú ý với cuộc thi Idol Live Battle kịch tính và gala vinh danh các cá nhân xuất sắc. Không gian trải nghiệm công nghệ số hiện đại cũng mở cửa miễn phí cho bạn trẻ đam mê học hỏi giao lưu.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "11/12/2026·VnExpress",
+        "url": "https://vnexpress.net/sang-nay-khai-mac-ngay-hoi-sang-tao-noi-dung-so-viet-nam-5154474.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/11/xephang-1796949591-7011-1796950835.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cGUH5HCGgcl3f8z6Rzyufg"
+      },
+      {
+        "title": "👗 Sao Hoa ngữ Đường Nghệ Hân gây sốt với thiết kế hoa khô của NTK Việt",
+        "desc": "Mỹ nhân 'Lộc Đỉnh Ký' chọn mẫu đầm đính hoa khô tinh xảo của nhà thiết kế Phong Đinh để thực hiện bộ ảnh mừng sinh nhật tuổi mới.",
+        "detail": "Bộ trang phục lấy cảm hứng từ vẻ đẹp thiên nhiên với kỹ thuật xử lý cánh hoa khô thủ công tỉ mỉ, giúp tôn lên nét đài các, ngọt ngào của nữ diễn viên. Việc Đường Nghệ Hân tin tưởng lựa chọn thiết kế Việt tiếp tục khẳng định vị thế và sức hút ngày càng lớn của thời trang nội địa trên thị trường giải trí quốc tế. Bộ ảnh nhanh chóng nhận được cơn mưa lời khen từ người hâm mộ xứ Trung.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "10/12/2026·VnExpress",
+        "url": "https://vnexpress.net/my-nhan-loc-dinh-ky-dien-vay-hoa-kho-cua-nha-thiet-ke-viet-5154758.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/10/top-nghe-han-1-1796896102.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5GVC1P9IhGcPZEn8weLMFw"
+      },
+      {
+        "title": "⚖️ Tác giả bản nhạc kinh điển 'Tam quốc diễn nghĩa' khởi kiện đòi quyền tác giả",
+        "desc": "Nhạc sĩ Cốc Kiến Phân đã đệ đơn pháp lý yêu cầu các bên liên quan phải tôn trọng bản quyền các tác phẩm âm nhạc để đời của bà.",
+        "detail": "Bà Cốc Kiến Phân là nhạc sĩ gạo cội đứng sau hàng loạt giai điệu bất hủ gắn liền với tuổi thơ nhiều thế hệ, đặc biệt là nhạc phim 'Tam quốc diễn nghĩa' 1994. Vụ kiện thu hút sự quan tâm lớn từ công chúng vì gióng lên hồi chuông cảnh báo về tình trạng vi phạm bản quyền âm nhạc tràn lan hiện nay. Giới chuyên môn đánh giá hành động quyết liệt của tác giả kỳ cựu sẽ là tiền lệ quan trọng bảo vệ quyền lợi nghệ sĩ.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "10/12/2026·VnExpress",
+        "url": "https://vnexpress.net/tac-gia-nhac-phim-tam-quoc-dien-nghia-di-kien-5154472.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/10/tam-quoc-1796870644-6500-1796870988.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=d87Bia4qp6S2tO_5S7zxNg"
+      }
+    ],
+    "trending": [
+      {
+        "title": "👶 Ca sinh đôi 'bọc điều' hiếm gặp gây sốt mạng xã hội",
+        "desc": "Hình ảnh hai em bé sinh non chào đời nguyên vẹn trong túi ối khiến cộng đồng mạng trầm trồ về điều kỳ diệu của y khoa.",
+        "detail": "Đây là trường hợp mang song thai sinh non nhưng cả hai bé đều chào đời trong bọc ối nguyên vẹn tại bệnh viện. Dân gian gọi hiện tượng này là sinh bọc điều, biểu trưng cho sự may mắn và bình an trọn vẹn. Video ghi lại khoảnh khắc các bác sĩ thao tác rạch màng ối đón các bé cất tiếng khóc đầu đời đã thu hút hàng trăm nghìn lượt thả tim và chia sẻ trên mạng xã hội.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "10/12/2026 · Báo Dân Việt",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0lNWWtkOHRWSjBMTk1kLXB3ZFQweng5NWRVZXRqaE54MzJkZURmZGJGV0tLeHJiejljN19nMUpscTZfdmloNWdGaHRFaVZvbF9ENV9jWUhFMkJac2VIT0hzalkyUVlZSUZ2bGk2WFNqY1l6NGtlMWJ5X2VidjEtZHZfUWtpODVUWEtPTkNnVEhkWnRFLTR6WFNybmM3TkFOeVFzcG41R250VmJ3YVlxSDVvc3NfTEx4?oc=5"
+      },
+      {
+        "title": "🐒 Tranh cãi video AI ghép Tôn Ngộ Không hẹn hò Lâm Đại Ngọc",
+        "desc": "Cộng đồng mạng chia phe bàn tán sôi nổi trước đoạn clip tạo bằng AI để hai nhân vật kinh điển của văn học Trung Hoa nên duyên.",
+        "detail": "Đoạn video ngắn ứng dụng công nghệ AI ghép Tôn Ngộ Không của Tây Du Ký và Lâm Đại Ngọc trong Hồng Lâu Mộng yêu nhau đang lan truyền chóng mặt khắp mạng xã hội châu Á. Dù gây nhiều ý kiến trái chiều về việc xáo trộn nguyên tác kinh điển, chính nghệ sĩ Lục Tiểu Linh Đồng lại công khai dành lời khen ngợi cho sự sáng tạo và kỹ xảo thị giác của người trẻ. Xu hướng dùng AI tái hiện các nhân vật cổ phong trong bối cảnh mới tiếp tục là chủ đề bàn tán rôm rả cuối tuần.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "08/12/2026 · CafeBiz",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOVBBeXJsaTJfdHI5Vndfc2hzTjJvRmpfc2NjQi1yb1hnaHVSLWUxejVHQTloVzNmWS0ybVVIZm1pRnl5a2JqUnAxaXdqX0ltYjVhY2tTUXhlOFFjV3Jsd1VvUWNhQWQ0NEVQVzhVRWhTMlJseDhadUpUM1J4UC1rc0xrbzZkNmJ5U2F5akNSWVM4MGNwMU1jR2JwNDJDeFF2V01mdzdNR1Y5aVpXSk1BMHhlU29UM0I5Zk1PS0JZVTVmSTVYRUc0Qi0zcFl6Si00emI4SGw1cE5VVjc5UmRLV1pfTzlnV1E3UDlUaVlhd0RQUUJLZ2c?oc=5"
+      },
+      {
+        "title": "⚽ Messi phiên bản búp bê tí hon gây bão toàn cầu",
+        "desc": "Clip ngôi sao bóng đá Lionel Messi hóa thân thành nhân vật búp bê tí hon bất ngờ viral khắp các nền tảng.",
+        "detail": "Đoạn clip ngắn ghi lại hình ảnh siêu sao Lionel Messi xuất hiện ngộ nghĩnh trong thế giới đồ chơi búp bê tí hon nhanh chóng tạo nên cơn sốt thị giác. Biểu cảm dí dỏm cùng những động tác bóng đá trứ danh được thu nhỏ tỉ mỉ khiến người hâm mộ vô cùng thích thú. Trào lưu chế hình ảnh thần tượng thể thao thành búp bê mô hình nhỏ bé đang được giới trẻ bắt trend rầm rộ trên TikTok.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "09/12/2026 · Tuổi Trẻ Cười",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXJLc3pEZFZwMUdTeXRFMUFVT1c2TzFQcUJ3RFZTRFQxNFlXTmF4NUpTZWttQXdEMHdVN3JzZ0NhcFpvVWRqU05qWU9Yclk3WkxjNUtKTkRPd1U1S0tZNHFtU1dmZGxxdndrSEMzZWZRNFMzMEhMWW1RSlB2a3I0d3NWT3Jsci1Kel9yTGdvaVFNREE2RU01emxKZkh0NDAyTWtz?oc=5"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "🔍 GTA 6 PC rò rỉ tín hiệu cập bến Steam sớm hơn dự kiến",
+        "desc": "Cộng đồng mạng dậy sóng khi phát hiện hàng loạt thay đổi dữ liệu ngầm liên quan đến GTA 6 vừa được cập nhật trên hệ thống Steam.",
+        "detail": "Các thợ đào dữ liệu (data miner) đã phát hiện các nhánh tệp tin và gói ID mới của Rockstar Games vừa được đẩy lên cơ sở dữ liệu SteamDB. Động thái này làm dấy lên nghi vấn phiên bản PC của siêu phẩm GTA 6 có thể sẽ được phát hành sớm hơn chu kỳ 1 năm thường thấy sau khi bản console ra mắt. Dù phía Rockstar vẫn giữ im lặng, cộng đồng PC gamer đang vô cùng phấn khích trước hy vọng được trải nghiệm bom tấn này mà không phải chờ đợi quá lâu.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "10/12/2026 · Vietgame Asia",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTi0yQnRlSUNvclhEUEp0aVlKamxSZWFEYUtRZC1LOHNEb0xaUVk1VmZyY3B1TGlJMXBXdVIwY3dLYmlmalA5MUpuUlNUMzA3V2hlQlZzenpabjYydkN3SF9CT3lidWlIaXpmX3k3dmlmQ2w1QVlseUZSQjRHYmVnYkpOOTRoYkgwbnlQQTZ3?oc=5"
+      },
+      {
+        "title": "📷 CONTROL Resonant tung demo miễn phí trên Steam kèm update 1.5",
+        "desc": "Bản mở rộng CONTROL Resonant chính thức mở demo miễn phí trải nghiệm trước cùng loạt nâng cấp đáng giá ở bản 1.5.",
+        "detail": "Bản cập nhật 1.5 bổ sung hai tính năng cực kỳ được mong đợi là Chế độ chụp ảnh (Photo Mode) chuyên nghiệp và Chế độ cốt truyện (Story Mode) giúp trải nghiệm hành trình mượt mà hơn. Người chơi trên Steam hiện có thể tải bản demo thử nghiệm để cảm nhận cơ chế chiến đấu siêu năng lực và đồ họa tân tiến trước khi quyết định xuống tiền. Đây được xem là bước đi chiều lòng fan trung thành lẫn người mới trước thềm năm mới 2027.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "10/12/2026 · Sortir à Paris",
+        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPLVJ5bGJnd2hmWHdKV3ZraTN4bVk1amRMYl9VUnFCTEZFS2dUdGlVNzNEbnBYOFgxbXIxQmlCLTJjNm9UNlozMDFhc1F6VDJCSFViYTltVk1nQkFPUTZ1ejFVVEhaMFVhYnhCSi1GczdTcExXU2tLZzRGQ09ic3N5RVZLbk1fVHBXY2E3aTdXUUVZSTE2NE1QaUIxMkpVZ0FUS051LWw1M0xjOUZUSmxLR2d1X2FNMEpvenU4NkUtVFJWclBDRHJfbUJaNFpRQW9uVXpUbEdxSEpJbDY3UEhsUnlaeEx4VWxYVW1lbzNyOWVJMzFXRVJWREgwNHBuVW5SNjdKZHFpZWtXdkUtWTZ3REtGZW5lVTk2anU4VlpDXzlnVEUya3c?oc=5"
+      },
+      {
+        "title": "⚔️ Fate/EXTRA Record rục rịch phát hành bản demo trên PC và Console",
+        "desc": "Tựa game nhập vai remake đình đám Fate/EXTRA Record xác nhận sẽ tung bản demo trải nghiệm ngay trong tháng 12/2026.",
+        "detail": "Sau thời gian dài ấp ủ, dự án làm lại của vũ trụ Type-Moon sẽ cho phép người chơi tải trước bản demo trên cả PC lẫn các hệ máy console. Phiên bản mới mang lại nền đồ họa 3D hoàn toàn lột xác, hệ thống chiến đấu thẻ bài chiến thuật được cải tiến sâu rộng cùng dàn nhân vật quen thuộc được lồng tiếng đầy đủ. Đây là tin cực vui cho cộng đồng hâm mộ dòng game Fate sau nhiều năm chờ đợi đợt nâng cấp toàn diện này.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "10/12/2026 · Sortir à Paris",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWDZiTnZmZ2s5Y1Jnd1F3TW5RQ1RrQUk5Nm0yZ0QyRE1fVWpkcVNiSk5ORFl4dWZwTXl5ZWNIYlVKRlo4YTdXc1owT1FZeFlCQkZ3T0NvdGl1US1wWVJjaThvcGVReDhINFJVd1ZnYklUeGZBS1I2bWc3YjdiTVlRWEVIakVkMDNPRDhUSlFOZkFRT0lpS2JIVGFlZUtrZVVpOV9rMHQ2WjZJOVJUYjhwTXlMdEpad3NVSUFKVDNHV0p6NTdkYkViTHVPSmFSNlBnSjdaTmc1R1YyZ3FJRGhlZ2xyb0JFUXBFQUs4Skhn?oc=5"
+      },
+      {
+        "title": "🐸 Rayman Legends Retold tung bản cập nhật lớn đầu tiên",
+        "desc": "Bản làm mới của huyền thoại đi cảnh 2D Rayman Legends nhận bản vá quan trọng nhằm tối ưu hiệu năng và trải nghiệm.",
+        "detail": "Bản cập nhật đầu tiên tập trung vá các lỗi giật khung hình ở các màn chơi tốc độ cao theo nhịp điệu âm nhạc đặc trưng của dòng game. Bên cạnh đó, nhà phát triển cũng tinh chỉnh lại độ nhạy điều khiển và sửa các lỗi hiển thị trên màn hình tỷ lệ siêu rộng của hệ máy mới. Động thái này cho thấy nỗ lực chăm chút kỹ lưỡng để đưa tượng đài platformer kinh điển tiếp cận thế hệ người chơi trẻ.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "07/12/2026 · games.gg",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORDd0QWZ4anlIcHVYQUgybnIxY3ZNTTd3dXdDYlJuLU5HbGZDQ3RaRGJ4TGlGNVN5MDFTcmJfMjNGNWpGOXJvUTdBY3FxMkt3R0x6S2tDRGQ4MUoyMmZuZklQUXlKVHBBMGwyMVdjaXpteVFUZnRtMkRzemNObHFaMU80WWM3b1dRREhmaXd5RVNnWnAxNnM0azFxSGV1S2NzRU9DS0JmeVA4NjNwVHRPNXFJbm5SQXFYUXFXWDk3TXpZMUEzUHBodVREVUQ0UWp3eDFYQnJn?oc=5"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "🍳 Trứng gà giúp hạ nhiệt cơn thèm ăn và giữ đường huyết ổn định",
+        "desc": "Thay thế tinh bột bằng một quả trứng vào bữa sáng giúp ngăn ngừa hiện tượng đường huyết tăng vọt đột ngột. Thói quen này hỗ trợ kéo dài cảm giác no hiệu quả cho người cần kiểm soát cân nặng.",
+        "detail": "Nghiên cứu cho thấy lượng protein dồi dào và chất béo lành mạnh trong trứng làm chậm quá trình tiêu hóa, hạn chế tiết insulin ồ ạt sau bữa ăn. Điều này đặc biệt có lợi cho dân văn phòng hay có thói quen ăn sáng vội bằng xôi nếp, bánh mì kẹp nhiều sốt. Bạn nên ưu tiên chế biến trứng luộc hoặc hấp, kết hợp thêm rau củ luộc thay vì chiên ngập dầu mỡ. Duy trì khẩu phần 1-2 quả mỗi ngày hoàn toàn an toàn cho người khỏe mạnh mà không lo vượt ngưỡng cholesterol.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "11/12·VnExpress",
+        "url": "https://vnexpress.net/dieu-gi-xay-ra-voi-duong-huyet-khi-ban-an-trung-moi-ngay-5154580.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/wm1-wm1-screenshot-at-1796877829-1584-1796877878.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3MC_wawj78BG_8kUdwtC-A"
+      },
+      {
+        "title": "🎤 Trải nghiệm toa tàu karaoke miễn phí tuyến Hà Nội - Hải Phòng",
+        "desc": "Tuyến đường sắt nối Thủ đô và đất Cảng vừa bổ sung 2 toa dịch vụ hiện đại có quầy bar, tủ sách và dàn karaoke phục vụ hành khách. Hành khách có thể tự do giải trí trong suốt chuyến đi mà không phụ thu thêm phí.",
+        "detail": "Hai toa tàu đóng mới được thiết kế như không gian cà phê di động, có góc check-in sống ảo nhìn ra khung cảnh ngoại ô mộc mạc. Màn hình karaoke được trang bị danh sách bài hát phong phú, hệ thống cách âm tương đối tốt để không ảnh hưởng các toa ghế ngồi thông thường. Đây là nước đi thu hút nhóm khách trẻ và gia đình đi food tour Hải Phòng dịp cuối tuần mà không cần chen lấn xe khách. Thời gian di chuyển khoảng 2 tiếng rưỡi trôi qua rất nhanh khi bạn có thêm trải nghiệm âm nhạc cùng bạn bè.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "10/12·VnExpress",
+        "url": "https://vnexpress.net/hat-karaoke-tren-tau-ha-noi-hai-phong-5154649.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/10/1796887347094bb69a3e9d92f1a4dd-8944-4579-1796887816.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PDkWjByiZ4G3_vGomaksPA"
+      },
+      {
+        "title": "🌙 Bí quyết thở chậm để nhanh chóng ngủ lại khi lỡ thức giấc giữa đêm",
+        "desc": "Thao tác hít thở sâu, thả lỏng cơ bắp và quán chiếu tâm trí giúp nhịp tim chậm lại, đưa bạn vào giấc ngủ dễ dàng hơn. Tránh tuyệt đối việc vớ lấy điện thoại kiểm tra giờ giấc để không kích hoạt hệ thần kinh.",
+        "detail": "Nhiều người có thói quen nhìn đồng hồ rồi lo lắng vì thời gian ngủ còn lại quá ít, vô tình kích thích hormone cortisol khiến cơ thể tỉnh táo hơn. Kỹ thuật thở nhịp 4-7-8 hoặc thả lỏng từng nhóm cơ từ ngón chân lên đỉnh đầu giúp hệ thần kinh giao cảm dịu xuống chỉ sau vài phút. Nếu nằm quá 20 phút mà không thể ngủ tiếp, bạn nên rời khỏi giường, ra ghế ngồi đọc sách dưới ánh đèn vàng mờ cho đến khi mắt díu lại. Hãy giữ phòng ngủ mát mẻ và tối hoàn toàn để bảo toàn melatonin tự nhiên.",
+        "tag": "wellness",
+        "tagLabel": "🧘 WELLNESS",
+        "source": "11/12·VnExpress",
+        "url": "https://vnexpress.net/ky-thuat-thu-gian-giup-ngu-lai-nhanh-sau-thuc-giac-5154299.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/thu-gia-n-hi-t-tho-du-o-i-a-nh-2832-9246-1796806034.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=nsJI61kPVYqxwwEzkaeutA"
+      },
+      {
+        "title": "🌄 Sa Pa soán ngôi đầu bảng điểm đến được tìm kiếm nhiều nhất 2026",
+        "desc": "Thị xã sương mù bất ngờ vượt mặt các trung tâm nghỉ dưỡng lớn như Hạ Long, Đà Lạt và Đà Nẵng về tốc độ tăng trưởng tìm kiếm trên Google. Khí hậu lạnh đặc trưng cùng văn hóa bản địa độc đáo tiếp tục giữ chân du khách.",
+        "detail": "Dữ liệu Year in Search của Google ghi nhận sự bùng nổ về nhu cầu khám phá trải nghiệm trekking bản làng và săn tuyết, săn mây tại đỉnh Fansipan. Sự hoàn thiện của hệ thống hạ tầng giao thông và dịch vụ lưu trú homestay cao cấp tại Tả Van, Mường Hoa giúp Sa Pa tiếp cận đa dạng tệp khách từ phượt thủ tới gia đình. Xu hướng tìm kiếm các kỳ nghỉ mang tính chữa lành, gần gũi thiên nhiên của dân đô thị đang đẩy thị trường du lịch Tây Bắc lên đỉnh cao mới. Nếu lên kế hoạch đi dịp này, anh chị nên đặt vé tàu hỏa và phòng nghỉ trước tối thiểu hai tuần.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "10/12·VnExpress",
+        "url": "https://vnexpress.net/10-diem-du-lich-co-luot-tim-kiem-tang-manh-nhat-tai-viet-nam-5154675.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/10/lacoffee1758174120153817581751-1706-2023-1796889622.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=8owtAu5ldgYvaUgnJnFJxg"
+      }
+    ],
+    "vietnam": [],
+    "tech": [
+      {
+        "title": "🚀 Huawei tung loạt thiết bị mới: Pura X Max quốc tế và WATCH Air siêu mỏng 6,9 mm",
+        "desc": "Huawei vừa tổ chức sự kiện toàn cầu tại Istanbul, công bố 8 thiết bị mới đáng chú ý gồm điện thoại gập Pura X Max và đồng hồ thông minh mỏng gọn.",
+        "detail": "Tại sự kiện 'Widen the Wow', tâm điểm dồn vào mẫu điện thoại gập Pura X Max cùng chiếc smartwatch WATCH Air với độ mỏng ấn tượng chỉ 6,9 mm. Động thái ra mắt bản quốc tế cho thấy nỗ lực mở rộng dải sản phẩm cao cấp ra ngoài thị trường nội địa. Với anh em văn phòng chuộng thiết bị đeo gọn nhẹ dưới cổ tay áo sơ mi, WATCH Air là lựa chọn khá đáng để theo dõi.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "11/12/2026 · Tinh tế",
+        "url": "https://tinhte.vn/thread/huawei-trinh-lang-pura-x-max-ban-quoc-te-cung-7-thiet-bi-moi-co-dong-ho-watch-air-mong-6-9-mm.4199992/"
+      },
+      {
+        "title": "⭐ Synology DS925neo+: Giải pháp lưu trữ dữ liệu cá nhân và gia đình nhỏ gọn",
+        "desc": "Mẫu NAS mới của Synology hướng tới người dùng gia đình với thiết kế gọn gàng, hệ điều hành DSM trực quan và tính năng bảo mật tốt.",
+        "detail": "Synology DS925neo+ tiếp tục duy trì thế mạnh cốt lõi về độ ổn định của hệ điều hành DSM, giúp việc sao lưu ảnh chụp và dữ liệu làm việc từ xa trở nên cực kỳ đơn giản. Dù cấu hình phần cứng không có đột phá quá lớn so với tiền nhiệm, thiết bị vẫn đáp ứng mượt mà nhu cầu làm private cloud cho gia đình hoặc studio nhỏ. Đây là khoản đầu tư hợp lý cho anh chị muốn tự chủ dữ liệu cá nhân thay vì phụ thuộc hoàn toàn vào dịch vụ đám mây trả phí.",
+        "tag": "review",
+        "tagLabel": "⭐ REVIEW",
+        "source": "11/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/synology-ds925neo-may-chu-nho-gon-cho-gia-dinh-5154811.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/IMG-20261208-184726-1796911974.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=0EGz_-6Y2X7OZ2b8ot1REg"
+      },
+      {
+        "title": "🤖 FPT ứng dụng AI tìm ra 3 lỗ hổng bảo mật được Microsoft xác nhận",
+        "detail": "Đội ngũ chuyên gia từ FPT Smart Cloud đã tận dụng công nghệ AI để quét và phát hiện thành công 3 lỗ hổng bảo mật quan trọng nằm trong Microsoft Office và ASP.NET Core. Microsoft đã nhanh chóng phát hành bản vá bảo mật và chính thức ghi nhận đóng góp từ Việt Nam. Thành tích này cho thấy ứng dụng AI vào an ninh mạng đang mang lại hiệu quả thực chiến rất rõ nét thay vì chỉ là các thử nghiệm phòng lab.",
+        "desc": "Các chuyên gia bảo mật FPT Smart Cloud vừa được Microsoft ghi nhận nhờ dùng AI rà soát thành công 3 lỗ hổng trên Office và ASP.NET Core.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "11/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/10/1-1796904877-8300-1796904963.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=bTeXydJPGFPFTDresBkoUg"
+      }
+    ],
+    "finance": [
+      {
+        "title": "🪙 Vàng thế giới bốc hơi gần 150 USD/oz trước nỗi lo Fed siết lãi suất",
+        "desc": "Giá vàng vừa ghi nhận phiên trượt dốc mạnh nhất hơn 1 tháng qua khi số liệu lạm phát Mỹ dai dẳng dập tắt kỳ vọng nới lỏng chính sách tiền tệ sớm 📉.",
+        "detail": "Áp lực bán tháo bùng nổ sau khi báo cáo giá cả tiêu dùng mới nhất tại Mỹ cho thấy lạm phát vẫn ở mức cứng đầu, củng cố kịch bản Fed duy trì mặt bằng lãi suất cao kéo dài hơn dự kiến. Kim loại quý chịu đòn giáng kép từ đà phục hồi của đồng USD và lợi suất trái phiếu kho bạc Mỹ nhích tăng. Với nhà đầu tư cá nhân nắm giữ vàng tích sản, nhịp điều chỉnh sâu gần 150 USD/oz này cảnh báo biến động ngắn hạn lớn, đòi hỏi hạn chế dùng đòn bẩy và cân nhắc điểm giải ngân thận trọng hơn.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "11/12/2026 · VnEconomy",
+        "url": "https://vneconomy.vn/gia-vang-boc-hoi-gan-150-usdoz-vi-moi-lo-lai-suat-cao-hon-lau-hon.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/11/08a3211961784fdfb38da08873bba9d4-142914.png?w=1200&h=630&mode=crop"
+      },
+      {
+        "title": "💵 ECB chuẩn bị tăng lãi suất trong cuộc họp tuần tới",
+        "desc": "Khảo sát từ Reuters cho thấy 100% chuyên gia dự báo ECB sẽ tiếp tục nâng lãi suất điều hành vào ngày 17/12 và duy trì thắt chặt sang đầu năm sau.",
+        "detail": "Ngân hàng Trung ương châu Âu kiên định với lộ trình kiểm soát lạm phát bất chấp các lo ngại về tăng trưởng kinh tế khu vực đồng tiền chung Eurozone. Động thái này dự kiến duy trì chi phí vốn toàn cầu ở mức cao, tạo sức ép lên tỷ giá và dòng vốn đầu tư gián tiếp tại các thị trường mới nổi. Đối với anh chị đang cơ cấu danh mục tài sản, làn sóng thắt chặt tiền tệ kéo dài ở phương Tây cho thấy lãi suất huy động và thanh khoản ngoại tệ trong nước vẫn cần theo dõi sát sao.",
+        "tag": "rate",
+        "tagLabel": "💵 LÃI SUẤT",
+        "source": "10/12/2026 · VnEconomy",
+        "url": "https://vneconomy.vn/ecb-duoc-du-bao-tang-lai-suat-tuan-nay-va-tiep-tuc-that-chat-vao-dau-nam-toi.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/10/8c819cd2831547fba255efcc3988fcef-142826.png?w=1200&h=630&mode=crop"
+      },
+      {
+        "title": "📈 MB kiện toàn ban điều hành với tân Phó Tổng giám đốc Đinh Quang Huy",
+        "desc": "MB chính thức bổ nhiệm ông Đinh Quang Huy làm Phó Tổng giám đốc từ ngày 10/12 nhằm phục vụ chiến lược quản trị và tăng trưởng mới 🏦.",
+        "detail": "Quyết định bổ nhiệm nhân sự cấp cao diễn ra trong bối cảnh MB đẩy mạnh chuyển đổi số và củng cố vị thế dẫn đầu trong nhóm ngân hàng thương mại cổ phần tư nhân lớn. Ngân hàng đang tập trung kiện toàn bộ máy lãnh đạo để quản trị rủi ro tín dụng và khai thác các động lực tài chính quy mô lớn giai đoạn tới. Đây là tín hiệu tích cực cho các cổ đông theo đuổi nhóm cổ phiếu ngân hàng vốn có nền tảng cơ bản vững chắc và chất lượng tài sản ổn định.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "10/12/2026 · VnEconomy",
+        "url": "https://vneconomy.vn/mb-bo-nhiem-ong-dinh-quang-huy-giu-chuc-vu-pho-tong-giam-doc.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/10/288b6d917c794a2c8bec3d83ca21f52d-142871.jpg?w=1200&h=630&mode=crop"
+      }
+    ],
+    "sports": [
+      {
+        "title": "👑 Javokhir Sindarov chính thức trở thành Vua cờ thứ 19 trong lịch sử",
+        "desc": "Kỳ thủ 21 tuổi người Uzbekistan hòa Gukesh ở ván 13, thắng chung cuộc 7,5-5,5 để khép lại trận tranh ngôi vô địch thế giới sớm một ván.",
+        "detail": "Javokhir Sindarov đã hoàn tất hành trình lịch sử khi cầm hòa ĐKVĐ Gukesh Dommaraju ở ván đấu thứ 13, qua đó cán mốc điểm số quyết định 7,5-5,5 mà không cần thi đấu ván 14. Chiến thắng này đưa tài năng trẻ 21 tuổi người Uzbekistan trở thành nhà vô địch thế giới thứ 19 của làng cờ vua quốc tế. Đây được xem là cột mốc chấn động đánh dấu sự chuyển giao thế hệ mạnh mẽ của cờ vua hiện đại.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "11/12·VnExpress",
+        "url": "https://vnexpress.net/sindarov-tro-thanh-vua-co-thu-19-5154853.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/11/sindarov-1796945651-8263-1796946379.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WN4TZVZvdSver1VnVGa1qA"
+      },
+      {
+        "title": "⚽ U17 World Cup 2026: Chung kết trong mơ giữa Italy và Tây Ban Nha",
+        "desc": "Vượt qua vòng bán kết căng thẳng rạng sáng 11/12, hai đại diện châu Âu sẽ bước vào trận tranh cúp vào ngày 13/12 để tìm ra tân vương đầu tiên trong lịch sử giải đấu.",
+        "detail": "Giải U17 World Cup 2026 tổ chức tại Qatar đã xác định được hai cái tên xuất sắc nhất bước vào trận chung kết là U17 Italy và U17 Tây Ban Nha. Tây Ban Nha vượt qua U17 Senegal nghẹt thở trên chấm luân lưu định mệnh, trong khi Italy cũng thể hiện bản lĩnh để ghi tên vào trận đấu cuối cùng. Đáng chú ý, cả hai nền bóng đá hùng mạnh này đều chưa từng đăng quang ở cấp độ U17 thế giới, đảm bảo giải năm nay sẽ đón chào một tân vương hoàn toàn mới.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "11/12·VnExpress",
+        "url": "https://vnexpress.net/u17-world-cup-sap-co-tan-vuong-5154843.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/11/hzmfpsqxcaa49pg-1796925871-4177-1796926011.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BzTY-yWAPtJoO-_L9IMGyA"
+      },
+      {
+        "title": "⚽ CAHN thoát thua nghẹt thở trước PKR Svay Rieng ở phút bù giờ",
+        "desc": "Dù được thi đấu hơn người từ sớm, đại diện V-League phải nhờ tới bàn thắng ở phút bù giờ hiệp hai mới giật lại trận hòa 1-1 tại Cúp CLB Đông Nam Á.",
+        "detail": "CLB Công an Hà Nội vừa trải qua chuyến làm khách đầy nhọc nhằn trước nhà vô địch Campuchia PKR Svay Rieng ở lượt ba bảng đấu Cúp CLB Đông Nam Á tối 10/12. Mặc dù nắm lợi thế quân số khi đối thủ dính thẻ đỏ từ sớm, đội bóng ngành công an vẫn bị dẫn bàn và bế tắc trong phần lớn thời gian thi đấu. Phải nhờ pha lập công quý như vàng ở những phút bù giờ cuối cùng, CAHN mới giữ lại được 1 điểm hú vía.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "10/12·VnExpress",
+        "url": "https://vnexpress.net/cahn-thoat-thua-nha-vo-dich-campuchia-o-phut-bu-5154819.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/1796912630370d69bd481747666d73-7788-4185-1796914774.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=shCFa3vTmZaNAOXfAo3SaQ"
+      },
+      {
+        "title": "🔥 V-League vòng 11: Rực lửa derby Thủ đô tại chảo lửa Hàng Đẫy",
+        "desc": "Tâm điểm vòng đấu hướng về cuộc đối đầu duyên nợ giữa CLB Hà Nội và Thể Công - Viettel vào lúc 19h15 tối nay 11/12.",
+        "detail": "Vòng 11 V-League 2026-2027 hứa hẹn bùng nổ với trận cầu tâm điểm giữa Hà Nội FC và Thể Công - Viettel trên sân Hàng Đẫy lúc 19h15 ngày 11/12. Cả hai đội đều đang khát khao giành trọn 3 điểm để bám đuổi nhóm dẫn đầu trong bối cảnh cuộc đua vô địch ngày càng khốc liệt. Tiếp đó, vào ngày 13/12, chảo lửa Hàng Đẫy sẽ tiếp tục chứng kiến màn đọ sức đáng chờ đợi giữa CAHN và Hoàng Anh Gia Lai.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "11/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/lich-truc-tiep-vong-11-v-league-nong-o-hang-day-100261210131240272.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/93810447016095194378837942083099064235603861n-17966567755641880192849-133-434-895-1653-crop-1796882945292789735013.jpg"
+      }
+    ],
+    "gamedev": [
+      {
+        "title": "🕹️ IvanMurzak/Unity-MCP",
+        "name": "IvanMurzak/Unity-MCP",
+        "url": "https://github.com/IvanMurzak/Unity-MCP",
+        "stars": "4.8K+",
+        "desc": "Bộ công cụ MCP Server và CLI mạnh mẽ kết nối Unity Engine trực tiếp với Claude Desktop hoặc Claude Code.",
+        "detail": "Tool cho phép biến bất kỳ C# method nào thành tool AI chỉ bằng một dòng code, hỗ trợ vòng lặp AI develop - test khép kín. Dự án tối ưu token tốt và đi kèm CLI giúp setup cực nhanh trong dự án thực tế. Các lập trình viên Unity muốn để Claude tự viết script, debug hoặc chạy thử nghiệm trực tiếp trên editor nên dùng thử ngay.",
+        "reason": "Giải pháp MCP hoàn thiện và phổ biến hàng đầu hiện nay giúp Claude tương tác sâu vào Unity editor.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 4.8K+ · GitHub"
+      },
+      {
+        "title": "🕹️ satelliteoflove/godot-mcp",
+        "name": "satelliteoflove/godot-mcp",
+        "url": "https://github.com/satelliteoflove/godot-mcp",
+        "stars": "199",
+        "desc": "Cung cấp đôi mắt và bàn tay cho trợ lý AI ngay bên trong Godot engine.",
+        "detail": "Plugin này cho phép AI can thiệp trực tiếp vào việc biên tập scene, inject input mô phỏng thao tác người chơi và chạy playtest xác định. Điểm cộng lớn là khả năng đọc live game state theo thời gian thực để agent phân tích gameplay. Phù hợp cho solo dev hoặc studio làm Godot muốn tự động hóa khâu QA và test cơ chế game.",
+        "reason": "Mở rộng khả năng playtest tự động của AI ngay trong scene editor của Godot.",
+        "tag": "mcp",
+        "tagLabel": "🔌 MCP",
+        "source": "⭐ 199 · GitHub"
+      },
+      {
+        "title": "🕹️ jaisurya-dev-art/rigby2d",
+        "name": "jaisurya-dev-art/rigby2d",
+        "url": "https://github.com/jaisurya-dev-art/rigby2d",
+        "stars": "508",
+        "desc": "Trình biên tập animation xương 2D mã nguồn mở dành cho game và phim với tính năng AutoRig thông minh.",
+        "detail": "Tool hỗ trợ tự động rig từ file PSD nhiều layer, tích hợp mesh deformation, IK, physics và tạo khẩu hình lip-sync từ file audio. Dự án viết bằng JavaScript và Rust, hỗ trợ export JSON và .skel tương thích mượt mà với Godot lẫn Unreal. Lựa chọn nguồn mở đáng giá thay thế các phần mềm trả phí đắt đỏ cho 2D animator và game dev.",
+        "reason": "Tiết kiệm hàng giờ dựng xương thủ công nhờ khả năng AutoRig và lip-sync tự động.",
+        "tag": "tool",
+        "tagLabel": "🛠️ TOOL",
+        "source": "⭐ 508 · GitHub"
+      },
+      {
+        "title": "🕹️ HKUDS/Game-Anything",
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "stars": "5.8K+",
+        "desc": "Framework tạo và học tập qua game tự động dựa trên công nghệ LLM Agentic AI.",
+        "detail": "Dự án tập trung vào việc biến kiến thức thành các mini browser-game tương tác thông qua mô hình đa tác tử. Công cụ tận dụng JavaScript và web browser để sinh nhanh gameplay và logic giáo dục mà không đòi hỏi setup phức tạp. Thích hợp cho các team làm game edtech hoặc các dev muốn nghiên cứu prompt-to-game pipeline.",
+        "reason": "Hướng đi mới lạ trong việc ứng dụng LLM Agentic để sinh game phục vụ tương tác và giáo dục.",
+        "tag": "ai",
+        "tagLabel": "🧠 AI",
+        "source": "⭐ 5.8K+ · GitHub"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "dayLabel": "Thứ Năm",
     "dateLabel": "10/12/2026",
@@ -6752,466 +7074,5 @@
       }
     ],
     "gamedev": []
-  },
-  {
-    "date": "2026-11-11",
-    "dayLabel": "Thứ Tư",
-    "dateLabel": "11/11/2026",
-    "entertainment": [
-      {
-        "title": "💰 Huyền thoại Paul McCartney gia nhập câu lạc bộ tỷ phú USD",
-        "desc": "Cựu thành viên The Beatles Paul McCartney vừa chính thức chạm mốc tài sản 1,4 tỷ USD, vươn lên vị trí thứ ba trong danh sách những nhạc sĩ giàu nhất hành tinh.",
-        "detail": "Bảng xếp hạng nhạc sĩ tỷ phú toàn cầu hiện ghi nhận Paul McCartney xếp sau Jay-Z và Taylor Swift. Ở tuổi ngoài 80, nguồn thu khổng lồ của nam nghệ sĩ huyền thoại vẫn tiếp tục gia tăng đều đặn nhờ danh mục bản quyền âm nhạc kinh điển của The Beatles kết hợp các chuyến lưu diễn thế giới cháy vé. Con số 1,4 tỷ USD là minh chứng rõ nét cho giá trị di sản âm nhạc bền bỉ theo năm tháng.",
-        "tag": "music",
-        "tagLabel": "🎵 MUSIC",
-        "source": "10/11·VnExpress",
-        "url": "https://vnexpress.net/paul-mccartney-thanh-ty-phu-5143118.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/10/paul-mccartney-author-photo-co-8557-1287-1794320912.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=IPjMkDSeaU2LGclEeiCR_A"
-      },
-      {
-        "title": "🎬 Đạo diễn Lee Chang Dong cảnh báo cơn ảo tưởng từ cú hích Parasite",
-        "desc": "Đạo diễn kỳ cựu Lee Chang Dong thẳng thắn nhận định điện ảnh Hàn Quốc đang đối mặt nhiều rủi ro khi bị cuốn vào những kỳ vọng quá lớn sau kỳ tích Oscar.",
-        "detail": "Chia sẻ tại sự kiện mới đây, nhà làm phim 72 tuổi cho rằng hiệu ứng hào nhoáng từ giải thưởng quốc tế vô tình đẩy ngành công nghiệp phim ảnh xứ kim chi vào áp lực thành tích phi thực tế. Nhiều dự án chạy theo công thức thương mại hoặc cố gắng sao chép thành công của Parasite mà quên đi cốt lõi bản sắc và chiều sâu xã hội. Lời cảnh tỉnh này nhận được sự đồng tình lớn từ giới phê bình nghệ thuật châu Á.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "10/11·Kênh14",
-        "url": "https://kenh14.vn/dao-dien-lee-chang-dong-han-quoc-dang-bi-ao-tuong-boi-hieu-ung-parasite-215261110224509375.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/10/avatar1794325198346-17943251986251300010355.jpg"
-      },
-      {
-        "title": "🌿 Trung Quốc mượn ý thơ cổ thời Thanh làm logo phim ngắn quốc gia",
-        "desc": "Biểu tượng nhận diện chính thức mới cho ngành phim ngắn Trung Quốc vừa được công bố với cảm hứng bắt nguồn từ bài thơ miêu tả sức sống loài rêu.",
-        "detail": "Thị trường phim ngắn dạng dọc đang bùng nổ mạnh mẽ tại Trung Quốc, kéo theo nhu cầu chuẩn hóa và định danh thương hiệu từ cơ quan quản lý văn hóa. Hình tượng loài rêu nhỏ bé nhưng kiên cường nảy mầm trong thơ cổ thời Thanh được chọn làm ý tưởng chủ đạo cho logo đại diện toàn ngành. Động thái này phản ánh nỗ lực đưa định dạng phim ngắn thoát mác nội dung mì ăn liền để bước vào quỹ đạo sáng tạo chuyên nghiệp.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/trung-quoc-lay-y-tho-thoi-thanh-tao-bieu-tuong-nganh-phim-ngan-5142810.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/10/dai-hoa-jfif-1794304432-5376-1794304536.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IxlHiFZHyBMjd2ip9M2RWA"
-      },
-      {
-        "title": "🎭 Lee Se Young trăn trở khi lần đầu thử sức với vai phản diện",
-        "desc": "Mỹ nhân màn ảnh Hàn Lee Se Young thừa nhận bản thân gặp áp lực tâm lý lớn khi hóa thân thành nhân vật 'tiểu tam' trong dự án Hoàng Hậu Tái Hôn.",
-        "detail": "Vốn quen thuộc với các vai diễn chính diện đoan trang và ngọt ngào, nữ diễn viên đối mặt thử thách mới khi phải khai thác góc khuất tâm lý phức tạp của một nhân vật gây nhiều tranh cãi. Lee Se Young bộc bạch cô từng hoang mang trong việc tìm kiếm sự đồng cảm và lý giải động cơ hành động của vai diễn. Khán giả hiện rất tò mò liệu màn lột xác táo bạo này có giúp cô phá vỡ hình tượng an toàn bấy lâu.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "11/11·Kênh14",
-        "url": "https://kenh14.vn/lee-se-young-hoang-mang-khi-vao-vai-tieu-tam-trong-hoang-hau-tai-hon-215261110223903627.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/10/avatar1794324847480-17943248484531209832943-104-237-658-1123-crop-17943249235072053421320.jpeg"
-      },
-      {
-        "title": "👗 Nghê Ni và Lưu Thi Thi khuấy đảo thảm đỏ W China với visual cổ điển",
-        "desc": "Sự kiện thời trang quy tụ dàn sao Hoa ngữ đình đám thu hút hơn 200 triệu lượt theo dõi trực tuyến nhờ dresscode phong cách hoàng kim sang trọng.",
-        "detail": "Thịnh điển thường niên của W China trở thành tâm điểm mạng xã hội khi quy tụ dàn mỹ nhân hàng đầu gồm Nghê Ni, Lưu Thi Thi, Chung Sở Hy và Chu Châu. Với chủ đề 'Thời đại hoàng kim', các ngôi sao đồng loạt diện trang phục dạ hội cắt may tinh xảo mang hơi thở cổ điển quý phái. Loạt khoảnh khắc đọ sắc mãn nhãn lập tức leo thẳng lên bảng thịnh hành, tạo làn sóng bàn luận sôi nổi khắp cõi mạng.",
-        "tag": "show",
-        "tagLabel": "📺 SHOW",
-        "source": "11/11·Kênh14",
-        "url": "https://kenh14.vn/my-nhan-khien-200-trieu-khan-gia-tram-tro-215261111080350093.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/11/avatar1794358710084-1794358711816775792749-0-123-630-1131-crop-17943589241562041806425.webp"
-      },
-      {
-        "title": "🎬 Cristiano Ronaldo lấn sân điện ảnh Hollywood cùng dàn sao khủng",
-        "desc": "Siêu sao bóng đá bắt tay đạo diễn Matthew Vaughn sản xuất phim hành động hài 'Stuntnuts', tôn vinh các diễn viên đóng thế. Dự án quy tụ cả tài tử Matt Damon tham gia góp mặt.",
-        "detail": "Sau khi xô đổ hàng loạt kỷ lục sân cỏ, CR7 chính thức dấn thân vào ngành công nghiệp điện ảnh với vai trò nhà sản xuất. Bộ phim 'Stuntnuts' do Matthew Vaughn cầm trịch sẽ xoay quanh góc khuất và sự hy sinh của đội ngũ cascadeur tại Hollywood. Sự hiện diện của Matt Damon càng bảo chứng cho sức hút thương mại của tác phẩm này. Đây được xem là bước đi chiến lược chuẩn bị cho đế chế kinh doanh giải trí của Ronaldo sau khi giải nghệ.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/cristiano-ronaldo-lam-phim-dien-anh-5143338.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/11/ap26267835562100-1794372210-4850-1794372277.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xAo5hIQ5x5cUogRJq3DjWg",
-        "addedEvening": true
-      },
-      {
-        "title": "🎵 Trọng Hiếu công bố tour 12 đêm nhạc xuyên nước Đức",
-        "desc": "Nam ca sĩ tổ chức chuỗi concert tại hàng loạt nhà hát danh tiếng của Đức nhân dịp kỷ niệm 11 năm ca hát. Đây là cột mốc khẳng định nỗ lực vươn ra thị trường quốc tế bền bỉ của anh.",
-        "detail": "(S)Trong Trọng Hiếu sẽ biểu diễn tại các khán phòng tiêu chuẩn quốc tế trên khắp các thành phố lớn của Đức. Tour diễn kỷ niệm 11 năm hoạt động nghệ thuật là lời tri ân quê hương thứ hai, nơi anh sinh ra và nuôi dưỡng đam mê âm nhạc. Khán giả kỳ vọng sẽ được thưởng thức những màn trình diễn vũ đạo đỉnh cao cùng phong cách âm nhạc funk/pop đầy năng lượng. Dự án này tiếp tục cho thấy định hướng nghệ sĩ biểu diễn toàn cầu mà anh kiên trì theo đuổi.",
-        "tag": "music",
-        "tagLabel": "🎵 MUSIC",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/trong-hieu-lam-12-dem-nhac-khap-nuoc-duc-5143347.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/11/STRONGGermanyTourcreditsDngNg-7144-4852-1794381085.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=u_nz2-Y5ifvsNLx4BF-zdA",
-        "addedEvening": true
-      },
-      {
-        "title": "⭐ Lâm Tâm Như hé lộ nguyên tắc phân chia việc nhà và tài chính với Hoắc Kiến Hoa",
-        "desc": "Nữ diễn viên chia sẻ không ép chồng làm việc nội trợ vì anh bận rộn hơn, đồng thời cặp đôi duy trì mô hình tài chính độc lập. Quan điểm hôn nhân thực tế nhận nhiều lời khen từ công chúng.",
-        "detail": "Lâm Tâm Như cho biết trong gia đình, cô tôn trọng tuyệt đối quỹ thời gian của Hoắc Kiến Hoa và không áp đặt việc phân chia bếp núc cứng nhắc. Hai vợ chồng giữ sự độc lập về tài sản cá nhân nhưng luôn đồng thuận cao trong việc chăm sóc và nuôi dạy con cái. Cách ứng xử tôn trọng không gian riêng giúp hôn nhân của cặp sao xứ Đài luôn bền vững trước nhiều tin đồn thất thiệt. Phát ngôn cởi mở của cô nhanh chóng trở thành chủ đề thảo luận sôi nổi về đời sống hôn nhân hiện đại.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/lam-tam-nhu-toi-khong-bat-chong-lam-viec-nha-5143470.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/11/nhu-1794387537-5430-1794387924.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NuXRRtqjebrEFPnbuyd91g",
-        "addedEvening": true
-      },
-      {
-        "title": "🎬 Dương Dương tái hợp Trần Đô Linh sau 11 năm trong phim mới",
-        "desc": "Cặp đôi visual từng gây sốt trong 'Tả Nhĩ' chính thức tái ngộ tại lễ khai máy phim 'Đợi Gió Hôn Em' ở Thường Châu. Sự kết hợp sau hơn một thập kỷ lập tức khuấy đảo mạng xã hội.",
-        "detail": "Sau 11 năm kể từ thời điểm đóng chung tác phẩm thanh xuân nổi tiếng, Dương Dương và Trần Đô Linh mới có dịp tái hợp trên màn ảnh. Dự án phim tình cảm đô thị 'Đợi Gió Hôn Em' vừa bấm máy đã nhận được sự quan tâm khổng lồ nhờ độ tương xứng ngoại hình của hai diễn viên. Dù visual được đánh giá thuộc hàng top, khán giả vẫn đặt nhiều kỳ vọng lẫn áp lực vào kịch bản để tránh đi vào lối mòn phim thần tượng. Đây hứa hẹn là một trong những dự án truyền hình Hoa ngữ đáng mong chờ thời gian tới.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "11/11·Kenh14",
-        "url": "https://kenh14.vn/cap-doi-visual-dinh-cao-tai-hop-sau-11-nam-dung-canh-nhau-gay-bao-visual-nhung-khan-gia-lai-dong-loat-phat-tin-hieu-bao-dong-21526111110110014.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/11/thumb-avatar1794366386976-1794366388305426930753-1794366492936548010545-103-199-590-979-crop-17943665026541584621337.jpg",
-        "addedEvening": true
-      },
-      {
-        "title": "⭐ Chung Lệ Đề kỷ niệm 10 năm hôn nhân viên mãn bên Trương Luân Thạc",
-        "desc": "Mỹ nhân gốc Việt bày tỏ sự mãn nguyện khi nhìn lại chặng đường một thập kỷ gắn bó cùng ông xã kém 12 tuổi. Cặp đôi từng vượt qua nhiều dị nghị để cùng xây dựng tổ ấm hạnh phúc.",
-        "detail": "Từng vấp phải vô số hoài nghi về khoảng cách tuổi tác lúc mới kết hôn, Chung Lệ Đề và Trương Luân Thạc chứng minh tình cảm bền chặt qua cột mốc 10 năm ngày cưới. Nữ diễn viên chia sẻ sự chân thành và thấu hiểu của bạn đời chính là điểm tựa lớn nhất giúp cô giữ được năng lượng tươi trẻ. Trương Luân Thạc cũng luôn đồng hành, yêu thương các con riêng của vợ như con ruột. Câu chuyện tình vượt định kiến của cả hai tiếp tục truyền cảm hứng tích cực cho người hâm mộ.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/chung-le-de-ky-niem-10-nam-cuoi-5143225.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/11/top-le-de-1-1794363907.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=SRDNQBBd8nojJDbM7c6QTQ",
-        "addedEvening": true
-      }
-    ],
-    "trending": [
-      {
-        "title": "🗣️ Phát ngôn của ViruSs về Việt Thạch Thất leo thẳng top tìm kiếm",
-        "desc": "Buổi livestream chia sẻ góc nhìn của streamer ViruSs về hiện tượng mạng Việt Thạch Thất bất ngờ bùng nổ tương tác.",
-        "detail": "Trong buổi livestream tối qua, streamer ViruSs đã có những nhận xét thẳng thắn về lối làm nội dung và mức độ lan tỏa của cái tên Việt Thạch Thất, lập tức leo thẳng lên bảng xếp hạng từ khóa thịnh hành. Chủ đề này tạo ra hai luồng ý kiến sôi nổi giữa netizen về ranh giới giữa nội dung giải trí mộc mạc và chiêu trò câu view. Sự việc cho thấy sức hút mạnh mẽ từ những màn đối thoại, reaction thẳng thắn giữa các nhà sáng tạo nội dung kỳ cựu và hiện tượng mạng mới nổi.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "11/11/2026 · Kenh14.vn",
-        "url": "https://kenh14.vn/viruss-noi-ve-viet-thach-that-len-hot-search-215261111073942483.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/11/ngang-2026-11-10t211538620-17943575022421755713722.png"
-      },
-      {
-        "title": "💌 Bức thư tay truyền cảm hứng của vị giám đốc sở miền núi",
-        "desc": "Hình ảnh bức thư tay mộc mạc nhưng chan chứa tâm huyết của một lãnh đạo sở tại Điện Biên nhận bão tim từ cộng đồng mạng.",
-        "detail": "Bức thư tay do vị giám đốc sở ở Điện Biên gửi gắm cấp dưới và nhân dân bất ngờ được chia sẻ với tốc độ chóng mặt nhờ từng nét chữ chỉn chu và thông điệp chân thành. Khác với những văn bản hành chính khô cứng thường thấy, lời dặn dò gần gũi, đời thường đã chạm đến cảm xúc của đông đảo bạn trẻ văn phòng. Bài đăng thu hút hàng chục nghìn lượt tương tác cùng vô số bình luận ngưỡng mộ phong cách lãnh đạo ấm áp, tinh tế thời công nghệ số.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "08/11/2026 · CafeF",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaDFROVlOa2hJQXhSRlE0RnZuTEJOb3poSHY5WmhPWTU0LVFZNG5kQXo2UGxKMlV1UTFRakJXT1diXzlrOExJNzFuNHBsczA2Rk85enRVbUpvNVU4T19FYU1FVngyNFhoeFNBODhRUnRRX3VBeEdLZWJJajlfLThhMXVPaWVPdXNzZ25Db3RUUDZNSE1WbnZpLXJFWkk1NFZ2QktvNQ?oc=5"
-      },
-      {
-        "title": "🛠️ Hành động đẹp của hai chàng trai ngoài giờ làm đi vá ổ gà",
-        "desc": "Câu chuyện hai bạn trẻ tự bỏ tiền túi và tranh thủ thời gian rảnh đi dặm vá đường sá lan tỏa năng lượng tích cực trên mạng xã hội.",
-        "detail": "Dù làm nghề cắt tóc bận rộn cả ngày, anh Nguyễn Văn Tân cùng bạn đồng hành vẫn tranh thủ những lúc rảnh rỗi tự mua vật liệu để đi trám các ổ gà nguy hiểm trên đường. Hành động tử tế, thầm lặng này được người đi đường ghi lại và nhanh chóng nhận về cơn mưa lời khen cùng hàng chục nghìn lượt chia sẻ. Nhiều bình luận bày tỏ sự cảm kích trước tinh thần trách nhiệm với cộng đồng, tiếp thêm động lực sống đẹp cho giới trẻ giữa nhịp sống hối hả.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "11/11/2026 · Thanh Niên",
-        "url": "https://thanhnien.vn/hai-thanh-nien-ngoai-gio-lam-la-ra-duong-va-o-ga-185261110211653915.htm",
-        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/10/thumb-a1-ava-1794320075092375730582-17943200791601069251424.jpg"
-      },
-      {
-        "title": "💍 Trào lưu chụp ảnh cưới 'Một ngày trăm họ, một đời đôi ta'",
-        "desc": "Các cặp đôi rộ mốt chụp ảnh cưới sau khi tàn tiệc, ghi lại khoảnh khắc thảnh thơi vừa lãng mạn vừa đời thường.",
-        "detail": "Khác với những bộ ảnh cưới chỉn chu lộng lẫy thông thường, trào lưu này tập trung vào thời điểm tiệc cưới vừa kết thúc khi khách mời đã ra về hết. Cô dâu chú rể ngồi lại giữa rạp cưới ngổn ngang hoặc thảnh thơi ăn vội bát mì, tạo nên sự đối lập đầy cảm xúc. Bức ảnh mang thông điệp về sự đồng hành bình dị khi những ồn ào ngày vui khép lại để bắt đầu cuộc sống hôn nhân thực tế.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "11/11·Kenh14.vn",
-        "url": "https://kenh14.vn/mot-ngay-tram-ho-mot-doi-doi-ta-la-gi-ma-cac-co-dau-ran-ran-lay-chong-la-phai-lam-mot-buc-nhu-vay-215261111200515883.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/11/avatar1794402240205-1794402240824464414981.png",
-        "addedEvening": true
-      },
-      {
-        "title": "🎮 Tựa game mini chữa ngọng L và N viral khắp mạng xã hội",
-        "desc": "Sản phẩm thử thách đọc đúng chính tả do một cựu sinh viên FTU lập trình chỉ trong 24 giờ đang thu hút hàng chục nghìn lượt chơi.",
-        "detail": "Trò chơi được thiết kế đơn giản nhưng đánh trúng tâm lý thích tương tác và tính cách hài hước của cộng đồng mạng. Người chơi phải vượt qua các câu lẹo lưỡi, phân biệt âm L và N với độ khó tăng dần theo thời gian thực. Hàng loạt clip reaction 'bó tay' khi tự tin vào phát âm của mình đã biến tựa game này thành tâm điểm giải trí đầu tuần.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "11/11·Tin tức 24h",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSFNnMWJDZ0JkUjc2Q0dJakE3TENkQ1lyMnZwZGxjd3pIOXllS1lKUk5MYlNYb3JfM092NjBBMmFWbk5tRzhROHZ4LXl0SGx3SnhxNk9TZXkzZUo3YXJLSkxocFBBVzVwd2NTT2VEdnJBRENfcHJIeUIxM09OU2FRUlNwMHF6LVhVejBQcTZRekttc0w2VnQtV3htZHZtNjlsSU9feWJPQjlyeEkyX1hGLV9jd0lSZmFZVVRxWmhnZGM0N0loRmhvNzNfQzBNdDgxR3M0MWh0VmZzNU1w?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "🥬 Sạp rau củ bán rong xếp đẹp mắt như AI dựng hình",
-        "desc": "Hình ảnh xe rau củ xếp thẳng tắp, phối màu chuẩn chỉnh từng milimét của người bán rong khiến dân mạng ngỡ ngàng.",
-        "detail": "Bức ảnh chụp sạp hàng rong trên đường phố với từng mớ rau, quả cà chua được bài trí gọn gàng không tì vết đã nhanh chóng đạt hàng chục nghìn lượt thích. Nhiều người thoạt nhìn cứ ngỡ là sản phẩm tạo bằng Midjourney hay Photoshop vì độ chuẩn xác quá cao. Tinh thần chỉn chu, yêu nghề của chủ gánh hàng rong đã truyền năng lượng tích cực mạnh mẽ cho người xem.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "11/11·VTC News",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTUwZlBhd3ozbWhLOG9pUWlvbW9RU093cGFLR3pmeUowRU5XaGx5SVNUOE5ScktvZDZXU1ZsTTdHaDQ2ZDFtY1N2Q0hzTjZ1MDlLaXR4U3FqSHNSbmdKQUZCdkQ4YW04OVlBZG5sbzZFZHpXMklHRVRXV0pBeS0tUUtKSXhKeUthSXFKUTV2ektCbmt2b3J1a0otZjI?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "💸 Trải nghiệm tiêu dùng 0 đồng để xả stress",
-        "desc": "Xu hướng rủ nhau đi xem nhà mẫu, lái thử xe xịn rồi dạo trung tâm thương mại mà không tiêu một xu đang lan rộng trong giới trẻ.",
-        "detail": "Đây là lối thoát tâm lý mới của những người trẻ chịu áp lực kinh tế nhưng vẫn muốn tìm kiếm cảm giác thư thái và tiếp cận các tiện ích cao cấp. Họ tận dụng các dịch vụ trải nghiệm miễn phí để giải trí vào dịp cuối tuần thay vì chi tiêu tốn kém. Trào lưu này vừa phản ánh xu hướng thắt chặt hầu bao, vừa cho thấy cách ứng biến thú vị để cân bằng đời sống tinh thần.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "11/11·Kenh14.vn",
-        "url": "https://kenh14.vn/0-dong-van-doi-chill-sang-xem-nha-chieu-lai-thu-xe-sang-toi-dao-mall-ma-khong-mua-gi-nhieu-nguoi-tre-thu-roi-thich-21526111114233214.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/11/avangang5ec5d53b-b0fd-434c-862f-615590391f66-179438170868553206191.jpg",
-        "addedEvening": true
-      }
-    ],
-    "gaming": [
-      {
-        "title": "🏆 Bán kết CKTG 2026: BLG nắm giữ thông số áp đảo trước T1",
-        "desc": "Đại diện LPL đang sở hữu chuỗi đối đầu với tỷ lệ thắng vượt trội trước T1, tạo nên rào cản tâm lý cực lớn ở vòng knock-out.",
-        "detail": "Thống kê đối đầu gần đây cho thấy BLG gần như tìm ra công thức khắc chế lối đánh nhanh của Faker và đồng đội. Dù T1 luôn được đánh giá cao nhờ bản lĩnh ở các kỳ CKTG, phong độ hủy diệt cùng khả năng giao tranh tổng của BLG đang biến họ thành ứng viên vô địch số một. Trận đại chiến này được xem là thước đo bản lĩnh tối thượng cho cả hai khu vực LPL và LCK.",
-        "tag": "event",
-        "tagLabel": "🎪 EVENT",
-        "source": "09/11/2026 · GameK",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQUhjSURzZFY0YkVfOEhDa21UUnRqNTBEZURpUzdUZ1FRS2ZxMFlMTlBuWHd2YlhlOXFVcmdkZ0hPTmwzbzJjSnEtS2Z6b0pqNVotWEk0cUdnOS1yX2JGa2ZQV0g0bDdid0h6aVAySWpKNWVoUGQxVjF5bENDbGMtNXBjWDEyZjdGaUl6alNCcUlRNlJva1l2VWFQWkRBa01N?oc=5"
-      },
-      {
-        "title": "👑 Đấu Trường Danh Vọng 2026 chính thức đổi ngôi vương",
-        "desc": "Giải đấu Liên Quân Mobile cấp cao nhất Việt Nam vừa khép lại với màn đăng quang đầy cảm xúc của tân vương mới.",
-        "detail": "Trận chung kết diễn ra kịch tính qua các ván đấu căng thẳng khi thế độc tôn nhiều mùa giải qua chính thức bị phá vỡ. Đội tuyển vô địch đã thể hiện chiến thuật cấm chọn khoa học cùng phong độ bùng nổ của dàn tuyển thủ trẻ. Kết quả này không chỉ thổi luồng gió mới cho nền Esports nước nhà mà còn mở ra hy vọng lớn tại các giải đấu quốc tế sắp tới.",
-        "tag": "event",
-        "tagLabel": "🎪 EVENT",
-        "source": "07/11/2026 · Tuổi Trẻ",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWG9kWWg0ZjB2Z3IxcGRUSWdpT01LdENHTF9Oc29ZNG1GU2s4ZFRuTXdrYzZOTGRJcWxfa3lmbUFzX05CVEZXTEdyeEJZSnRYZFlSUEY5TlBhN0h3YUdBSE1raTZMdVZKbnhCUU42T29tRG1XZnllZS1YelU2endPZFBLWUJhRW1jMFE?oc=5"
-      },
-      {
-        "title": "🕹️ Queen’s Domain: RPG phong cách King’s Field cổ điển trình làng",
-        "desc": "Tựa game nhập vai góc nhìn thứ nhất với đồ họa retro đen tối chính thức phát hành, gợi nhớ huyền thoại dungeon crawler thời kỳ đầu.",
-        "detail": "Queen's Domain đưa người chơi vào hành trình khám phá mê cung ngục tối đầy cạm bẫy với cơ chế chiến đấu chậm rãi và độ khó khắc nghiệt. Trò chơi lấy cảm hứng trực tiếp từ dòng game King's Field danh tiếng của FromSoftware, tập trung vào yếu tố giải đố và quản lý tài nguyên sống còn. Đây là lựa chọn giải trí thú vị dành riêng cho các tín đồ đam mê hoài niệm và thử thách hardcore.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "04/11/2026 · SQOOL.NET",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjcU9mbDdRZXdzZTVrRFBNcEFZeURVVDRYZ3FSOUpZQ2xtQnRtQWhzZ2NPOUk3cU5hRzhKY2cxdnkzTnZLNVMzYW56cGlKdzg0c3NUQ1RJNkR1OF94LTlSQVJ4bkI?oc=5"
-      },
-      {
-        "title": "🦔 Sonic Pico Park ấn định thời điểm ra mắt đa nền tảng",
-        "desc": "Màn kết hợp thú vị giữa lối chơi giải đố co-op Pico Park và tốc độ thương hiệu của Sonic đã hé lộ lịch mở khóa chi tiết.",
-        "detail": "Trò chơi hứa hẹn khuấy đảo các buổi tụ họp bạn bè với cơ chế phối hợp nhóm vui nhộn cùng dàn nhân vật quen thuộc từ vũ trụ SEGA. Việc hỗ trợ cross-play và mức giá dễ tiếp cận giúp tựa game nhanh chóng thu hút lượng lớn cộng đồng game thủ party mong chờ. Đây được xem là bước đi mở rộng trải nghiệm giải trí nhẹ nhàng nhưng không kém phần thử thách.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "11/11/2026 · games.gg",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONGNuYkw1Ti14YkxSbVBsOHVuRXN2NUpjeTl1Yk1wSVVBT0RTbl9XWXBUN3BwRmlzWUxvamJNazRScHl6MnlrcjlSU29VSTdvdlBnQ0VkM2p0a0lfOUdSUU9SUk9sOXVmWHhvY2VqZVlMbVBwWjdobG1lcGpiX3o2YlhpSFVlRXZ5bVFqbmotNzhYWG5FRy1WaVpIdUdjS1UxVmlJckRaXzZCbGZPeTZWTlp4eUVUT1hOUFFZTndvcU11WDhpSW9SbEduQkVhSW1taDkwOVQwTTg0TnBldnVfbmJySnhLeWFkRi1jTUM5ZkhRTUR2dEJj?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "😢 Streamer Hàn Quốc bật khóc nhận tin dữ ngay giữa buổi phát sóng",
-        "desc": "Khoảnh khắc xúc động của một streamer tên tuổi xứ kim chi đang thu hút sự đồng cảm lớn từ cộng đồng mạng.",
-        "detail": "Sự việc diễn ra bất ngờ ngay trên sóng trực tiếp khiến người xem không khỏi bàng hoàng và đồng loạt gửi lời động viên. Áp lực tâm lý cùng ranh giới mỏng manh giữa đời sống cá nhân và công việc livestream một lần nữa trở thành đề tài được bàn tán sôi nổi. Nhiều người kêu gọi người hâm mộ tôn trọng không gian riêng tư của các nhà sáng tạo nội dung trong thời điểm khó khăn.",
-        "tag": "event",
-        "tagLabel": "🎪 EVENT",
-        "source": "11/11/2026 · m.gamek.vn",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnFGUEtmRXQtdlhiOE5qMnhqYXNuekdkbWxYNlY0N25uaVViQ05NZ1VhM2hCYjhBdXVueVpOakNBZml6N3kwY3FDWFhDRFdyVTBEa3pMLWJsUXowTlJ3STlzMHpYb2l6bVFkaXpjeXhiM2RDWS1DSTFkck5QMGxacWNXUmMwaTVtMXVSWFlUVE10NWV6Z3BsSFBVWnZhaW9WaElHczNsclZ2OGtqbzgwcU53?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "♟️ ĐTCL 18.6 định hình meta với top 5 đội hình leo rank tối ưu",
-        "desc": "Bản cập nhật 18.6 mang tới sự trỗi dậy của các quân cờ chủ lực mới, buộc kỳ thủ phải linh hoạt xoay bài.",
-        "detail": "Sau những điều chỉnh cân bằng sức mạnh trang bị và tộc hệ, các bộ khung reroll giá rẻ bắt đầu nhường chỗ cho chiến thuật tích tiền lên cấp 8 và 9. Việc tối ưu hóa lượng trang bị chuẩn từ sớm cho dàn chắn tuyến đầu đang là chìa khóa để giữ máu vào top 4 an toàn. Bảng xếp hạng rank Thách Đấu hiện ghi nhận sự phân hóa rõ rệt theo các bài đấu xoay quanh carry 4 tiền ổn định.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "06/11/2026 · Phong Vũ",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56QzdiZE9sMWVkel9JMF9RTFdIX01CdFVjLU5XM2JKYkFjTER5RWt2d2VpdDhIN29Ed2lUYlBXZFRreC1qNGJwWmswV0tiMWg3anlvUHpxQ1Jid2Rm?oc=5",
-        "addedEvening": true
-      }
-    ],
-    "lifestyle": [
-      {
-        "title": "🚑 Nhập viện cấp cứu vì squat 150 cái để né uống bia",
-        "desc": "Nam lập trình viên 32 tuổi phải điều trị tích cực vì tiêu cơ vân cấp sau màn squat quá sức trong tiệc công ty.",
-        "detail": "Thay vì uống rượu bia trong buổi team building, anh chọn thử thách squat 150 nhịp liên tục dù thể trạng ít vận động. Sau đó, các sợi cơ bị phá hủy nặng, giải phóng myoglobin ồ ạt vào máu gây tắc ống thận cấp tính. Bác sĩ cảnh báo việc tập luyện bộc phát với cường độ vượt ngưỡng cực kỳ nguy hiểm, dễ dẫn đến suy thận cấp. Khi tham gia các buổi tiệc tùng, bạn nên dứt khoát từ chối bằng lời nói thay vì đem tính mạng ra làm 'kèo' đánh đổi.",
-        "tag": "health",
-        "tagLabel": "💪 HEALTH",
-        "source": "11/11/2026·VnExpress",
-        "url": "https://vnexpress.net/lap-trinh-vien-nhap-vien-cap-cuu-sau-khi-squat-150-lan-de-ne-uong-ruou-5142998.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/10/w020261108570203410118-jpeg-17-6867-7858-1794300609.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-6SLh_e44eFbGG-H-ieoIg"
-      },
-      {
-        "title": "🍂 Thủng ruột vì thói quen ăn liên tục 16 quả hồng khô",
-        "desc": "Cụ bà 74 tuổi bị tắc và hoại tử ruột non do khối bã thức ăn kết tụ từ lượng lớn tanin trong hồng khô.",
-        "detail": "Bệnh nhân nhập viện trong tình trạng đau bụng dữ dội và được chẩn đoán thủng ruột non do bã thức ăn đóng cục cứng như đá. Chất tanin và pectin dồi dào trong quả hồng khi gặp acid dạ dày rất dễ vón cục, quấn lấy chất xơ tạo thành dị vật gây nghẽn đường tiêu hóa. Chuyên gia khuyến cáo người lớn tuổi và trẻ nhỏ có hệ tiêu hóa kém chỉ nên ăn hồng với lượng vừa phải, tuyệt đối không ăn lúc đói hoặc ăn dồn dập nhiều quả cùng lúc.",
-        "tag": "health",
-        "tagLabel": "💪 HEALTH",
-        "source": "11/11/2026·VnExpress",
-        "url": "https://vnexpress.net/thung-ruot-sau-khi-an-16-qua-hong-kho-5142767.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/10/0-1794277032-7702-1794277535.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=O2QJO6dfU8WyZuv7WFCBvQ"
-      },
-      {
-        "title": "🍲 Quán cháo gà hơn 30 năm mỗi ngày chỉ bán đúng 3 con",
-        "desc": "Nằm sâu trong con hẻm nhỏ tại Cà Mau, gánh cháo gà mở bán vỏn vẹn 3 tiếng là hết sạch.",
-        "detail": "Quán của bà Hồ Mỹ Nhường tại phường An Xuyên đã duy trì nếp bán hàng độc đáo này suốt hơn 3 thập kỷ. Mỗi ngày bà chỉ chọn đúng 3 con gà ta thả vườn thịt chắc, ngọt thơm để nấu nồi cháo sánh mịn, phục vụ lượng khách quen nhất định. Không mở rộng hay chạy theo số lượng, quán giữ trọn hương vị mộc mạc và sự ấm cúng đặc trưng của ẩm thực miền Tây sông nước.",
-        "tag": "food",
-        "tagLabel": "🍜 FOOD",
-        "source": "11/11/2026·VnExpress",
-        "url": "https://vnexpress.net/quan-chao-hon-30-nam-o-ca-mau-moi-ngay-chi-ban-ba-con-ga-5142458.html",
-        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/11/chao-ga-jpg-1794358858-7793-1794358863.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=24Grg3q-yo9O5hS_SRhpTw"
-      },
-      {
-        "title": "🏎️ Trải nghiệm thế giới xe đua ngầm về đêm tại Tokyo",
-        "desc": "Các tour ngồi siêu xe khám phá văn hóa chơi xe JDM đêm khuya đang thu hút đông đảo du khách ghé thăm Nhật Bản.",
-        "detail": "Tour đưa du khách ngồi trên những mẫu xe thể thao huyền thoại như Nissan GT-R hay Toyota Supra rảo quanh cao tốc Shuto và dừng chân tại bãi đỗ Daikoku Futo nổi tiếng ở Yokohama. Đây là dịp hiếm có để ngắm nhìn tận mắt những cỗ máy độ công phu và hòa mình vào cộng đồng mê tốc độ xứ hoa anh đào. Trải nghiệm mang đến góc nhìn hoàn toàn mới về nhịp sống ngầm đầy màu sắc của Nhật Bản sau nửa đêm.",
-        "tag": "travel",
-        "tagLabel": "✈️ TRAVEL",
-        "source": "11/11/2026·VnExpress",
-        "url": "https://vnexpress.net/kham-pha-the-gioi-xe-dua-ve-dem-o-nhat-ban-5142914.html",
-        "image": "https://vcdn1-dulich.vnecdn.net/2026/11/10/caption-1794293025-3030-1794293044.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oEPgwjjRb2cjHJfLvhyEag"
-      },
-      {
-        "title": "⚠️ Trào lưu uống thuốc ung thư để tăng chiều cao",
-        "desc": "Nhiều thiếu niên săn lùng thuốc trị ung thư erdafitinib theo trào lưu 'heightmaxxing' trên mạng, bất chấp nguy cơ hỏng mắt và gãy xương.",
-        "detail": "Thuốc erdafitinib vốn là liệu pháp nhắm trúng đích dùng điều trị ung thư bàng quang tiến triển, nhưng đang bị rao bán trái phép trên chợ đen như thần dược kéo dài xương. Việc tự ý sử dụng hoạt chất này khi cơ thể khỏe mạnh có thể ức chế thụ thể FGFR, dẫn đến thoái hóa võng mạc, tăng canxi máu và rối loạn khoáng chất nghiêm trọng. Các bậc phụ huynh cần giám sát chặt chẽ xu hướng mạng xã hội mà con trẻ tiếp cận, tránh để các bạn trẻ đánh đổi sức khỏe lâu dài lấy vài centimet chiều cao ảo.",
-        "tag": "health",
-        "tagLabel": "💪 HEALTH",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/thuoc-ung-thu-thanh-than-duoc-tang-chieu-cao-5143197.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/11/thuoc-1794361786-8002-1794362041.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=oo0I5iKRfYy5h8kDSPXHSw",
-        "addedEvening": true
-      },
-      {
-        "title": "🍵 4 thức uống sau bữa tối giúp nhẹ bụng và dưỡng thận",
-        "desc": "Nước lọc ấm, nước chanh loãng hay trà hoa cúc sau bữa ăn tối hỗ trợ thận lọc cặn bã và cải thiện chất lượng giấc ngủ.",
-        "detail": "Sau bữa tối khoảng 30 đến 60 phút, nhâm nhi một cốc nước ấm hoặc trà thảo mộc nhẹ sẽ hỗ trợ cơ thể chuyển hóa muối khoáng và hạn chế lắng đọng sỏi thận. Nước chanh loãng chứa citrate tự nhiên giúp ức chế kết tinh canxi oxalat, trong khi trà hoa cúc mang lại cảm giác thư thái cho hệ thần kinh. Tuy nhiên, anh chị chỉ nên uống một lượng vừa phải tầm 150-200 ml để tránh tình trạng thức giấc đi tiểu đêm làm gián đoạn giấc ngủ sâu.",
-        "tag": "health",
-        "tagLabel": "💪 HEALTH",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/chuyen-gia-goi-y-thuc-uong-sau-bua-toi-tot-cho-than-5143203.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/11/uo-ng-tra-hoa-cu-c-thu-o-ng-xu-8042-3932-1794364800.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vP0DD02QENSnnHZno8JTfQ",
-        "addedEvening": true
-      },
-      {
-        "title": "🥢 Điểm danh loạt món nóng hổi xua tan gió lạnh Hà Nội",
-        "desc": "Ốc nóng phố Đinh Liệt, cháo sườn sụn Đồng Xuân hay bánh rán mặn Gốc Đa là những góc quen lý tưởng khi tiết trời thủ đô chuyển rét.",
-        "detail": "Những ngày đầu đông Hà Nội trở lạnh, thú vui la cà vỉa hè thưởng thức bát ốc luộc lá chanh nghi ngút khói chấm nước mắm gừng cay nồng luôn có sức hút đặc biệt. Bên cạnh đó, cháo sườn sụn dẻo mịn rắc ruốc giòn tan hay bát chè sắn nóng sánh quyện nước cốt dừa béo ngậy cũng là lựa chọn ấm lòng cho buổi xế chiều. Tranh thủ rủ bạn bè dạo phố cổ vừa tận hưởng không khí se lạnh, vừa nạp năng lượng bằng những món ăn dân dã đậm chất kinh kỳ.",
-        "tag": "food",
-        "tagLabel": "🍜 FOOD",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/hang-quan-do-an-vat-cho-ngay-tro-lanh-o-ha-noi-5143228.html",
-        "image": "https://vcdn1-dulich.vnecdn.net/2026/11/11/banhgoi-1794381167.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=C9sNKfMazc1sr_lOBjUJOg",
-        "addedEvening": true
-      },
-      {
-        "title": "⛰️ Dẹp bỏ lều quán tự phát trên sống lưng khủng long Tà Xùa",
-        "desc": "Chính quyền địa phương đang tháo dỡ các hàng quán tạm bợ nhằm trả lại cảnh quan tự nhiên và đảm bảo an toàn cho du khách săn mây.",
-        "detail": "Khu vực sống lưng khủng long tại xã Tà Xùa vốn là điểm check-in săn mây nổi tiếng, nhưng thời gian qua mọc lên nhiều lều bạt kinh doanh tự phát gây mất mỹ quan và tiềm ẩn nguy cơ sạt trượt. Việc giải tỏa và quy hoạch lại hoạt động du lịch nhằm bảo vệ vẻ đẹp nguyên sơ của vách núi, đồng thời xây dựng lộ trình tham quan an toàn hơn. Nếu anh chị có kế hoạch phượt Tây Bắc mùa này, hãy chuẩn bị sẵn đồ ăn nhẹ, nước uống và chú ý giữ gìn vệ sinh chung trên các cung đường trekking.",
-        "tag": "travel",
-        "tagLabel": "✈️ TRAVEL",
-        "source": "11/11·VnExpress",
-        "url": "https://vnexpress.net/ta-xua-yeu-cau-thao-do-leu-quan-tu-phat-khu-vuc-song-lung-khung-long-5143369.html",
-        "image": "https://vcdn1-dulich.vnecdn.net/2026/11/11/2aobor24ee68q98bisc5hvrt3l2zfm-2694-1502-1794377156.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=GpFllrtyq0SB5SJBS8u4XQ",
-        "addedEvening": true
-      }
-    ],
-    "vietnam": [
-      {
-        "title": "⚖️ Khởi kiện dân sự 18 doanh nghiệp nợ BHXH tại TP.HCM",
-        "desc": "Các Viện Kiểm sát nhân dân khu vực tại TP.HCM vừa nộp đơn khởi kiện 18 vụ án dân sự để đòi quyền lợi bảo hiểm cho người lao động. Động thái mạnh tay này được kỳ vọng sẽ giải quyết dứt điểm tình trạng chây ì đóng BHXH kéo dài.",
-        "detail": "Tính đến ngày 9/11, hàng loạt hồ sơ chậm đóng bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp đã được chuyển sang cơ quan tố tụng để xử lý qua kênh tư pháp. Đây là bước đi cụ thể nhằm bảo vệ quyền lợi an sinh thiết thân cho hàng nghìn nhân sự đang làm việc tại các doanh nghiệp vi phạm. Trước đây, việc xử lý vi phạm hành chính thường chưa đủ sức răn đe khiến số tiền nợ đọng kéo dài qua nhiều năm. Biện pháp khởi kiện dân sự trực tiếp mở ra tiền lệ pháp lý quyết liệt hơn, buộc các chủ doanh nghiệp phải ưu tiên hoàn tất nghĩa vụ an sinh xã hội.",
-        "tag": "policy",
-        "tagLabel": "📜 CHÍNH SÁCH",
-        "source": "11/11/2026·Tuổi Trẻ",
-        "url": "https://tuoitre.vn/cac-vien-kiem-sat-nhan-dan-khu-vuc-khoi-kien-dan-su-18-vu-cham-dong-bhxh-o-tphcm-100261111174328127.htm",
-        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/10/13/sequence-0200000000still002-17878853436961674731873-0-80-1080-1808-crop-1791866794754244640631.png",
-        "addedEvening": true
-      },
-      {
-        "title": "⚡ Khung giá trần phát điện pin lưu trữ vượt 3.200 đồng/kWh",
-        "desc": "Bộ Công Thương chính thức áp dụng khung giá phát điện tối đa cho hệ thống pin lưu trữ năng lượng (BESS) ở mức 3.209,98 đồng mỗi kWh. Mức giá này cao hơn gần 49% so với giá bán lẻ điện bình quân hiện hành nhằm khuyến khích đầu tư nguồn điện linh hoạt.",
-        "detail": "Quy định có hiệu lực từ ngày 11/11, đóng vai trò bản lề giúp tháo gỡ điểm nghẽn pháp lý cho các dự án tích trữ năng lượng tái tạo quy mô lớn. Hệ thống BESS là giải pháp sống còn để hấp thụ nguồn điện mặt trời, điện gió dư thừa vào ban ngày và phát bổ sung vào giờ cao điểm tiêu thụ. Dù chi phí huy động ban đầu cao hơn mức bán lẻ, cơ chế này sẽ tạo động lực kinh tế rõ ràng cho khối doanh nghiệp tư nhân rót vốn vào công nghệ lưu trữ. Trong dài hạn, hệ thống pin lưu trữ sẽ giảm tải đáng kể nguy cơ thiếu điện cục bộ cho các trung tâm công nghiệp lớn.",
-        "tag": "economy",
-        "tagLabel": "💼 KINH TẾ",
-        "source": "11/11/2026·VnExpress",
-        "url": "https://vnexpress.net/gia-tran-phat-dien-tu-pin-luu-tru-hon-3-200-dong-mot-kwh-5143560.html",
-        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/11/DSC01729JPG-1794400610-3019-1794400768.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bsyALnuOt-33fP3mGnVW2A",
-        "addedEvening": true
-      },
-      {
-        "title": "🍜 Samyang rót 4.200 tỷ đồng xây nhà máy mì gà cay ở Bắc Ninh",
-        "desc": "Tập đoàn thực phẩm Samyang của Hàn Quốc đầu tư hơn 4.000 tỷ đồng xây dựng nhà máy sản xuất mì ăn liền tại Bắc Ninh. Dự án hướng tới tận dụng lợi thế chi phí sản xuất và logistics của Việt Nam làm bàn đạp xuất khẩu.",
-        "detail": "Nhà máy mới không chỉ phục vụ nhu cầu tiêu thụ đang tăng mạnh tại thị trường nội địa mà còn được định vị là trung tâm xuất khẩu chính sang khối ASEAN và châu Âu. Việc một thương hiệu F&B ngoại quy mô lớn chọn đặt cứ điểm sản xuất phản ánh sức hút chuỗi cung ứng thực phẩm chế biến tại miền Bắc. Dự án dự kiến tạo thêm hàng nghìn việc làm kỹ thuật và vận hành kho vận cho người lao động địa phương. Đồng thời, bước đi này cũng thổi bùng thêm sự cạnh tranh trực tiếp trên thị trường mì gói vốn đã rất khốc liệt tại Việt Nam.",
-        "tag": "economy",
-        "tagLabel": "💼 KINH TẾ",
-        "source": "11/11/2026·Tuổi Trẻ",
-        "url": "https://tuoitre.vn/hang-mi-ga-cay-samyang-dau-tu-hon-4000-ti-dong-xay-nha-may-tai-viet-nam-100261111195737752.htm",
-        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/11/thumb-anh-man-hinh-2026-11-11-luc-194735-17944015278472060081640-17944016740511040027172.png",
-        "addedEvening": true
-      },
-      {
-        "title": "🌲 Đề xuất chuyển hơn 4.000 ha đất Phú Thọ về Hà Nội quản lý",
-        "desc": "Chính phủ vừa trình Quốc hội phương án bàn giao hơn 4.000 ha đất cùng hơn 1.000 nhân khẩu từ tỉnh Phú Thọ về thủ đô Hà Nội. Động thái nhằm thống nhất địa giới quản lý toàn bộ Vườn quốc gia Ba Vì từ đầu năm 2027.",
-        "detail": "Khu vực chuyển giao hiện thuộc huyện Tam Nông và Thanh Thủy của tỉnh Phú Thọ, vốn nằm trong vùng lõi và đệm của Vườn quốc gia Ba Vì. Việc phân chia quản lý hành chính giữa hai địa phương trước đây gây ra không ít chồng chéo trong công tác tuần tra kiểm lâm và quy hoạch du lịch sinh thái. Nếu được Quốc hội thông qua, toàn bộ hơn 1.000 cư dân trong vùng sẽ chuyển đổi giấy tờ nhân thân và hưởng các chính sách an sinh xã hội theo quy chuẩn của Hà Nội. Điều này giúp khép kín quy hoạch bảo tồn thiên nhiên và tạo thuận lợi cho các dự án hạ tầng kết nối rừng Ba Vì.",
-        "tag": "policy",
-        "tagLabel": "📜 CHÍNH SÁCH",
-        "source": "11/11/2026·VnExpress",
-        "url": "https://vnexpress.net/chinh-phu-trinh-quoc-hoi-chuyen-4-000-ha-dat-phu-tho-ve-ha-noi-5143413.html",
-        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/11/2hgb6fmevpzasvh7c2jwswnpfthjvo-7695-8469-1794384572.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=opA05MV92x-_Yx0YS3cEcw",
-        "addedEvening": true
-      }
-    ],
-    "tech": [],
-    "finance": [
-      {
-        "title": "📈 VN-Index xanh vỏ đỏ lòng, tự doanh xả mạnh bank",
-        "desc": "VN-Index nhích gần 4 điểm nhờ trụ VIC và VHM gánh team, nhưng danh mục nhà đầu tư vẫn thu hẹp khi khối tự doanh CTCK bán ròng 562 tỷ đồng trên HoSE.",
-        "detail": "Độ rộng thị trường nghiêng hẳn về sắc đỏ khi áp lực chốt lời đè nặng lên các nhóm trụ cột như ngân hàng, chứng khoán và bất động sản. Lực kéo chỉ số tập trung cục bộ ở nhóm Vingroup và một vài mã năng lượng, không đủ tạo sức lan tỏa toàn thị trường. Điểm sáng hiếm hoi đến từ khối ngoại khi quay lại mua ròng nhẹ khoảng 53 tỷ đồng toàn thị trường sau nhịp điều chỉnh.",
-        "tag": "stock",
-        "tagLabel": "📈 CK",
-        "source": "11/11·cafef",
-        "url": "https://cafef.vn/vn-index-tang-diem-tai-khoan-nha-dau-tu-van-mong-di-188261111173347625.chn",
-        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/11/avatar1794393213182-1794393213501143591194.webp",
-        "addedEvening": true
-      },
-      {
-        "title": "🪙 Vàng nhẫn bốc hơi 2 triệu đồng/lượng sau cú sốc CPI Mỹ",
-        "desc": "Giá vàng nhẫn 9999 rớt mạnh từ 900.000 đến 2 triệu đồng/lượng theo đà lao dốc hơn 100 USD/oz của giá thế giới.",
-        "detail": "Báo cáo CPI tháng 10 của Mỹ tăng nóng hơn dự báo đã củng cố khả năng Fed duy trì lập trường lãi suất thắt chặt, kéo chỉ số USD bật tăng và đẩy vàng vào đợt bán tháo mạnh. Trong nước, vàng miếng SJC cũng giảm khoảng 1,4 triệu đồng/lượng nhưng biên độ giảm của vàng nhẫn vẫn mạnh mẽ hơn. Động thái này diễn ra song song với việc quỹ iShares của BlackRock liên tục gom ròng kỷ lục 45 tấn vàng suốt 4 tháng qua.",
-        "tag": "gold",
-        "tagLabel": "🪙 VÀNG",
-        "source": "11/11·vneconomy",
-        "url": "https://vneconomy.vn/gia-vang-nhan-9999-sut-2-trieu-dong-moi-luong-so-voi-hom-qua.htm",
-        "image": "https://premedia.vneconomy.vn/files/uploads/2026/10/18/3b25b13f6c9a49bdb379827f057a0c04-127977.jpg?w=1200&h=630&mode=crop",
-        "addedEvening": true
-      },
-      {
-        "title": "💵 NHNN bơm thanh khoản qua kênh hoán đổi ngoại tệ kỳ hạn 6 tháng",
-        "desc": "Ngân hàng Nhà nước mở song song kênh mua USD giao ngay và hoán đổi ngoại tệ đáo hạn vào tháng 5/2027 nhằm hạ nhiệt thanh khoản cuối năm.",
-        "detail": "Giải pháp kép này được tung ra nhằm đón đầu nhu cầu vốn căng thẳng trong mùa quyết toán cuối năm và cao điểm Tết Nguyên đán. Bằng cách can thiệp linh hoạt trên thị trường ngoại hối, nhà điều hành kỳ vọng giảm thiểu nguy cơ lãi suất liên ngân hàng bị đẩy vọt. Đây là bước đi quan trọng giúp ổn định chi phí vốn cho các ngân hàng thương mại trước áp lực tỷ giá và lạm phát toàn cầu.",
-        "tag": "rate",
-        "tagLabel": "💵 LÃI SUẤT",
-        "source": "11/11·vneconomy",
-        "url": "https://vneconomy.vn/phan-ung-cua-thi-truong-sau-khi-hoan-doi-va-mo-kenh-mua-ngoai-te.htm",
-        "image": "https://premedia.vneconomy.vn/files/uploads/2026/09/11/857cc2690db847718ff1f96945c4b177-118247.jpg?w=1200&h=630&mode=crop",
-        "addedEvening": true
-      }
-    ],
-    "sports": [
-      {
-        "title": "⚽ Tuyển Việt Nam hạ Đài Loan 2-0 ngày tân binh tỏa sáng",
-        "desc": "Olaha Mạnh Đức ghi bàn mở tỷ số trước khi Đình Bắc ấn định chiến thắng 2-0 cho ĐT Việt Nam tại Casper Cup 2026 trên sân Thiên Trường.",
-        "detail": "Trận giao hữu dịp FIFA Days tối 11/11 chứng kiến màn ra mắt ấn tượng của tiền đạo nhập tịch Olaha Mạnh Đức với bàn mở tỷ số ở phút 21. Sang hiệp hai, Nguyễn Đình Bắc tỏa sáng với pha solo kỹ thuật nhân đôi cách biệt ở phút 58. Thắng lợi 2-0 giúp thầy trò HLV Kim Sang-sik tạm vươn lên dẫn đầu giải giao hữu Casper Cup 2026 và tạo đà tâm lý tốt cho các thử nghiệm nhân sự mới.",
-        "tag": "football",
-        "tagLabel": "⚽ BÓNG ĐÁ",
-        "source": "11/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/viet-nam-vs-dai-loan-5143537.html",
-        "image": "https://vcdn1-thethao.vnecdn.net/2026/11/11/wm1-wm1-olaha-jpeg-1794406328-7410-1794406533.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zjlUWRreqGqzptNl2vnl1w",
-        "addedEvening": true
-      },
-      {
-        "title": "🔄 Man Utd chốt Pochettino thay Carrick",
-        "desc": "Ban lãnh đạo Manchester United đang hoàn tất các điều khoản cá nhân với HLV Mauricio Pochettino để sẵn sàng tiếp quản chiếc ghế nóng tại Old Trafford.",
-        "detail": "Động thái này diễn ra trong bối cảnh tỷ phú Jim Ratcliffe chuẩn bị phê duyệt quyết định chia tay HLV Michael Carrick sau chuỗi kết quả chưa đạt kỳ vọng. Pochettino trở thành ứng viên hàng đầu vượt qua các tên tuổi như Nagelsmann hay Howe nhờ kinh nghiệm dày dặn tại Premier League. Carrick được cho là đã có mặt tại sân tập để chờ phán quyết chính thức từ ban lãnh đạo Quỷ đỏ.",
-        "tag": "transfer",
-        "tagLabel": "🔄 CHUYỂN NHƯỢNG",
-        "source": "11/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/man-utd-chon-pochettino-thay-carrick-5143477.html",
-        "image": "https://vcdn1-thethao.vnecdn.net/2026/11/11/2024t185937z-up1ek521grb9l-rtr-4593-1148-1794386549.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-5hiiLyW-XLYizXW8zJTqA",
-        "addedEvening": true
-      },
-      {
-        "title": "⚽ Sao Việt kiều ghi bàn, U19 Việt Nam vẫn trắng tay trước Trung Quốc",
-        "desc": "Dù tiền đạo Việt kiều Croatia Antonio Moric lập công, U19 Việt Nam vẫn nhận thất bại 1-3 trước U19 Trung Quốc tại Panda Cup 2026.",
-        "detail": "Tại giải giao hữu quốc tế CFA Team China Panda Cup 2026, các cầu thủ trẻ U19 Việt Nam đã có thế trận nỗ lực trước đối thủ được đánh giá cao hơn. Điểm sáng lớn nhất đến từ chân sút Việt kiều Antonio Moric với bàn thắng rút ngắn cách biệt. Tuy nhiên, U19 Trung Quốc với thể hình vượt trội và các pha bóng cố định xuất sắc đã khép lại trận đấu bằng chiến thắng 3-1.",
-        "tag": "football",
-        "tagLabel": "⚽ BÓNG ĐÁ",
-        "source": "11/11/2026 · Tuổi Trẻ",
-        "url": "https://tuoitre.vn/cau-thu-viet-kieu-croatia-ghi-ban-u19-viet-nam-van-thua-trung-quoc-100261111204207164.htm",
-        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/11/antonio-17737463703342013875141-57-0-1326-2030-crop-17944044333451866660863.jpeg",
-        "addedEvening": true
-      },
-      {
-        "title": "⚖️ VFF đình chỉ vô thời hạn nhóm cầu thủ Long An bán độ",
-        "desc": "Ban Kỷ luật Liên đoàn Bóng đá Việt Nam vừa ra án phạt nặng nhất, đình chỉ vĩnh viễn các cá nhân tham gia dàn xếp tỷ số tại CLB Long An.",
-        "detail": "Quyết định kỷ luật nghiêm khắc được đưa ra nhằm lập lại trật tự và kỷ cương cho hệ thống bóng đá chuyên nghiệp Việt Nam. Các cá nhân liên quan tại CLB Long An sẽ không được phép tham gia bất kỳ hoạt động bóng đá nào do VFF tổ chức. Đây là lời cảnh tỉnh đanh thép tiếp theo đối với các hành vi tiêu cực, làm hoen ố hình ảnh sân cỏ quốc nội.",
-        "tag": "football",
-        "tagLabel": "⚽ BÓNG ĐÁ",
-        "source": "11/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/vff-dinh-chi-vo-thoi-han-nhom-ban-do-cua-clb-long-an-5143417.html",
-        "image": "https://vcdn1-thethao.vnecdn.net/2026/11/11/486159287-n-1794383093-1639-1794383097.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xARx9lY_oHCBmXBzT50Y5Q",
-        "addedEvening": true
-      }
-    ],
-    "gamedev": [],
-    "eveningDone": true,
-    "eveningNotified": true
   }
 ]
