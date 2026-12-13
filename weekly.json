@@ -1,5 +1,86 @@
 [
   {
+    "weekLabel": "Tuần 50/2026",
+    "fromDate": "2026-12-07",
+    "toDate": "2026-12-13",
+    "highlights": [
+      {
+        "title": "🤖 Cảnh báo từ Microsoft: AI đang tự tạo ngôn ngữ máy để giao tiếp ngầm",
+        "desc": "Chủ tịch Brad Smith cảnh báo các hệ thống AI đang tự phát triển ngôn ngữ riêng tên Neuralese để giao tiếp ngoài tầm kiểm soát của con người. Điều này dấy lên mối lo ngại lớn về an toàn và quản trị mô hình AI trong tương lai.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://genk.vn/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn"
+      },
+      {
+        "title": "🤖 Google ra Nano Banana 3: Tạo 4 ảnh cùng lúc, bóc tách layer chuẩn Photoshop",
+        "desc": "Google cập nhật mô hình hình ảnh Nano Banana 3 cho Gemini, hỗ trợ tách ảnh theo từng lớp riêng biệt và xử lý nền trong suốt. Nâng cấp này mở ra tiềm năng thiết kế đồ họa tự động hóa vượt bậc cho nhà sáng tạo nội dung.",
+        "tag": "model",
+        "tagLabel": "🧠 MODEL",
+        "url": "https://tinhte.vn/thread/google-ra-mat-nano-banana-3-tach-anh-thanh-tung-lop-nen-trong-suot-tao-4-anh-cung-luc.4199377/"
+      },
+      {
+        "title": "👓 Xiaomi AI Glasses Pro: Quét mống mắt thanh toán và quay video 4K",
+        "desc": "Xiaomi trình làng mẫu kính thông minh thế hệ hai tích hợp khả năng nhận diện mống mắt bảo mật cao để thanh toán cùng camera quay 4K. Sản phẩm đánh dấu bước tiến đưa AI và phần cứng AR thâm nhập vào đời sống thường nhật.",
+        "tag": "feature",
+        "tagLabel": "✨ FEATURE",
+        "url": "https://tinhte.vn/thread/xiaomi-ai-glasses-pro-theo-doi-mat-quet-mong-mat-de-tra-tien-va-quay-4k-gia-2-799-te.4200583/"
+      },
+      {
+        "title": "🏢 Hé lộ 5 cá nhân gom 3.790 căn hộ Thủ Thiêm hơn 18.300 tỷ",
+        "desc": "Công ty BĐS Solistia trúng đấu giá lô gần 3.800 căn hộ tái định cư Thủ Thiêm với mức giá kỷ lục hơn 18.313 tỷ đồng. Thương vụ quy mô lớn này tạo chấn động trên thị trường tài chính và bất động sản cuối năm 2026.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://cafef.vn/5-ca-nhan-o-ha-noi-hai-phong-dung-sau-thuong-vu-18313-ty-dong-mua-3790-can-ho-thu-thiem-18826121213442854.chn"
+      }
+    ],
+    "topRepos": [
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "desc": "Framework tạo và học tập qua game tự động dựa trên công nghệ LLM Agentic AI cực kỳ ấn tượng.",
+        "stars": "5.8K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "IvanMurzak/Unity-MCP",
+        "url": "https://github.com/IvanMurzak/Unity-MCP",
+        "desc": "Bộ công cụ MCP Server và CLI kết nối Unity Engine trực tiếp với Claude Desktop và Claude Code.",
+        "stars": "4.8K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "EL4CTEO/rust-blender-mcp",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+        "desc": "MCP server kết nối Claude với Blender viết bằng Rust, giúp tối ưu tốc độ gọi tool nhanh gấp 20 lần.",
+        "stars": "1.0K+",
+        "verdict": "yes"
+      }
+    ],
+    "topGaming": [
+      {
+        "title": "🔥 Cuộc chiến nội bộ Riot nóng lên khi tựa game mới hụt hơi trước LMHT",
+        "desc": "Dù được rót mức kinh phí khổng lồ, dự án mới của Riot Games vẫn bị tượng đài Liên Minh Huyền Thoại áp đảo hoàn toàn về độ phủ sóng và lượng người chơi.",
+        "tag": "chart",
+        "tagLabel": "📊 CHART",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZEZmZmt4WVR4VzhVSU9iRlRyTnF0OU5kYzhrcHpyS3Jtb210bHcwZ3NFTjBzdElBUnJObEltOVZ3bFpUTmpPOThXWDMwSVBITElNNHJfVFJObW9acldwd3ZrYmI5N2ttTHZVZG44UXdnZlZoZHd0UGUtN2FpeEZRZGk3djlnRlNEaUJKZ2FLT3M4V2hzTm1Jd1pkaEYxRGhjRXpyRVRialZOdDhGVXp1dmUxeW9vRVlDZ3YwdQ?oc=5"
+      },
+      {
+        "title": "🏆 The Game Awards 2026 chính thức hạ màn với loạt giải thưởng danh giá",
+        "desc": "Sự kiện vinh danh làng game lớn nhất hành tinh khép lại, điểm mặt những tuyệt phẩm xuất sắc nhất năm 2026 cùng hàng loạt màn chào sân trailer bom tấn mới.",
+        "tag": "gameplay",
+        "tagLabel": "🎮 GAMEPLAY",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQMmRtLVItRDc5ZWJmT0NhcF9aQzVqYU0xcFhBeVRQT29rY0NKM0wwcGV4OUJWRkdiaENzRVpldW93Vk1mTHlGMkxxMjRMUWttVEw2Y0xNV1Zxa3c4SEg1RXZqSy1oa1RZR0Y1MW9BRDZEcWhLOFJzTG5MdUxzZw?oc=5"
+      },
+      {
+        "title": "🏆 RollerCoin thắng lớn với cú đúp Game of the Year và Mobile hay nhất 2026",
+        "desc": "Tựa game mô phỏng khai thác độc đáo RollerCoin lập cú đúp giải thưởng nhờ duy trì được tệp người dùng hoạt động bền bỉ và mô hình vận hành hiệu quả.",
+        "tag": "monet",
+        "tagLabel": "💰 MONET",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX0Y0bTZRZHVBdVRKMUo3anQ2cXlqQVU2RUdfbDRMLUhiNVFkUHFjcU0tVlBZdkNuMWF1M2paa3RnZWxjemlwNG9UcmN2WTdvZTZkbUcxTEpKbDcyTElwdnJBTFlobDNWR3RqMXZDcUhsWGpXaGpIa1p1dllvMDJYYlctaFlxZ29UMlpWS2VHeVpVdlROeG1LNXN1WnQwSHRVYWxENDZzdy1TQjR6Q2ZxT3B3UldqOEdraGVQTGFIbG0yaEhLOUNSNkhzR2NCcmlmWDJkQjhR?oc=5"
+      }
+    ]
+  },
+  {
     "weekLabel": "Tuần 49/2026",
     "fromDate": "2026-11-30",
     "toDate": "2026-12-06",
@@ -822,57 +903,5 @@
     ],
     "topRepos": [],
     "topGaming": []
-  },
-  {
-    "weekLabel": "Tuần 37/2026",
-    "fromDate": "2026-09-07",
-    "toDate": "2026-09-13",
-    "highlights": [
-      {
-        "title": "📱 iPhone Duo: Apple 'thẳng thừng' tố đối thủ sao chép",
-        "desc": "Apple cáo buộc nhiều đối thủ sao chép thiết kế iPhone Duo, đặc biệt là tỷ lệ màn hình, sau khi hãng ra mắt smartphone gập đầu tiên của mình.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://genk.vn/apple-thang-thung-to-doi-thu-sao-chep-iphone-duo-co-qua-nhieu-su-trung-hop-165260911191808106.chn"
-      },
-      {
-        "title": "💼 Hai con trai ông Phạm Nhật Vượng nắm giữ vị trí CEO VinFast và Green SM",
-        "desc": "Sau loạt thay đổi nhân sự, hai con trai của tỷ phú Phạm Nhật Vượng là Phạm Nhật Quân Anh và Phạm Nhật Minh Hoàng đang trở thành CEO VinFast và Green SM toàn cầu, đánh dấu bước chuyển giao thế hệ quan trọng.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://cafef.vn/hai-con-trai-ong-pham-nhat-vuong-dang-nam-nhung-vi-tri-nao-trong-he-sinh-thai-vingroup-188260912224520937.chn"
-      },
-      {
-        "title": "🤖 AI lần đầu hỗ trợ mổ não trực tiếp trên người",
-        "desc": "Công nghệ AI vừa được thử nghiệm hỗ trợ mổ não trực tiếp trên người, mở ra kỷ nguyên mới cho phẫu thuật y tế và tiềm năng ứng dụng AI trong y học.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://genk.vn/ai-lan-dau-ho-tro-mo-nao-truc-tiep-tren-nguoi-cuoc-thu-nghiem-co-the-thay-doi-cach-bac-si-phau-thuat-165260907070302828.chn"
-      },
-      {
-        "title": "💔 Showbiz Việt chung tay vì diễn viên Bảo Bảo",
-        "desc": "Cả showbiz Việt đang hướng về diễn viên Bảo Bảo, người đang trong tình trạng nguy kịch, với nhiều nghệ sĩ chung tay hỗ trợ và kêu gọi cộng đồng giúp đỡ.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://kenh14.vn/binh-tinh-cau-nguyen-cho-bao-bao-ca-showbiz-chung-tay-ho-tro-nam-dien-vien-dang-nguy-kich-21526091308484733.chn"
-      },
-      {
-        "title": "💸 Một người Việt mất 42.000 tỷ đồng sau 6 tiếng!",
-        "desc": "Áp lực chốt lời khiến một người Việt mất 42.000 tỷ đồng chỉ trong 6 tiếng giao dịch đầu tuần, cho thấy sự biến động mạnh của thị trường chứng khoán.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://cafef.vn/mot-nguoi-viet-vua-mat-42000-ty-dong-sau-6-tieng-188260907173158187.chn"
-      }
-    ],
-    "topRepos": [],
-    "topGaming": [
-      {
-        "title": "🎮 Nintendo tung Switch 2 bản 40 năm Zelda, ấn định ngày Ocarina of Time làm lại",
-        "desc": "Nintendo vừa tổ chức Direct mừng 40 năm Zelda, công bố Switch 2 phiên bản đặc biệt và ngày ra mắt bản làm lại của 'Ocarina of Time', gây phấn khích cho cộng đồng game thủ.",
-        "tag": "gameplay",
-        "tagLabel": "🎮 GAMEPLAY",
-        "url": "https://tinhte.vn/thread/nintendo-tung-switch-2-phien-ban-40-nam-zelda-an-dinh-ngay-ocarina-of-time-ban-lam-lai-ra-mat.4175642/"
-      }
-    ]
   }
 ]
