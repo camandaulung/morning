@@ -3,7 +3,63 @@
     "date": "2026-12-18",
     "dayLabel": "Thứ Sáu",
     "dateLabel": "18/12/2026",
-    "entertainment": [],
+    "entertainment": [
+      {
+        "title": "⚖️ Phán quyết phúc thẩm vụ thừa kế tài sản cố NSƯT Vũ Linh",
+        "desc": "Tòa Phúc thẩm TAND Tối cao tại TPHCM vừa tuyên phân chia khối tài sản tranh chấp, ấn định bà Hồng Loan nhận 70% và mẹ con nghệ sĩ Hồng Nhung nhận 30%. Quyết định này khiến bà Hồng Nhung bật khóc nức nở ngay tại phòng xử án.",
+        "detail": "Vụ kiện tranh chấp quyền thừa kế di sản của 'ông hoàng cải lương hồ quảng' đã thu hút sự chú ý cực lớn của dư luận suốt thời gian qua. Tòa án ghi nhận các căn cứ pháp lý và công sức đóng góp của các bên để đưa ra tỷ lệ phân chia cuối cùng. Bản án phúc thẩm có hiệu lực pháp luật ngay lập tức, khép lại chuỗi ngày tranh tụng căng thẳng giữa các thành viên trong gia đình cố nghệ sĩ.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "18/12/2026 · Kênh 14",
+        "url": "https://kenh14.vn/duoc-chia-lai-30-tai-san-nsut-vu-linh-nghe-si-hong-nhung-khoc-nuc-no-o-toa-215261218163726863.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/avatar1797586402558-17975864034601791650689-11-0-211-320-crop-1797586491383980009177.gif",
+        "addedEvening": true
+      },
+      {
+        "title": "💔 Hậu Hoàng qua đời để lại tiếc thương và những nghĩa cử nhân ái",
+        "desc": "Nhiều đồng nghiệp cùng bạn bè xúc động tiết lộ những hành động từ thiện thầm lặng của Hậu Hoàng trước khi ra đi mãi mãi. Nam vlogger Huy Cung chia sẻ cô là người thường xuyên chu cấp, cưu mang các em bé mồ côi tại chùa.",
+        "detail": "Thông tin nữ 'thánh nhạc chế' qua đời khiến cộng đồng mạng bàng hoàng và tiếc nuối cho một tài năng trẻ tràn đầy năng lượng tích cực. Tại buổi ra mắt sản phẩm mới của Khoai Lang Thang, toàn bộ ê-kíp cũng đã dành riêng một phút mặc niệm để tưởng nhớ cô. Trước khi mất, Hậu Hoàng đã kịp hoàn thành tâm nguyện tổ chức lễ cưới kỷ niệm trọn vẹn cho bố mẹ, để lại bức thư tay ngắn gọn nhưng đong đầy tình cảm.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "18/12/2026 · Kênh 14",
+        "url": "https://kenh14.vn/viec-y-nghia-hau-hoang-am-tham-lam-truoc-khi-qua-doi-215261218211024569.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/avatar1797602828093-17976028288751234718314-0-0-410-656-crop-17976029863821676694642.jpg",
+        "addedEvening": true
+      },
+      {
+        "title": "📉 Avengers: Doomsday gặp biến lớn tại phòng vé Trung Quốc",
+        "desc": "Bom tấn tiếp theo của Marvel Studios đang đối diện làn sóng trả vé kỷ lục với hơn 1 triệu vé bị yêu cầu hoàn tiền tại thị trường tỷ dân. Doanh thu phim ghi nhận mức sụt giảm nghiêm trọng tới 50% chỉ sau thời gian ngắn phát hành.",
+        "detail": "Trái ngược với sự kỳ vọng sẽ vực dậy thương hiệu MCU sau chuỗi dự án đa vũ trụ thiếu ổn định, Doomsday đang vấp phải làn sóng phản ứng trái chiều từ khán giả quốc tế. Giới phê bình và người xem phàn nàn kịch bản ôm đồm, lạm dụng kỹ xảo nhưng thiếu chiều sâu cảm xúc. Thị trường Trung Quốc vốn là 'mỏ vàng' quốc tế của Disney, việc sụt giảm mạnh này gióng lên hồi chuông cảnh báo lớn cho chiến lược phòng vé toàn cầu của hãng.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "18/12/2026 · Kênh 14",
+        "url": "https://kenh14.vn/avengers-doomsday-bi-yeu-cau-hoan-hon-1-trieu-ve-o-trung-quoc-doanh-thu-bao-dong-tut-tham-50-215261218140843794.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/avatar1797577573855-17975775746551760754581-0-26-448-743-crop-17975776196681214041831.gif",
+        "addedEvening": true
+      },
+      {
+        "title": "🎤 Hà Anh Tuấn kỷ niệm 20 năm ca hát cùng 2.000 khán giả Sài Gòn",
+        "desc": "Nam ca sĩ tổ chức đêm nhạc ấm cúng tại TPHCM đúng dịp sinh nhật, thăng hoa cảm xúc cùng bản tình ca 'Yêu Em' dành tặng diva Hồng Nhung. Khán phòng 2.000 chỗ ngồi hoàn toàn lắng đọng trước những chia sẻ tự sự mộc mạc mang thương hiệu cá nhân của anh.",
+        "detail": "Đêm nhạc đánh dấu chặng đường 20 năm kiên định với phong cách âm nhạc lãng mạn, thanh lịch của nam ca sĩ Sao Mai Điểm Hẹn 2006. Ngoài việc chiêu đãi khán giả bằng loạt bản phối mới của các bản hit gắn liền với sự nghiệp, anh còn có những màn song ca ngẫu hứng và tri ân sâu sắc tới thế hệ tiền bối. Sự kiện một lần nữa khẳng định vị thế vững chắc và sức hút bán vé bền bỉ của Hà Anh Tuấn trong làng nhạc Việt.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "18/12/2026 · Kênh 14",
+        "url": "https://kenh14.vn/2000-khan-gia-nin-tho-nghe-ha-anh-tuan-215261218150201228.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/avatar1797580754949-1797580755496561081544-0-73-630-1081-crop-17975808679501661624727.webp",
+        "addedEvening": true
+      },
+      {
+        "title": "⚖️ Diễn viên Lê Nam bị khởi tố và bắt tạm giam",
+        "desc": "Nam diễn viên hài quen thuộc của các sân khấu kịch phía Nam vừa bị cơ quan chức năng tiến hành khởi tố, tạm giam để điều tra. Vụ án liên quan trực tiếp đến những sai phạm trong quá trình sản xuất phim ca nhạc 'Bạn và Bè'.",
+        "detail": "Thông tin nghệ sĩ Lê Nam vướng vòng lao lý khiến nhiều đồng nghiệp và khán giả bất ngờ bởi anh là gương mặt sân khấu hoạt động lâu năm. Theo nguồn tin ban đầu, vụ án có liên quan đến hành vi vi phạm pháp luật trên không gian mạng và phát tán thông tin sai lệch cùng nhiều cá nhân khác. Vụ việc đang được cơ quan công an mở rộng điều tra, đồng thời gửi lời cảnh tỉnh lớn tới giới làm phim mạng về trách nhiệm nội dung và tuân thủ pháp luật.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "18/12/2026 · Kênh 14",
+        "url": "https://kenh14.vn/dien-vien-le-nam-vua-bi-khoi-to-bat-tam-giam-la-ai-215261218141954813.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/avatar1797578295483-1797578295987661578520.jpg",
+        "addedEvening": true
+      }
+    ],
     "trending": [
       {
         "title": "📊 Áp lực mùa recap cuối năm phủ sóng mạng xã hội",
@@ -80,14 +136,262 @@
         "tagLabel": "💻 PC",
         "source": "12/12 · GameK",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcGpuNlgyUk16WGpacF9UcEI3cGNxOHNoeW1YNXh1XzFrN0F2emROLWtFSzlYaE1xRFN2b3NxYlVOejJxU1FWcUJmVUtpdC1kNTNQRms2TjkybDNOeVBNOVpPa2ZMTFJYaXJiLTVzSjVlVElINzFRX2dkUGxFTEpZTlRkc2ZKRTVQYm15Smg3Y01IZl9vakp3ZF83REJzeDBRZXA5UDZNOWsyc01LWXpBUHJ0T1g4RXc1cEJnLWlmS0lKV3Z3OU1nZ3JhQjFpOWdMakJBbGhnYTZuTmI4VkRQUXQ2akY5M1U4YV9HOWZR?oc=5"
+      },
+      {
+        "title": "🎯 Đột Kích lột xác ngoạn mục bước chân vào đường đua game bom tấn AAA",
+        "desc": "Thương hiệu bắn súng gắn liền với tuổi thơ hàng triệu game thủ Việt vừa hé lộ gameplay đồ họa đỉnh cao, khiến cộng đồng không khỏi bất ngờ.",
+        "detail": "Đoạn video phô diễn nền tảng đồ họa thế hệ mới cùng cơ chế vật lý chiến đấu hiện đại, khác xa phiên bản góc nhìn thứ nhất quen thuộc thời quán net. Dự án cho thấy tham vọng nâng tầm IP kinh điển thành sản phẩm hành động chất lượng cao cạnh tranh trên thị trường quốc tế. Rất nhiều người hâm mộ lâu năm bày tỏ sự kỳ vọng vào màn trở lại hoành tráng này sau nhiều năm gắn bó.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "18/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTDdPQzVaLURFbnpnR1pPY0VVZmpNM0dZZEJvdmJNMG95QnRVTER1cnBQUXpZQVNZZl9IVFN0bnRPYm4yZnhEaUhUd1pieENOVjhCM0tlb3hZX1c4RjNlUzJ6dHIwVlJPQTREbTJOMGFYcnRDcE51R0ZRdVlDdjN6ZzljR2dnYVVqMkpnSXZ0NjlpX3NVM2pCM1N5VG9zUXhGRGk2WjhKNGRxSi11d1VWZGtSUTExR1hJUFhTeTFTUG1xYkI1RmV0RUpYUGh3aVJHR1FXcU85MDNqd3ZjNGEtNjFuVUVqbjJMVHFJZmVEUlplZko2Nzd5QjI5VHI5bUNYcWlLWllhRmdvdw?oc=5",
+        "addedEvening": true
+      },
+      {
+        "title": "🎁 Game thủ PC tiếp tục nhận tựa game giải đố miễn phí dịp cuối năm",
+        "desc": "Thêm một trò chơi sở hữu phong cách nghệ thuật độc đáo cùng độ khó ấn tượng vừa được tặng không cho cộng đồng người chơi máy tính.",
+        "detail": "Đây là đợt phát quà tri ân liên tiếp của các nền tảng phân phối game bản quyền trước kỳ nghỉ lễ lớn cuối năm 2026. Tựa game này ghi điểm nhờ lối chơi thử thách tư duy sắc bén kết hợp tông màu nghệ thuật cuốn hút. Anh chị em game thủ chỉ cần vài thao tác nhận là có thể lưu vĩnh viễn vào thư viện cá nhân để trải nghiệm bất cứ lúc nào.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "18/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSWVyczJLQmk1TTl2bnFHVXJDLWtIOGF1emNBWGplcXdIb1poNG1DZnViUndZSm9kanQ0V0VLeTBpak42UFdUSjBZZWZVT0Y2NnFXZ2dMTEcyYktIVEFFdE9hbnVkTTFmR3NNSUVjSC1sWTFXSHRKcVg2b2hSbnlSY285dDY3RTdObEpoR09OaVI3TG1pR0pnaC1OMkFCcUFSc3huamw3eHNrclJ3VXhNRF9hekZNNVp1WmxyM0pqcVQybFlOQjQ2WDJUaG1FbnNvaVZr?oc=5",
+        "addedEvening": true
+      },
+      {
+        "title": "⚡ Realme nâng cấp công nghệ AceFPS hỗ trợ mượt mà hơn 20 tựa game hot",
+        "desc": "Bản nâng cấp tối ưu hóa phần cứng di động hứa hẹn đem lại trải nghiệm khung hình ổn định và mượt mà cho cộng đồng cày cuốc.",
+        "detail": "Công nghệ AceFPS mới tập trung vào việc duy trì độ trễ cực thấp và ổn định tốc độ khung hình trong các pha giao tranh căng thẳng. Danh sách hơn 20 trò chơi tương thích bao gồm hầu hết các tựa game MOBA và sinh tồn phổ biến nhất hiện nay trên di động. Đây là bước đi chiến lược nhằm thu hút nhóm người dùng trẻ yêu thích thể thao điện tử trên smartphone.",
+        "tag": "mobile",
+        "tagLabel": "📱 MOBILE",
+        "source": "17/12·TechSign.in",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NNTR1Umo4eWpzWWlzOEQxcUpvcFBjRHY2cnJJSkwyc2JwcVR2RkMxTUVESFZzVWc2ekEyZzhzcHBRbHdKU0tvWkpCc01IUlpuZGdaUDdYZEszMm9JOFBMMlRlZVUtbC00RHZBT1FEeVR1UVhqb2c?oc=5",
+        "addedEvening": true
       }
     ],
-    "lifestyle": [],
-    "vietnam": [],
-    "tech": [],
-    "finance": [],
-    "sports": [],
-    "gamedev": []
+    "lifestyle": [
+      {
+        "title": "🥗 Bí quyết giữ dáng tuổi U60 nhờ kỷ luật sau bữa ăn của Trần Tuệ Lâm",
+        "desc": "Nữ ca sĩ 53 tuổi duy trì vóc dáng thon gọn nhờ nguyên tắc không bao giờ ngồi ngay sau khi ăn và ưu tiên rau xanh.",
+        "detail": "Trần Tuệ Lâm tiết lộ cô luôn chủ động đứng hoặc đi lại nhẹ nhàng sau mỗi bữa ăn thay vì ngồi lì một chỗ. Chế độ dinh dưỡng của cô tập trung vào việc tự kiểm soát lượng dầu và muối nêm nếm, đồng thời lấp đầy nửa đĩa ăn bằng các loại rau xanh theo mùa. Thói quen đơn giản này giúp hệ tiêu hóa hoạt động trơn tru, hạn chế tích mỡ bụng dưới mà không đòi hỏi thực đơn kiêng khem quá khắt khe.",
+        "tag": "wellness",
+        "tagLabel": "🧘 WELLNESS",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/thoi-quen-sau-bua-an-giup-nu-than-tran-tue-lam-giu-dang-tuoi-u60-5157399.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/8269a50da9f08311a6cf5d2198f83b-4489-5373-1797558502.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iXLzG2DIExb8-S7IntWMPg",
+        "addedEvening": true
+      },
+      {
+        "title": "⚠️ Méo mặt xoa dầu 3 ngày: Bài học đắt giá về nhận diện sớm đột quỵ",
+        "desc": "Người đàn ông 60 tuổi lỡ mất thời gian vàng cấp cứu vì nhầm triệu chứng đột quỵ với chứng trúng gió thông thường.",
+        "detail": "Khi phát hiện khóe miệng bị lệch, bệnh nhân chỉ dùng dầu gió xoa bóp liên tục suốt 3 ngày ở nhà trước khi được đưa vào viện trong tình trạng muộn. Các bác sĩ nhấn mạnh dấu hiệu méo miệng, yếu liệt chi hoặc nói ngọng đột ngột là triệu chứng điển hình của tai biến mạch máu não, tuyệt đối không được cạo gió hay bấm huyệt bừa bãi. Việc đến cơ sở y tế trong khung giờ vàng 3 đến 4,5 giờ đầu là yếu tố quyết định khả năng phục hồi chức năng sau này.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/meo-mat-tuong-trung-gio-nguoi-dan-ong-xoa-dau-3-ngay-roi-phat-hien-dot-quy-5157441.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/18/1wupukzv5pcjitf91at2awawryuj6n-1897-8523-1797564690.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4vfuLkUYprDaeYiBESMUcA",
+        "addedEvening": true
+      },
+      {
+        "title": "🍜 Lạ miệng bánh tằm bì chan nước cốt dừa đậm chất miền Tây tại Sài Gòn",
+        "desc": "Sợi bánh tằm mềm dai kết hợp cùng thịt nướng, bì thính và nước cốt dừa béo mặn tạo nên trải nghiệm ẩm thực độc đáo.",
+        "detail": "Quán bánh tằm Anh Trung đang thu hút đông đảo thực khách Sài thành nhờ giữ trọn phong vị miền Tây sông nước. Điểm nhấn của đĩa ăn là sự hòa quyện giữa nước cốt dừa béo ngậy được nấu sánh sệt và nước mắm chua ngọt tỏi ớt, ăn kèm thịt nướng than hoa, bì giòn và chả giò chiên. Sự đối lập hương vị tưởng chừng khó ăn này lại tạo nên sức hút lạ miệng, đặc biệt phù hợp cho bữa xế đổi vị cuối tuần.",
+        "tag": "food",
+        "tagLabel": "🍜 FOOD",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/quan-banh-tam-chan-cot-dua-nuoc-mam-hut-khach-o-tp-hcm-5157265.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/18/2hgb6ftu9gpeokgkunygjlrypc2ir3lkvvck-1797579778.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=owZQW1L2SMV-o2g3ZGrcbQ",
+        "addedEvening": true
+      },
+      {
+        "title": "🎄 Check-in ngôi làng Giáng sinh dựng từ gỗ mộc giữa lòng TP HCM",
+        "desc": "Nhà thờ Hợp An thu hút đông đảo bạn trẻ và gia đình nhờ tiểu cảnh Giáng sinh độc đáo làm hoàn toàn từ hàng nghìn thanh gỗ.",
+        "detail": "Khác với phong cách trang trí hang đá hay cây thông nhựa rực rỡ thường thấy, nhà thờ Hợp An năm nay gây ấn tượng khi dựng nguyên một ngôi làng cổ tích bằng gỗ mộc. Không gian mang đậm chất mộc mạc châu Âu với ánh đèn vàng ấm cúng, tái hiện khung cảnh mùa đông an lành. Đây là tọa độ dạo chơi lý tưởng vào buổi tối để các bạn trẻ săn ảnh Giáng sinh mà không phải chi trả bất kỳ chi phí vào cửa nào.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/ngoi-lang-go-giang-sinh-trong-nha-tho-o-tp-hcm-5157379.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/17/2aOboRK5dsQTYVhN3DXQAbkcdGOCDf2eavtI1PCy-1797517483.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=n3FXoUb8znQr4Vo4fKiDWQ",
+        "addedEvening": true
+      }
+    ],
+    "vietnam": [
+      {
+        "title": "✈️ Đề xuất lùi khai thác thương mại sân bay Long Thành sang tháng 10/2027",
+        "desc": "Bộ Xây dựng và ACV vừa báo cáo Chính phủ xin dời mốc vận hành sân bay Long Thành thêm gần một năm so với kế hoạch ban đầu.",
+        "detail": "Kế hoạch ban đầu đặt mục tiêu đưa đại dự án vào khai thác thương mại từ ngày 24/12/2026. Tuy nhiên, do một số hạng mục thành phần và công trình phụ trợ chưa kịp hoàn tất đồng bộ, phương án mới đề xuất lùi mốc hoạt động chính thức sang tháng 10/2027. Việc điều chỉnh tiến độ này giúp đảm bảo an toàn kỹ thuật bay và hoàn thiện hạ tầng kết nối giao thông xung quanh trước khi đón dòng khách quốc tế.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-dji-d-1797591699-4309-1797591722.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Rvzc7tIWU6pAV0rnzksmMg",
+        "addedEvening": true
+      },
+      {
+        "title": "💳 Đề xuất nâng trần vay tiêu dùng công ty tài chính lên 400 triệu đồng",
+        "desc": "Ngân hàng Nhà nước dự thảo tăng hạn mức vay tiêu dùng tín chấp gấp 4 lần nhằm đáp ứng nhu cầu vốn hợp pháp và đẩy lùi tín dụng đen.",
+        "detail": "Theo dự thảo sửa đổi Thông tư quy định cho vay tiêu dùng của tổ chức tín dụng phi ngân hàng, mức dư nợ tối đa cho một khách hàng cá nhân sẽ tăng từ 100 triệu lên 400 triệu đồng. Đề xuất này cũng mở rộng các mục đích vay tiêu dùng phục vụ đời sống thường ngày của người lao động. Động thái được kỳ vọng sẽ giúp người dân, công nhân dễ dàng tiếp cận nguồn vốn chính thống với thủ tục nhanh gọn hơn thay vì tìm đến bẫy 'núp bóng' cầm đồ nặng lãi.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/nguoi-dan-co-the-duoc-vay-toi-da-400-trieu-tu-cong-ty-tai-chinh-5157484.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/DSC-2506-4824-1797560316.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=05Li__5aJXm1Pf77dylkLw",
+        "addedEvening": true
+      },
+      {
+        "title": "📜 Đề xuất cảnh cáo và thi trực tuyến thay phạt tiền lỗi không đội mũ bảo hiểm",
+        "desc": "Cục CSGT kiến nghị chỉ áp dụng hình thức cảnh cáo cho người vi phạm lần đầu, kèm yêu cầu học và kiểm tra kiến thức giao thông qua mạng.",
+        "detail": "Đề xuất này nằm trong lộ trình sửa đổi Nghị định 168 nhằm giảm nhẹ chế tài tài chính đối với các lỗi vi phạm giao thông nhỏ, dự kiến trình Chính phủ trong quý I/2027. Thay vì phạt tiền ngay lập tức, người vi phạm lần đầu sẽ nhận biên bản nhắc nhở cảnh cáo và phải hoàn thành bài kiểm tra trực tuyến về an toàn giao thông. Cách tiếp cận mới chú trọng giáo dục ý thức tự giác của người tham gia giao thông hơn là nặng tính xử phạt hành chính.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/de-xuat-canh-cao-thay-phat-tien-voi-loi-khong-doi-mu-bao-hiem-lan-dau-5157773.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/HOA7229JPG-1797599784-6292-1797599919.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=PtMaWdeuWqQGW2w4qEZyzg",
+        "addedEvening": true
+      },
+      {
+        "title": "🤝 Tasco chi 100% vốn thâu tóm trình duyệt Cốc Cốc",
+        "desc": "Nhà phân phối độc quyền thương hiệu xe Volvo tại Việt Nam vừa hoàn tất thương vụ mua lại toàn bộ cổ phần của Công ty Cổ phần Cốc Cốc.",
+        "detail": "Thương vụ được thực hiện thông qua một đơn vị thành viên trực thuộc Tasco, đánh dấu bước chuyển mình mở rộng sang mảng công nghệ số và truyền thông trực tuyến của tập đoàn. Cốc Cốc hiện là một trong những trình duyệt và công cụ tìm kiếm nội địa có lượng người dùng thường xuyên hàng đầu tại Việt Nam. Việc sáp nhập hứa hẹn mở ra hướng đi mới trong việc tích hợp hạ tầng giao thông thông minh, dữ liệu xe cộ và nền tảng quảng cáo số trong tương lai.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/nha-phan-phoi-doc-quyen-xe-volvo-mua-lai-coc-coc-5157610.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/18/ctcp-coc-coc-scaled-1797574437-7625-1797574494.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=tyf4obca9ugZQh-na8bgIw",
+        "addedEvening": true
+      }
+    ],
+    "tech": [
+      {
+        "title": "⌨️ NuPhy Node100 Low-Profile: Phím cơ full-size mỏng chỉ 13,8mm",
+        "desc": "Chiếc bàn phím cơ 100% giải quyết nỗi sợ cồng kềnh với độ mỏng ấn tượng 13,8mm cùng vùng điều khiển cảm ứng Touch Zone độc đáo. Mức giá niêm yết 2,69 triệu đồng rất vừa túi tiền dân văn phòng.",
+        "detail": "NuPhy Node100 phá vỡ định kiến bàn phím full-size luôn dày cộp và chiếm diện tích bàn làm việc của anh chị em công sở. Thiết kế low-profile siêu mỏng giúp cổ tay tự nhiên hơn mà không bắt buộc phải kê tay rời. Điểm nhấn lớn nhất là khu vực Touch Zone hỗ trợ cử chỉ vuốt chạm điều chỉnh âm lượng hoặc tác vụ nhanh. Với người làm số liệu hay kế toán cần cụm numpad đầy đủ nhưng thích sự gọn gàng, đây là lựa chọn rất đáng cân nhắc cuối năm.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "17/12/2026·Tinhte",
+        "url": "https://tinhte.vn/thread/tren-tay-nuphy-node100-low-profile-phim-full-size-mong-13-8-mm-co-touch-zone-gia-2-69-trieu.4201850/",
+        "addedEvening": true
+      },
+      {
+        "title": "💻 Dell 14S ra mắt: Vỏ nhôm mỏng nhẹ, pin trâu đến 21 tiếng",
+        "desc": "Mẫu laptop mới từ Dell gây chú ý với thời lượng pin lên đến 21 tiếng liên tục cùng thiết kế kim loại thanh lịch. Máy có giá khởi điểm từ 26 triệu đồng, hướng đến người dùng di chuyển liên tục.",
+        "detail": "Dell 14S hướng thẳng đến nhóm người dùng cần sự bền bỉ về thời lượng pin cho một ngày làm việc dài bên ngoài mà không cần mang theo củ sạc. Khung vỏ nhôm nguyên khối mang lại cảm giác chắc chắn, chuyên nghiệp khi mang đi gặp đối tác hoặc làm việc tại quán cà phê. Cấu hình mới tối ưu nhiệt năng tốt, đáp ứng mượt mà các tác vụ văn phòng, họp online và xử lý dữ liệu nặng vừa phải. Mức giá từ 26 triệu đồng đặt sản phẩm vào phân khúc cạnh tranh trực tiếp với các dòng ultrabook mỏng nhẹ hiện nay.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "18/12/2026·VnExpress",
+        "url": "https://vnexpress.net/dell-14s-laptop-mong-nhe-pin-21-tieng-5157382.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/IMG-20261217-113718-1797518707.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3VWlcpz0mQIVXgaPudux7w",
+        "addedEvening": true
+      },
+      {
+        "title": "🤖 Apple Intelligence vào Trung Quốc qua Alibaba: Bước đi thực dụng",
+        "desc": "Bản cập nhật iOS 27.3 chính thức mang Apple Intelligence đến thị trường tỷ dân nhờ tích hợp mô hình ngôn ngữ lớn Qwen từ Alibaba. Tuy nhiên, nhiều tính năng cao cấp vẫn bị cắt giảm so với bản quốc tế.",
+        "detail": "Để vượt qua rào cản pháp lý khắt khe tại Trung Quốc, Apple đã chọn hợp tác cùng gã khổng lồ công nghệ nội địa Alibaba thay vì tự triển khai toàn bộ hạ tầng đám mây. Người dùng iPhone tại đây sẽ được trải nghiệm các tác vụ AI cốt lõi chạy trên mô hình Qwen tối ưu riêng cho tiếng Trung. Dẫu vậy, một số tính năng AI tạo sinh mới nhất tại Mỹ vẫn chưa thể xuất hiện do yêu cầu kiểm duyệt dữ liệu bản địa. Đây là minh chứng rõ nét cho thấy các ông lớn công nghệ phải linh hoạt 'nhập gia tùy tục' để giữ thị phần.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "18/12/2026·GenK",
+        "url": "https://genk.vn/apple-intelligence-chinh-thuc-mo-cua-tai-trung-quoc-nho-bat-tay-alibaba-nhung-nguoi-dung-bi-cat-bot-tinh-nang-moi-165261218171511653.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/18/avatar1797588452553-17975884530081224385625.jpg",
+        "addedEvening": true
+      }
+    ],
+    "finance": [
+      {
+        "title": "⚡ Khối ngoại quay lại mua ròng, dầu khí ngược dòng đỡ sắc đỏ VN-Index",
+        "desc": "Áp lực bán mạnh nhóm bất động sản khiến VN-Index giảm hơn 5 điểm, nhưng khối ngoại bất ngờ mua ròng 143-200 tỷ đồng và dòng tiền gom mạnh cổ phiếu dầu khí.",
+        "detail": "Phiên giao dịch cuối tuần chứng kiến sự phân hóa rất rõ nét khi nhóm cổ phiếu bất động sản và vốn hóa lớn bị xả mạnh về cuối ngày. Điểm sáng là nhóm dầu khí bứt phá mạnh mẽ, đi kèm lực mua ròng trở lại từ khối ngoại tập trung vào nhóm ngân hàng và bluechips trong phiên cơ cấu ETF. Dù chỉ số lùi bước, sự nâng đỡ từ dòng tiền tổ chức và tự doanh cho thấy tâm lý thị trường vẫn giữ được sự cân bằng nhất định.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "18/12/2026 · CafeF",
+        "url": "https://cafef.vn/co-phieu-bat-dong-san-bi-ban-thao-dau-khi-ruc-sang-trong-phien-cuoi-tuan-188261218155630342.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797584177976-1797584178603216461250.png",
+        "addedEvening": true
+      },
+      {
+        "title": "🪙 Vàng SJC bật tăng nửa triệu đồng mỗi lượng sau chuỗi ngày đi ngang",
+        "desc": "Giá mua - bán vàng miếng SJC tăng 500 nghìn đồng/lượng lên mốc 136 triệu đồng/lượng, trong khi vàng nhẫn ghi nhận mức tăng từ 500 nghìn đến 1,5 triệu đồng/lượng.",
+        "detail": "Đà hồi phục của kim loại quý trong nước diễn ra sau 4 phiên liên tiếp gần như bất động. Trên thị trường quốc tế, giá vàng cũng bật tăng thoát đáy 2 tuần nhờ đồng USD hạ nhiệt và hoạt động đóng vị thế bán khống của giới đầu cơ. Đối với người nắm giữ tài sản tích lũy, nhịp hồi phục này phần nào giải tỏa tâm lý thận trọng, dù quỹ SPDR Gold Trust vẫn ghi nhận động thái bán ròng.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "18/12/2026 · VnEconomy",
+        "url": "https://vneconomy.vn/gia-mua-ban-vang-mieng-sjc-tang-nua-trieu-dongluong-sau-4-phien-di-ngang.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/09/18/4ef3d6e7c2d74c89bea74d8bdb15844d-120019.jpg?w=1200&h=630&mode=crop",
+        "addedEvening": true
+      },
+      {
+        "title": "🌏 BOJ nâng lãi suất lên đỉnh 31 năm, làn sóng thắt chặt tiền tệ lan rộng",
+        "desc": "Ngân hàng Trung ương Nhật Bản chính thức tăng lãi suất lên mức cao nhất trong hơn ba thập kỷ và phát tín hiệu sẽ tiếp tục chu kỳ thắt chặt.",
+        "detail": "Quyết định nâng lãi suất của BOJ diễn ra cùng thời điểm Ngân hàng Trung ương châu Âu (ECB) tiếp tục siết chính sách tiền tệ, tạo nên áp lực điều chỉnh chi phí vốn trên toàn cầu. Động thái này dự kiến sẽ tác động mạnh đến các vị thế giao dịch chênh lệch lãi suất (carry trade) của đồng Yên, từ đó ảnh hưởng gián tiếp đến dòng vốn đầu tư quốc tế vào các thị trường mới nổi. Nhà đầu tư cá nhân cần lưu ý biến động tỷ giá và thanh khoản ngoại tệ trong giai đoạn cuối năm.",
+        "tag": "rate",
+        "tagLabel": "💵 LÃI SUẤT",
+        "source": "18/12/2026 · VnEconomy",
+        "url": "https://vneconomy.vn/boj-tang-lai-suat-cao-nhat-len-cao-nhat-31-nam-phat-tin-hieu-tiep-tuc-that-chat.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/18/332baf6cce654afd8a5c6eb64d82d914-144901.png?w=1200&h=630&mode=crop",
+        "addedEvening": true
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚡ Bao Phương Vinh tung sê-ri 16 điểm, ngược dòng hạ gục Trần Quyết Chiến",
+        "desc": "Bao Phương Vinh xuất sắc đánh bại đàn anh Trần Quyết Chiến với tỷ số 40-22 để tiến thẳng vào tứ kết HBSF Final 2026.",
+        "detail": "Trận đại chiến carom 3 băng tại nhà thi đấu Rạch Miễu chứng kiến bước ngoặt khó tin khi Phương Vinh bị dẫn trước nhưng bất ngờ tung đường cơ ghi liền 16 điểm. Phong độ bùng nổ này giúp anh lật ngược thế cờ và tạo cách biệt an toàn trước tay cơ số một Việt Nam. Chiến thắng thuyết phục 40-22 đưa Phương Vinh vào tứ kết, đồng thời khẳng định bản lĩnh của nhà cựu vô địch thế giới trước đối thủ nhiều duyên nợ.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "18/12/2026 · Báo Thanh Niên",
+        "url": "https://thanhnien.vn/billiards-bao-phuong-vinh-bat-ngo-tung-se-ri-16-nguoc-dong-danh-bai-tran-quyet-chien-185261218160521529.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/18/obe05627-17975842711661930495738-201-0-1649-2316-crop-17975843599861567902554.jpeg",
+        "addedEvening": true
+      },
+      {
+        "title": "⚔️ Thể Công Viettel hòa HAGL 1-1: Cầm chân nhau dưới đáy bảng V-League",
+        "desc": "Trận 'chung kết ngược' vòng 12 V-League kết thúc với tỷ số 1-1 và 3 lần can thiệp của VAR, khiến cả hai đội tiếp tục chìm trong khủng hoảng.",
+        "detail": "Trận cầu nảy lửa giữa Thể Công Viettel và HAGL bị gián đoạn nhiều lần bởi công nghệ VAR can thiệp vào các tình huống tranh chấp nhạy cảm. Chia điểm với tỷ số 1-1, Thể Công Viettel nối dài chuỗi trận không thắng lên con số 17 đầy thất vọng. Cả hai đội bóng giàu truyền thống đều đang dậm chân ở nhóm cuối bảng và đối mặt với áp lực đua trụ hạng vô cùng nghẹt thở ở giai đoạn tiếp theo.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "18/12/2026 · Báo Thanh Niên",
+        "url": "https://thanhnien.vn/chung-ket-nguoc-bat-phan-thang-bai-the-cong-viettel-va-hagl-niu-nhau-chim-day-bang-185261218210931931.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/18/khuat-van-khang-tcvt-vs-hagl-minh-tu-17976025911831591245377-106-0-1706-2560-crop-1797602807496592744658.jpg",
+        "addedEvening": true
+      },
+      {
+        "title": "🎖️ HLV Park Hang-seo nhận giải HLV xuất sắc nhất tháng tại Thái Lan",
+        "desc": "Thầy Park trở thành chiến lược gia người Hàn Quốc đầu tiên được vinh danh giải thưởng tháng tại giải hạng Nhì Thái Lan cùng Kanchanaburi FC.",
+        "detail": "Kể từ khi tiếp quản Kanchanaburi FC, cựu thuyền trưởng đội tuyển Việt Nam đã tạo nên cuộc cách mạng về lối chơi và tinh thần thi đấu cho đội bóng xứ Chùa Vàng. Phong độ thăng hoa với chuỗi kết quả ấn tượng đã giúp ông Park nhận trọn niềm tin từ giới chuyên môn Thái Lan. Danh hiệu cá nhân này là sự ghi nhận xứng đáng cho tài cầm quân của ông trên hành trình chinh phục thử thách mới.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "18/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/park-hang-seo-gianh-giai-hlv-hay-nhat-thang-o-thai-lan-5157761.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/18/315003-1797595632-5467-1797595823.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iRG1atWHFwuuojgeEeGoiA",
+        "addedEvening": true
+      },
+      {
+        "title": "🗣️ Pochettino: 'Man Utd vẫn hấp dẫn hơn 90% CLB trên thế giới'",
+        "desc": "Dù Man Utd ngụp lặn ở khu vực cuối bảng Ngoại hạng Anh, HLV Pochettino khẳng định sức hút thương hiệu của Quỷ đỏ vẫn đủ sức lôi kéo viện binh.",
+        "detail": "Đứng trước kỳ chuyển nhượng mùa đông đầy rủi ro khi Man Utd rơi xuống nhóm cầm đèn đỏ, HLV Mauricio Pochettino vẫn tỏ ra tự tin về khả năng thu hút tân binh chất lượng. Ông nhấn mạnh bề dày lịch sử và tầm vóc toàn cầu của CLB luôn là điểm đến mơ ước của đại đa số cầu thủ. Đội bóng thành Manchester dự kiến sẽ phải chi mạnh tay vào tháng 1 để phục vụ cho mục tiêu trụ hạng sống còn.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "18/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/pochettino-man-utd-van-hap-dan-hon-90-clb-tren-the-gioi-5157770.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/18/a-nh-ma-n-hi-nh-lu-c-179759829-6755-5982-1797598423.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Yv5emViLOKREMhJXkTXInA",
+        "addedEvening": true
+      }
+    ],
+    "gamedev": [
+      {
+        "title": "🕹️ danielwh2/ply2d",
+        "name": "danielwh2/ply2d",
+        "url": "https://github.com/danielwh2/ply2d",
+        "stars": "2.8K+",
+        "desc": "Engine đồ họa 2.5D pixel-art siêu nhẹ chạy thuần Canvas không cần WebGL, tích hợp sẵn bộ skill điều khiển cho Claude Code.",
+        "detail": "Bộ công cụ này có kích thước chỉ vỏn vẹn 6.9 KiB gzip nhưng hỗ trợ dựng hình giả 3D (fake-3D) mượt mà bằng Canvas API gốc. Repo cung cấp sẵn model importers, React components, bộ adapter kết nối nhiều engine và tệp cấu hình agent skill cho Codex/Cursor/Claude Code. Các lập trình viên web game hoặc indie dev muốn làm game phong cách retro tải cực nhanh sẽ thấy đây là lựa chọn lý tưởng. Bạn có thể để AI tự động generate cảnh quan và animation trực tiếp vào project thông qua các prompt tiêu chuẩn.",
+        "reason": "Giải pháp dựng game 2.5D siêu tối ưu dung lượng và hỗ trợ AI agent thao tác trực tiếp từ Claude Code.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 2.8K+ · GitHub",
+        "addedEvening": true
+      }
+    ],
+    "eveningDone": true,
+    "eveningNotified": true
   },
   {
     "date": "2026-12-17",
