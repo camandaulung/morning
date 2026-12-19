@@ -1,5 +1,319 @@
 [
   {
+    "date": "2026-12-19",
+    "dayLabel": "Thứ Bảy",
+    "dateLabel": "19/12/2026",
+    "entertainment": [
+      {
+        "title": "👗 Thiết kế Việt càn quét thảm đỏ quốc tế năm 2026",
+        "desc": "Hàng loạt ngôi sao hạng A như Lisa, Lưu Diệc Phi và Phạm Băng Băng liên tục chọn trang phục của các nhà thiết kế Việt Nam tại nhiều sự kiện giải trí toàn cầu. Sự sáng tạo và kỹ thuật xử lý form dáng tinh xảo giúp thời trang Việt thăng hạng rõ rệt trên bản đồ thế giới.",
+        "detail": "Năm 2026 chứng kiến dấu ấn đột phá của các nhà mốt Việt khi các thiết kế cắt xẻ và đính kết cầu kỳ lọt vào mắt xanh của stylist quốc tế. Không chỉ xuất hiện trên thảm đỏ liên hoan phim hay lễ trao giải, những bộ cánh mang nhãn mác Việt còn đồng hành cùng nghệ sĩ trong các chuyến lưu diễn toàn cầu. Sự đón nhận này mở ra cơ hội thương mại lớn cho các thương hiệu nội địa vươn ra biển lớn.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/sao-quoc-te-toa-sang-voi-dam-thuong-hieu-viet-nam-2026-5157323.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/18/sao-quoc-te-mac-thuong-hieu-viet-1797568006.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=k7e1a-YgCTqXmQNyCGDs2Q"
+      },
+      {
+        "title": "🎬 Phim Việt 2026: Lượng phát hành kỷ lục nhưng tỷ lệ thua lỗ đáng báo động",
+        "desc": "Bất chấp số lượng tác phẩm ra rạp đạt mức cao nhất từ trước đến nay, thị trường điện ảnh Việt 2026 vẫn ghi nhận hàng loạt dự án chịu cảnh 'chết yểu'. Cuộc đua phòng vé trăm tỷ ngày càng khắc nghiệt khi khán giả sàng lọc chất lượng gắt gao.",
+        "detail": "Sự bùng nổ về số lượng phát hành trong năm 2026 vô tình phơi bày lỗ hổng lớn về kịch bản và khâu sản xuất của nhiều đơn vị trong nước. Phần lớn các phim không đạt doanh thu kỳ vọng đều mắc lỗi kịch bản cũ kỹ hoặc tiếp thị thiếu định hướng, nhanh chóng bị rút khỏi rạp chỉ sau vài ngày mở màn. Thực trạng này đặt ra yêu cầu cấp thiết về việc nâng cao tay nghề và tư duy đầu tư bài bản thay vì chạy theo số lượng bề nổi.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "19/12·VnExpress",
+        "url": "https://vnexpress.net/phim-viet-2026-ra-rap-o-at-nhung-thua-lo-5156457.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/17/steven-nguyen-top-1797481539-5871-1797482418.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=OIiS47_4ECQF0j7cSgEvVw"
+      },
+      {
+        "title": "🎙️ Wren Evans gây sốt với kỹ năng hát live lột xác khó tin",
+        "desc": "Màn trình diễn hát live mới nhất của Wren Evans khiến cộng đồng mạng trầm trồ bởi giọng hát mượt mà và khả năng làm chủ sân khấu tiến bộ vượt bậc. Nhiều khán giả dí dỏm nhận xét nam ca sĩ như vừa 'thay cả cổ họng'.",
+        "detail": "Từng vướng phải một số ý kiến trái chiều về phong độ hát live ở giai đoạn đầu sự nghiệp, nam nghệ sĩ Gen Z đã cho thấy sự rèn luyện nghiêm túc qua từng sân khấu biểu diễn cuối năm. Sự tiến bộ rõ rệt về cột hơi và cách xử lý nốt cao giúp các bản phối trở nên trọn vẹn, thuyết phục cả những đôi tai khó tính. Điều này khẳng định bước chuyển mình vững chắc của anh trong danh sách các giọng ca trẻ đáng chú ý hiện nay.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "19/12·Kênh14",
+        "url": "https://kenh14.vn/wren-evans-hat-live-muot-the-nay-cu-tuong-thay-ca-co-hong-215261218220203614.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/18/thumb-1-179760603525529834459.gif"
+      },
+      {
+        "title": "✨ Tủ đồ lông thú xa xỉ hàng chục nghìn USD của Georgina Rodríguez",
+        "desc": "Bà xã siêu sao Cristiano Ronaldo gây chú ý khi diện loạt trang phục bó sát phối cùng áo lông thú đắt đỏ trị giá hàng chục nghìn USD. Phong cách thời trang vương giả của cô tiếp tục trở thành đề tài bàn luận sôi nổi.",
+        "detail": "Georgina Rodríguez luôn biết cách biến mỗi lần xuất hiện công khai thành tâm điểm truyền thông với gu thẩm mỹ vương giả và quyến rũ. Các mẫu áo khoác từ lông chồn, lông cáo quý hiếm kết hợp phụ kiện kim cương đắt giá thể hiện rõ độ chịu chi của người đẹp sinh năm 1994. Bên cạnh những lời khen về vẻ ngoài nóng bỏng, phong cách dùng lông thú thật của cô vẫn làm dấy lên một số ý kiến trái chiều trong cộng đồng bảo vệ động vật.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "19/12·VnExpress",
+        "url": "https://vnexpress.net/tu-ao-long-thu-dat-do-cua-vo-ronaldo-5157728.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/18/georgina-rodriguez-1797587726.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Z_2HraahFRUg29XDr6QfyA"
+      }
+    ],
+    "trending": [
+      {
+        "title": "🦐 Sốt món tôm đập Quảng Đông và ẩm thực độc lạ càn quét cõi mạng",
+        "desc": "Món tôm đập kiểu Quảng Đông cùng loạt đồ ăn độc lạ đang chiếm trọn spotlight trên các kênh review ẩm thực tuần này.",
+        "detail": "Bắt nguồn từ các video trải nghiệm đường phố, món tôm đập với cách chế biến tươi rói cùng nước chấm cay tê đặc trưng nhanh chóng thu hút hàng triệu lượt xem trên TikTok và Facebook. Các nhà sáng tạo nội dung ẩm thực đua nhau review trải nghiệm trực tiếp tại chỗ, tạo nên làn sóng tìm kiếm quán ăn phục vụ món này dịp cuối tuần. Đây là một trong những điểm nhấn F&B được giới trẻ bàn tán sôi nổi nhất dịp cận kề lễ hội.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "19/12 · Báo Tuổi Trẻ",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ3VwYmhvdExGX1dVdWk5bnAxVWNYeXA3SVdlaFR5cFF0Q1RzRnh5OVZyaXVlalJBRjJ0c0dDU2hRa2dLSEJKemk5Mm1pZjU4a0JURFFHYXhWWExYODNJMlBCUl8xem93VGJhOEFVQnlMNXA3UnpIUGRJUFB4SVBVd25MbGlRMF9FODNsYmd3d0pJT3VTbktBVkNFSDN1di14RC11VEZnTkk4bzNjU1hpN20weFc0VnVLMkE?oc=5"
+      },
+      {
+        "title": "🎅 Độc lạ 'ông già Noel' đeo cánh thiên thần bán bánh mì chảo",
+        "desc": "Hàng bánh mì chảo tại TP.HCM bất ngờ gây sốt khi chủ quán hóa trang độc lạ phục vụ khách mùa Giáng sinh.",
+        "detail": "Chủ một quán bánh mì chảo bình dân tại TP.HCM đã tạo điểm nhấn cực hút khách khi cosplay ông già Noel nhưng lại gắn thêm đôi cánh thiên thần trắng muốt. Đoạn clip ghi lại khoảnh khắc vừa hài hước vừa nhiệt tình phục vụ khách đã nhanh chóng leo xu hướng TikTok, giúp quán đón tới gần 200 lượt khách mỗi ngày. Cộng đồng mạng thích thú rủ nhau ghé thưởng thức để vừa nếm món ăn nóng hổi vừa check-in không khí Giáng sinh sớm.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "18/12 · Báo Thanh Niên",
+        "url": "https://thanhnien.vn/ong-gia-noel-deo-canh-thien-than-ban-banh-mi-chao-hut-gan-200-suat-ngay-18526121814544731.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/18/tnw-1797579810657148922419815322744355825440734693239065aa9a57e9e6e4e4752cde3547dce04a-17975798556861394258590-177-0-1777-2560-crop-1797580346223502895774.jpg"
+      },
+      {
+        "title": "🛵 Trào lưu sưu tầm mô hình xe hàng rong tí hon gợi ký ức phố thị",
+        "desc": "Những chiếc xe hủ tiếu gõ, bánh mì vỉa hè thu nhỏ bằng lòng bàn tay đang khiến giới trẻ thích mê vì độ chi tiết.",
+        "detail": "Từ bỏ công việc văn phòng ổn định, một cô gái 9X tại TP.HCM đã khởi nghiệp thành công khi chế tác các mô hình xe hàng rong đường phố thu nhỏ, đạt doanh số hơn 1.000 sản phẩm mỗi tháng. Từng chi tiết nhỏ như chiếc tủ kính, biển hiệu cũ kỹ, quầy hàng rong đều được tái hiện tỉ mỉ, đánh trúng tâm lý hoài niệm của người trẻ. Xu hướng này nhận được sự hưởng ứng nồng nhiệt trên mạng xã hội nhờ nét văn hóa đường phố Việt Nam mộc mạc và ý nghĩa.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "19/12 · Báo Thanh Niên",
+        "url": "https://thanhnien.vn/co-gai-thu-nho-nhung-xe-hang-rong-ban-hon-1000-chiec-moi-thang-1852612181959499.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/18/minh-chau-dua-ky-uc-duong-pho-vao-nhung-mo-hinh-xe-hang-rong-thu-nhoanh-minh-an-17975984603041991953818-0-102-576-1024-crop-17975984756481173543388.jpg"
+      },
+      {
+        "title": "💍 Chàng trai cầu hôn bạn gái trước bàn thờ gia tiên gây bão mạng",
+        "desc": "Màn cầu hôn nghiêm túc và trang trọng trước sự chứng giám của tổ tiên khiến cộng đồng mạng vừa bất ngờ vừa ấm lòng.",
+        "detail": "Khác hẳn các màn cầu hôn lãng mạn thường thấy tại nhà hàng sang trọng hay bãi biển, chàng trai đã chọn không gian trang nghiêm trước bàn thờ tổ tiên để ngỏ lời với bạn gái. Đoạn clip ghi lại hành động chân thành, lễ phép và đậm chất truyền thống này nhận về hàng trăm nghìn lượt thả tim và chia sẻ tích cực. Dân mạng khen ngợi sự chín chắn, khẳng định đây là cam kết hôn nhân vững chắc và ấm áp nhất mùa cưới năm nay.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "18/12 · Báo Sức khỏe & Đời sống",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcndBN3J6TlJ0cTZQaUdQZlNSREpUcVc3RXVZUEMwX1ZwOFU4X21MU1lmdGYyQ1lyRnQ0OF9aWGdpeUxCSmloVjVxX0RJVFRlM3ZYNjNoRjJHWDFOVzJDZmxVUkZiNW9FUmc3MG0xdjJ4V0hoUkZYWFFpMmlEUU9ia2VxQkJpUnNyTUcyakhrVEFjSzBoV2ZKZGpYRFhMVzN2N0gwdTdLVy1KSHdQeExJTzFXbm5va2Z0d2c?oc=5"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "⚔️ Titan Quest II ấn định lộ trình bản 1.0 cùng hệ thống Nemesis",
+        "desc": "Tựa game nhập vai hành động thần thoại hé lộ toàn bộ nội dung chương cuối và cơ chế endgame khắc nghiệt dành cho thợ săn quái vật.",
+        "detail": "Bản cập nhật 1.0 chính thức hoàn thiện cốt truyện chính, đưa người chơi đối đầu trực diện với nữ thần báo thù Nemesis trong các hầm ngục cấp cao. Nhà phát triển bổ sung cơ chế săn lùng trang bị cổ đại và mở rộng bảng kỹ năng kết hợp quen thuộc của dòng game. Hệ thống boss mới đòi hỏi phối hợp chiến thuật chuẩn xác thay vì chỉ càn quét kỹ năng đơn thuần. Đây được xem là cột mốc quan trọng khẳng định vị thế của thương hiệu ARPG kinh điển sau thời gian dài thử nghiệm.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "18/12·Vietgame Asia",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjZfeEthb3NMMDZZS29Rb0VBdTdmZDdHdG5UVDc5UmtJSlVjR2VkbWNOTWdwOVhNREkxX0hBbFJpN1BrSU5INmJvMG5GS3VFUmxJTjE5YUVHVVN6bG1LeVZLQVdHRVFTUmJVZFlXUnFGQ2FDSlNyWlN2UlNaNVhqV3FKZnNuQ1E?oc=5"
+      },
+      {
+        "title": "📊 PlayStation Wrap-Up 2026 mở cổng tra cứu chỉ số cày cuốc cả năm",
+        "desc": "Sony vừa chính thức ra mắt trang tổng kết thường niên, cho phép cộng đồng game thủ kiểm tra thời gian chinh chiến và danh hiệu đã đạt được.",
+        "detail": "Báo cáo năm nay thống kê chi tiết từ số giờ cày cuốc, tựa game gắn bó nhiều nhất đến số lượng cúp Platinum tích lũy qua các tháng. Người chơi còn nhận được thẻ đại diện ảo độc quyền và avatar miễn phí để khoe thành tích trên mạng xã hội. Dù gặp phải tình trạng quá tải nhẹ trong vài giờ đầu mở cổng, hệ thống hiện đã hoạt động mượt mà trở lại. Đây là dịp tuyệt vời để anh em nhìn lại hành trình phiêu lưu ảo trước khi bước sang mùa game mới.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "12/12·games.gg",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMnhjWXRBQ3BPeTdqMnV3Q1BnRHpBbWF0SnBuaWt5LUFLYWR3a2R0dV9nVW5iY2FOdF9hbWFjQ21iSUhjbHBrcEgwWWxsdTI3OHhOM0RqRmNNOUhMc2xRT0gxM2ZYUURLLVJCT3JhVkVtUkxLSW9pQ2VSVlA5aFRlTjh4N25pQmtKSS1BQ3ZTMGdSeXhPdEt6THphZm52M1RnS1huTXpWYzdPTmVVS0pQeGNCcDBDZ0l2R1o2eXhJaXcwUWNCdlAxYmllSDJhTUJZMmEyeFlVMzFSV0Z2UndnQ1d3V0tJVGk1?oc=5"
+      },
+      {
+        "title": "🖥️ Bom tấn AAA mới lộ cấu hình gây sốc vượt mặt cả GTA 6",
+        "desc": "Cấu hình phần cứng vừa công bố của siêu phẩm đồ họa thế hệ mới khiến nhiều game thủ PC phải choáng váng vì độ ngốn tài nguyên.",
+        "detail": "Tựa game đòi hỏi dung lượng RAM tối thiểu từ 32GB kèm card đồ họa cận cao cấp mới có thể duy trì khung hình ổn định ở độ phân giải cơ bản. Mức yêu cầu khắt khe này lập tức nổ ra tranh luận gay gắt trên các diễn đàn công nghệ về tính tối ưu hóa của các nhà làm game hiện nay. Nhiều ý kiến cho rằng các studio đang quá lạm dụng công nghệ nâng cấp khung hình bằng AI thay vì trau chuốt mã nguồn gốc. Tình trạng này khiến ước mơ trải nghiệm bom tấn đồ họa đỉnh cao ngày càng xa tầm tay của đại đa số game thủ tầm trung.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "16/12·GameK",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLUVGN3lsOHZhdms2a0M2OVUxZnJubm1PdkU1QUZRRFpQb2tlV0J5MXFhN19mT1pOaG1NdTBVZTdKeG1ENzc5Nk91Z3NramxORldwWHZETld6emFGYlgwX0JKOHdsTm5pUjBLZjVxcmlaRTlHMDdyQ21RbTM1d0NSMUt4WEh0U0ZaYWpvTm4yYUhwdFA1TFA3aFlkcEh6VGlEWXpJeVBET1FJNEZyd2lxRkJFUUd2aVV3aWJSU3pYdTMtZjk2VHNVNGUwM0dTTVloS3hjOWdlbDlhTHp5?oc=5"
+      },
+      {
+        "title": "🍤 Game tiệm cá viên chiên gây sốt giới trẻ nhờ lối chơi gây nghiện",
+        "desc": "Tựa game mô phỏng bán đồ ăn vặt đường phố bất ngờ trở thành hiện tượng mạng nhờ phong cách gần gũi và âm thanh chân thực.",
+        "detail": "Người chơi sẽ hóa thân thành chủ xe đẩy rong ruổi khắp phố phường, tự tay chiên từng xiên cá viên, xúc xích và phục vụ thực khách khó tính. Điểm cuốn hút nằm ở nhịp độ dồn dập khi khách đông, kết hợp cùng hiệu ứng xèo xèo của chảo dầu và nét vẽ hài hước rất đỗi thân quen. Tựa game nhanh chóng leo top tải về trên các kho ứng dụng di động nhờ những đoạn clip viral trên TikTok. Đây là món ăn tinh thần nhẹ nhàng nhưng cực kỳ cuốn hút cho những giờ giải trí xả stress cuối tuần.",
+        "tag": "mobile",
+        "tagLabel": "📱 MOBILE",
+        "source": "18/12·Phong Vũ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fNDV5Rk92ZVBwUlYtcVB6bG5WRHBmUkktaS1XcHRUS1psdi0tVFlZS0EzWUxhT2JSNURERnc3bEpaN2xHOV9KcjkzUkNoX21fV0pLOU90OXF2VktY?oc=5"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "☕ Ly cà phê sáng ảnh hưởng đến sức khỏe thận như thế nào?",
+        "desc": "Cà phê buổi sáng giúp tỉnh táo và giảm nguy cơ mắc bệnh thận mạn tính, nhưng uống sai cách dễ phản tác dụng.",
+        "detail": "Nhiều nghiên cứu ghi nhận các hợp chất chống oxy hóa trong cà phê hỗ trợ bảo vệ chức năng lọc của thận và giảm viêm. Tuy nhiên, caffeine lại có đặc tính lợi tiểu nhẹ, nếu bạn uống cà phê đậm đặc khi bụng đói hoặc lười bổ sung nước lọc sẽ dễ dẫn đến mất nước cục bộ. Người có tiền sử tăng huyết áp cũng nên cẩn trọng vì dung nạp quá nhiều caffeine trong thời gian ngắn có thể gây biến động áp lực mạch máu thận.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "19/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/uong-ca-phe-buoi-sang-anh-huong-den-than-the-nao-5157202.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/17/screenshot-at-1797489727-7936-1797489762.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=9oo-LfhCZcvfAzfngXDJxw"
+      },
+      {
+        "title": "🥑 4 nhóm thực phẩm giàu chất béo tốt hỗ trợ siết cân hiệu quả",
+        "desc": "Cá hồi, quả bơ cùng các loại hạt giúp no lâu, tối ưu quá trình trao đổi chất mà không lo tích mỡ thừa.",
+        "detail": "Không ít người ăn kiêng thường cắt giảm hoàn toàn chất béo, nhưng đây lại là sai lầm khiến cơ thể nhanh đói và giảm chuyển hóa năng lượng. Chất béo không bão hòa đơn và đa trong bơ hay cá hồi kích thích cơ thể sản sinh hormone tạo cảm giác no tự nhiên. Khi kết hợp khẩu phần hạt hạt dẻ cười, hạnh nhân hợp lý vào bữa phụ, anh chị vừa kiểm soát được cơn thèm ngọt vừa bảo toàn khối cơ trong quá trình giảm mỡ.",
+        "tag": "food",
+        "tagLabel": "🍜 FOOD",
+        "source": "19/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/4-mon-giau-chat-beo-ho-tro-giam-can-5157808.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/19/119171194-n-1797641006-2388-1797641040.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TazUK-YhIw_NNPWWbjLmuQ"
+      },
+      {
+        "title": "🪥 Vì sao chải răng kỹ càng hơi thở vẫn nặng mùi?",
+        "desc": "Mảng bám trên bề mặt lưỡi, chứng khô miệng hay thức ăn dắt kẽ răng sâu thường là thủ phạm giấu mặt.",
+        "detail": "Nhiều người có thói quen chải răng rất đều nhưng lại bỏ quên việc cạo lưỡi, nơi tích tụ tới hơn 80% vi khuẩn kỵ khí sinh mùi hôi. Ngoài ra, việc uống ít nước gây khô miệng làm giảm tiết nước bọt - vốn là chất làm sạch tự nhiên của khoang miệng. Bác sĩ khuyên nên kết hợp dùng chỉ nha khoa sau mỗi bữa ăn và kiểm tra nướu định kỳ để loại trừ nguy cơ viêm nha chu âm thầm.",
+        "tag": "wellness",
+        "tagLabel": "🧘 WELLNESS",
+        "source": "19/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/vi-sao-danh-rang-xong-van-hoi-mieng-5156828.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/16/danh-rang-1797407553-9756-1797407570.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=04YhlEyGTZ6pn0YClZ5Jwg"
+      },
+      {
+        "title": "🏔️ Tà Xùa tháo dỡ loạt hàng quán tự phát tại sống lưng khủng long",
+        "desc": "17 lều quán kinh doanh tự phát vừa bị giải tỏa để trả lại không gian an toàn và vẻ đẹp hoang sơ cho du khách săn mây.",
+        "detail": "Khu vực sống lưng khủng long tại xã Tà Xùa là điểm trekking ngắm mây nổi tiếng nhưng thời gian qua mọc lên nhiều hàng quán tạm bợ gây mất mỹ quan và tiềm ẩn nguy cơ sạt trượt nguy hiểm. Chính quyền địa phương đã quyết liệt cưỡng chế, dọn dẹp mặt bằng để đảm bảo an toàn hành lang đi bộ cho khách tham quan. Nếu bạn đang lên kế hoạch du hí Tây Bắc đợt này, hãy chủ động chuẩn bị sẵn nước uống và đồ ăn nhẹ mang theo bên mình.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "18/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/ta-xua-thao-do-loat-hang-quan-tu-phat-o-song-lung-khung-long-5157452.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/18/7563dff414fc425c8af434b98cfcf2-7853-8438-1797561109.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bfDoIejN0CCNHhZMgIqWhQ"
+      }
+    ],
+    "vietnam": [
+      {
+        "title": "📋 Đề xuất khung 316 vị trí việc làm viên chức toàn quốc từ 2027",
+        "desc": "Bộ Nội vụ vừa đề xuất áp dụng chuẩn hóa 316 vị trí việc làm cho toàn bộ viên chức công lập từ 1/1/2027.",
+        "detail": "Quy hoạch danh mục mới gồm 39 vị trí lãnh đạo quản lý, 212 vị trí chức danh nghề nghiệp chuyên môn và 65 vị trí hỗ trợ, phục vụ. Đây là bước chuẩn bị then chốt nhằm thống nhất cơ chế tuyển dụng, đánh giá hiệu quả công việc và trả lương theo đúng vị trí việc làm thay vì bằng cấp thuần túy. Hàng triệu viên chức trong các ngành y tế, giáo dục và đơn vị sự nghiệp công lập sẽ chịu tác động trực tiếp từ đợt phân loại này.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "19/12·VnExpress",
+        "url": "https://vnexpress.net/316-vi-tri-viec-lam-vien-chuc-du-kien-ap-dung-tu-1-1-2027-5157684.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/233a5099-1797585979-1335-1797586221.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IMOYSt-upUcymjA_99ykNA"
+      },
+      {
+        "title": "🏭 Báo động thiếu hụt lao động khiến doanh nghiệp phải hủy đơn xuất khẩu",
+        "desc": "Nhiều nhà máy tại các khu công nghiệp buộc phải giảm công suất và từ chối đơn hàng lớn do khan hiếm nhân lực kéo dài.",
+        "detail": "Điển hình như Công ty Bao bì Nam Thái Sơn phải từ chối hai đơn hàng lớn xuất khẩu sang Mỹ và cắt giảm một phần ba công suất vận hành vì không thể tuyển đủ nhân sự. Dù doanh nghiệp đã nâng mức đãi ngộ và xoay xở nhiều kênh tuyển dụng, tình trạng lao động trẻ chuyển dịch sang khu vực dịch vụ tự do hoặc dịch chuyển về quê vẫn tiếp tục gây áp lực nặng nề. Vấn đề này đặt ra bài toán cấp bách về cơ giới hóa, tự động hóa dây chuyền để duy trì chuỗi cung ứng sản xuất.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "19/12·VnExpress",
+        "url": "https://vnexpress.net/nha-may-thu-hep-san-xuat-bo-don-hang-vi-thieu-lao-dong-5157403.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/17/wm1-wm1-nam-thai-son-jpg-179752445-5795-4786-1797524532.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WFBa6dnoNcvFVfJIHUBh8A"
+      },
+      {
+        "title": "🏠 Khoảng cách mua nhà đô thị chạm mốc 32 năm thu nhập",
+        "desc": "Mức giá căn hộ chung cư tại các đô thị lớn đang bỏ xa đà tăng thu nhập, đẩy giấc mơ an cư của người lao động thêm xa vời.",
+        "detail": "Dữ liệu nghiên cứu mới nhất cho thấy người dân tại các đô thị lớn hiện phải mất trung bình 32 năm tổng thu nhập mới có thể sở hữu một căn hộ chung cư thông thường. Sự chênh lệch cung - cầu cùng cơ cấu sản phẩm lệch mạnh về phân khúc cao cấp đã khiến phân khúc nhà ở vừa túi tiền gần như biến mất khỏi thị trường. Giới chuyên gia cảnh báo thực trạng này đòi hỏi chính sách tái định hướng phân khúc nhà ở xã hội và kích hoạt các gói tín dụng hỗ trợ người mua nhà thực sự.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "19/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/nguoi-viet-mat-32-nam-thu-nhap-moi-mua-noi-chung-cu-100261218181839082.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/edit-chung-cu-1-1795356440310374841289-229-525-983-1732-crop-1797592222451949476143.jpeg"
+      },
+      {
+        "title": "🚇 Lấy ý kiến người dân tuyến metro nối Tham Lương về Tây Bắc TP.HCM",
+        "desc": "TP.HCM vừa tổ chức tham vấn cộng đồng về hướng tuyến và quy hoạch trạm dừng của tuyến metro số 2 nối dài.",
+        "detail": "Hội nghị tham vấn diễn ra tại hai xã Xuân Thới Sơn và Bà Điểm để lấy ý kiến trực tiếp về đoạn Tham Lương - An Hạ và đoạn tuyến 2S hướng về khu đô thị Tây Bắc. Việc mở rộng trục metro số 2 được kỳ vọng sẽ giải tỏa áp lực giao thông cho cửa ngõ phía Tây Bắc, đồng thời định hình các chuỗi đô thị vệ tinh theo mô hình TOD. Các ý kiến của cư dân về ranh giải phóng mặt bằng và vị trí trạm trung chuyển sẽ được tổng hợp để hoàn thiện thiết kế kỹ thuật dự án.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "18/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/trao-doi-voi-dan-2-xa-tphcm-ve-tuyen-metro-tham-luong-giap-ranh-tay-ninh-100261218204108713.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/edit-hoi-nghi-tham-van-cong-dong-2-17975999233431070034349-116-229-1405-2291-crop-17976000656991350072575.jpeg"
+      }
+    ],
+    "tech": [
+      {
+        "title": "🤖 ChatGPT nâng cấp GPT-Live-1.2: Bật camera gọi video hỏi đáp trực tiếp",
+        "desc": "OpenAI vừa tung bản cập nhật GPT-Live-1.2 cho phép người dùng bật camera trao đổi trực tiếp với AI mà không cần thao tác chụp ảnh thủ công.",
+        "detail": "Tính năng mới giúp quá trình tương tác thị giác với AI trở nên tự nhiên hơn hẳn khi máy có thể hiểu hình ảnh theo thời gian thực. Thay vì phải canh góc rồi bấm chụp từng tấm ảnh gửi lên, bạn chỉ cần giơ camera về phía tài liệu, thiết bị hỏng hóc hay bảng mã lỗi để hỏi ngay. Trải nghiệm đàm thoại hai chiều liền mạch này hứa hẹn hỗ trợ đắc lực cho công việc văn phòng lẫn các tình huống xử lý kỹ thuật tại chỗ.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "19/12·Tinhte",
+        "url": "https://tinhte.vn/thread/chatgpt-da-goi-video-truc-tiep-duoc-nho-gpt-live-1-2-bat-camera-la-hoi-ngay-khoi-can-chup-anh.4202281/"
+      },
+      {
+        "title": "📱 Miếng dán da MagSafe cho Android: Món phụ kiện nhỏ gọn tiện dụng",
+        "desc": "Giải pháp dán da thật tích hợp vòng nam châm MagSafe mỏng nhẹ giúp người dùng điện thoại Android tận dụng trọn vẹn hệ sinh thái phụ kiện hít thông minh.",
+        "detail": "Nhiều dòng máy Android cao cấp sở hữu mặt lưng trơn láng và thiếu chuẩn hít nam châm đồng bộ, gây bất tiện khi muốn dùng chung ví thẻ hay đế giữ trên ô tô. Miếng dán da thật giải quyết triệt để vấn đề này nhờ độ mỏng ấn tượng, giữ nguyên form máy mà không làm cộm túi quần. Với người làm văn phòng chuộng phong cách tối giản, đây là nâng cấp thực dụng giúp tận dụng tối đa các phụ kiện sạc và giá đỡ đa năng.",
+        "tag": "review",
+        "tagLabel": "⭐ REVIEW",
+        "source": "19/12·Tinhte",
+        "url": "https://tinhte.vn/thread/phu-kien-dien-thoai-yeu-thich-dan-da-magsafe-cho-android.4196013/"
+      },
+      {
+        "title": "🔬 Nhật Bản chế tạo nhựa từ khí CO2: Cứng gấp 6 lần và chịu nhiệt 140 độ C",
+        "desc": "Đột phá mới từ các kỹ sư Nhật Bản cho phép tổng hợp nhựa trực tiếp từ CO2 ở nhiệt độ phòng với độ bền cơ học vượt trội nhựa truyền thống.",
+        "detail": "Quy trình mới không đòi hỏi nhiệt độ cao, áp suất cực lớn hay các chất xúc tác đắt đỏ như các phương pháp biến đổi khí thải trước đây. Loại vật liệu sinh thái này chịu được mức nhiệt lên tới 140 độ C cùng độ cứng gấp 6 lần nhựa phổ thông, mở ra tiềm năng lớn cho ngành linh kiện điện tử và vỏ thiết bị gia dụng. Đột phá này hứa hẹn vừa giúp giảm phát thải nhà kính, vừa tạo ra nguồn vật tư bền bỉ hơn cho chuỗi sản xuất công nghệ tương lai.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "19/12·GenK",
+        "url": "https://genk.vn/phat-minh-lam-rung-chuyen-nganh-vat-lieu-cua-cac-ky-su-nhat-ban-tao-ra-nhua-tu-khi-co2-ben-va-cung-gap-6-lan-thong-thuong-chiu-nhiet-len-den-140-do-c-165261219081141235.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/19/avatar1797642679859-17976426803821398772794.png"
+      }
+    ],
+    "finance": [
+      {
+        "title": "⚠️ Nợ xấu tài chính tiêu dùng tăng 14,9%, thanh khoản ngành có dấu hiệu co hẹp",
+        "desc": "Theo FiinRatings, nợ xấu tại 16 công ty tài chính tăng 14,9% trong 6 tháng đầu năm 2026, vượt xa tốc độ tăng trưởng tín dụng 9,6%.",
+        "detail": "Báo cáo rà soát 16 đơn vị tài chính tiêu dùng cho thấy chất lượng tài sản đang suy giảm khi nợ xấu phình to nhanh hơn mức giải ngân vay mới. Đồng thời, bộ đệm thanh khoản của các công ty có xu hướng thu hẹp rõ rệt dưới áp lực chi phí vốn gia tăng. Diễn biến này buộc các bên cho vay phải siết chặt điều kiện giải ngân phân khúc vay tín chấp và tiêu dùng cá nhân. Với các nhà đầu tư cá nhân, đây là tín hiệu cảnh báo cần quản trị chặt dòng tiền ngắn hạn và thận trọng với các khoản vay tiêu dùng lãi suất cao.",
+        "tag": "rate",
+        "tagLabel": "💵 LÃI SUẤT",
+        "source": "19/12·CafeF",
+        "url": "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797608914036-1797608914356200844075.jpeg"
+      },
+      {
+        "title": "🐳 SPDR bất ngờ 'quay xe' gom ròng 14 tấn vàng giữa lúc giá thế giới giảm tuần thứ hai",
+        "desc": "Dù giá vàng thế giới khép lại tuần giảm thứ hai liên tiếp dưới áp lực của đồng USD, quỹ ETF vàng lớn nhất thế giới vẫn mua ròng đột biến 14 tấn trong một phiên.",
+        "detail": "Đồng USD hồi phục mạnh trong phiên cuối tuần khiến giá kim loại quý chịu áp lực điều chỉnh liên tiếp. Tuy nhiên, hành động gom mạnh 14 tấn vàng của cá mập SPDR Gold Trust cho thấy dòng tiền tổ chức quốc tế đang âm thầm bắt đáy khi nhận định mặt bằng giá đã về vùng hấp dẫn. Động thái tích lũy đột ngột từ các định chế lớn tạo điểm tựa tâm lý quan trọng cho thị trường kim loại quý trước thềm năm mới. Nhà đầu tư nắm giữ tài sản phòng thủ nên kiên nhẫn quan sát vùng cân bằng của dòng tiền thay vì vội vàng lướt sóng ngắn hạn.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "19/12·VnEconomy",
+        "url": "https://vneconomy.vn/gia-vang-giam-hai-tuan-lien-tiep-spdr-gold-trust-bat-ngo-mua-rong-14-tan-vang-trong-mot-phien.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/19/773629bd548b47839edc579603092efb-144923.png?w=1200&h=630&mode=crop"
+      },
+      {
+        "title": "🏗️ Đề xuất 'chứng khoán hóa các khoản vay BĐS' để khai thông vốn trung và dài hạn",
+        "desc": "Lãnh đạo VSDC đề xuất nghiên cứu cơ chế chứng khoán hóa các khoản vay bất động sản nhằm giảm bớt áp lực tín dụng đè nặng lên hệ thống ngân hàng.",
+        "detail": "Tại diễn đàn thị trường vốn, Chủ tịch VSDC nhấn mạnh điểm nghẽn lớn nhất hiện nay của lĩnh vực địa ốc vẫn là phụ thuộc quá lớn vào dòng vốn ngân hàng thương mại. Đề xuất chứng khoán hóa các khoản nợ vay địa ốc sẽ biến các khoản vay dài hạn thành sản phẩm đầu tư có tính thanh khoản cao trên thị trường tài chính. Nếu khung pháp lý này được thông qua, thị trường BĐS sẽ mở ra kênh huy động vốn đại chúng minh bạch hơn, giảm gánh nặng nợ xấu cho nhà băng. Đối với nhà đầu tư cá nhân, đây hứa hẹn là lớp tài sản phái sinh sinh lời cố định mới trong tương lai.",
+        "tag": "realestate",
+        "tagLabel": "🏠 BĐS",
+        "source": "19/12·CafeF",
+        "url": "https://cafef.vn/chu-tich-vsdc-de-xuat-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-188261218222824416.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/18/avatar1797607644466-1797607646563190733192.jpg"
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚠️ 28 ngôi sao Ngoại hạng Anh đối mặt nguy cơ 'ngồi ngoài' dịp Giáng sinh",
+        "desc": "Vòng 16 cuối tuần này trở thành bài toán căng não với nhiều CLB khi 28 cầu thủ chỉ cần nhận thêm 1 thẻ vàng là bị treo giò. Lịch thi đấu dày đặc cuối năm khiến các HLV phải tính toán xoay tua cực kỳ cẩn trọng.",
+        "detail": "Theo quy định của ban tổ chức Premier League, các cầu thủ nhận đủ 5 thẻ vàng trước mốc kết thúc nửa mùa giải sẽ lập tức bị treo giò một trận. Với 28 cái tên đang ở ranh giới nhạy cảm, vòng 16 diễn ra cuối tuần này đòi hỏi sự kiềm chế tối đa để tránh vắng mặt trong giai đoạn Giáng sinh và Boxing Day khắc nghiệt. Sự thiếu vắng các trụ cột ở thời điểm lịch thi đấu dồn dập có thể làm đảo lộn hoàn toàn tham vọng tích lũy điểm số của nhiều ông lớn.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "19/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/28-cau-thu-premier-league-co-the-bi-treo-gio-dip-giang-sinh-100261219060733743.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/anh-chup-man-hinh-2026-12-19-luc-055933-17976347976291249584588-0-0-590-944-crop-17976351760262020733374.png"
+      },
+      {
+        "title": "🥊 Kỳ thủ số 1 Carlsen bịt mắt đánh cờ với MrBeast và kết quả ngã ngửa",
+        "desc": "Trận so tài cờ vua độc lạ giữa đại kiện tướng Magnus Carlsen và YouTuber MrBeast vừa khép lại với kịch bản khó tin. Dù Carlsen chấp bịt mắt, người thắng cuộc chung cuộc lại không phải là 'Vua cờ'.",
+        "detail": "Màn so tài mang tính giải trí cao độ giữa Vua cờ Magnus Carlsen và nhà sáng tạo nội dung hàng đầu thế giới MrBeast đã thu hút lượng tương tác khổng lồ trên mạng xã hội. Carlsen tự làm khó bản thân bằng thử thách bịt mắt hoàn toàn khi di chuyển các quân cờ, tạo cơ hội cho MrBeast lật ngược tình thế nhờ chiến thuật bất ngờ. Kết quả người chiến thắng không phải kỳ thủ người Na Uy đã tạo nên làn sóng bàn tán sôi nổi khắp cộng đồng cờ vua lẫn giới giải trí.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "19/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/vua-co-carlsen-bit-mat-dau-co-vua-voi-mr-beast-ai-thang-100261218104235355.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/carlsen-mrbeast-3-17975649604732129323208.png"
+      },
+      {
+        "title": "🏸 Cầu lông Trung Quốc rơi khỏi top 10 đơn nam thế giới",
+        "desc": "Sau cú sốc ở môn bóng bàn, thể thao Trung Quốc tiếp tục nhận tin buồn khi chính thức sạch bóng đại diện trong top 10 thế giới môn cầu lông đơn nam. Một cuộc thoái trào hiếm thấy đang diễn ra ở hai thế mạnh truyền thống của nước này.",
+        "detail": "Sự trỗi dậy mạnh mẽ từ các tay vợt châu Âu và Đông Nam Á đã đẩy các tay vợt nam Trung Quốc văng khỏi top 10 đơn nam trên bảng xếp hạng thế giới mới nhất. Cùng với việc chỉ còn duy nhất 1 tay vợt trong top 10 môn bóng bàn nam, thể thao Trung Quốc đang chứng kiến giai đoạn chuyển giao thế hệ đầy chông gai. Giới chuyên môn nước này đang gióng lên hồi chuông cảnh báo về chất lượng đào tạo trẻ cũng như tâm lý thi đấu ở các đấu trường quốc tế đỉnh cao.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "19/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/sau-bong-ban-trung-quoc-tiep-tuc-gay-that-vong-lon-voi-mon-cau-long-100261218222718878.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/shi-yuqi-1-1780620791246282830092-38-0-601-900-crop-17976073563782086069576.jpg"
+      },
+      {
+        "title": "🏋️ Nữ lực sĩ Phasiro phá kỷ lục Đại hội Thể thao toàn quốc 2026",
+        "desc": "Cô gái người Chăm tiếp tục khẳng định vị thế số 1 trên sàn cử tạ cho đoàn TP.HCM với tấm HCV cùng kỷ lục đại hội mới. Từng tự ti về tên gọi của mình, Phasiro giờ đã là niềm tự hào lớn của thể thao thành phố.",
+        "detail": "Thi đấu đầy bản lĩnh ở các lượt cử quyết định, nữ lực sĩ Phasiro đã xuất sắc vượt qua các đối thủ sừng sỏ để bước lên bục cao nhất tại Đại hội Thể thao toàn quốc 2026. Không chỉ giành HCV, cô còn thiết lập kỷ lục mới của đại hội, đóng góp quan trọng vào bảng tổng sắp huy chương của cử tạ TP.HCM. Hành trình vượt qua mặc cảm để trở thành kỷ lục gia của cô gái dân tộc Chăm đang truyền cảm hứng mạnh mẽ cho phong trào thể thao trẻ.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "19/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/co-gai-nguoi-cham-lam-dieu-kho-tin-tai-dai-hoi-the-thao-toan-quoc-2026-100261218170708165.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/179757992844962913286865814415286291328686581441528c1fa5d4cf7bf99ec43cb722f1a137d7b-1797587862320897677419-65-0-711-1033-crop-1797587875869965719131.jpg"
+      }
+    ],
+    "gamedev": []
+  },
+  {
     "date": "2026-12-18",
     "dayLabel": "Thứ Sáu",
     "dateLabel": "18/12/2026",
@@ -8894,358 +9208,5 @@
     "finance": [],
     "sports": [],
     "gamedev": []
-  },
-  {
-    "date": "2026-11-19",
-    "dayLabel": "Thứ Năm",
-    "dateLabel": "19/11/2026",
-    "entertainment": [
-      {
-        "title": "💍 Khả Như nhận lời cầu hôn từ Huỳnh Phương",
-        "desc": "Cặp đôi làng hài Huỳnh Phương và Khả Như chính thức xác nhận hỷ sự, khiến cộng đồng mạng rộn ràng chúc phúc.",
-        "detail": "Sau thời gian dài vướng tin đồn hẹn hò nhưng giữ kín kẽ, cặp đôi nghệ sĩ hài đình đám đã chính thức công khai khoảnh khắc cầu hôn lãng mạn. Đồng nghiệp và người hâm mộ thi nhau để lại bình luận chúc mừng cho ngày vui của cả hai. Đây là cái kết ngọt ngào được công chúng mong đợi từ lâu.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "19/11·Kenh14",
-        "url": "https://kenh14.vn/hot-kha-nhu-duoc-huynh-phuong-cau-hon-215261119192632066.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/19/avatar1795090978195-17950909790511752372172.png",
-        "addedEvening": true
-      },
-      {
-        "title": "👑 Ồn ào Quỳnh Anh bị tước vương miện sau 47 ngày",
-        "desc": "Phía Miss Universe Vietnam quyết định thu hồi danh hiệu của Nguyễn Quỳnh Anh, song đơn vị quản lý mới cho biết chưa nhận văn bản chính thức.",
-        "detail": "Vụ việc nổ ra khi đơn vị tổ chức Miss Universe Vietnam cho rằng người đẹp vi phạm quy chế với các phát ngôn ảnh hưởng đồng nghiệp và tham gia sự kiện không xin phép. Ngay sau đó, phía công ty đại diện mới của cô lên tiếng đính chính rằng bản thân chưa nhận được quyết định bằng văn bản nào. Drama tước danh hiệu hoa hậu chỉ sau hơn một tháng đăng quang đang thu hút sự bàn tán sôi nổi của cộng đồng fan sắc đẹp.",
-        "tag": "show",
-        "tagLabel": "📺 SHOW",
-        "source": "19/11·VnExpress",
-        "url": "https://vnexpress.net/47-ngay-lam-hoa-hau-on-ao-cua-quynh-anh-5146386.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/19/QUynhAnh1-1795057011-1447-1795058263.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TbqL31n_Ca1xZiDxHkMy0g",
-        "addedEvening": true
-      },
-      {
-        "title": "🎵 Đen Vâu gom thêm 901 triệu đồng từ hit Nấu Ăn Cho Em",
-        "desc": "Nam rapper công khai doanh thu mới nhất từ ca khúc quen thuộc, nâng tổng số tiền đóng góp cho trẻ em lên 3,86 tỷ đồng.",
-        "detail": "Toàn bộ doanh thu thực nhận đợt này là hơn 901 triệu đồng đã được Đen Vâu chuyển thẳng đến Quỹ Bảo trợ trẻ em Việt Nam. Đây là đợt sao kê minh bạch tiếp theo của dự án thiện nguyện gắn liền với ca khúc ý nghĩa này. Hành động thiết thực và bền bỉ của nam nghệ sĩ tiếp tục nhận về nhiều lời khen ngợi từ cộng đồng mạng.",
-        "tag": "music",
-        "tagLabel": "🎵 MUSIC",
-        "source": "19/11·Kenh14",
-        "url": "https://kenh14.vn/mot-bai-hat-dem-lai-38-ty-dong-215261119104238492.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/19/avatar1795059260876-1795059261699652025326-0-133-630-1141-crop-1795059623094246847581.webp",
-        "addedEvening": true
-      },
-      {
-        "title": "🎬 Phim điện ảnh Đất Đỏ về anh hùng Võ Thị Sáu khai máy",
-        "desc": "Dự án điện ảnh do đạo diễn Lê Văn Kiệt cầm trịch vừa công bố dàn diễn viên với sự tham gia của NSƯT Ngọc Hiệp và các gương mặt trẻ.",
-        "detail": "Bộ phim đã chính thức bấm máy để tái hiện lại cuộc đời kiên trung của nữ anh hùng miền Đất Đỏ. Đáng chú ý, ê-kíp sản xuất vẫn giữ kín danh tính nữ diễn viên gen Z đảm nhận vai chính Võ Thị Sáu nhằm tạo sự bất ngờ. Tác phẩm lịch sử này hứa hẹn sẽ mang đến góc nhìn chân thực, giàu cảm xúc cho màn ảnh rộng.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "19/11·VnExpress",
-        "url": "https://vnexpress.net/phim-dien-anh-ve-anh-hung-vo-thi-sau-cong-bo-dien-vien-5146041.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/19/dinh-khang-mua-do-1795056004-1488-1795056557.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qirYSdjCHTAHQALGk2hOAQ",
-        "addedEvening": true
-      },
-      {
-        "title": "🎨 Tranh của Van Gogh lập kỷ lục đấu giá 190,4 triệu USD",
-        "desc": "Tác phẩm Hàng cây hạt dẻ trổ hoa vừa được gõ búa, chính thức trở thành bức tranh đắt giá nhất lịch sử của danh họa Hà Lan.",
-        "detail": "Kiệt tác được vẽ vào năm 1890 đã vượt qua nhiều kỷ lục trước đó để cán mốc giá ấn tượng tại sàn đấu giá quốc tế. Con số 190,4 triệu USD chứng minh sức hút bất diệt của các di sản hội họa thời kỳ Hậu Ấn tượng. Thương vụ này lập tức trở thành chủ đề nóng trong giới sưu tầm và nghệ thuật toàn cầu.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "19/11·VnExpress",
-        "url": "https://vnexpress.net/hang-cay-hat-de-tro-hoa-lap-ky-luc-tranh-dat-nhat-cua-van-gogh-5146365.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/19/tranhvangogh-1795055030-9251-1795057088.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LPaHi6XzhlSCldZr3XUCqA",
-        "addedEvening": true
-      }
-    ],
-    "trending": [
-      {
-        "title": "💍 'Một ngày trăm họ, một đời đôi ta' chiếm sóng mùa cưới",
-        "desc": "Câu đối đáp đậm chất truyền thống bỗng thành châm ngôn gắn kết cực hot trong các đám cưới và video tình cảm của giới trẻ.",
-        "detail": "Trào lưu này khởi nguồn từ những câu chúc và lời thề hẹn trong các lễ vu quy truyền thống, sau đó được cư dân mạng lồng ghép vào các video ghi lại khoảnh khắc về chung một nhà. Ý nghĩa tôn vinh sự gắn bó keo sơn giữa hai người dù xung quanh có bao biến chuyển xã hội đã chạm đúng tâm lý người trẻ. Rất nhiều cặp đôi đã dùng câu nói này làm caption ảnh cưới hoặc khẩu hiệu trang trí phông rạp.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "14/11·Báo Tuổi Trẻ",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWk9femd3RXkyOHdreG1KS01jTkY2LUdsS0JCT1E1THo3dC1YMmM3R2NLdE1VQ3c0UFFWZV9CVkZRNk00UzJkUGJzYkRGZkFwM0pkNm1SRWlpVkU0Wm9HdHIwRDdDc01fTTdNRVRRbFhZZ2FzVHg1Y3RKSVFRNTBQV3JjWU5jSVNELXpkNFN3ZWVWTXdpeVN2TmQ3VFJnTzZxMTBGV00tT1hqVkFSWkM2a01wX0I4SzNqSnJIWkJXZHFHV3N0TDVJZzBoWWo?oc=5"
-      },
-      {
-        "title": "💌 Thư tay cô giáo gửi học trò làm ấm lòng mạng xã hội dịp 20/11",
-        "desc": "Những bức thư nắn nót, viết riêng nhận xét chân thành cho từng học sinh lớp 4 ở Nghệ An đang nhận bão 'thả tim' vì quá đỗi ngọt ngào.",
-        "detail": "Thay vì những lời phê khuôn mẫu trong sổ liên lạc, cô giáo tiểu học đã tự tay viết từng mẩu thư nhắn gửi lời động viên, khen ngợi từng điểm mạnh nhỏ nhất của từng em học sinh. Hình ảnh chụp lại các bức thư nhanh chóng lan truyền trên mạng xã hội trước thềm ngày Nhà giáo Việt Nam. Nhiều phụ huynh và người lớn tuổi 3x bày tỏ sự xúc động, xem đây là tấm gương đẹp về tình thầy trò ấm áp giữa thời đại số.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "18/11·Tin tức 24h",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSzRuUlhUWkxvQ1d2X0xiODQtMDF1RlVKU0o5V0ZHQUdDUmJmb2tZSGVPN1N3Y3JVREZ4NGxHQ0ZkaVJLTjdEMlhHdjd5anJqWEFDbDQ4N04tdWtpTGVZY0NBbUtmM21NWnRXNXBka2JFSVB2alE3cGJoNVpxd28xVmo1NldUZmlsT3N6S2NVVEM5WnlCLWFvSkZnWDBGa0haNDJjQkhEeVVUUW1UZWpadl9hWGlYZXV2Y01CRGwyelpqMWtXYXZIVnFEcV8?oc=5"
-      },
-      {
-        "title": "🎸 'Elvis Presley xứ Mỹ' ôm đàn hát rong gây sốt đường phố Đà Nẵng",
-        "desc": "Một người đàn ông Mỹ với phong cách biểu diễn hoài cổ và chất giọng trầm ấm đang trở thành tâm điểm chú ý của du khách bên bờ sông Hàn.",
-        "detail": "Các đoạn clip ghi lại cảnh người đàn ông ngoại quốc say sưa thể hiện các bản hit kinh điển của 'ông hoàng Rock & Roll' Elvis Presley thu hút hàng triệu lượt xem trên TikTok. Không chỉ sở hữu ngoại hình lãng tử và giọng hát nội lực, phong thái thân thiện, gần gũi của ông đã thu hút đông đảo người dân và du khách dừng chân thưởng thức. Nhiều người ví đây như một nốt nhạc đường phố đầy thú vị, làm phong phú thêm đời sống văn hóa đêm tại Đà Nẵng.",
-        "tag": "tiktok",
-        "tagLabel": "📱 TIKTOK",
-        "source": "18/11·Báo VietNamNet",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVExhNkRDTTNQLXNMQnphb09CN2VjZ2tfblYwREt1ZXJXWXh0S1RpS01CcTdmX0lFdjZLb05MMTJZZTFDNkRRSjdTNUNZZmI4aU5YM2I4NTNDYThUbWdWXzV6dE8wVHFpdXppZnAwWjFLNnRxR3pvVG9QcWlLaG9LcHBQUl92WWQwWW9lbTVRQzFxeExm?oc=5"
-      },
-      {
-        "title": "💻 Chiến dịch Kit=Code nhắc dân IT nghỉ xả hơi gây bão ngành công nghệ",
-        "desc": "Ý tưởng biến ký tự '=' trong các dòng code thành thông điệp nghỉ ngơi đang được cộng đồng lập trình viên Việt Nam hưởng ứng rầm rộ.",
-        "detail": "Chiến dịch Kit=Code tận dụng trực tiếp thói quen gõ code hằng ngày của giới lập trình viên, biến dấu gán bằng quen thuộc thành lời nhắc nhở 'xả hơi' kịp thời trước khi kiệt sức. Cách tiếp cận sáng tạo, đánh trúng 'nỗi đau' overtime và cắm mặt vào màn hình của giới văn phòng IT đã nhận về lượng chia sẻ khổng lồ trên mạng xã hội. Trào lưu này không chỉ đem lại tiếng cười mà còn mở ra cuộc thảo luận tích cực về cân bằng công việc và sức khỏe.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "18/11·Kenh14.vn",
-        "url": "https://kenh14.vn/kitkat-ra-mat-chien-dich-kitcode-bien-dau-trong-dong-ma-thanh-loi-nhac-nghi-xa-hoi-cho-lap-trinh-vien-215261118152242499.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/18/photo1794990126944-17949901274771436944996-17949901653291530339381.png"
-      },
-      {
-        "title": "🦆 Mẹ Hà Nội tặng cô giáo 5 con vịt ngày 20/11",
-        "desc": "Video ghi lại cảnh phụ huynh đem 'cây nhà lá vườn' 5 con vịt sống biếu cô giáo nhân dịp 20/11 đang nhận bão thả tim vì sự chân chất, đáng yêu.",
-        "detail": "Thay vì hoa tươi hay giỏ quà cầu kỳ, một bà mẹ tại Hà Nội chọn cách tặng cô giáo 5 con vịt sống kèm lời nhắn mộc mạc 'nhà có gì tặng nấy'. Clip nhanh chóng viral khắp mạng xã hội nhờ nét hồn hậu, gợi nhớ lại những kỷ niệm ấm áp thời đi học của thế hệ trước. Nhiều phụ huynh và thầy cô bày tỏ sự thích thú trước món quà thực tế nhưng đong đầy tình cảm chân thành này.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "19/11·Kenh14",
-        "url": "https://kenh14.vn/nguoi-me-o-ha-noi-tang-co-giao-5-con-vit-nhan-ngay-20-11-nha-co-gi-tang-nay-215261119120943781.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/19/ban-sao-cua-2009-7-1-17950651157641873690241-6-0-994-1581-crop-17950652065321563079233.png",
-        "addedEvening": true
-      },
-      {
-        "title": "👩‍🏫 Cô giáo âm nhạc say sưa hát ca khúc cách mạng trên bục giảng",
-        "desc": "Loạt clip nữ giáo viên âm nhạc trẻ trung say sưa thể hiện các bài hát truyền thống hào hùng khiến netizen nhầm tưởng là cô giáo dạy Sử.",
-        "detail": "Hình ảnh một cô giáo trẻ đứng trên bục giảng cất giọng truyền cảm với các bài ca cách mạng hào sảng đang thu hút hàng trăm nghìn lượt xem trên các nền tảng mạng xã hội. Phong thái tự tin kết hợp lối truyền cảm hứng mộc mạc đã kéo học sinh cùng hòa giọng say sưa. Nhiều cư dân mạng đùa rằng nếu ngày xưa được học một cô giáo nhiệt huyết thế này thì chắc chắn điểm Lịch sử và Âm nhạc đã không lẹt đẹt.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "19/11·Thanh Niên",
-        "url": "https://thanhnien.vn/co-giao-xinh-dep-gay-sot-vi-day-am-nhac-nhung-ai-cung-ngo-giao-vien-su-185261119134157584.htm",
-        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/19/base64-1795069706745974627839-86-0-1154-1708-crop-1795069734839943271080.jpeg",
-        "addedEvening": true
-      },
-      {
-        "title": "👩‍⚕️ Profile 'khủng' của nữ PGS.TS Bạch Mai hút 1,2 triệu view",
-        "desc": "Đoạn video tóm tắt hành trình học tập tại 10 quốc gia và khả năng song ngữ Anh - Pháp của nữ bác sĩ đang khiến cộng đồng mạng ngả mũ thán phục.",
-        "detail": "Mạng xã hội đang tích cực chia sẻ hồ sơ học thuật ấn tượng của một nữ Phó Giáo sư, Tiến sĩ công tác tại Bệnh viện Bạch Mai. Không chỉ thông thạo cả tiếng Anh lẫn tiếng Pháp, vị chuyên gia y tế này còn từng tu nghiệp và làm việc chuyên môn tại 10 quốc gia phát triển. Clip đạt hơn 1,2 triệu lượt xem trong thời gian ngắn, trở thành nguồn cảm hứng lớn về tinh thần học tập suốt đời cho giới trẻ.",
-        "tag": "tiktok",
-        "tagLabel": "📱 TIKTOK",
-        "source": "19/11·Kenh14",
-        "url": "https://kenh14.vn/profile-cua-nu-pgsts-benh-vien-bach-mai-dang-viral-voi-12-trieu-view-hoc-tap-o-10-quoc-gia-noi-thanh-thao-ca-tieng-anh-lan-tieng-phap-215261119171510771.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/19/avatar1795083145874-1795083146417731601447.png",
-        "addedEvening": true
-      },
-      {
-        "title": "💍 Rủ nhãn hàng tài trợ đám cưới để tiết kiệm tiền",
-        "desc": "Trào lưu các cặp đôi trẻ 'pitching' xin nhãn hàng tài trợ cho ngày cưới đang gây sốt và tạo ra nhiều luồng tranh cãi trái chiều.",
-        "detail": "Trước áp lực chi phí đám cưới ngày càng đắt đỏ, nhiều bạn trẻ đã tận dụng kỹ năng làm truyền thông để lập hồ sơ kêu gọi tài trợ quà tặng, đồ uống từ các thương hiệu cho hôn lễ. Xu hướng này giúp các cặp đôi tiết kiệm được khoản tiền đáng kể, đồng thời mang lại cơ hội quảng bá trực tiếp cho nhãn hàng. Dù vậy, không ít người e ngại cách làm này có thể làm mất đi tính thiêng liêng, biến ngày trọng đại thành một sự kiện thương mại hóa.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "19/11·Kenh14",
-        "url": "https://kenh14.vn/xu-huong-cuoi-xin-moi-o-trung-quoc-goi-tai-tro-tu-cac-nhan-hang-de-tiet-kiem-tien-to-chuc-215261119160807879.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/19/avatar1795079063220-17950790660041197495147.jpg",
-        "addedEvening": true
-      }
-    ],
-    "gaming": [
-      {
-        "title": "🔥 Cơn sốt GTA 6 càn quét mạng xã hội làm sập cả Reddit",
-        "desc": "Sức nóng khủng khiếp từ những hé lộ mới của bom tấn GTA 6 khiến hàng loạt diễn đàn quá tải và kéo theo lượng người xem tăng vọt trên các nền tảng streaming.",
-        "detail": "Cộng đồng game thủ toàn cầu đang trải qua những giờ phút nghẹt thở khi các thông tin mới nhất về GTA 6 chính thức được tung ra. Lưu lượng truy cập khổng lồ đã khiến nhiều subreddit lớn sập máy chủ tạm thời vì không chịu nổi lượng tương tác kỷ lục. Bất chấp sự áp đảo này, một số nhà phát triển khác vẫn dũng cảm ấn định lịch phát hành cùng tuần trên Steam, tạo nên cuộc đối đầu thú vị trên thị trường.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "19/11 · GameK",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONFdhTTg4NTd6NV8zTDdyd2ZMSGZGcXJtRi00elNtUThGYTEzODlTajNfUEo3ekdBRnFYOFhwSF9ROWlkd1ZfVDB3bVVSNmREUk82SHh6MUt4LUU2d1E4TTZHTHZIT1k5N0R5V3RvWF8tRzA3UFhNSnZTNkd2ZTVtc0JYVnFPR05sTWNtZkF5MGZ6ZEk3WnRWUXB1VG1rZWMzdTBIa1dLZEY4ZXRhNExLWlYwYWZDS0dmbEFlSA?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "📱 Monster Hunter Rise chuẩn bị đổ bộ di động qua Netflix",
-        "desc": "Capcom hợp tác cùng Netflix đưa siêu phẩm săn quái Monster Hunter Rise lên iOS và Android vào ngày 24/11 tới, hoàn toàn miễn phí cho thuê bao.",
-        "detail": "Người dùng có đăng ký dịch vụ Netflix sắp được thưởng thức trọn vẹn tựa game săn quái đình đám mà không tốn thêm bất kỳ chi phí mua game hay quảng cáo nào. Phiên bản di động hứa hẹn giữ nguyên cơ chế Wirebug linh hoạt cùng nền đồ họa tối ưu mượt mà cho màn hình cảm ứng. Đây là bước đi chiến lược tiếp theo của Netflix nhằm khẳng định vị thế trong mảng phát hành game di động chất lượng cao.",
-        "tag": "mobile",
-        "tagLabel": "📱 MOBILE",
-        "source": "19/11 · Mobile Goddess",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTlBzV0N0Xy12UFdNWnNnNFpkaGI1NTVtenJ1UDF4WW5pWkg1QlgwS1Q2OUQ1S1hoUjNMN0FYc3FQZjMyVXRjbWNseDVuMFExWjJSWVByUjFUUktrME5seU1FdWx3czJtMmU3VEV6QkItSGRlc0R0VllwZFFTX3Fkelo3ek5RaTNwR1NOa1E3eGg5anB4SkhHQnVzdEFqUndOdmt4TmRkZjZ1S3RWNEZTSw?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "♟️ Đấu Trường Chân Lý mùa 19 rò rỉ cơ chế và tộc hệ mới",
-        "desc": "Riot Games vừa hé lộ những thông tin đầu tiên về ĐTCL mùa 19 với nhiều thay đổi đột phá trong lối xây dựng đội hình.",
-        "detail": "Mùa giải mới được kỳ vọng sẽ thổi làn gió mới vào meta vốn đang dần bão hòa của bộ môn 'cờ nhân phẩm'. Những rò rỉ ban đầu cho thấy cơ chế nâng cấp lõi công nghệ tiếp tục được làm mới kèm theo danh sách tướng và tộc hệ hoàn toàn khác biệt. Game thủ hiện đang rất nóng lòng chờ đón ngày máy chủ PBE cập nhật thử nghiệm để bắt đầu nghiên cứu các giáo án độc lạ.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "19/11 · Phong Vũ",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1NkJVWTFXTnBMdk1oMVlHV2x6R3JRVnI4N3NRUWd2N0lpWEtpeWhTLUgzclNlbzNIQUFCLUZOaXBhbWUzdGstTFlLLTVzS3ZyNmtn?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "📦 Parcel Simulator chốt lịch lên kệ console vào tháng 12",
-        "desc": "Tựa game mô phỏng quản lý kho vận Parcel Simulator vừa xác nhận sẽ cập bến các hệ máy console vào ngày 10/12 tới.",
-        "detail": "Trò chơi cho phép bạn trải nghiệm trọn vẹn chuỗi vận hành hậu cần phức tạp từ phân loại bưu kiện, điều phối xe tải cho đến tối ưu hóa quy trình giao vận. Phiên bản console được tinh chỉnh giao diện điều khiển để mang lại cảm giác mượt mà và trực quan bằng tay cầm. Tựa game hứa hẹn sẽ mang đến những giờ phút thư giãn nhưng cũng đầy thử thách chiến thuật cho các tín đồ mê dòng game quản lý.",
-        "tag": "console",
-        "tagLabel": "🎮 CONSOLE",
-        "source": "19/11 · SQOOL.NET",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tTFZOVkR1cUhHVENYR1U1ZHR3ckdISFNCTXpfNnRQRVFuN2QySWZaUThrc0xtYjBoc19JZXdtOThSVmVEVFYxX0NFUm9MUEdHY3QtazlnUHZpQkIxZkpqZVE5SW4?oc=5",
-        "addedEvening": true
-      }
-    ],
-    "lifestyle": [],
-    "vietnam": [
-      {
-        "title": "🚦 Đề xuất không phạt tiền lỗi vượt đèn vàng hoặc rẽ phải đèn đỏ lần đầu",
-        "desc": "Cục Cảnh sát giao thông đang đề xuất phân nhóm hành vi vi phạm tín hiệu đèn giao thông để xử phạt theo số lần và mức độ nguy hiểm thay vì áp mức phạt tiền ngay từ đầu.",
-        "detail": "Theo phương án mới, người tham gia giao thông vi phạm lần đầu các lỗi như vượt đèn vàng hay rẽ phải khi đèn đỏ có thể chỉ bị nhắc nhở hoặc áp dụng hình thức cảnh cáo. Quy định hướng tới việc giảm bớt áp lực tâm lý cho tài xế trong các tình huống giao thông phức tạp tại đô thị lớn. Tuy nhiên, nếu tái phạm nhiều lần hoặc cố tình vượt đèn đỏ gây nguy hiểm, mức chế tài sẽ tăng nặng đáng kể để răn đe.",
-        "tag": "traffic",
-        "tagLabel": "🚦 GIAO THÔNG",
-        "source": "19/11/2026·VnExpress",
-        "url": "https://vnexpress.net/lan-dau-vuot-den-vang-hoac-re-phai-khi-den-do-co-the-khong-bi-phat-tien-5146675.html",
-        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/19/HUY3876-1795079277-3591-1795079306.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JW7daZymI2w8KJ6iZWa8rQ",
-        "addedEvening": true
-      },
-      {
-        "title": "✈️ Bốn nút thắt lớn đe dọa tiến độ khai thác sân bay Long Thành",
-        "desc": "Chỉ còn hơn một tháng trước mốc vận hành thương mại dự kiến vào tháng 12, sân bay Long Thành vẫn đối mặt khối lượng thi công và thủ tục pháp lý dồn dập.",
-        "detail": "Bốn hạng mục có nguy cơ ảnh hưởng trực tiếp gồm hoàn thiện nội thất nhà ga hành khách, mạng lưới đường nội cảng kết nối, nghiệm thu phòng cháy chữa cháy và cấp phép an toàn bay. Các đơn vị thi công đang huy động tối đa nhân lực ba ca bốn kíp để bù tiến độ. Giới chuyên gia cảnh báo nếu không kiểm soát chặt chẽ quy trình nghiệm thu kỹ thuật, áp lực về đích có thể ảnh hưởng đến chất lượng vận hành bước đầu.",
-        "tag": "traffic",
-        "tagLabel": "🚦 GIAO THÔNG",
-        "source": "19/11/2026·VnExpress",
-        "url": "https://vnexpress.net/bon-hang-muc-co-the-anh-huong-khai-thac-long-thanh-vao-thang-12-5146679.html",
-        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/19/wm1-wm1-dji-d-1795084032-5306-1795084043.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=A4ORC3eI-uwsiZJx1ebMJA",
-        "addedEvening": true
-      },
-      {
-        "title": "📜 Đề xuất áp dụng cơ chế khu thương mại tự do cho Dung Quất",
-        "desc": "Chính phủ vừa trình phương án cho phép Khu kinh tế Dung Quất hưởng các cơ chế đặc thù tương tự mô hình tự do thương mại tại Đà Nẵng và Hải Phòng.",
-        "detail": "Nếu được Quốc hội thông qua, Dung Quất sẽ có thêm gói ưu đãi vượt trội về thủ tục đất đai, thuế xuất nhập khẩu và chính sách thu hút dòng vốn FDI quy mô lớn. Động thái này nhằm tái định vị vùng kinh tế trọng điểm miền Trung, biến nơi đây thành trung tâm công nghiệp lọc hóa dầu và logistics biển hiện đại. Đề xuất mở ra cơ hội việc làm kỹ thuật cao và kéo theo chuỗi dịch vụ phụ trợ phát triển mạnh mẽ.",
-        "tag": "policy",
-        "tagLabel": "📜 CHÍNH SÁCH",
-        "source": "19/11/2026·VnExpress",
-        "url": "https://vnexpress.net/de-xuat-cho-dung-quat-huong-co-che-nhu-khu-thuong-mai-tu-do-da-nang-hai-phong-5146383.html",
-        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/19/4-1795053842-5005-1795055437.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IPqyUQNql8ducQzq3cWwoA",
-        "addedEvening": true
-      },
-      {
-        "title": "💼 Thị trường chứng khoán lùi về đáy một tháng trong phiên đáo hạn",
-        "desc": "Áp lực xả hàng tại nhóm cổ phiếu vốn hóa lớn khiến VN-Index mất 13 điểm, ghi nhận vùng giá thấp nhất trong vòng một tháng trở lại đây.",
-        "detail": "Phiên đáo hạn hợp đồng tương lai ghi nhận sự biến động mạnh ở các mã trụ cột ngân hàng và bất động sản khi khối ngoại duy trì bán ròng. Dòng tiền thận trọng đứng ngoài quan sát khiến thanh khoản toàn thị trường suy giảm đáng kể. Các chuyên gia tài chính khuyến nghị nhà đầu tư ngắn hạn nên giữ tỷ trọng tiền mặt an toàn và tránh dùng đòn bẩy quá sớm trước khi thị trường xác lập vùng cân bằng mới.",
-        "tag": "economy",
-        "tagLabel": "💼 KINH TẾ",
-        "source": "19/11/2026·VnExpress",
-        "url": "https://vnexpress.net/chung-khoan-xuong-muc-thap-nhat-mot-thang-5146652.html",
-        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/19/233a7704-1795076643-8538-1795076690.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Npq2dBzuFke3Qo23mar1Kg",
-        "addedEvening": true
-      }
-    ],
-    "tech": [
-      {
-        "title": "🌐 VNPT thử nghiệm modem Wi-Fi 8 tích hợp AI xử lý tại chỗ",
-        "desc": "VNPT vừa giới thiệu bản thử nghiệm modem Internet trang bị chuẩn Wi-Fi 8 thế hệ mới, tích hợp chip AI xử lý cục bộ thay vì gửi dữ liệu lên cloud.",
-        "detail": "Thiết bị mới hứa hẹn tối ưu băng thông và giảm độ trễ đáng kể nhờ thuật toán AI phân luồng mạng trực tiếp ngay tại router. Việc xử lý cục bộ còn giúp tăng cường bảo mật thông tin gia đình và doanh nghiệp, hạn chế nguy cơ lộ dữ liệu mạng nội bộ. Đây là bước chuẩn bị quan trọng cho làn sóng thiết bị thông minh thế hệ mới đòi hỏi kết nối tốc độ cao và phản hồi tức thì. Với các văn phòng hoặc hộ gia đình nhiều thiết bị IoT, chuẩn Wi-Fi 8 hứa hẹn giải quyết triệt để bài toán nghẽn mạng giờ cao điểm.",
-        "tag": "launch",
-        "tagLabel": "🚀 LAUNCH",
-        "source": "19/11·VnExpress",
-        "url": "https://vnexpress.net/vnpt-ra-mat-modem-wi-fi-8-tich-hop-ai-5146630.html",
-        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/19/wf8-1795077587-7159-1795077720.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rq0Ul7hx-B5ZT057g8fnKg",
-        "addedEvening": true
-      },
-      {
-        "title": "🤖 Google mở Project Genie: AI tự dựng thế giới 3D tương tác qua trình duyệt",
-        "desc": "DeepMind chính thức mở quyền truy cập Genie 4 cho người dùng trả phí, cho phép gõ prompt để tạo môi trường 3D có thể đi lại và chỉnh sửa trực tiếp.",
-        "detail": "Mô hình thế giới mới của Google cho phép người dùng biến một câu lệnh văn bản thành không gian ảo tương tác mượt mà ngay trên web. Điểm đặc biệt là trong lúc di chuyển khám phá, bạn vẫn có thể gõ thêm lệnh để thời gian thực thay đổi địa hình, thời tiết hay vật thể xung quanh. Đột phá này mở ra tiềm năng khổng lồ cho việc tạo mẫu màn chơi game nhanh, đào tạo mô phỏng robot và thiết kế bối cảnh ảo. Dù hiện tại yêu cầu tài khoản trả phí, Genie 4 cho thấy ranh giới giữa dựng hình truyền thống và AI tạo sinh đang thu hẹp rất nhanh.",
-        "tag": "ai",
-        "tagLabel": "🤖 AI",
-        "source": "19/11·Tinh tế",
-        "url": "https://tinhte.vn/thread/google-mo-genie-4-cho-nguoi-dung-ai-tao-the-gioi-ao-di-lai-duoc-sua-canh-bang-cau-lenh.4194078/",
-        "image": "https://imgproxy7.tinhte.vn/Y0rGK1FMyNrPpUW9459eQPSe2m9dwrHONUXz4QoVH0I/w:400/plain/https://photo2.tinhte.vn/data/attachment-files/2026/11/9138362_anh-1-genie-4.jpg",
-        "addedEvening": true
-      },
-      {
-        "title": "⌚ Huawei WATCH 6 Series cập bến Việt Nam: Khung titanium, giá từ 9,5 triệu",
-        "desc": "Huawei chính thức trình làng thế hệ WATCH 6 Series tại thị trường Việt với thiết kế kết hợp titanium và gốm, nâng cấp mạnh cảm biến sức khỏe X-TAP 2.0.",
-        "detail": "Dòng smartwatch mới sở hữu ngoại hình sang trọng, phù hợp cho cả môi trường công sở lẫn các buổi tập luyện thể thao cường độ cao. Cảm biến X-TAP 2.0 mang lại độ chính xác cao hơn khi đo nhịp tim, điện tâm đồ, SpO2 và theo dõi giấc ngủ theo thời gian thực. Huawei cũng tích hợp các thuật toán phân tích sức khỏe chủ động nhằm đưa ra cảnh báo sớm về các dấu hiệu căng thẳng hay bất thường tim mạch. Với mức giá khởi điểm 9,49 triệu đồng, đây là lựa chọn đáng cân nhắc cho anh chị em tìm kiếm một chiếc đồng hồ thông minh bền bỉ, pin trâu và ngoại hình chỉn chu.",
-        "tag": "launch",
-        "tagLabel": "🚀 LAUNCH",
-        "source": "19/11·GenK",
-        "url": "https://genk.vn/huawei-watch-6-series-ra-mat-tai-viet-nam-thiet-ke-titanium-va-gom-cao-cap-nang-cap-manh-cong-nghe-cham-soc-suc-khoe-chu-dong-165261119202058818.chn",
-        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/11/19/baoo3718-1795086861677719693736-83-0-1333-2000-crop-17950868662251724819902-1795093909049-1795093910882321786192-0-0-477-764-crop-1795094310213117028404.jpg",
-        "addedEvening": true
-      }
-    ],
-    "finance": [
-      {
-        "title": "📉 VN-Index thủng mốc 1.700 điểm, khối ngoại xả hơn 1.000 tỷ đồng",
-        "desc": "Thị trường chìm trong sắc đỏ phiên đáo hạn phái sinh khi VN-Index rơi khỏi mốc 1.700 điểm cùng áp lực bán ròng hơn 1.000 tỷ đồng từ khối ngoại.",
-        "detail": "Áp lực thoát hàng gia tăng mạnh khiến chỉ số lùi về vùng thấp nhất trong vòng 1 tháng qua với thanh khoản suy yếu rõ rệt. Cùng với tâm lý thận trọng trong ngày đáo hạn hợp đồng tương lai, dòng vốn ngoại tiếp tục duy trì trạng thái rút ròng diện rộng. Đối với nhà đầu tư cá nhân độ tuổi 30-40 đang tích lũy tài sản, giai đoạn này đòi hỏi việc quản trị tỷ trọng danh mục chặt chẽ và hạn chế sử dụng đòn bẩy quá sớm.",
-        "tag": "stock",
-        "tagLabel": "📈 CK",
-        "source": "19/11/2026 · CafeF",
-        "url": "https://cafef.vn/vn-index-mat-moc-1700-diem-thanh-khoan-xuong-thap-188261119175602007.chn",
-        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/19/avatar1795085695854-17950856970032119775481.webp",
-        "addedEvening": true
-      },
-      {
-        "title": "🪙 Vàng rơi tự do 3% về đáy 14 tháng, 'cá mập' SPDR quay đầu xả hàng",
-        "desc": "Giá kim loại quý giảm mạnh 3% xuống vùng thấp nhất 14 tháng trước sức ép từ đồng USD và tín hiệu cứng rắn về lãi suất của Fed.",
-        "detail": "Sau chuỗi ngày gom ròng trước đó, quỹ ETF vàng lớn nhất thế giới SPDR Gold Trust đã bất ngờ quay xe xả hàng quyết liệt trong phiên hôm nay. Sức ép từ chỉ số USD Index duy trì ở đỉnh 19 tháng đang khiến các tài sản phi lợi suất như vàng chịu áp lực điều chỉnh sâu. Anh chị đang nắm giữ vàng vật chất hoặc có ý định bắt đáy cần kiên nhẫn quan sát phản ứng của thị trường tại các ngưỡng hỗ trợ kỹ thuật lớn.",
-        "tag": "gold",
-        "tagLabel": "🪙 VÀNG",
-        "source": "19/11/2026 · VnEconomy",
-        "url": "https://vneconomy.vn/gia-vang-lao-doc-3-xuong-thap-nhat-14-thang-do-dau-hieu-cung-ran-cua-fed-va-xu-huong-tang-cua-usd.htm",
-        "image": "https://premedia.vneconomy.vn/files/uploads/2026/11/19/171362238159494582d59d0c3a1cbd70-136847.png?w=1200&h=630&mode=crop",
-        "addedEvening": true
-      },
-      {
-        "title": "💵 NHNN bơm gần 50.000 tỷ đồng hỗ trợ thanh khoản qua kênh FX Swap",
-        "desc": "Ngân hàng Nhà nước vừa cung ứng lượng tiền đồng lớn thông qua nghiệp vụ hoán đổi ngoại tệ kỳ hạn 182 ngày nhằm tối ưu thanh khoản hệ thống.",
-        "detail": "Động thái này giúp các ngân hàng thương mại chủ động hơn trong việc cân đối nguồn vốn tiền đồng phục vụ nhu cầu tín dụng mùa cao điểm cuối năm. Việc hỗ trợ thanh khoản dài hạn qua FX Swap cũng góp phần giảm bớt áp lực tăng lãi suất huy động trên thị trường liên ngân hàng. Người gửi tiền và vay vốn kinh doanh có thể kỳ vọng mặt bằng lãi suất sẽ duy trì ổn định hơn trong giai đoạn tới.",
-        "tag": "rate",
-        "tagLabel": "💵 LÃI SUẤT",
-        "source": "19/11/2026 · VnEconomy",
-        "url": "https://vneconomy.vn/vib-chu-dong-don-co-hoi-toi-uu-thanh-khoan-tu-giai-phap-hoan-doi-ngoai-te-cua-ngan-hang-nha-nuoc.htm",
-        "image": "https://premedia.vneconomy.vn/files/uploads/2026/11/18/f04708d5540647b0b2660f4335a87622-136818.jpg?w=1200&h=630&mode=crop",
-        "addedEvening": true
-      }
-    ],
-    "sports": [
-      {
-        "title": "⚽ Công An Hà Nội thua ngược Johor Darul Ta'zim 1-3 dù mở tỷ số sớm",
-        "desc": "Dù có bàn dẫn trước, CLB Công An Hà Nội vẫn chịu thất bại ngược 1-3 trước Johor Darul Ta'zim trong trận đấu xà ngang và cột dọc 4 lần từ chối bàn thắng.",
-        "detail": "Tiếp đón đại diện hùng mạnh của bóng đá Malaysia trên sân Hàng Đẫy tại lượt hai bảng B Cup CLB Đông Nam Á 2026-2027, đội chủ nhà nhập cuộc đầy hứng khởi và sớm có bàn mở tỷ số. Tuy nhiên, hàng thủ lỏng lẻo sau đó cùng sự đen đủi khó tin khi xà ngang, cột dọc và công nghệ VAR liên tục từ chối bàn thắng đã khiến đại diện Việt Nam gục ngã với tỷ số 1-3. Thất bại cay đắng này khiến cơ hội cạnh tranh ngôi đầu bảng của đại diện thủ đô trở nên cam go hơn rất nhiều ở các lượt đấu tiếp theo.",
-        "tag": "football",
-        "tagLabel": "⚽ BÓNG ĐÁ",
-        "source": "19/11/2026 · Tuổi Trẻ",
-        "url": "https://tuoitre.vn/truc-tuyen-cong-an-ha-noi-johor-darul-tazim-19h30-tranh-chap-ngoi-dau-100261118185711865.htm",
-        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/11/19/17950962299158973244394868833818g14038781258001894147554d63f02376164b7add9442d5f4f02-1795096280303828654953-0-0-1280-2048-crop-1795097332948728709516.jpg",
-        "addedEvening": true
-      },
-      {
-        "title": "📏 Thể hình U17 Việt Nam thuộc nhóm thấp nhất tại U17 World Cup 2026",
-        "desc": "Với chiều cao trung bình 1,7505 m, U17 Việt Nam xếp thứ 45 trên tổng số 48 đội bóng tranh tài tại Qatar và đứng chót bảng G.",
-        "detail": "Thống kê chính thức trước giờ bóng lăn cho thấy thầy trò HLV đại diện Đông Nam Á chịu thiệt thòi lớn về mặt thể hình khi chỉ xếp trên 3 đội bóng khác về chiều cao trung bình. Tại bảng G, các đối thủ của chúng ta đều sở hữu thể hình vượt trội, đặc biệt là U17 Bỉ với dàn cầu thủ to cao, dày dạn va chạm. Điều này đòi hỏi ban huấn luyện phải tìm kiếm các phương án chiến thuật bóng ngắn, tận dụng sự khéo léo và nhanh nhẹn để khoả lấp bất lợi tranh chấp trên không.",
-        "tag": "football",
-        "tagLabel": "⚽ BÓNG ĐÁ",
-        "source": "19/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/viet-nam-trong-nhom-thap-nhat-u17-world-cup-2026-5146544.html",
-        "image": "https://vcdn1-thethao.vnecdn.net/2026/11/19/post-match-apgs-1795064086-8124-1795064504.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=DSz8zFdWsAWzBf4PsOdOLQ",
-        "addedEvening": true
-      },
-      {
-        "title": "🏸 Tay vợt Vũ Thị Trang tỏa sáng mang HCV cầu lông nữ về cho TP.HCM",
-        "desc": "Bà xã của huyền thoại Nguyễn Tiến Minh thi đấu rực sáng ở trận quyết định, giúp đội tuyển cầu lông nữ TP.HCM đăng quang nghẹt thở tại Đại hội Thể thao toàn quốc 2026.",
-        "detail": "Trong trận chung kết đồng đội nữ đầy kịch tính, ban huấn luyện TP.HCM đã đưa ra quyết định táo bạo khi xáo trộn đội hình và để các vận động viên thử sức ở vị trí trái sở trường. Kinh nghiệm trận mạc cùng bản lĩnh kiên cường của Vũ Thị Trang đã trở thành chỗ dựa tinh thần vững chắc, giúp toàn đội lật ngược thế cờ ngoạn mục. Tấm HCV quý giá này góp phần khẳng định vị thế thống trị của thể thao TP.HCM ở các nội dung đồng đội cầu lông năm nay.",
-        "tag": "other",
-        "tagLabel": "🏆 KHÁC",
-        "source": "19/11/2026 · Thanh Niên",
-        "url": "https://thanhnien.vn/tay-vot-vu-thi-trang-ruc-sang-giup-cau-long-nu-tphcm-thang-ngoan-muc-doat-hcv-185261119120737925.htm",
-        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/19/9058666271220960882555556613026627171989164676n-17950638582231234085236-598-0-1452-1366-crop-1795064059849372627966.jpg",
-        "addedEvening": true
-      },
-      {
-        "title": "♟️ 'Thầy dạy cờ' Levy Rozman cán mốc 8,6 triệu fan, vượt mặt dàn đại kiện tướng",
-        "desc": "Kênh YouTube dạy cờ vua của Levy Rozman thu hút hơn 8,6 triệu người đăng ký, đưa tên tuổi anh vượt xa nhiều kỳ thủ hàng đầu thế giới.",
-        "detail": "Từng trải qua thời niên thiếu bị bạn bè bắt nạt vì theo đuổi bộ môn cờ trí tuệ, Levy Rozman (GothamChess) đã chứng minh sức lan tỏa phi thường của thể thao trí tuệ qua nền tảng số. Với phong cách bình luận hài hước, dễ hiểu cùng những giáo án sinh động, anh trở thành cầu nối đưa cờ vua đến với hàng triệu người trẻ và thậm chí được giao lưu trực tiếp cùng những siêu sao bóng đá như Harry Kane. Thành công của Rozman mở ra hướng đi mới mẻ cho việc truyền thông và thương mại hóa các môn thể thao truyền thống.",
-        "tag": "other",
-        "tagLabel": "🏆 KHÁC",
-        "source": "19/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/thay-day-co-vua-tren-youtube-noi-tieng-hon-ca-carlsen-5145409.html",
-        "image": "https://vcdn1-thethao.vnecdn.net/2026/11/19/Instagram111920260412PM-179507-7067-6888-1795080132.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=SGuPAWUpvY_p1q4bbHD5yA",
-        "addedEvening": true
-      }
-    ],
-    "gamedev": [],
-    "eveningDone": true,
-    "eveningNotified": true
   }
 ]
