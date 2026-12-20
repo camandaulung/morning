@@ -1,5 +1,86 @@
 [
   {
+    "weekLabel": "Tuần 51/2026",
+    "fromDate": "2026-12-14",
+    "toDate": "2026-12-20",
+    "highlights": [
+      {
+        "title": "🤖 ChatGPT nâng cấp GPT-Live-1.2: Bật camera gọi video hỏi đáp trực tiếp",
+        "desc": "OpenAI chính thức phát hành bản cập nhật GPT-Live-1.2 cho phép người dùng bật camera gọi video và tương tác trực tiếp với AI mà không cần chụp ảnh thủ công. Đột phá này mang lại trải nghiệm hỗ trợ thị giác theo thời gian thực liền mạch.",
+        "tag": "model",
+        "tagLabel": "🧠 MODEL",
+        "url": "https://tinhte.vn/thread/chatgpt-da-goi-video-truc-tiep-duoc-nho-gpt-live-1-2-bat-camera-la-hoi-ngay-khoi-can-chup-anh.4202281/"
+      },
+      {
+        "title": "🚀 iOS 27.3 ra mắt: Siri AI chính thức hỗ trợ tiếng Việt đầy đủ",
+        "desc": "Apple tung bản cập nhật iOS 27.3 đánh dấu bước tiến lớn khi trợ lý Siri AI hỗ trợ giao tiếp hoàn toàn bằng tiếng Việt. Tính năng mới giúp người dùng Việt Nam tương tác tự nhiên và khai thác tối đa hệ sinh thái AI của hãng.",
+        "tag": "feature",
+        "tagLabel": "✨ FEATURE",
+        "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html"
+      },
+      {
+        "title": "🌏 BOJ nâng lãi suất lên đỉnh 31 năm, làn sóng thắt chặt tiền tệ lan rộng",
+        "desc": "Ngân hàng Trung ương Nhật Bản bất ngờ tăng lãi suất lên mức cao nhất trong hơn ba thập kỷ và phát tín hiệu tiếp tục thắt chặt tiền tệ. Động thái này tác động mạnh mẽ đến dòng vốn quốc tế và thị trường tài chính toàn cầu.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://vneconomy.vn/boj-tang-lai-suat-cao-nhat-len-cao-nhat-31-nam-phat-tin-hieu-tiep-tuc-that-chat.htm"
+      },
+      {
+        "title": "✈️ Đề xuất lùi khai thác thương mại sân bay Long Thành sang tháng 10/2027",
+        "desc": "Bộ Xây dựng và ACV vừa báo cáo Chính phủ đề xuất dời mốc vận hành sân bay Long Thành thêm gần một năm so với tiến độ ban đầu. Việc điều chỉnh mốc thời gian ảnh hưởng trực tiếp đến kế hoạch điều phối hàng không và logistics vùng kinh tế trọng điểm phía Nam.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html"
+      }
+    ],
+    "topRepos": [
+      {
+        "name": "gamedev-skills/awesome-gamedev-agent-skills",
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "desc": "Kho tài nguyên khổng lồ về kỹ năng tự động hóa làm game cho coding agent, tạo nguyên mẫu hoàn chỉnh chỉ từ prompt đơn lẻ.",
+        "stars": "15.3K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "danielwh2/ply2d",
+        "url": "https://github.com/danielwh2/ply2d",
+        "desc": "Engine đồ họa 2.5D pixel-art siêu nhẹ chạy thuần Canvas không cần WebGL, tích hợp sẵn kỹ năng điều khiển cho Claude Code.",
+        "stars": "2.8K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "cayden970207/nb3-pixel-character-craft",
+        "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+        "desc": "Agent Skill mã nguồn mở dùng mô hình Nano Banana 3 giúp tạo sprite nhân vật pixel 2D chuẩn xác tuyệt đối.",
+        "stars": "1.0K+",
+        "verdict": "yes"
+      }
+    ],
+    "topGaming": [
+      {
+        "title": "🔥 Path of Exile 2 bùng nổ với gần 630.000 người chơi cùng lúc trên Steam",
+        "desc": "Tựa game ARPG bom tấn Path of Exile 2 thiết lập kỷ lục ấn tượng khi đạt gần 630.000 người chơi đồng thời trên Steam ngay đợt ra mắt.",
+        "tag": "chart",
+        "tagLabel": "📊 CHART",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0ZfbWdqcVpYY2d5NUZFUWUta1d1ZWNqV0VEWVpEUFlyV1hhN2R4NTNWUjZyR1BTeEtHNXlTMFZqMHkwTExKWmU1RzZHRml6WUR1LXJnVWc5bkFUd1NZQ284bkwzZ211c216MzQtbHM1RHJhNGluQUJzVU40OGFsUDFYOWd4REsyM0tBd0tOZjZNTjJMSzQyQ3NaZFFhZw?oc=5"
+      },
+      {
+        "title": "📈 Tencent bùng nổ doanh thu nhờ tân binh Monster Hunter trên di động",
+        "desc": "Thị trường game di động ghi nhận bước nhảy vọt doanh thu lên tới 460% từ dự án Monster Hunter mới hợp tác cùng Tencent.",
+        "tag": "monet",
+        "tagLabel": "💰 MONET",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY3hmel9abS1ULWRQNFJGSS05RnRRbFZHMU43LW50OFVfaE5JVTNLODY3SEVWeWNkU1pBenBfaTVIZWs0ODkzMm1oaGtsem1haGJQeHlNeTNZRlAwMzliR0hGLTNEN2huek9nY2I3QnZhaUJsUkFSLUFianNWQ182MkN3VklyaEdzS1hkTFd5SndJRktBcGgwQ0lCc0h0OVlUSjlEaHBidDVKd01KLUNILXNEaDFsZElHclRodzBXOGhJQjhiX1BuTThMbVp4d3BLWVY4ZUNR?oc=5"
+      },
+      {
+        "title": "🛑 Steam siết chặt và từ chối các sự kiện demo thay thế Next Fest",
+        "desc": "Valve siết chính sách kiểm duyệt, từ chối hàng loạt sự kiện demo từ bên thứ ba nhằm giảm tải áp lực nhân sự kiểm định nội dung.",
+        "tag": "gameplay",
+        "tagLabel": "🎮 GAMEPLAY",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblVydkUxOVhfRTRqR1ROanFTUmtHcmhGWFB1X1hQQ3hHVVJnVDhKb183X0dRVDdVVEdCLWZmUlNhdDVIME9UdGRyUm9CY2ZsaGo1ejlLS1hCUDdMMi10TGFuckhIejR6ck9oSTk4Z3NjbVdJNHRpcVdsbjh2MUtoVVRQc2RORUtVOGdIUG5FS1VzOExEaV9nMm1LTlhGaGNLaHFRY1NrNHlkSEpq?oc=5"
+      }
+    ]
+  },
+  {
     "weekLabel": "Tuần 50/2026",
     "fromDate": "2026-12-07",
     "toDate": "2026-12-13",
@@ -859,49 +940,5 @@
         "url": "https://gamek.vn/su-nghiep-pubg-cua-cap-tuyen-thu-viet-nam-chinh-thuc-khep-lai-178260923170726943.chn"
       }
     ]
-  },
-  {
-    "weekLabel": "Tuần 38/2026",
-    "fromDate": "2026-09-14",
-    "toDate": "2026-09-20",
-    "highlights": [
-      {
-        "title": "👑 Mỹ nhân Mỹ đăng quang Miss International Queen 2026",
-        "desc": "Lo Colby từ Mỹ xuất sắc giành vương miện Hoa hậu Chuyển giới Quốc tế 2026, trong khi đại diện Việt Nam Minh Anh dừng chân ở Top 12.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://kenh14.vn/nguoi-dep-my-dang-quang-minh-anh-dung-o-top-12-hoa-hau-chuyen-gioi-quoc-te-2026-215260920082500464.chn"
-      },
-      {
-        "title": "📈 Chứng khoán Việt Nam chính thức 'lên hạng'!",
-        "desc": "Thị trường chứng khoán Việt Nam chính thức gia nhập rổ chỉ số toàn cầu FTSE Russell, chuyển từ thị trường cận biên lên thị trường mới nổi, thu hút hàng tỷ USD vốn ngoại.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://cafef.vn/chung-khoan-viet-nam-chinh-thuc-gia-nhap-ro-chi-so-toan-cau-ftse-russell-18826091820182807.chn"
-      },
-      {
-        "title": "📱 iPhone 18 Pro Max chính thức mở bán, giá chênh 9 triệu",
-        "desc": "iPhone 18 Pro Max đã chính thức mở bán tại Việt Nam, với các suất mua màu mới bị rao chênh đến 9 triệu đồng so với giá niêm yết, thu hút sự quan tâm lớn từ người dùng.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://vnexpress.net/iphone-18-pro-max-duoc-rao-chenh-9-trieu-dong-so-voi-gia-niem-yet-5121515.html"
-      },
-      {
-        "title": "🔥 Cháy nhà 4 tầng ở Hà Nội, 5 người tử vong",
-        "desc": "Một vụ hỏa hoạn nghiêm trọng xảy ra rạng sáng 16/9 tại ngôi nhà 4 tầng trong ngõ Văn Cao, phường Tây Hồ, Hà Nội, khiến 5 người thiệt mạng, gây chấn động dư luận.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://vnexpress.net/chay-nha-o-ha-noi-5-nguoi-chet-5120735.html"
-      },
-      {
-        "title": "☔ Website 'Nước lên' gây sốt, cứu cánh ngày ngập lụt Hà Nội",
-        "desc": "Một website do cựu sinh viên công nghệ tạo ra, 'Nước lên', đang 'gây sốt' mạng xã hội vì cung cấp giải pháp hữu ích cho người dân Hà Nội trong những ngày ngập lụt.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNS2ZzSTFoRjNWTHhTSFpicTF0aTFXV1hESzJDZ3lQbXp2WHA4MnpMeU9NLVVSTFBqMlN0cmxiR1phSWJKMHhfZlk1cmlCMVBtQVFDZUNUSKzNaMkRVdklMVTVPSEZCT3dNLTdMNFladU16WXFuRXJiQ3JpNkpNTE51RWRidkllLThPWlJSanBtZ0xfbmY0a1ktREpCOURPOHVWR21QTUVkcENrRExxcldLUTQ2bVlGVEdlY3Ywcm1XTWI0b0dDalh4UEtmZVhHWlRtcWJzS3VEUQ?oc=5"
-      }
-    ],
-    "topRepos": [],
-    "topGaming": []
   }
 ]
