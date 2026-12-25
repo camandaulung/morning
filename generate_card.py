@@ -19,6 +19,7 @@ from prompt_builder import build_daily_prompt
 from time_utils import now_vn, timed
 
 DAY_NAMES = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật"]
+KEEP_DAYS = 32   # the run on the 1st must still hold all of last month for the monthly rollup
 RUN_MODE = os.environ.get("RUN_MODE", "morning")
 
 
@@ -34,20 +35,20 @@ def load_cards(path: str = "cards.json") -> list:
 
 def update_cards_file(cards: list, card_json: dict, date_str: str, now: datetime,
                        path: str = "cards.json") -> list:
-    """Rolling 30-day window; replace today's entry if already present.
+    """Rolling KEEP_DAYS window; replace today's entry if already present.
     M6 guard: skip cards with missing/malformed date instead of crashing."""
     cards = [c for c in cards if c.get("date") != date_str]
-    cutoff = now - timedelta(days=30)
+    cutoff = (now - timedelta(days=KEEP_DAYS)).date()
     kept = []
     for c in cards:
         d = c.get("date")
         if not d:
             continue
         try:
-            card_date = datetime.strptime(d, "%Y-%m-%d")
+            card_date = datetime.strptime(d, "%Y-%m-%d").date()
         except ValueError:
             continue
-        if card_date >= cutoff.replace(tzinfo=None):
+        if card_date >= cutoff:
             kept.append(c)
     kept.insert(0, card_json)
     write_cards_file(kept, path)

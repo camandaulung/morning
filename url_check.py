@@ -14,7 +14,7 @@ HEAD_WORKERS   = 8
 # Domains we consider "not a real source" — short-lived redirects, schema leaks
 URL_BLACKLIST  = (
     "vertexaisearch.cloud.google.com",  # Gemini grounding redirect with expiring token
-    "link-ho",                           # schema literal leak ("link-hoặc-...")
+    "://link-ho",                        # schema literal leak ("https://link-hoặc-...")
 )
 
 
@@ -48,8 +48,8 @@ def is_url_live(url: str) -> bool:
         if isinstance(reason, ConnectionRefusedError):
             return False  # connection actively refused — nothing listening
         return True  # timeout or other transient network error — benefit of doubt
-    except TimeoutError:
-        return True
+    except (TimeoutError, ConnectionError):
+        return True  # dropped mid-request: urllib does not wrap these in URLError
     except Exception:
         return False
 

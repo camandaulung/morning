@@ -1,4 +1,5 @@
 """Test url_check — GitHub regex, item validation (mock live checks), liveness policy."""
+import http.client
 import socket
 import urllib.error
 from unittest.mock import patch
@@ -245,6 +246,23 @@ class TestIsUrlLive:
     def test_generic_urlerror_is_benefit_of_doubt(self, mock_urlopen):
         mock_urlopen.side_effect = urllib.error.URLError("some transient network error")
         assert is_url_live("https://example.com") is True
+
+    @patch("url_check.urllib.request.urlopen")
+    @pytest.mark.parametrize("error", [
+        http.client.RemoteDisconnected("Remote end closed connection without response"),
+        ConnectionResetError(104, "Connection reset by peer"),
+    ])
+    def test_dropped_connection_is_benefit_of_doubt(self, mock_urlopen, error):
+        """A site that hangs up on a datacenter IP is blocking the bot, not deleting
+        the article. urllib raises these two without a URLError wrapper."""
+        mock_urlopen.side_effect = error
+        assert is_url_live("https://vnexpress.net/a.html") is True
+
+    @patch("url_check.urllib.request.urlopen")
+    def test_schema_leak_is_dead_but_real_slug_with_same_letters_is_live(self, mock_urlopen):
+        mock_urlopen.return_value.__enter__.return_value.status = 200
+        assert is_url_live("https://link-hoặc-rỗng") is False
+        assert is_url_live("https://vnexpress.net/starlink-hoat-dong-tai-viet-nam-1.html") is True
 
 
 class TestValidateRepoItems:

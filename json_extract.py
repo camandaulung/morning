@@ -6,7 +6,8 @@ import re
 
 
 def parse_llm_json(text: str) -> dict | None:
-    """Parse LLM text response into a dict. Returns None if all parsing fails."""
+    """Parse LLM text response into a dict. Returns None if parsing fails or the
+    answer is valid JSON but not an object."""
     if not text:
         return None
     text = text.strip()
@@ -14,7 +15,8 @@ def parse_llm_json(text: str) -> dict | None:
     text = re.sub(r"\n?```$", "", text).strip()
 
     try:
-        return json.loads(text)
+        data = json.loads(text)
+        return data if isinstance(data, dict) else None
     except Exception as e1:
         print(f"Direct JSON parse failed: {e1}")
         m = re.search(r"\{[\s\S]+\}", text)

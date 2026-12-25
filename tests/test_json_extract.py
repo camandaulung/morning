@@ -82,12 +82,11 @@ class TestParseLlmJson:
         result = parse_llm_json(text)
         assert result == {"status": "ok"}
 
-    def test_json_array_parses(self):
-        """JSON array is parsed directly by json.loads (not just objects)."""
-        text = '[1, 2, 3]'
-        result = parse_llm_json(text)
-        # Direct parse succeeds for arrays too
-        assert result == [1, 2, 3]
+    @pytest.mark.parametrize("text", ['[1, 2, 3]', '[{"title": "a"}]', '"text"', '42'])
+    def test_non_object_is_rejected(self, text):
+        """Callers read fields with .get(), so anything but an object is a bad answer
+        that must reach the retry path, not crash the topic."""
+        assert parse_llm_json(text) is None
 
     def test_json_with_unicode(self):
         """JSON with unicode characters."""

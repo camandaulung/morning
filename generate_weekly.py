@@ -33,6 +33,12 @@ def load_week_cards(now: datetime, path: str = "cards.json") -> list:
     return week_cards
 
 
+def week_label_for(now: datetime) -> str:
+    """ISO week with its ISO year — around New Year that is not the calendar year."""
+    iso = now.isocalendar()
+    return f"Tuần {iso[1]}/{iso[0]}"
+
+
 def compact_cards(cards: list) -> str:
     """Build context topic-agnostically — every list field with URL becomes a row."""
     rows = []
@@ -103,17 +109,16 @@ def strict_filter(items: list, live_map: dict, require_github: bool = False) -> 
 def validate_weekly_card(weekly_card: dict) -> dict:
     """STRICT validation: every news/gaming item must have live URL; repos must match github.com format + live."""
     print("Validating URLs (HEAD-check)...")
-    all_urls = (
-        [it.get("url", "") for it in weekly_card.get("highlights", [])] +
-        [it.get("url", "") for it in weekly_card.get("topRepos", [])] +
-        [it.get("url", "") for it in weekly_card.get("topGaming", [])]
-    )
+    all_urls = []
+    for f in ("highlights", "topRepos", "topGaming"):
+        weekly_card[f] = [it for it in weekly_card.get(f) or [] if isinstance(it, dict)]
+        all_urls += [it.get("url", "") for it in weekly_card[f]]
     live_map = batch_check_urls(all_urls)
     print(f"  {sum(live_map.values())}/{len(live_map)} URLs are live")
 
-    weekly_card["highlights"] = strict_filter(weekly_card.get("highlights", []), live_map)
-    weekly_card["topRepos"]   = strict_filter(weekly_card.get("topRepos", []),   live_map, require_github=True)
-    weekly_card["topGaming"]  = strict_filter(weekly_card.get("topGaming", []),  live_map)
+    weekly_card["highlights"] = strict_filter(weekly_card["highlights"], live_map)
+    weekly_card["topRepos"]   = strict_filter(weekly_card["topRepos"],   live_map, require_github=True)
+    weekly_card["topGaming"]  = strict_filter(weekly_card["topGaming"],  live_map)
     return weekly_card
 
 
@@ -144,8 +149,7 @@ def main():
 
     from_date  = week_cards[-1]["date"]
     to_date    = week_cards[0]["date"]
-    week_num   = now.isocalendar()[1]
-    week_label = f"Tuần {week_num}/{now.year}"
+    week_label = week_label_for(now)
 
     context = compact_cards(week_cards)
     if not context.strip():
@@ -165,6 +169,7 @@ def main():
         print("Could not parse weekly JSON — skipping")
         raise SystemExit(1)
 
+    weekly_card.update(weekLabel=week_label, fromDate=from_date, toDate=to_date)
     weekly_card = validate_weekly_card(weekly_card)
     weeklies = update_weekly_file(weekly_card, week_label)
 
