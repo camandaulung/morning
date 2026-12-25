@@ -80,45 +80,30 @@ class TestDedupeByUrl:
 
 
 class TestRankNews:
-    """rank_news: sort by priority tag then recency, drop helper fields."""
+    """rank_news: a month in ten stories — every topic, the whole month, best picks first."""
 
-    def test_priority_ranking(self):
-        """Items ranked by priority tag."""
-        items = [
-            {"title": "API", "tag": "api", "_date": "2024-01-05"},
-            {"title": "Hot", "tag": "hot", "_date": "2024-01-01"},
-            {"title": "Feature", "tag": "feature", "_date": "2024-01-03"},
-        ]
-        result = rank_news(items)
-        # Expected order: hot (0), feature (3), api (4)
-        assert result[0]["tag"] == "hot"
-        assert result[1]["tag"] == "feature"
-        assert result[2]["tag"] == "api"
+    @staticmethod
+    def _month(fields=("vietnam", "finance", "entertainment")):
+        """Two stories per topic per day, newest day first — the order cards.json gives."""
+        return [{"title": f"{f}-{d:02}-{n}", "url": f"https://{f}/{d}/{n}", "_field": f, "_date": f"2026-11-{d:02}"}
+                for d in range(30, 0, -1) for f in fields for n in range(2)]
 
-    def test_within_priority_sort_by_recency(self):
-        """Within same priority, sort by recency (earliest first per _date)."""
-        items = [
-            {"title": "Old", "tag": "api", "_date": "2024-01-10"},
-            {"title": "New", "tag": "api", "_date": "2024-01-05"},
-        ]
-        result = rank_news(items)
-        assert len(result) == 2
-        # Both are "api" (priority 4), sorted by _date ascending
-        # Helper fields (_date) are dropped in output
-        assert result[0]["title"] == "New"  # 2024-01-05 is earlier
-        assert result[1]["title"] == "Old"  # 2024-01-10 is later
-        assert "_date" not in result[0]  # Helper fields removed
+    def test_every_topic_is_present(self):
+        titles = [x["title"] for x in rank_news(self._month(), top_n=6)]
+        assert {t.split("-")[0] for t in titles} == {"vietnam", "finance", "entertainment"}
 
-    def test_unknown_tag_priority_9(self):
-        """Unknown tags get priority 9 (lowest)."""
-        items = [
-            {"title": "Unknown", "tag": "unknown", "_date": "2024-01-01"},
-            {"title": "Hot", "tag": "hot", "_date": "2024-01-02"},
-        ]
-        result = rank_news(items)
-        # hot (0) comes before unknown (9)
-        assert result[0]["tag"] == "hot"
-        assert result[1]["tag"] == "unknown"
+    def test_covers_both_halves_of_the_month(self):
+        """The published rollups held only days 1-3; newest-only would be as lopsided."""
+        days = [int(x["title"].split("-")[1]) for x in rank_news(self._month(), top_n=10)]
+        assert sum(d <= 15 for d in days) == 5 and sum(d > 15 for d in days) == 5
+
+    def test_prefers_stories_the_weekly_digest_picked(self):
+        picked = {"https://vietnam/20/1", "https://finance/3/0"}
+        out = rank_news(self._month(), top_n=3, picked=picked)
+        assert [x["title"] for x in out[:2]] == ["vietnam-20-1", "finance-03-0"]
+
+    def test_single_topic_still_fills_the_list(self):
+        assert len(rank_news(self._month(("gaming",)), top_n=5)) == 5
 
     def test_helper_fields_dropped(self):
         """Fields starting with _ are dropped."""
@@ -155,16 +140,6 @@ class TestRankNews:
         """Empty item list."""
         result = rank_news([])
         assert len(result) == 0
-
-    def test_missing_tag_key(self):
-        """Items without tag key get priority 9."""
-        items = [
-            {"title": "NoTag", "_date": "2024-01-01"},
-            {"title": "Hot", "tag": "hot", "_date": "2024-01-02"},
-        ]
-        result = rank_news(items)
-        # hot should come first
-        assert result[0]["tag"] == "hot"
 
 
 class TestRankRepos:

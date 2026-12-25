@@ -88,7 +88,19 @@ def fetch_live_github_for_month(year: int, month: int) -> list:
     return list(seen.values())
 
 
-def build_monthly(year: int, month: int, cards: list, fetch_live: bool = False) -> dict | None:
+def weekly_picks(path: str = "weekly.json") -> set:
+    """URLs the weekly digests chose — the only editorial signal in the stored data."""
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            weeklies = json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return set()
+    return {x["url"] for w in weeklies for f in list_item_fields(w) for x in w[f]
+            if isinstance(x, dict) and x.get("url")}
+
+
+def build_monthly(year: int, month: int, cards: list, fetch_live: bool = False,
+                  picked: set | frozenset = frozenset()) -> dict | None:
     news, repos, gaming = filter_items_in_month(cards, year, month)
     news   = dedupe_by_url(news)
     repos  = dedupe_by_url(repos)
@@ -120,9 +132,9 @@ def build_monthly(year: int, month: int, cards: list, fetch_live: bool = False) 
         "monthLabel": month_label(year, month),
         "fromDate":   from_date,
         "toDate":     to_date,
-        "topNews":    rank_news(news,   top_n=10),
+        "topNews":    rank_news(news,   top_n=10, picked=picked),
         "topRepos":   rank_repos(repos, top_n=8),
-        "topGaming":  rank_news(gaming, top_n=5),
+        "topGaming":  rank_news(gaming, top_n=5, picked=picked),
     }
 
 
@@ -159,7 +171,7 @@ def main():
         # Fetch live GitHub if backfilling current month (sparse cards expected)
         is_current = (year == now.year and month == now.month)
         print(f"Backfilling {month_label(year, month)} from cards.json{' + live GitHub' if is_current else ''}...")
-        m = build_monthly(year, month, cards, fetch_live=is_current)
+        m = build_monthly(year, month, cards, fetch_live=is_current, picked=weekly_picks())
         if m:
             print(f"  topNews:{len(m['topNews'])} topRepos:{len(m['topRepos'])} topGaming:{len(m['topGaming'])}")
             upsert_monthly(m)
@@ -171,7 +183,7 @@ def main():
     else:
         year, month = now.year, now.month - 1
     print(f"Rolling up previous month: {month_label(year, month)}")
-    m = build_monthly(year, month, cards, fetch_live=False)
+    m = build_monthly(year, month, cards, fetch_live=False, picked=weekly_picks())
     if m:
         upsert_monthly(m)
 
