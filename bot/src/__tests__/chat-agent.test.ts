@@ -57,6 +57,23 @@ describe('rag — day scope + overview', () => {
     expect(items).toHaveLength(3);
   });
 
+  it('does not read one syllable of a label as the topic', () => {
+    // "chính sách" (policy) shares a syllable with "Tài chính" (finance).
+    const items = retrieveContext(data, 'chính sách tìm kiếm của Microsoft', 10, NOW);
+    expect(items[0].url).toBe('https://x.vn/win');
+  });
+
+  it('still accepts each word of an English label as the topic', () => {
+    expect(retrieveContext(data, 'tin github', 10, NOW).every(i => i.topic === 'GitHub GameDev')).toBe(true);
+    expect(retrieveContext(data, 'tin gadget', 10, NOW).every(i => i.topic === 'Tech & Gadget')).toBe(true);
+  });
+
+  it('a day without a year is the most recent one, also just after New Year', () => {
+    const jan = new Date('2027-01-05T03:00:00Z');
+    expect(detectScope(fold('tin ngày 25/12'), jan)).toEqual({ date: '2026-12-25' });
+    expect(detectScope(fold('tin ngày 5/1'), jan)).toEqual({ date: '2027-01-05' });
+  });
+
   it('falls back to newest items instead of empty context', () => {
     expect(retrieveContext(data, 'zzzz qqqq', 2, NOW)).toHaveLength(2);
   });
@@ -88,6 +105,18 @@ describe('digest tools', () => {
   it('search_news finds older items by keyword', () => {
     const r = executeDigestTool('search_news', { query: 'claude game' }, data, NOW) as { items: { url: string }[] };
     expect(r.items[0].url).toBe('https://github.com/Donchitos/Claude-Code-Game-Studios');
+  });
+
+  it.each(['Tài chính', 'finance'])('search_news keeps only the requested topic (%s)', (topic) => {
+    const r = executeDigestTool('search_news', { query: 'giá vàng Microsoft', topic }, data, NOW) as { items: { topic: string }[] };
+    expect(r.items.length).toBeGreaterThan(0);
+    expect(r.items.every(i => i.topic === 'Tài chính')).toBe(true);
+  });
+
+  it('search_news with an unknown topic tells the model which topics exist', () => {
+    const r = executeDigestTool('search_news', { query: 'vàng', topic: 'công nghệ' }, data, NOW) as { count: number; available_topics: string[] };
+    expect(r.count).toBe(0);
+    expect(r.available_topics).toContain('Tech & Gadget');
   });
 });
 

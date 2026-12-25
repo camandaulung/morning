@@ -16,6 +16,11 @@ async function call<T>(token: string, method: string, payload: Record<string, un
     }, TG_TIMEOUT_MS);
     const j = await r.json() as TgResp<T>;
     if (!j.ok) console.error(`[tg] ${method} fail:`, j.description);
+    // LLM replies are not always valid Telegram HTML — raw text beats silence.
+    if (!j.ok && payload.parse_mode && /can't parse entities/i.test(j.description || '')) {
+      const { parse_mode: _drop, ...plain } = payload;
+      return await call<T>(token, method, plain);
+    }
     return j.ok ? (j.result ?? null) : null;
   } catch (e) {
     console.error(`[tg] ${method} fetch error:`, e);

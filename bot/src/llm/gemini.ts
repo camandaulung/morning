@@ -11,20 +11,22 @@ interface GeminiCandidate { content?: { parts?: GeminiPart[] }; finishReason?: s
 interface GeminiResp { candidates?: GeminiCandidate[]; error?: { message: string }; }
 
 
-// gemini-2.5-flash returns 404 "no longer available to new users" for keys from
-// projects created after its sunset — fall back to the rolling alias. Models that
-// reject thinkingConfig get the request again without it. Both are remembered.
-const FALLBACK_MODEL = 'gemini-flash-latest';
-// Free-tier calls are shed first when a model is overloaded (503) — one retry on the lite model.
-const OVERLOAD_MODEL = 'gemini-flash-lite-latest';
-let activeModel: string | null = null;
+// Tried in order after the requested model. Free-tier quotas are per model, so the
+// next one can answer when a model is retired (404), out of quota (429) or
+// overloaded (503). Models that 404 are skipped from then on. Models that reject
+// thinkingConfig get the request again without it.
+const FALLBACK_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.8-flash'];
+const MAX_MODELS = 3;
+const retired = new Set<string>();
 let noThinking = false;
 
 interface GenResult { candidates?: { content?: { parts?: any[] }; finishReason?: string }[]; error?: { code?: number; message: string; status?: string }; }
 
 export async function generate(apiKey: string, model: string, body: Record<string, any>, timeoutMs: number): Promise<GenResult> {
-  let current = activeModel || model;
-  for (let i = 0; i < 3; i++) {
+  const chain = [...new Set([model, ...FALLBACK_MODELS])].filter(m => !retired.has(m)).slice(0, MAX_MODELS);
+  let last: GenResult = { error: { message: 'gemini: no usable model left' } };
+  for (let i = 0; i < chain.length; i++) {
+    const current = chain[i];
     const req: Record<string, any> = { ...body };
     if (noThinking && req.generationConfig?.thinkingConfig) {
       const { thinkingConfig: _drop, ...gc } = req.generationConfig;
@@ -35,26 +37,21 @@ export async function generate(apiKey: string, model: string, body: Record<strin
       headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
       body: JSON.stringify(req),
     }, timeoutMs);
-    const j = await r.json() as GenResult;
-    const msg = j.error?.message || '';
-    if (j.error && (j.error.code === 404 || j.error.status === 'NOT_FOUND') && /model/i.test(msg) && current !== FALLBACK_MODEL) {
-      console.error(`[gemini] model ${current} unavailable — switching to ${FALLBACK_MODEL}`);
-      current = activeModel = FALLBACK_MODEL;
-      continue;
-    }
-    if (j.error && (j.error.code === 400 || j.error.status === 'INVALID_ARGUMENT') && /thinking/i.test(msg) && !noThinking) {
+    last = await r.json() as GenResult;
+    if (!last.error) return last;
+
+    const { code, status, message = '' } = last.error;
+    if ((code === 400 || status === 'INVALID_ARGUMENT') && /thinking/i.test(message) && !noThinking) {
       console.error(`[gemini] model ${current} rejected thinkingConfig — retrying without it`);
       noThinking = true;
+      i--;
       continue;
     }
-    if (j.error && (j.error.code === 503 || j.error.status === 'UNAVAILABLE') && current !== OVERLOAD_MODEL) {
-      console.error(`[gemini] model ${current} overloaded — retrying on ${OVERLOAD_MODEL}`);
-      current = OVERLOAD_MODEL;   // this request only, not sticky
-      continue;
-    }
-    return j;
+    if (code === 404 || status === 'NOT_FOUND') retired.add(current);
+    else if (code !== 429 && status !== 'RESOURCE_EXHAUSTED' && code !== 503 && status !== 'UNAVAILABLE') return last;
+    console.error(`[gemini] model ${current} failed (${code || status}) — trying the next one`);
   }
-  return { error: { message: 'gemini: gave up after config fallbacks' } };
+  return last;
 }
 
 function extractText(j: GeminiResp): string | null {

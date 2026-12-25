@@ -188,6 +188,27 @@ describe('telegram', () => {
       expect(global.fetch).toHaveBeenCalled();
     });
 
+    it('resends as plain text when Telegram rejects the HTML', async () => {
+      const bodies: any[] = [];
+      global.fetch = vi.fn(async (_url: any, init: any) => {
+        const body = JSON.parse(init.body);
+        bodies.push(body);
+        return { json: async () => body.parse_mode
+          ? { ok: false, description: "Bad Request: can't parse entities: Unsupported start tag" }
+          : { ok: true, result: { message_id: 1 } } } as any;
+      }) as any;
+      await sendLongMessage('token', 123, 'Lãi suất < 5%');
+      expect(bodies).toHaveLength(2);
+      expect(bodies[1].text).toBe('Lãi suất < 5%');
+      expect(bodies[1].parse_mode).toBeUndefined();
+    });
+
+    it('does not resend for other Telegram errors', async () => {
+      global.fetch = vi.fn(async () => ({ json: async () => ({ ok: false, description: 'Forbidden: bot was blocked by the user' }) } as any)) as any;
+      await sendLongMessage('token', 123, 'hi');
+      expect(global.fetch).toHaveBeenCalledTimes(1);
+    });
+
     it('uses correct chat_id type (string or number)', async () => {
       global.fetch = vi.fn(() =>
         Promise.resolve({

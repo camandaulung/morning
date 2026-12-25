@@ -60,7 +60,7 @@ function topicLabels(data: DigestData): Record<string, string> {
 function matchesTopic(field: string, label: string, topic?: string): boolean {
   if (!topic) return true;
   const t = fold(topic).trim();
-  return fold(field).includes(t) || fold(label).includes(t) || t.includes(fold(field));
+  return fold(field).includes(t) || fold(label).includes(t) || t.includes(fold(field)) || t.includes(fold(label));
 }
 
 // Compact item shape returned to the model — keeps tokens low, keeps URL exact.
@@ -116,12 +116,16 @@ export function executeDigestTool(name: string, args: Record<string, unknown>, d
     const limit = Math.min(Math.max(Number(args.limit) || 10, 1), 25);
     const days = Number(args.days) || 0;
     const topic = args.topic as string | undefined;
+    const fieldOf = (label: string) => Object.keys(labels).find(f => labels[f] === label) || label;
     const found = retrieveContext(data, String(args.query || ''), 60, now)
-      .filter(it => matchesTopic('', it.topic || '', topic))
+      .filter(it => matchesTopic(fieldOf(it.topic || ''), it.topic || '', topic))
       .filter(it => !days || !it.date || it.date >= vnDate(now, days))
       .slice(0, limit)
       .map(slim);
-    return { query: args.query, count: found.length, items: found };
+    return {
+      query: args.query, count: found.length, items: found,
+      ...(topic && !found.length ? { available_topics: Object.values(labels) } : {}),
+    };
   }
 
   if (name === 'get_rollup') {

@@ -31,7 +31,8 @@ export async function clearHistory(kv: KVNamespace, userId: number | string): Pr
 // ── Rate limit ───────────────────────────────────────────────────────────────
 
 export async function checkRateLimit(kv: KVNamespace, userId: number | string): Promise<{ ok: boolean; remaining: number }> {
-  const key = `rl:${userId}`;
+  // One counter per clock hour. A single key would get a fresh TTL on every message.
+  const key = `rl:${userId}:${Math.floor(Date.now() / (RATE_WINDOW_SEC * 1000))}`;
   const raw = await kv.get(key);
   const count = raw ? parseInt(raw, 10) : 0;
   if (count >= RATE_MAX) return { ok: false, remaining: 0 };

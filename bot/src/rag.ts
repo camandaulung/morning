@@ -78,8 +78,12 @@ export function detectScope(q: string, now: Date): Scope {
   if (/\b(hom qua|hqua|yesterday)\b/.test(q)) return { date: vnDate(now, 1) };
   const dm = q.match(/\b(\d{1,2})[/-](\d{1,2})(?:[/-](\d{4}))?\b/);
   if (dm) {
-    const year = dm[3] || vnDate(now).slice(0, 4);
-    return { date: `${year}-${dm[2].padStart(2, '0')}-${dm[1].padStart(2, '0')}` };
+    const today = vnDate(now);
+    const monthDay = `${dm[2].padStart(2, '0')}-${dm[1].padStart(2, '0')}`;
+    const thisYear = Number(today.slice(0, 4));
+    // "25/12" asked in January means last December: the store has no future cards.
+    const year = dm[3] || (`${thisYear}-${monthDay}` > today ? thisYear - 1 : thisYear);
+    return { date: `${year}-${monthDay}` };
   }
   if (/\b(tuan nay|tuan qua|this week|past week|7 ngay)\b/.test(q)) return { maxAge: 8 };
   if (/\b(thang nay|thang qua|this month|past month|30 ngay)\b/.test(q)) return { maxAge: 32 };
@@ -131,12 +135,20 @@ function topicLabels(data: DigestData): Record<string, string> {
   return out;
 }
 
+// Names a label answers to. A Vietnamese phrase only counts whole ("chính sách" is
+// not "Tài chính"); each word of an English one stands alone ("github", "gadget").
+function labelNames(label: string): string[] {
+  return label.split(/\s*[/&]\s*/).flatMap(phrase => {
+    const folded = fold(phrase);
+    return folded === phrase.toLowerCase() ? folded.split(/\s+/).filter(w => w.length > 3) : [folded];
+  });
+}
+
 // Fields whose label or name the query mentions ("tin tài chính" → finance).
 function detectTopics(qFolded: string, labels: Record<string, string>, fields: Set<string>): Set<string> {
   const hits = new Set<string>();
   for (const f of fields) {
-    const label = fold(labels[f] || '');
-    const words = [fold(f), label, ...label.split(/[\s/&]+/).filter(w => w.length > 3)];
+    const words = [fold(f), ...labelNames(labels[f] || '')];
     if (words.some(w => w && new RegExp(`\\b${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(qFolded))) hits.add(f);
   }
   return hits;

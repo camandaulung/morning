@@ -16,6 +16,16 @@ function topicMeta(config: any): Record<string, { emoji: string; label: string }
   return out;
 }
 
+const TOPIC_NAMES = 'vietnam|finance|tech|trending|lifestyle|sports|gaming|entertainment|gamedev';
+
+// Section names of the weekly and monthly rollups (not topics, so not in config.json).
+const ROLLUP_META: Record<string, { emoji: string; label: string }> = {
+  highlights: { emoji: '⭐', label: 'Tin nổi bật' },
+  topNews:    { emoji: '⭐', label: 'Tin nổi bật' },
+  topRepos:   { emoji: '🕹️', label: 'Repo nổi bật' },
+  topGaming:  { emoji: '🎮', label: 'Game nổi bật' },
+};
+
 function fmtItem(it: DigestItem, meta?: { emoji: string }): string {
   const emoji = meta?.emoji || '•';
   const title = esc(it.title || it.name || '');
@@ -34,7 +44,7 @@ Em là <b>Caman</b>, trợ lý digest cho anh/chị.
 
 Gõ tin bất kỳ để chat, hoặc:
 /digest — bảng tin hôm nay
-/topic tech|finance|vietnam|entertainment|gaming|lifestyle
+/topic ${TOPIC_NAMES}
 /week — tổng kết tuần
 /month — tổng kết tháng
 /deep &lt;câu hỏi&gt; — dùng GPT-4o cho câu hỏi khó
@@ -73,7 +83,7 @@ export function cmdDigest(data: DigestData): string {
 
 export function cmdTopic(data: DigestData, arg: string): string {
   const wanted = arg.trim().toLowerCase();
-  if (!wanted) return 'Cú pháp: /topic tech|finance|vietnam|entertainment|gaming|lifestyle';
+  if (!wanted) return `Cú pháp: /topic ${TOPIC_NAMES}`;
   const meta = topicMeta(data.config);
   const field = Object.keys(meta).find(f => f.toLowerCase().includes(wanted) || wanted.includes(f.toLowerCase()));
   if (!field) return `Không có topic "${esc(wanted)}". Chọn: ${Object.keys(meta).join(', ')}`;
@@ -101,7 +111,7 @@ export function cmdWeek(data: DigestData): string {
   const lines = [`📅 <b>${esc(w.weekLabel)}</b> (${w.fromDate} → ${w.toDate})`, ''];
   for (const [field, arr] of Object.entries(w)) {
     if (!Array.isArray(arr) || !arr.length) continue;
-    const m = meta[field] || { emoji: '•', label: field };
+    const m = meta[field] || ROLLUP_META[field] || { emoji: '•', label: field };
     lines.push(`${m.emoji} <b>${esc(m.label)}</b>`);
     for (const it of (arr as DigestItem[]).slice(0, 3)) lines.push(fmtItem(it));
     lines.push('');
@@ -118,7 +128,7 @@ export function cmdMonth(data: DigestData): string {
   const lines = [`📆 <b>${esc(m.monthLabel)}</b> (${m.fromDate} → ${m.toDate})`, ''];
   for (const [field, arr] of Object.entries(m)) {
     if (!Array.isArray(arr) || !arr.length) continue;
-    const mm = meta[field] || { emoji: '•', label: field };
+    const mm = meta[field] || ROLLUP_META[field] || { emoji: '•', label: field };
     lines.push(`${mm.emoji} <b>${esc(mm.label)}</b>`);
     for (const it of (arr as DigestItem[]).slice(0, 3)) lines.push(fmtItem(it));
     lines.push('');
@@ -134,7 +144,7 @@ export async function cmdDeep(env: Env, data: DigestData, question: string): Pro
   const ctx = formatContextForPrompt(items);
   const system = systemPrompt(env.SITE_BASE_URL) + `\n\nDIGEST CONTEXT:\n${ctx}`;
   const reply = await openaiChat(env.OPENAI_API_KEY, env.OPENAI_DEEP_MODEL, system, [], question);
-  return reply || '😅 Không call được OpenAI, thử lại sau ạ.';
+  return reply || '😅 OpenAI đang không trả lời (có thể hết credit). Anh/chị hỏi bằng tin nhắn thường giúp em nhé.';
 }
 
 // ── /img <prompt> — OpenAI image ─────────────────────────────────────────────
