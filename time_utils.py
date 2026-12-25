@@ -31,6 +31,6 @@ RUN_WINDOWS = {"morning": (8, 21), "evening": (21, 24)}
 def in_run_window(mode: str, now: datetime) -> bool:
     """GitHub starts cron runs up to many hours late: "evening" updates went out at
     noon and used up the 22h slot (2026-12-08..16). A late scheduled run stays quiet;
-    manual runs and the Worker's on-time dispatch are never limited."""
+    manual runs and the Worker's on-time dispatch are not limited here."""
     start, end = RUN_WINDOWS[mode]
     return os.environ.get("GITHUB_EVENT_NAME") != "schedule" or start <= now.hour < end

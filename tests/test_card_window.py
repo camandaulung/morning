@@ -32,7 +32,8 @@ def test_week_label_uses_the_iso_year():
 
 
 def test_malformed_items_do_not_cost_the_other_topics():
-    card = {"tech": ["no news today", None, {"title": "T", "url": "https://t"}],
+    card = {"tech": ["no news today", None, {"title": None, "url": None}, {"title": 9, "url": "https://t"},
+                     {"title": "x", "url": ["https://t"]}, {"title": "T", "url": "https://t"}],
             "finance": [{"title": "F", "url": "https://f"}]}
     out = card_pipeline.validate_card(card, ["tech", "finance"], [], {"https://t", "https://f"})
     assert [x["title"] for x in out["tech"]] == ["T"]

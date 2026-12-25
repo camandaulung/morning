@@ -4,15 +4,19 @@ Safe to run twice: cards[0]["eveningDone"] stops the second run."""
 from card_pipeline import generate_items, write_cards_file
 from digest_utils import list_item_fields
 from generate_card import run_morning
+from time_utils import RUN_WINDOWS
 
 
 def run_evening(config: dict, topics: dict, cards: list, now) -> bool:
-    """Append new items to cards[0], tagged addedEvening=True. Returns False if the
-    update was already done. Exits 1, leaving the day open for a retry, if the LLM
+    """Append new items to cards[0], tagged addedEvening=True. Returns False if there
+    is nothing to do. Exits 1, leaving the day open for a retry, if the LLM
     returned nothing at all."""
     date_str = now.strftime("%Y-%m-%d")
 
     if not cards or cards[0].get("date") != date_str:
+        if now.hour < RUN_WINDOWS["morning"][0]:    # a 22h job that was re-run after midnight
+            print(f"{date_str} has just begun — its card belongs to the morning run, skip")
+            return False
         print("No card for today — building the full card")
         cards = run_morning(config, topics, cards, now)
         cards[0]["eveningDone"] = True

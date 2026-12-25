@@ -367,7 +367,7 @@ function whenIdle(task) {
 const hasCards = value => Array.isArray(value) && value.length > 0;
 
 async function init() {
-  const dateLabel = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', day: '2-digit', month: '2-digit' }).format(new Date());
+  const dateLabel = new Intl.DateTimeFormat('vi-VN', { weekday: 'long', day: '2-digit', month: '2-digit', timeZone: 'Asia/Ho_Chi_Minh' }).format(new Date());
   document.getElementById('today-label').textContent = dateLabel.charAt(0).toUpperCase() + dateLabel.slice(1);
   let savedTheme = 'light';
   try { savedTheme = localStorage.getItem(THEME_STORE) || 'light'; } catch (_) {}
@@ -407,7 +407,8 @@ async function init() {
     archiveLoaded = hasCards(fresh);
   }
   // First visit: without the config the topics would be painted with raw field names.
-  if (!cachedConfig) await configReady;
+  // Wait for it, but not so long that a slow file hides the news.
+  if (!cachedConfig) await Promise.race([configReady, new Promise(done => setTimeout(done, 1500))]);
   if (hasCards(fresh)) {
     daily = fresh;
     paint({ forceLatest: true });

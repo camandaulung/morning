@@ -113,6 +113,14 @@ describe('digest tools', () => {
     expect(r.items.every(i => i.topic === 'Tài chính')).toBe(true);
   });
 
+  it('search_news ranks inside the topic, so a busy keyword elsewhere cannot push it out', () => {
+    const busy = Array.from({ length: 80 }, (_, i) => ({ title: `Tin mới số ${i}`, url: `https://x.vn/${i}` }));
+    const crowded = { ...data, daily: [{ date: '2026-10-08', entertainment: busy }, ...data.daily] } as typeof data;
+    const r = executeDigestTool('search_news', { query: 'tin mới', topic: 'finance' }, crowded, NOW) as { items: { topic: string }[] };
+    expect(r.items.length).toBeGreaterThan(0);
+    expect(r.items.every(i => i.topic === 'Tài chính')).toBe(true);
+  });
+
   it('search_news with an unknown topic tells the model which topics exist', () => {
     const r = executeDigestTool('search_news', { query: 'vàng', topic: 'công nghệ' }, data, NOW) as { count: number; available_topics: string[] };
     expect(r.count).toBe(0);

@@ -103,6 +103,14 @@ class TestEvening:
         assert written[0][0]["date"] == TODAY and written[0][0]["eveningDone"] is True
         assert written[0][0]["vietnam"] == [_item("v")]
 
+    def test_rerun_after_midnight_leaves_the_new_day_to_the_morning(self, pipeline):
+        """Re-running a failed 22h job at 00:30 would send tomorrow's card as "the morning
+        failed", and its flags would then silence the real 9h digest."""
+        cards = [{"date": "2026-12-24", "vietnam": [_item("v")]}]
+        pipeline.reply = {"tech": ["t"]}
+        assert evening_update.run_evening({}, TOPICS, cards, NOW.replace(hour=0, minute=30)) is False
+        assert pipeline.asked == [] and pipeline.writes == 0
+
     def test_llm_outage_leaves_the_day_open(self, pipeline):
         card = {"date": TODAY, "vietnam": [_item("v")]}
         with pytest.raises(SystemExit):

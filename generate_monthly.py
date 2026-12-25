@@ -156,6 +156,22 @@ def upsert_monthly(monthly_card: dict, path: str = "monthly.json") -> None:
     print(f"  Wrote {path} ({len(months)} months)")
 
 
+def stored_month_is_fuller(cards: list, year: int, month: int, path: str = "monthly.json") -> bool:
+    """True if monthly.json already has this month and cards.json has since dropped its
+    first days: a rebuild would then replace a whole month with its last days."""
+    first_day, _ = month_bounds(year, month)
+    if min((c["date"] for c in cards if c.get("date")), default=first_day) <= first_day:
+        return False
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            stored = any(m.get("monthLabel") == month_label(year, month) for m in json.load(f))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return False
+    if stored:
+        print(f"::warning::{month_label(year, month)} is stored and cards.json no longer covers it — keeping it")
+    return stored
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill", help="Backfill specific month (YYYY-MM)")
@@ -168,6 +184,8 @@ def main():
 
     if args.backfill:
         year, month = map(int, args.backfill.split("-"))
+        if stored_month_is_fuller(cards, year, month):
+            return
         # Fetch live GitHub if backfilling current month (sparse cards expected)
         is_current = (year == now.year and month == now.month)
         print(f"Backfilling {month_label(year, month)} from cards.json{' + live GitHub' if is_current else ''}...")
@@ -183,6 +201,8 @@ def main():
     else:
         year, month = now.year, now.month - 1
     print(f"Rolling up previous month: {month_label(year, month)}")
+    if stored_month_is_fuller(cards, year, month):
+        return
     m = build_monthly(year, month, cards, fetch_live=False, picked=weekly_picks())
     if m:
         upsert_monthly(m)

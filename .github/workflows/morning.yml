@@ -84,8 +84,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     if: |
-      github.event.schedule == '0 15 * * *' ||
-      (github.event_name == 'workflow_dispatch' && github.event.inputs.run_mode == 'evening')
+      github.event.inputs.backfill_month == '' &&
+      (github.event.schedule == '0 15 * * *' ||
+       (github.event_name == 'workflow_dispatch' && github.event.inputs.run_mode == 'evening'))
     permissions:
       contents: write
     env:

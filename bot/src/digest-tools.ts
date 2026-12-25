@@ -63,6 +63,13 @@ function matchesTopic(field: string, label: string, topic?: string): boolean {
   return fold(field).includes(t) || fold(label).includes(t) || t.includes(fold(field)) || t.includes(fold(label));
 }
 
+// Narrow the data to one topic, so that ranking and the top-K cut happen inside it.
+function onlyTopic<T extends object>(cards: T[] | undefined, labels: Record<string, string>, topic?: string): T[] {
+  return (cards || []).map(card => Object.fromEntries(
+    Object.entries(card).filter(([f, v]) => !Array.isArray(v) || matchesTopic(f, labels[f] || f, topic)),
+  ) as T);
+}
+
 // Compact item shape returned to the model — keeps tokens low, keeps URL exact.
 function slim(it: DigestItem & { date?: string; topic?: string }) {
   return {
@@ -116,9 +123,13 @@ export function executeDigestTool(name: string, args: Record<string, unknown>, d
     const limit = Math.min(Math.max(Number(args.limit) || 10, 1), 25);
     const days = Number(args.days) || 0;
     const topic = args.topic as string | undefined;
-    const fieldOf = (label: string) => Object.keys(labels).find(f => labels[f] === label) || label;
-    const found = retrieveContext(data, String(args.query || ''), 60, now)
-      .filter(it => matchesTopic(fieldOf(it.topic || ''), it.topic || '', topic))
+    const scoped = {
+      ...data,
+      daily: onlyTopic(data.daily, labels, topic),
+      weekly: onlyTopic(data.weekly, labels, topic),
+      monthly: onlyTopic(data.monthly, labels, topic),
+    };
+    const found = retrieveContext(scoped, String(args.query || ''), 60, now)
       .filter(it => !days || !it.date || it.date >= vnDate(now, days))
       .slice(0, limit)
       .map(slim);

@@ -140,7 +140,8 @@ def validate_card(card_json: dict, output_fields: list, repo_fields: list,
     print("Step 3: HEAD-checking URLs...")
     all_urls = []
     for f in output_fields:
-        card_json[f] = [x for x in card_json.get(f) or [] if isinstance(x, dict)]
+        card_json[f] = [x for x in card_json.get(f) or [] if isinstance(x, dict)
+                        and isinstance(x.get("url"), str) and isinstance(x.get("title") or x.get("name"), str)]
         all_urls += [x.get("url", "") for x in card_json[f]]
     untrusted_urls = [u for u in all_urls if u and u not in trusted_urls]
     live_map = batch_check_urls(untrusted_urls)

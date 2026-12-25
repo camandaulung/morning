@@ -1,6 +1,6 @@
 # Plan — bản tin phải lên đều mỗi ngày
 
-**Ngày:** 2026-12-25 · **Đầu vào:** full-repo review, adviser, technical architect, product owner · **Trạng thái:** đang làm
+**Ngày:** 2026-12-25 · **Đầu vào:** full-repo review, adviser, technical architect, product owner · **Trạng thái:** code xong, QC xong
 
 ## Vấn đề chính
 
@@ -51,3 +51,15 @@ OpenAI hết credit và Jina trả 402. Code không sửa được hai việc n�
 ## Chưa kiểm chứng được ở máy local
 
 Key Gemini chỉ nằm trong GitHub Secrets. Ba model dự phòng và quota của chúng chỉ biết chắc sau lượt chạy thật đầu tiên.
+
+## Trạng thái
+
+| Gói | Kết quả |
+|---|---|
+| A–H | Xong. pytest, vitest, tsc, build đều đạt |
+| QC pipeline + bot | 11/11 mục đạt. Đã sửa: chạy lại bản tối sau nửa đêm, backfill tháng đã bị cắt, tin LLM sai kiểu, tìm tin theo topic, backfill kèm bản tối |
+| QC site | Không có lỗi chặn. Đã sửa: `config.json` chậm giữ trang trống, ngày trên thanh đầu trang theo giờ máy |
+
+Giữ nguyên có chủ đích: nếu bản 22h đã gửi rồi một lượt sau thêm tin, tin đó chỉ lên site. Lý do: tối đa 2 tin nhắn mỗi ngày.
+
+Lỗi cũ của site, chưa sửa: mở link chia sẻ của ngày hoặc tháng cũ luôn nhảy về ngày mới nhất; ngày ngoài 7 ngày gần nhất không được đánh dấu trên thanh điều hướng; tổng kết tuần nằm gần cuối danh sách.

@@ -1,5 +1,7 @@
 """Test monthly_ranking — dedup by URL, rank news and repos."""
-import pytest
+import json
+
+import generate_monthly
 from monthly_ranking import dedupe_by_url, rank_news, rank_repos
 
 
@@ -251,3 +253,29 @@ class TestRankRepos:
         ]
         result = rank_repos(items)
         assert result[0]["verdict"] == "yes"
+
+
+class TestRollupKeepsFullerMonth:
+    """cards.json holds 32 days, so a late rebuild of a month sees only its last days."""
+
+    @staticmethod
+    def _run(monkeypatch, tmp_path, oldest, stored):
+        monkeypatch.chdir(tmp_path)
+        (tmp_path / "monthly.json").write_text(json.dumps(stored), encoding="utf-8")
+        cards = [{"date": "2026-11-30", "tech": [{"title": "late", "url": "https://late"}]}, {"date": oldest, "tech": []}]
+        (tmp_path / "cards.json").write_text(json.dumps(cards), encoding="utf-8")
+        monkeypatch.setattr("sys.argv", ["x", "--backfill", "2026-11"])
+        monkeypatch.setattr(generate_monthly, "batch_check_urls", lambda urls: dict.fromkeys(urls, True))
+        generate_monthly.main()
+        return json.loads((tmp_path / "monthly.json").read_text(encoding="utf-8"))[0]["topNews"]
+
+    FULL = [{"monthLabel": "Tháng 11/2026", "fromDate": "2026-11-01", "topNews": [{"title": "whole month"}]}]
+
+    def test_partial_window_keeps_the_stored_month(self, monkeypatch, tmp_path):
+        assert self._run(monkeypatch, tmp_path, "2026-11-28", self.FULL) == [{"title": "whole month"}]
+
+    def test_full_window_replaces_it(self, monkeypatch, tmp_path):
+        assert self._run(monkeypatch, tmp_path, "2026-11-01", self.FULL)[0]["title"] == "late"
+
+    def test_partial_window_is_better_than_no_month(self, monkeypatch, tmp_path):
+        assert self._run(monkeypatch, tmp_path, "2026-11-28", [])[0]["title"] == "late"
