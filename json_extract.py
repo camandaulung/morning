@@ -26,3 +26,17 @@ def parse_llm_json(text: str) -> dict | None:
             except Exception as e2:
                 print(f"Regex JSON parse also failed: {e2}")
     return None
+
+
+def salvage_fields(text: str, fields: list) -> dict:
+    """Read each `"field": [...]` on its own from an answer that is not valid JSON as a
+    whole, so one broken or cut-off topic does not take the others with it."""
+    out = {}
+    for f in fields:
+        m = re.search(rf'"{re.escape(f)}"\s*:\s*(?=\[)', text)
+        if m:
+            try:
+                out[f] = json.JSONDecoder().raw_decode(text, m.end())[0]
+            except json.JSONDecodeError:
+                pass
+    return out

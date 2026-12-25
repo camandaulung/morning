@@ -1,7 +1,7 @@
 """Shared card-generation pipeline steps used by BOTH the morning flow
 (generate_card.py) and the evening flow (evening_update.py): fetch web
-context, call Gemini + parse, HEAD-check/validate URLs, dedup vs recent
-window, write cards.json. Split out so evening_update.py doesn't need to
+context, call the LLM + parse, HEAD-check/validate URLs, dedup vs recent
+window, write cards.json. generate_items() chains them. Split out so evening_update.py doesn't need to
 import the __main__ script module — see H1-style convention."""
 import json
 import re
@@ -9,12 +9,18 @@ import unicodedata
 
 from digest_utils import (
     batch_check_urls, validate_news_items, validate_repo_items,
-    is_duplicate_title, DEDUP_DAYS,
+    is_duplicate_title, list_item_fields, build_dedup_index, DEDUP_DAYS,
+    get_recent_titles, get_recent_urls, get_recent_titles_by_field, get_all_urls,
 )
 from jina_fetch import fetch_topic_context, parallel_map
 from llm_client import call_llm
-from json_extract import parse_llm_json
+from json_extract import parse_llm_json, salvage_fields
 from latest_utils import write_latest_file
+from prompt_builder import build_daily_prompt
+from time_utils import timed
+
+DAY_NAMES = ["Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy", "Chủ Nhật"]
+GROUP_SIZE = 3   # topics per LLM request: the free tier allows about 20 requests a day per model
 
 
 def sanitize_reader_detail(item: dict) -> dict:
@@ -91,73 +97,38 @@ def empty_card(date_str: str, day_label: str, date_label: str, output_fields: li
     return c
 
 
-def _count_items(card: dict | None, output_fields: list) -> int:
-    if not card:
-        return 0
-    return sum(len(card.get(f, []) or []) for f in output_fields)
+def generate_group(prompt: str, fields: list) -> dict:
+    """One LLM request for a few topics → {field: items}. A field that is missing or
+    broken comes back empty; the others survive."""
+    text = call_llm(prompt)
+    data = parse_llm_json(text) if text else None
+    if text and data is None:
+        data = salvage_fields(text, fields)
+        print(f"::warning::Unparseable LLM JSON for {fields} ({len(text)} chars, tail: {text[-120:]!r}) — "
+              f"kept {list(data)}")
+    return {f: items if isinstance(items := (data or {}).get(f), list) else [] for f in fields}
 
 
-def generate_card_json(prompt: str, has_data: bool, date_str: str, day_label: str,
-                        date_label: str, output_fields: list) -> dict:
-    """Call Gemini (pre-fetched context), parse JSON. Retry with Google Search
-    grounding when the response is missing/unparseable/empty (0 items) — a
-    truncated or malformed JSON must NOT silently produce an empty digest."""
-    text, _ = call_llm(prompt, use_search=False)
-    if text:
-        print(f"Raw response preview: {text[:300]}...")
-    card_json = parse_llm_json(text) if text else None
-    if text and card_json is None:
-        print(f"::warning::Unparseable LLM JSON for {output_fields} ({len(text)} chars, tail: {text[-120:]!r})")
-    total = _count_items(card_json, output_fields)
-
-    # Fallback when nothing usable came back (empty text, parse failure, or 0 items).
-    if total == 0 or not has_data:
-        print(f"Primary attempt yielded {total} items — falling back to Gemini + Google Search grounding...")
-        text2, _ = call_llm(prompt, retries=1, use_search=True)
-        card2 = parse_llm_json(text2) if text2 else None
-        if _count_items(card2, output_fields) > 0:
-            card_json = card2
-
-    if not card_json:
-        print("All attempts failed / unparseable. Using empty card.")
-        card_json = empty_card(date_str, day_label, date_label, output_fields)
-
-    card_json.setdefault("date", date_str)
-    card_json.setdefault("dayLabel", day_label)
-    card_json.setdefault("dateLabel", date_label)
-    for f in output_fields:
-        card_json.setdefault(f, [])
-    return card_json
-
-
-def generate_card_per_topic(topics: dict, topic_contexts: dict, prompt_for, date_str: str,
-                            day_label: str, date_label: str, max_workers: int = 3) -> dict:
-    """One LLM call per topic (in parallel) instead of one giant JSON for every
-    topic. A single malformed/truncated response or a fallback model that
-    mangles one section used to wipe the whole card (0 items, 2026-10-26); now a
-    failure only empties its own topic. prompt_for(key, topic) -> prompt string."""
-    from concurrent.futures import ThreadPoolExecutor
-
-    def run(entry):
-        key, topic = entry
-        field = topic["output_field"]
-        try:
-            part = generate_card_json(prompt_for(key, topic), bool(topic_contexts.get(key)),
-                                      date_str, day_label, date_label, [field])
-            items = part.get(field)
-            return key, field, items if isinstance(items, list) else []
-        except Exception as e:  # never let one topic kill the card
-            print(f"::warning::Topic {key} generation crashed: {e}")
-            return key, field, []
-
+def generate_card_in_groups(topics: dict, prompt_for, date_str: str, day_label: str, date_label: str) -> dict:
+    """Topics go to the LLM GROUP_SIZE at a time, in config order, so the most important
+    ones get the daily quota first. A failure only empties its own group.
+    prompt_for(group) -> prompt string."""
     card = empty_card(date_str, day_label, date_label, [])
-    with ThreadPoolExecutor(max_workers=max_workers) as ex:
-        for key, field, items in ex.map(run, topics.items()):
-            card[field] = items
-            if items:
-                print(f"  [topic] {key}: {len(items)} raw items")
+    entries = list(topics.items())
+    for i in range(0, len(entries), GROUP_SIZE):
+        group = dict(entries[i:i + GROUP_SIZE])
+        fields = [t["output_field"] for t in group.values()]
+        try:
+            items = generate_group(prompt_for(group), fields)
+        except Exception as e:  # never let one group kill the card
+            print(f"::warning::Topics {list(group)} generation crashed: {e}")
+            items = {f: [] for f in fields}
+        for key, field in zip(group, fields):
+            if items[field]:
+                print(f"  [topic] {key}: {len(items[field])} raw items")
             else:
                 print(f"::warning::LLM returned 0 items for topic {key} ({field})")
+        card.update(items)
     return card
 
 
@@ -237,3 +208,44 @@ def write_cards_file(cards: list, path: str = "cards.json") -> None:
     with open(path, "w", encoding="utf-8") as f:
         json.dump(cards, f, ensure_ascii=False, indent=2)
     write_latest_file(cards, path)
+
+
+def generate_items(config: dict, topics: dict, cards: list, now) -> tuple[dict, int]:
+    """fetch → LLM → validate → dedup → thumbnails for `topics`. Dedup covers the last
+    DEDUP_DAYS days plus everything already on today's card. Returns (card holding the
+    new items, number of items the LLM returned before any filter)."""
+    date_str   = now.strftime("%Y-%m-%d")
+    date_label = now.strftime("%d/%m/%Y")
+    day_label  = DAY_NAMES[now.weekday()]
+    output_fields = [t["output_field"] for t in topics.values()]
+    repo_fields   = [t["output_field"] for t in topics.values() if t.get("data_source") == "github_api"]
+
+    today = [c for c in cards if c.get("date") == date_str]
+    recent_titles = get_recent_titles(cards, date_str, now, days=DEDUP_DAYS)
+    recent_titles += [x["title"] for c in today for f in list_item_fields(c)
+                      for x in c[f] if isinstance(x, dict) and x.get("title")]
+    recent_urls = get_recent_urls(cards, date_str, now, days=DEDUP_DAYS) | get_all_urls(today)
+    recent_norms, recent_tokens = build_dedup_index(recent_titles)
+    print(f"Dedup: {DEDUP_DAYS} days + today | {len(recent_titles)} titles, {len(recent_urls)} URLs")
+
+    print(f"Step 1: Fetching web content for {date_str} | topics: {list(topics)}...")
+    # Repos already published anywhere in the rolling window never go back to the LLM.
+    with timed("fetch"):
+        contexts, trusted_urls, image_map = fetch_contexts(topics, now.strftime("%B %Y"), exclude_urls=get_all_urls(cards))
+    print(f"Fetch done. trusted_urls={len(trusted_urls)}")
+
+    titles_by_field = get_recent_titles_by_field(cards, date_str, now, days=DEDUP_DAYS, include_today=True)
+
+    def prompt_for(group):
+        published = [t for topic in group.values() for t in titles_by_field.get(topic["output_field"], [])[:60]]
+        return build_daily_prompt(group, published, contexts, day_label, date_label, date_str, DEDUP_DAYS,
+                                  tone_guidance=config.get("tone_guidance", ""))
+
+    print(f"Step 2: Calling the LLM, {GROUP_SIZE} topics per request...")
+    with timed("llm"):
+        card = generate_card_in_groups(topics, prompt_for, date_str, day_label, date_label)
+    raw = sum(len(card[f]) for f in output_fields)
+    with timed("validate"):
+        card = validate_card(card, output_fields, repo_fields, trusted_urls)
+    card = dedup_card(card, output_fields, recent_urls, recent_norms, recent_tokens)
+    return enrich_images(card, output_fields, image_map), raw

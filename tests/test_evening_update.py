@@ -1,113 +1,128 @@
-"""Test evening_update.run_evening — guards (no morning card yet / already done)
-+ merge-into-today's-card logic. Gemini/HTTP/file-write calls mocked, no network,
-no real cards.json touched."""
+"""run_morning / run_evening: which topics a run asks for, what lands on today's card
+and which flags it leaves. generate_items (network + LLM) and the file write are faked."""
 from datetime import datetime
-from unittest.mock import patch
+
+import pytest
 
 import evening_update
-from time_utils import VN_TZ
+import generate_card
+from time_utils import VN_TZ, in_run_window
+
+NOW = datetime(2026, 12, 25, 22, 0, tzinfo=VN_TZ)
+TODAY = "2026-12-25"
+TOPICS = {k: {"output_field": k} for k in ("vietnam", "tech", "finance")}
 
 
-def _now(date_str: str = "2026-07-15") -> datetime:
-    return datetime.strptime(date_str, "%Y-%m-%d").replace(tzinfo=VN_TZ)
+def _item(title):
+    return {"title": title, "url": f"https://x/{title}"}
 
 
-def _topics() -> dict:
-    return {
-        "tech": {
-            "output_field": "tech", "data_source": "jina",
-            "min_items": 1, "max_items": 3,
-            "prompt_instruction": "x", "schema": "{}",
-        },
-    }
+@pytest.fixture
+def pipeline(monkeypatch):
+    """Fake generate_items: answers from `reply` and records the topics asked for."""
+    class P:
+        reply, raw, asked, writes = {}, None, [], 0
+    p = P()
+    p.asked = []
+
+    def fake(config, topics, cards, now):
+        p.asked.append(list(topics))
+        card = {"date": TODAY, **{f: [_item(t) for t in p.reply.get(f, [])] for f in topics}}
+        return card, p.raw if p.raw is not None else sum(map(len, p.reply.values()))
+
+    def write(cards, *a):
+        p.writes += 1
+    for module in (evening_update, generate_card):
+        monkeypatch.setattr(module, "generate_items", fake)
+        monkeypatch.setattr(module, "write_cards_file", write)
+    return p
 
 
-class TestGuards:
-    """Skip (return False) when there's no morning card yet, or evening already done."""
+class TestMorning:
+    def test_creates_the_card(self, pipeline):
+        pipeline.reply = {"vietnam": ["v"], "tech": ["t"]}
+        cards = generate_card.run_morning({}, TOPICS, [{"date": "2026-12-24"}], NOW)
+        assert [c["date"] for c in cards] == [TODAY, "2026-12-24"]
 
-    def test_no_cards_at_all_skip(self):
-        assert evening_update.run_evening({}, _topics(), [], _now()) is False
+    def test_complete_card_costs_no_request(self, pipeline):
+        card = {"date": TODAY, **{f: [_item(f)] for f in TOPICS}}
+        generate_card.run_morning({}, TOPICS, [card], NOW)
+        assert pipeline.asked == [] and pipeline.writes == 0
 
-    def test_morning_card_not_today_skip(self):
-        cards = [{"date": "2026-07-14", "tech": []}]
-        assert evening_update.run_evening({}, _topics(), cards, _now()) is False
+    def test_later_run_fills_only_the_empty_topics(self, pipeline):
+        """12-24: the quota ran out half way and the card stayed half empty all day."""
+        card = {"date": TODAY, "vietnam": [_item("v")], "tech": [], "finance": []}
+        pipeline.reply = {"tech": ["t"]}
+        generate_card.run_morning({}, TOPICS, [card], NOW)
+        assert pipeline.asked == [["tech", "finance"]]
+        assert card["vietnam"] == [_item("v")] and card["tech"] == [_item("t")]
 
-    def test_already_done_skip(self):
-        cards = [{"date": "2026-07-15", "tech": [], "eveningDone": True}]
-        assert evening_update.run_evening({}, _topics(), cards, _now()) is False
+    def test_items_filled_after_the_digest_wait_for_the_evening_message(self, pipeline):
+        card = {"date": TODAY, "vietnam": [_item("v")], "tech": [], "finance": [], "morningNotified": True}
+        pipeline.reply = {"tech": ["t"]}
+        generate_card.run_morning({}, TOPICS, [card], NOW)
+        assert card["tech"][0]["addedEvening"] is True
+
+    def test_fill_that_finds_nothing_is_not_a_failure(self, pipeline):
+        card = {"date": TODAY, "vietnam": [_item("v")], "tech": [], "finance": [_item("f")]}
+        generate_card.run_morning({}, TOPICS, [card], NOW)
+        assert pipeline.writes == 0
+
+    def test_no_items_at_all_fails_the_job_and_writes_nothing(self, pipeline):
+        with pytest.raises(SystemExit):
+            generate_card.run_morning({}, TOPICS, [], NOW)
+        assert pipeline.writes == 0
 
 
-class TestMerge:
-    """New survivors get appended to today's card with addedEvening=true; morning
-    items are left untouched; eveningDone flag set; cards.json write is mocked."""
+class TestEvening:
+    def test_appends_new_items_and_keeps_the_morning_ones(self, pipeline):
+        card = {"date": TODAY, "vietnam": [_item("v")], "tech": [_item("t")], "finance": [_item("f")]}
+        pipeline.reply = {"tech": ["t2"]}
+        assert evening_update.run_evening({}, TOPICS, [card], NOW) is True
+        assert card["tech"] == [_item("t"), {**_item("t2"), "addedEvening": True}]
+        assert card["eveningDone"] is True
 
-    @patch("evening_update.write_cards_file")
-    @patch("evening_update.dedup_card")
-    @patch("evening_update.validate_card")
-    @patch("evening_update.generate_card_per_topic")
-    @patch("evening_update.fetch_contexts")
-    def test_merge_new_items(self, mock_fetch, mock_gen, mock_validate, mock_dedup, mock_write):
-        cards = [{
-            "date": "2026-07-15", "dayLabel": "Thứ Tư", "dateLabel": "15/07/2026",
-            "tech": [{"title": "Old tech news", "url": "https://a.com", "desc": "",
-                       "tag": "x", "tagLabel": "X", "source": "s"}],
-        }]
-        mock_fetch.return_value = ({"tech": "ctx"}, {"https://b.com"}, {})
-        mock_gen.return_value = {
-            "date": "2026-07-15",
-            "tech": [{"title": "New tech news", "url": "https://b.com", "desc": "",
-                       "tag": "x", "tagLabel": "X", "source": "s"}],
-        }
-        mock_validate.side_effect = lambda c, *a, **k: c
-        mock_dedup.side_effect = lambda c, *a, **k: c
+    def test_topics_the_morning_missed_go_first(self, pipeline):
+        card = {"date": TODAY, "vietnam": [_item("v")], "tech": [], "finance": []}
+        pipeline.reply = {"tech": ["t"]}
+        evening_update.run_evening({}, TOPICS, [card], NOW)
+        assert pipeline.asked == [["tech", "finance", "vietnam"]]
 
-        result = evening_update.run_evening({}, _topics(), cards, _now())
+    def test_already_done(self, pipeline):
+        assert evening_update.run_evening({}, TOPICS, [{"date": TODAY, "eveningDone": True}], NOW) is False
+        assert pipeline.asked == []
 
-        assert result is True
-        assert cards[0]["eveningDone"] is True
-        assert len(cards[0]["tech"]) == 2
-        assert cards[0]["tech"][0].get("addedEvening") is None  # morning item untouched
-        assert cards[0]["tech"][1]["addedEvening"] is True
-        mock_write.assert_called_once_with(cards)
+    @pytest.mark.parametrize("cards", [[], [{"date": "2026-12-24", "tech": []}]])
+    def test_no_morning_card_builds_the_full_one(self, pipeline, cards):
+        """22-25/12: the morning failed, and the evening then skipped the day as well."""
+        pipeline.reply = {"vietnam": ["v"], "tech": ["t"]}
+        written = []
+        with pytest.MonkeyPatch.context() as m:
+            m.setattr(evening_update, "write_cards_file", written.append)
+            assert evening_update.run_evening({}, TOPICS, cards, NOW) is True
+        assert written[0][0]["date"] == TODAY and written[0][0]["eveningDone"] is True
+        assert written[0][0]["vietnam"] == [_item("v")]
 
-    @patch("evening_update.write_cards_file")
-    @patch("evening_update.dedup_card")
-    @patch("evening_update.validate_card")
-    @patch("evening_update.generate_card_per_topic")
-    @patch("evening_update.fetch_contexts")
-    def test_all_deduped_still_marks_done(self, mock_fetch, mock_gen, mock_validate, mock_dedup, mock_write):
-        cards = [{"date": "2026-07-15", "dayLabel": "Thứ Tư", "dateLabel": "15/07/2026", "tech": []}]
-        mock_fetch.return_value = ({}, set(), {})
-        mock_gen.return_value = {"date": "2026-07-15", "tech": []}
-        mock_validate.side_effect = lambda c, *a, **k: c
-        mock_dedup.side_effect = lambda c, *a, **k: c
+    def test_llm_outage_leaves_the_day_open(self, pipeline):
+        card = {"date": TODAY, "vietnam": [_item("v")]}
+        with pytest.raises(SystemExit):
+            evening_update.run_evening({}, TOPICS, [card], NOW)
+        assert "eveningDone" not in card and pipeline.writes == 0
 
-        result = evening_update.run_evening({}, _topics(), cards, _now())
+    def test_everything_already_published_is_done(self, pipeline):
+        """The LLM answered and dedup removed it all: a quiet evening, not an outage."""
+        card = {"date": TODAY, "vietnam": [_item("v")]}
+        pipeline.raw = 7
+        assert evening_update.run_evening({}, TOPICS, [card], NOW) is True
+        assert card["eveningDone"] is True
 
-        assert result is True
-        assert cards[0]["eveningDone"] is True
-        assert cards[0]["tech"] == []
-        mock_write.assert_called_once_with(cards)
 
-    @patch("evening_update.write_cards_file")
-    @patch("evening_update.dedup_card")
-    @patch("evening_update.validate_card")
-    @patch("evening_update.generate_card_per_topic")
-    @patch("evening_update.fetch_contexts")
-    def test_dedup_receives_today_titles_and_urls(self, mock_fetch, mock_gen, mock_validate, mock_dedup, mock_write):
-        """Evening dedup context must include today's own morning items (not just
-        the 7-day-excluding-today window) so it doesn't re-add the same story."""
-        cards = [{
-            "date": "2026-07-15", "dayLabel": "Thứ Tư", "dateLabel": "15/07/2026",
-            "tech": [{"title": "Morning story", "url": "https://a.com"}],
-        }]
-        mock_fetch.return_value = ({}, set(), {})
-        mock_gen.return_value = {"date": "2026-07-15", "tech": []}
-        mock_validate.side_effect = lambda c, *a, **k: c
-        mock_dedup.side_effect = lambda c, *a, **k: c
-
-        evening_update.run_evening({}, _topics(), cards, _now())
-
-        dedup_call_args = mock_dedup.call_args
-        recent_urls = dedup_call_args[0][2]
-        assert "https://a.com" in recent_urls
+@pytest.mark.parametrize("mode,hour,runs", [
+    ("evening", 3, False), ("evening", 12, False), ("evening", 22, True), ("evening", 23, True),
+    ("morning", 9, True), ("morning", 15, True), ("morning", 22, False), ("morning", 3, False)])
+def test_late_github_cron_stays_quiet(monkeypatch, mode, hour, runs):
+    now = NOW.replace(hour=hour)
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    assert in_run_window(mode, now) is runs
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    assert in_run_window(mode, now) is True

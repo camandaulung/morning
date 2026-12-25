@@ -159,7 +159,7 @@ def main():
     prompt = build_weekly_prompt(context, week_label, from_date, to_date)
     print(f"Generating weekly digest: {week_label} ({from_date} → {to_date}) from {len(week_cards)} cards...")
 
-    text, _ = call_llm(prompt, use_search=False, thinking_budget=0, max_output_tokens=2048)
+    text = call_llm(prompt, thinking_budget=0, max_output_tokens=8192)
     if not text:
         print("All attempts failed — skipping weekly digest")
         raise SystemExit(1)

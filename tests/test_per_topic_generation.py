@@ -1,4 +1,5 @@
-"""Per-topic generation: one LLM call per topic, failures stay isolated."""
+"""Grouped generation: a few topics per LLM request, failures stay isolated."""
+import json
 from datetime import datetime
 from unittest.mock import patch
 
@@ -6,49 +7,62 @@ import card_pipeline
 from dedup_utils import get_recent_titles_by_field, get_all_urls
 from time_utils import VN_TZ
 
-TOPICS = {
-    "tech_gadget": {"output_field": "tech"},
-    "finance_market": {"output_field": "finance"},
-    "gamedev_repos": {"output_field": "gamedev"},
-}
+TOPICS = {k: {"output_field": k} for k in ("vietnam", "finance", "tech", "sports", "gaming")}
 
 
-def _fake_llm(responses):
-    def call(prompt, **kwargs):
-        for key, text in responses.items():
-            if f"PROMPT:{key}" in prompt:
-                return text, set()
-        return None, set()
-    return call
+def _answer(**fields):
+    return json.dumps({"date": "2026-10-26", **{f: [{"title": t, "url": "https://" + t}] for f, t in fields.items()}})
 
 
-def test_each_topic_gets_its_own_call_and_bad_json_only_empties_its_topic():
-    responses = {
-        "tech_gadget": '{"tech":[{"title":"T","url":"https://t"}]}',
-        "finance_market": '{"finance":[{"title":"F","url":"https://f"', # truncated JSON
-        "gamedev_repos": '{"gamedev":[{"title":"G","url":"https://github.com/a/b"}]}',
-    }
-    with patch("card_pipeline.call_llm", side_effect=_fake_llm(responses)) as llm:
-        card = card_pipeline.generate_card_per_topic(
-            TOPICS, {k: "ctx" for k in TOPICS}, lambda key, topic: f"PROMPT:{key}",
-            "2026-10-26", "Chủ Nhật", "26/10/2026")
-    assert [x["title"] for x in card["tech"]] == ["T"]
-    assert card["finance"] == []
-    assert [x["title"] for x in card["gamedev"]] == ["G"]
+def _generate(*replies, prompt_for=lambda group: ",".join(group)):
+    with patch("card_pipeline.call_llm", side_effect=replies) as llm:
+        card = card_pipeline.generate_card_in_groups(TOPICS, prompt_for, "2026-10-26", "Chủ Nhật", "26/10/2026")
+    return card, [c.args[0] for c in llm.call_args_list]
+
+
+def test_three_topics_share_a_request_in_config_order():
+    """9 topics cost 9 requests of a 20-a-day quota before; the first group is the one
+    that still gets an answer when the quota is nearly gone."""
+    card, prompts = _generate(_answer(vietnam="v", finance="f", tech="t"), None)
+    assert prompts == ["vietnam,finance,tech", "sports,gaming"]
+    assert card["vietnam"][0]["title"] == "v" and card["sports"] == [] and card["gaming"] == []
     assert card["date"] == "2026-10-26"
-    prompts = {c.args[0] for c in llm.call_args_list}
-    assert {"PROMPT:tech_gadget", "PROMPT:finance_market", "PROMPT:gamedev_repos"} <= prompts
 
 
-def test_crashing_topic_does_not_kill_card():
-    def prompt_for(key, topic):
-        if key == "finance_market":
+def test_cut_off_json_keeps_the_finished_topics():
+    whole = _answer(vietnam="v", finance="f", tech="t")
+    card, _ = _generate(whole[:whole.index('"tech"') + 20], _answer(sports="s", gaming="g"))
+    assert [len(card[f]) for f in TOPICS] == [1, 1, 0, 1, 1]
+
+
+def test_crashing_group_does_not_kill_the_card():
+    def prompt_for(group):
+        if "vietnam" in group:
             raise RuntimeError("boom")
-        return f"PROMPT:{key}"
-    responses = {"tech_gadget": '{"tech":[{"title":"T","url":"https://t"}]}'}
-    with patch("card_pipeline.call_llm", side_effect=_fake_llm(responses)):
-        card = card_pipeline.generate_card_per_topic(TOPICS, {}, prompt_for, "2026-10-26", "", "")
-    assert len(card["tech"]) == 1 and card["finance"] == [] and card["gamedev"] == []
+        return "ok"
+    card, _ = _generate(_answer(sports="s"), prompt_for=prompt_for)
+    assert card["vietnam"] == [] and len(card["sports"]) == 1
+
+
+def test_wrong_shape_for_one_topic_is_empty_not_fatal():
+    card, _ = _generate('{"vietnam": "không có tin", "finance": [{"title": "f"}]}', None)
+    assert card["vietnam"] == [] and len(card["finance"]) == 1
+
+
+def test_generate_items_dedups_against_today_and_counts_raw_items():
+    """The evening run must not repeat a story from this morning's card, and it must be
+    able to tell "all duplicates" (raw > 0) from "the LLM is down" (raw == 0)."""
+    now = datetime(2026, 10, 26, 22, tzinfo=VN_TZ)
+    cards = [{"date": "2026-10-26", "tech": [{"title": "Bão số 9 đổ bộ miền Trung", "url": "https://a"}]}]
+    topics = {"tech": {"output_field": "tech", "prompt_instruction": "x", "schema": "{}",
+                       "min_items": 1, "max_items": 3}}
+    reply = json.dumps({"tech": [{"title": "Khác hẳn", "url": "https://a"}, {"title": "Tin mới", "url": "https://b"}]})
+    with patch("card_pipeline.fetch_contexts", return_value=({"tech": "ctx"}, {"https://a", "https://b"}, {})), \
+         patch("card_pipeline.call_llm", return_value=reply) as llm, \
+         patch("card_pipeline.enrich_images", side_effect=lambda card, *a: card):
+        card, raw = card_pipeline.generate_items({}, topics, cards, now)
+    assert raw == 2 and [x["url"] for x in card["tech"]] == ["https://b"]
+    assert "Bão số 9 đổ bộ miền Trung" in llm.call_args.args[0]
 
 
 def test_recent_titles_by_field_and_all_urls():

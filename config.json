@@ -12,27 +12,71 @@
     ]
   },
   "topics": {
-    "entertainment": {
+    "vietnam_news": {
       "enabled": true,
       "data_source": "jina",
-      "output_field": "entertainment",
-      "emoji": "🎬",
-      "section_label": "Giải trí",
-      "min_items": 4,
-      "max_items": 6,
+      "output_field": "vietnam",
+      "emoji": "🇻🇳",
+      "section_label": "Việt Nam",
+      "min_items": 3,
+      "max_items": 5,
       "search_queries": [
-        "phim mới ra rạp {month_year} Netflix Disney+ review",
-        "K-pop concert MV mới {month_year}",
-        "V-pop showbiz sao Việt {month_year} site:kenh14.vn OR site:vietnamnet.vn"
+        "tin tức Việt Nam nổi bật {month_year} site:vnexpress.net OR site:tuoitre.vn",
+        "kinh tế xã hội Việt Nam {month_year}",
+        "chính sách mới ban hành {month_year} nghị định thuế"
       ],
       "rss_feeds": [
-        "https://vnexpress.net/rss/giai-tri.rss",
-        "https://kenh14.vn/star.rss",
-        "https://kenh14.vn/cine.rss",
-        "https://kenh14.vn/musik.rss"
+        "https://vnexpress.net/rss/thoi-su.rss",
+        "https://vnexpress.net/rss/kinh-doanh.rss",
+        "https://tuoitre.vn/rss/thoi-su.rss",
+        "https://tuoitre.vn/rss/kinh-doanh.rss"
       ],
-      "prompt_instruction": "Showbiz, phim hot, nhạc mới, chuyện sao Việt/Hàn/Hoa đang gây bàn tán, trend mạng xã hội — viết hấp dẫn, bắt trend, đọc là muốn buôn chuyện với đồng nghiệp. Vẫn chọn tin có nguồn đàng hoàng, không tin rác/giật tít câu view trắng trợn.",
-      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu để quét nhanh\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh và impact, không lặp desc\",\"tag\":\"movie|music|show|celeb\",\"tagLabel\":\"🎬 PHIM|🎵 MUSIC|📺 SHOW|⭐ CELEB\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
+      "prompt_instruction": "Tin quan trọng trong nước, impact người đi làm VN: chính sách, kinh tế, giao thông, giáo dục, thuế, luật. Bỏ tin lá cải giật tít.",
+      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu nêu impact\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, đối tượng chịu ảnh hưởng và impact, không lặp desc\",\"tag\":\"policy|economy|society|traffic|tax\",\"tagLabel\":\"📜 CHÍNH SÁCH|💼 KINH TẾ|🏙️ XÃ HỘI|🚦 GIAO THÔNG|💸 THUẾ\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
+    },
+    "finance_market": {
+      "enabled": true,
+      "data_source": "jina",
+      "output_field": "finance",
+      "emoji": "💰",
+      "section_label": "Tài chính",
+      "min_items": 3,
+      "max_items": 3,
+      "search_queries": [
+        "chứng khoán VN-Index {month_year} site:cafef.vn OR site:vietstock.vn",
+        "crypto bitcoin ethereum {month_year} tin tức",
+        "vàng SJC giá bất động sản {month_year} site:cafebiz.vn OR site:vneconomy.vn",
+        "lãi suất ngân hàng VN {month_year}"
+      ],
+      "rss_feeds": [
+        "https://cafef.vn/thi-truong-chung-khoan.rss",
+        "https://vneconomy.vn/tai-chinh.rss",
+        "https://cafebiz.vn/rss/home.rss"
+      ],
+      "prompt_instruction": "Chứng khoán VN, crypto, vàng, BĐS, lãi suất — tin có impact người 30-40 tuổi đang tích lũy tài sản. Con số cụ thể (giá, %, biến động). URL chỉ từ Dữ liệu tìm kiếm.",
+      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu nêu con số\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, số liệu và impact tài chính, không lặp desc\",\"tag\":\"stock|crypto|gold|realestate|rate\",\"tagLabel\":\"📈 CK|₿ CRYPTO|🪙 VÀNG|🏠 BĐS|💵 LÃI SUẤT\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
+    },
+    "tech_gadget": {
+      "enabled": true,
+      "data_source": "jina",
+      "output_field": "tech",
+      "emoji": "📱",
+      "section_label": "Tech & Gadget",
+      "min_items": 3,
+      "max_items": 3,
+      "search_queries": [
+        "gadget mới ra mắt {month_year} smartphone laptop AI",
+        "AI app tool trending {month_year}",
+        "iPhone Android review {month_year} site:tinhte.vn OR site:genk.vn OR site:vnreview.vn",
+        "top AI product launch {month_year} english site:techcrunch.com OR site:theverge.com"
+      ],
+      "rss_feeds": [
+        "https://tinhte.vn/rss",
+        "https://genk.vn/rss/home.rss",
+        "https://vnexpress.net/rss/so-hoa.rss"
+      ],
+      "prompt_instruction": "Gadget mới, AI tool đáng thử, review sản phẩm có ảnh hưởng thực tế đến người đi làm 30-40 tuổi. Ưu tiên nguồn VN + tin quốc tế nổi bật. URL chỉ từ Dữ liệu tìm kiếm.",
+      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu để quét nhanh\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, tính năng và impact thực tế, không lặp desc\",\"tag\":\"launch|review|ai|deal\",\"tagLabel\":\"🚀 LAUNCH|⭐ REVIEW|🤖 AI|💸 DEAL\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
     },
     "trending": {
       "enabled": true,
@@ -58,27 +102,6 @@
       "prompt_instruction": "Trend đang viral trên TikTok/Facebook/mạng xã hội VN tuần này: clip hot, meme, trào lưu, thử thách, câu nói/điệu nhảy/bài hát viral, nhân vật hiện tượng mạng đang được bàn tán. Giải thích ngắn gọn trend là gì để người 3x không bị lạc hậu. CHỈ chọn trend MỚI trong ~7 ngày gần nhất — nhìn pubDate của item, tuyệt đối bỏ bài giải thích trend cũ từ tháng trước hoặc năm trước. Bỏ tin drama độc hại, lừa đảo, tiêu cực.",
       "schema": "{\"title\":\"emoji+tên trend\",\"desc\":\"tiếng Việt 1-2 câu để quét nhanh\",\"detail\":\"tiếng Việt 3-5 câu giải thích trend, bối cảnh và impact, không lặp desc\",\"tag\":\"tiktok|meme|challenge|music|viral\",\"tagLabel\":\"📱 TIKTOK|😂 MEME|🎯 CHALLENGE|🎵 NHẠC|🔥 VIRAL\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
     },
-    "gaming": {
-      "enabled": true,
-      "data_source": "jina",
-      "output_field": "gaming",
-      "emoji": "🎮",
-      "section_label": "Gaming",
-      "min_items": 3,
-      "max_items": 5,
-      "search_queries": [
-        "Steam trending game {month_year} review site:pcgamer.com OR site:ign.com OR site:eurogamer.net",
-        "mobile game hot {month_year} site:gamek.vn OR site:tinhte.vn OR site:genk.vn",
-        "PS5 Xbox Nintendo Switch game mới {month_year} site:ign.com OR site:gamespot.com OR site:eurogamer.net"
-      ],
-      "rss_feeds": [
-        "https://news.google.com/rss/search?q=site%3Agamek.vn+when%3A7d&hl=vi&gl=VN&ceid=VN%3Avi",
-        "https://news.google.com/rss/search?q=game+mobile+when%3A7d&hl=vi&gl=VN&ceid=VN%3Avi",
-        "https://news.google.com/rss/search?q=game+Steam+PS5+Nintendo+when%3A7d&hl=vi&gl=VN&ceid=VN%3Avi"
-      ],
-      "prompt_instruction": "Game hot đang được bàn tán, event/patch/update lớn, mobile game viral VN, top Steam/console. Viết bắt trend, hấp dẫn dân chơi game từ mobile đến console. CHỈ dùng URL từ Dữ liệu tìm kiếm/RSS bên trên, tuyệt đối KHÔNG chọn link từ cnnd.vn, cl44.cnnd.vn hay bất kỳ site yêu cầu đăng nhập/paywall nào.",
-      "schema": "{\"title\":\"emoji+tên game\",\"desc\":\"tiếng Việt 1-2 câu nêu điểm hấp dẫn\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, thay đổi và impact, không lặp desc\",\"tag\":\"pc|mobile|console|event\",\"tagLabel\":\"💻 PC|📱 MOBILE|🎮 CONSOLE|🎪 EVENT\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
-    },
     "lifestyle_wellness": {
       "enabled": true,
       "data_source": "jina",
@@ -98,72 +121,6 @@
       ],
       "prompt_instruction": "Health tips có evidence, food review ngon-bổ-rẻ, travel deal/điểm đến hot, wellness/mindfulness. Viết đời hơn, gần gũi, không quảng cáo trá hình.",
       "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu để quét nhanh\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh và lưu ý thực tế, không lặp desc\",\"tag\":\"health|food|travel|wellness\",\"tagLabel\":\"💪 HEALTH|🍜 FOOD|✈️ TRAVEL|🧘 WELLNESS\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
-    },
-    "vietnam_news": {
-      "enabled": true,
-      "data_source": "jina",
-      "output_field": "vietnam",
-      "emoji": "🇻🇳",
-      "section_label": "Việt Nam",
-      "min_items": 3,
-      "max_items": 5,
-      "search_queries": [
-        "tin tức Việt Nam nổi bật {month_year} site:vnexpress.net OR site:tuoitre.vn",
-        "kinh tế xã hội Việt Nam {month_year}",
-        "chính sách mới ban hành {month_year} nghị định thuế"
-      ],
-      "rss_feeds": [
-        "https://vnexpress.net/rss/thoi-su.rss",
-        "https://vnexpress.net/rss/kinh-doanh.rss",
-        "https://tuoitre.vn/rss/thoi-su.rss",
-        "https://tuoitre.vn/rss/kinh-doanh.rss"
-      ],
-      "prompt_instruction": "Tin quan trọng trong nước, impact người đi làm VN: chính sách, kinh tế, giao thông, giáo dục, thuế, luật. Bỏ tin lá cải giật tít.",
-      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu nêu impact\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, đối tượng chịu ảnh hưởng và impact, không lặp desc\",\"tag\":\"policy|economy|society|traffic|tax\",\"tagLabel\":\"📜 CHÍNH SÁCH|💼 KINH TẾ|🏙️ XÃ HỘI|🚦 GIAO THÔNG|💸 THUẾ\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
-    },
-    "tech_gadget": {
-      "enabled": true,
-      "data_source": "jina",
-      "output_field": "tech",
-      "emoji": "📱",
-      "section_label": "Tech & Gadget",
-      "min_items": 3,
-      "max_items": 3,
-      "search_queries": [
-        "gadget mới ra mắt {month_year} smartphone laptop AI",
-        "AI app tool trending {month_year}",
-        "iPhone Android review {month_year} site:tinhte.vn OR site:genk.vn OR site:vnreview.vn",
-        "top AI product launch {month_year} english site:techcrunch.com OR site:theverge.com"
-      ],
-      "rss_feeds": [
-        "https://tinhte.vn/rss",
-        "https://genk.vn/rss/home.rss",
-        "https://vnexpress.net/rss/so-hoa.rss"
-      ],
-      "prompt_instruction": "Gadget mới, AI tool đáng thử, review sản phẩm có ảnh hưởng thực tế đến người đi làm 30-40 tuổi. Ưu tiên nguồn VN + tin quốc tế nổi bật. URL chỉ từ Dữ liệu tìm kiếm.",
-      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu để quét nhanh\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, tính năng và impact thực tế, không lặp desc\",\"tag\":\"launch|review|ai|deal\",\"tagLabel\":\"🚀 LAUNCH|⭐ REVIEW|🤖 AI|💸 DEAL\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
-    },
-    "finance_market": {
-      "enabled": true,
-      "data_source": "jina",
-      "output_field": "finance",
-      "emoji": "💰",
-      "section_label": "Tài chính",
-      "min_items": 3,
-      "max_items": 3,
-      "search_queries": [
-        "chứng khoán VN-Index {month_year} site:cafef.vn OR site:vietstock.vn",
-        "crypto bitcoin ethereum {month_year} tin tức",
-        "vàng SJC giá bất động sản {month_year} site:cafebiz.vn OR site:vneconomy.vn",
-        "lãi suất ngân hàng VN {month_year}"
-      ],
-      "rss_feeds": [
-        "https://cafef.vn/thi-truong-chung-khoan.rss",
-        "https://vneconomy.vn/tai-chinh.rss",
-        "https://cafebiz.vn/rss/home.rss"
-      ],
-      "prompt_instruction": "Chứng khoán VN, crypto, vàng, BĐS, lãi suất — tin có impact người 30-40 tuổi đang tích lũy tài sản. Con số cụ thể (giá, %, biến động). URL chỉ từ Dữ liệu tìm kiếm.",
-      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu nêu con số\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, số liệu và impact tài chính, không lặp desc\",\"tag\":\"stock|crypto|gold|realestate|rate\",\"tagLabel\":\"📈 CK|₿ CRYPTO|🪙 VÀNG|🏠 BĐS|💵 LÃI SUẤT\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
     },
     "sports_thethao": {
       "enabled": true,
@@ -186,6 +143,49 @@
       ],
       "prompt_instruction": "Tin thể thao nổi bật: bóng đá VN + quốc tế, tennis, các môn khác. Ưu tiên trận đấu vừa/sắp diễn ra, chuyển nhượng lớn, kết quả gây bất ngờ. URL chỉ từ Dữ liệu tìm kiếm.",
       "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt max 2 câu, có tỉ số/tên đội\",\"tag\":\"football|tennis|other|transfer\",\"tagLabel\":\"⚽ BÓNG ĐÁ|🎾 TENNIS|🏆 KHÁC|🔄 CHUYỂN NHƯỢNG\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
+    },
+    "gaming": {
+      "enabled": true,
+      "data_source": "jina",
+      "output_field": "gaming",
+      "emoji": "🎮",
+      "section_label": "Gaming",
+      "min_items": 3,
+      "max_items": 5,
+      "search_queries": [
+        "Steam trending game {month_year} review site:pcgamer.com OR site:ign.com OR site:eurogamer.net",
+        "mobile game hot {month_year} site:gamek.vn OR site:tinhte.vn OR site:genk.vn",
+        "PS5 Xbox Nintendo Switch game mới {month_year} site:ign.com OR site:gamespot.com OR site:eurogamer.net"
+      ],
+      "rss_feeds": [
+        "https://news.google.com/rss/search?q=site%3Agamek.vn+when%3A7d&hl=vi&gl=VN&ceid=VN%3Avi",
+        "https://news.google.com/rss/search?q=game+mobile+when%3A7d&hl=vi&gl=VN&ceid=VN%3Avi",
+        "https://news.google.com/rss/search?q=game+Steam+PS5+Nintendo+when%3A7d&hl=vi&gl=VN&ceid=VN%3Avi"
+      ],
+      "prompt_instruction": "Game hot đang được bàn tán, event/patch/update lớn, mobile game viral VN, top Steam/console. Viết bắt trend, hấp dẫn dân chơi game từ mobile đến console. CHỈ dùng URL từ Dữ liệu tìm kiếm/RSS bên trên, tuyệt đối KHÔNG chọn link từ cnnd.vn, cl44.cnnd.vn hay bất kỳ site yêu cầu đăng nhập/paywall nào.",
+      "schema": "{\"title\":\"emoji+tên game\",\"desc\":\"tiếng Việt 1-2 câu nêu điểm hấp dẫn\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh, thay đổi và impact, không lặp desc\",\"tag\":\"pc|mobile|console|event\",\"tagLabel\":\"💻 PC|📱 MOBILE|🎮 CONSOLE|🎪 EVENT\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
+    },
+    "entertainment": {
+      "enabled": true,
+      "data_source": "jina",
+      "output_field": "entertainment",
+      "emoji": "🎬",
+      "section_label": "Giải trí",
+      "min_items": 4,
+      "max_items": 6,
+      "search_queries": [
+        "phim mới ra rạp {month_year} Netflix Disney+ review",
+        "K-pop concert MV mới {month_year}",
+        "V-pop showbiz sao Việt {month_year} site:kenh14.vn OR site:vietnamnet.vn"
+      ],
+      "rss_feeds": [
+        "https://vnexpress.net/rss/giai-tri.rss",
+        "https://kenh14.vn/star.rss",
+        "https://kenh14.vn/cine.rss",
+        "https://kenh14.vn/musik.rss"
+      ],
+      "prompt_instruction": "Showbiz, phim hot, nhạc mới, chuyện sao Việt/Hàn/Hoa đang gây bàn tán, trend mạng xã hội — viết hấp dẫn, bắt trend, đọc là muốn buôn chuyện với đồng nghiệp. Vẫn chọn tin có nguồn đàng hoàng, không tin rác/giật tít câu view trắng trợn.",
+      "schema": "{\"title\":\"emoji+tên\",\"desc\":\"tiếng Việt 1-2 câu để quét nhanh\",\"detail\":\"tiếng Việt 3-5 câu bổ sung bối cảnh và impact, không lặp desc\",\"tag\":\"movie|music|show|celeb\",\"tagLabel\":\"🎬 PHIM|🎵 MUSIC|📺 SHOW|⭐ CELEB\",\"source\":\"ngày·nguồn\",\"url\":\"\"}"
     },
     "gamedev_repos": {
       "enabled": true,

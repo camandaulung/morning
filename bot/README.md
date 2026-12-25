@@ -8,7 +8,7 @@ Private bot (whitelist chat IDs): 655323886, 782194719.
 
 | Command | Handler | Model |
 |---|---|---|
-| Free text | Chat + RAG over 30-day digest (Gemini, falls back to OpenAI if Gemini fails) | Gemini 2.5 flash → OpenAI gpt-4o-mini |
+| Free text | Chat + RAG over 30-day digest (Gemini, falls back to OpenAI if Gemini fails) | Gemini 3.5 flash-lite → OpenAI gpt-4o-mini |
 | `/start` `/help` | Menu | — |
 | `/digest` | Latest daily card | — |
 | `/topic <name>` | Filter 7 days by topic | — |
@@ -18,7 +18,7 @@ Private bot (whitelist chat IDs): 655323886, 782194719.
 | `/img <prompt>` | Image gen (returns URL; code also handles base64 for gpt-image-1) | OpenAI dall-e-3 |
 | `/clear` | Wipe history | — |
 | Voice message | STT → chat | OpenAI whisper-1 |
-| Photo | Describe/OCR content (caption becomes the question) | Gemini 2.5 flash vision |
+| Photo | Describe/OCR content (caption becomes the question) | Gemini 3.5 flash-lite vision |
 | Bare URL | Fetch + summarize | Jina Reader + Gemini |
 
 Rate limit: 60 msg/hour/user (KV counter).
@@ -222,6 +222,6 @@ bot/
     │   └── chat-handler.ts      # free-text RAG + memory + OpenAI fallback
     └── llm/
         ├── persona.ts     # system prompt (Cá Mặn persona)
-        ├── gemini.ts      # Gemini 2.5 flash chat + vision
+        ├── gemini.ts      # Gemini 3.5 flash-lite chat + vision
         └── openai.ts      # OpenAI chat + image + whisper
 ```

@@ -38,15 +38,15 @@ def build_daily_prompt(
         if ctx:
             lines.append(f"Dữ liệu tìm kiếm:\n{ctx}")
         else:
-            # Critical: do NOT tell Gemini to invent. Allow Google Search grounding fallback.
-            lines.append("(Không có dữ liệu tìm kiếm. Nếu được cấp Google Search tool, dùng nó. Nếu không, trả về mảng rỗng [].)")
+            # Critical: do NOT tell Gemini to invent.
+            lines.append("(Không có dữ liệu tìm kiếm — trả về mảng rỗng [].)")
 
         lines.append(f'Trả về field "{field}" với {min_i}-{max_i} items, schema mỗi item: {schema}\n')
         schema_fields += f',"{field}":[...]'
 
     if recent_titles:
         lines.append(f"TUYỆT ĐỐI KHÔNG lặp lại — các tin sau đã xuất hiện trong {dedup_days} ngày qua:")
-        for t in recent_titles[:60]:
+        for t in recent_titles:
             lines.append(f"  - {t}")
         lines.append("(Nếu tin mới cùng chủ đề với các tin trên: chỉ chọn nếu có góc nhìn / diễn biến MỚI HẲN, và viết title khác hoàn toàn.)")
         lines.append("")
@@ -56,8 +56,8 @@ def build_daily_prompt(
     lines.append("")
     lines.append("HARD RULES (BẮT BUỘC):")
     lines.append("1. URL phải là URL THẬT, kiểm chứng được (sẽ được HEAD-check sau). KHÔNG bịa pattern plausible.")
-    lines.append("2. Ưu tiên URL từ 'Dữ liệu tìm kiếm' / 'Dữ liệu GitHub' / Google Search citations.")
-    lines.append("3. Nếu không chắc URL → set \"url\":\"\" (chuỗi rỗng) hơn là đoán. Item vẫn hiển thị với title+desc.")
+    lines.append("2. Ưu tiên URL từ 'Dữ liệu tìm kiếm' / 'Dữ liệu GitHub'.")
+    lines.append("3. Nếu không chắc URL → bỏ item đó, KHÔNG đoán. Item không có URL thật sẽ bị loại.")
     lines.append("4. Repo: name + url + stars phải khớp DỮ LIỆU GITHUB nguyên văn. KHÔNG tạo repo mới.")
     lines.append("5. Tiếng Việt ngắn gọn dễ hiểu. Trả về ĐẦY ĐỦ tất cả các field. Min_items là goal, không phải buộc — thà ít mà đúng.")
     lines.append("6. Mỗi item phải có desc 1-2 câu để quét nhanh và detail 3-5 câu để đọc trong reader. detail phải bổ sung bối cảnh/impact, không lặp nguyên văn desc và không chép toàn văn bài nguồn.")

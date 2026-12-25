@@ -1,91 +1,43 @@
-"""Evening update flow (22h VN, RUN_MODE=evening) — appends fresh items to
-TODAY's existing morning card instead of creating a new one. Split out of
-generate_card.py to keep that file thin (see H1-style convention).
-
-Guards (both no-op, exit 0 via caller):
-  - No morning card for today yet (cron ran before morning job, or sang ngày
-    mới trước khi morning job kịp chạy) → skip.
-  - cards[0]["eveningDone"] already True → skip (idempotent, safe to re-run
-    if GitHub Actions retries or Cloudflare cron fires twice)."""
-from digest_utils import (get_recent_titles, get_recent_urls, get_recent_titles_by_field,
-                          get_all_urls, build_dedup_index, DEDUP_DAYS)
-from prompt_builder import build_daily_prompt
-from card_pipeline import fetch_contexts, generate_card_per_topic, validate_card, dedup_card, enrich_images, write_cards_file
-from generate_card import DAY_NAMES
-from time_utils import timed
+"""Evening update flow (22h VN, RUN_MODE=evening) — appends fresh items to today's
+card. If the morning run failed and there is no card, it builds the full card instead.
+Safe to run twice: cards[0]["eveningDone"] stops the second run."""
+from card_pipeline import generate_items, write_cards_file
+from digest_utils import list_item_fields
+from generate_card import run_morning
 
 
 def run_evening(config: dict, topics: dict, cards: list, now) -> bool:
-    """Fetch fresh context, dedup vs (7-day window + today's morning items),
-    append survivors to cards[0] tagged addedEvening=True. Returns True if an
-    update was performed, False if skipped (guard hit)."""
+    """Append new items to cards[0], tagged addedEvening=True. Returns False if the
+    update was already done. Exits 1, leaving the day open for a retry, if the LLM
+    returned nothing at all."""
     date_str = now.strftime("%Y-%m-%d")
 
     if not cards or cards[0].get("date") != date_str:
-        print("No morning card for today yet — skip evening update")
-        return False
-    if cards[0].get("eveningDone"):
+        print("No card for today — building the full card")
+        cards = run_morning(config, topics, cards, now)
+        cards[0]["eveningDone"] = True
+        write_cards_file(cards)
+        return True
+    card = cards[0]
+    if card.get("eveningDone"):
         print("Evening update already done for today — skip")
         return False
 
-    morning_card = cards[0]
-    date_label = now.strftime("%d/%m/%Y")
-    day_label  = DAY_NAMES[now.weekday()]
-    month_year = now.strftime("%B %Y")
-
-    output_fields = [t["output_field"] for t in topics.values() if t.get("output_field")]
-    repo_fields   = [t["output_field"] for t in topics.values() if t.get("data_source") == "github_api"]
-
-    # Dedup context: last DEDUP_DAYS days (excluding today, as usual) PLUS today's
-    # own morning items — unlike the morning run, evening must include today so it
-    # only keeps items with a genuinely new angle vs what was already published.
-    recent_titles = get_recent_titles(cards, date_str, now, days=DEDUP_DAYS)
-    recent_urls   = get_recent_urls(cards, date_str, now, days=DEDUP_DAYS)
-    for f in output_fields:
-        for x in morning_card.get(f, []):
-            if not isinstance(x, dict):
-                continue
-            if x.get("title"):
-                recent_titles.append(x["title"])
-            if x.get("url"):
-                recent_urls.add(x["url"])
-    recent_norms, recent_tokens = build_dedup_index(recent_titles)
-    print(f"Evening dedup: {DEDUP_DAYS}d window + today's morning card | "
-          f"{len(recent_titles)} titles, {len(recent_urls)} urls")
-
-    print(f"Generating evening update for {date_str} | topics: {list(topics.keys())}...")
-    with timed("fetch"):
-        topic_contexts, trusted_urls, image_map = fetch_contexts(topics, month_year, exclude_urls=get_all_urls(cards))
-    has_data = bool(trusted_urls)
-    print(f"Fetch done. has_data={has_data} trusted_urls={len(trusted_urls)}")
-
-    titles_by_field = get_recent_titles_by_field(cards, date_str, now, days=DEDUP_DAYS, include_today=True)
-
-    def prompt_for(key, topic):
-        return build_daily_prompt(
-            {key: topic}, titles_by_field.get(topic["output_field"], []), topic_contexts,
-            day_label, date_label, date_str, DEDUP_DAYS,
-            tone_guidance=config.get("tone_guidance", ""),
-        )
-
-    with timed("llm"):
-        card_json = generate_card_per_topic(topics, topic_contexts, prompt_for, date_str, day_label, date_label)
-    with timed("validate"):
-        card_json = validate_card(card_json, output_fields, repo_fields, trusted_urls)
-    card_json = dedup_card(card_json, output_fields, recent_urls, recent_norms, recent_tokens)
-    card_json = enrich_images(card_json, output_fields, image_map)
+    # Topics the morning could not fill go first, in case the quota runs out again.
+    topics = dict(sorted(topics.items(), key=lambda kv: bool(card.get(kv[1]["output_field"]))))
+    fresh, raw = generate_items(config, topics, cards, now)
+    if not raw:
+        print(f"::error::Evening update for {date_str}: the LLM returned no items — not marking it done.")
+        raise SystemExit(1)
 
     added = 0
-    for f in output_fields:
-        new_items = [x for x in card_json.get(f, []) if isinstance(x, dict)]
-        for x in new_items:
+    for f in list_item_fields(fresh):
+        for x in fresh[f]:
             x["addedEvening"] = True
-        if new_items:
-            morning_card.setdefault(f, [])
-            morning_card[f].extend(new_items)
-            added += len(new_items)
+        card.setdefault(f, []).extend(fresh[f])
+        added += len(fresh[f])
 
-    morning_card["eveningDone"] = True
+    card["eveningDone"] = True
     write_cards_file(cards)
     print(f"Evening update done! {added} new items merged into {date_str}")
     return True

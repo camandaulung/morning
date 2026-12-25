@@ -26,10 +26,17 @@ name: Morning Digest
         type: string
         default: ''
 
+# One run at a time, none dropped: each run reads the card and the "sent" flags
+# that the run before it pushed.
+concurrency:
+  group: digest
+  queue: max
+
 jobs:
   # ── 9AM morning digest — new card for today ─────────────────────────────────
   morning-digest:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     if: |
       github.event.inputs.backfill_month == '' &&
       (github.event.schedule == '0 2 * * *' ||
@@ -42,6 +49,8 @@ jobs:
       RUN_MODE: morning
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -49,30 +58,9 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
 
-      # Backup guard vs GitHub's own duplicate-trigger cases (schedule + manual
-      # dispatch racing): if today's card already exists, skip generate/notify.
-      - name: Guard — skip if today's card already exists
-        id: guard
-        run: |
-          SKIP=$(python <<'PY'
-          import json
-          from time_utils import now_vn
-          today = now_vn().strftime("%Y-%m-%d")
-          try:
-              with open("cards.json", encoding="utf-8") as f:
-                  cards = json.load(f)
-          except FileNotFoundError:
-              cards = []
-          has_items = bool(cards) and any(isinstance(v, list) and v for v in cards[0].values())
-          skip = bool(cards) and cards[0].get("date") == today and has_items
-          print("true" if skip else "false")
-          PY
-          )
-          echo "today's card already exists: $SKIP"
-          echo "skip=$SKIP" >> "$GITHUB_OUTPUT"
-
+      # generate_card.py guards itself: it asks the LLM only for topics today's card
+      # still lacks, and a scheduled run that starts hours late does nothing.
       - name: Generate morning card
-        if: steps.guard.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -80,24 +68,21 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python generate_card.py
 
+      # The card goes out before the message: a Telegram error must not cost the site its card.
+      - name: Commit and push
+        run: bash .github/commit-push.sh morning cards.json latest.json
+
       - name: Notify Telegram
-        if: steps.guard.outputs.skip != 'true' && env.TELEGRAM_BOT_TOKEN != ''
+        if: env.TELEGRAM_BOT_TOKEN != ''
         run: python notify-telegram.py
 
-      - name: Commit and push
-        if: steps.guard.outputs.skip != 'true'
-        run: |
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git config user.name "github-actions[bot]"
-          git add cards.json latest.json
-          git diff --staged --quiet || git commit -m "morning $(TZ='Asia/Ho_Chi_Minh' date '+%Y-%m-%d')"
-          # Another run or a code push may have landed meanwhile — never lose the card.
-          git pull --rebase origin main
-          git push
+      - name: Commit the sent flag
+        run: bash .github/commit-push.sh "morning sent" cards.json latest.json
 
   # ── 22h evening update — append new items to today's existing card ─────────
   evening-update:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     if: |
       github.event.schedule == '0 15 * * *' ||
       (github.event_name == 'workflow_dispatch' && github.event.inputs.run_mode == 'evening')
@@ -108,6 +93,8 @@ jobs:
       RUN_MODE: evening
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -115,9 +102,8 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
 
-      # generate_card.py (evening mode) self-guards: no-op if today's morning
-      # card doesn't exist yet, or eveningDone is already true — safe even if
-      # this job races or the cron fires late across a day boundary.
+      # Builds the full card if the morning failed; no-op if eveningDone is already
+      # true or if a scheduled run starts hours late.
       - name: Generate evening update
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -126,24 +112,24 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python generate_card.py
 
+      - name: Commit and push
+        run: bash .github/commit-push.sh evening cards.json latest.json
+
+      # Also after an LLM outage: today's card may hold items nobody has been sent yet.
       - name: Notify Telegram
-        if: env.TELEGRAM_BOT_TOKEN != ''
+        id: notify
+        if: ${{ !cancelled() && env.TELEGRAM_BOT_TOKEN != '' }}
         run: python notify-telegram.py
 
-      - name: Commit and push
-        run: |
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git config user.name "github-actions[bot]"
-          git add cards.json latest.json
-          git diff --staged --quiet || git commit -m "evening $(TZ='Asia/Ho_Chi_Minh' date '+%Y-%m-%d')"
-          # Another run or a code push may have landed meanwhile — never lose the card.
-          git pull --rebase origin main
-          git push
+      - name: Commit the sent flag
+        if: ${{ !cancelled() && steps.notify.outcome == 'success' }}
+        run: bash .github/commit-push.sh "evening sent" cards.json latest.json
 
   # ── Weekly digest (Sunday or manual) ───────────────────────────────────────
   weekly-digest:
     needs: morning-digest
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     if: |
       always() &&
       (github.event.schedule == '0 2 * * 0' ||
@@ -152,6 +138,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -193,19 +181,13 @@ jobs:
 
       - name: Commit and push
         if: steps.guard.outputs.skip != 'true'
-        run: |
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git config user.name "github-actions[bot]"
-          git add weekly.json
-          git diff --staged --quiet || git commit -m "weekly $(TZ='Asia/Ho_Chi_Minh' date '+%Y-%m-%d')"
-          # Another run or a code push may have landed meanwhile — never lose the card.
-          git pull --rebase origin main
-          git push
+        run: bash .github/commit-push.sh weekly weekly.json
 
   # ── Monthly rollup (1st of month or manual) ────────────────────────────────
   monthly-digest:
     needs: [morning-digest, weekly-digest]
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     if: |
       always() &&
       (github.event.schedule == '0 2 1 * *' ||
@@ -215,6 +197,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -223,19 +207,14 @@ jobs:
         run: git pull
 
       - name: Generate monthly digest
+        env:
+          BACKFILL_MONTH: ${{ github.event.inputs.backfill_month }}
         run: |
-          if [ -n "${{ github.event.inputs.backfill_month }}" ]; then
-            python generate_monthly.py --backfill "${{ github.event.inputs.backfill_month }}"
+          if [ -n "$BACKFILL_MONTH" ]; then
+            python generate_monthly.py --backfill "$BACKFILL_MONTH"
           else
             python generate_monthly.py
           fi
 
       - name: Commit and push
-        run: |
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git config user.name "github-actions[bot]"
-          git add monthly.json
-          git diff --staged --quiet || git commit -m "monthly $(TZ='Asia/Ho_Chi_Minh' date '+%Y-%m-%d')"
-          # Another run or a code push may have landed meanwhile — never lose the card.
-          git pull --rebase origin main
-          git push
+        run: bash .github/commit-push.sh monthly monthly.json

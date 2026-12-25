@@ -3,6 +3,7 @@
 import json, os, sys, urllib.request, urllib.parse
 from digest_utils import list_item_fields
 from latest_utils import write_latest_file
+from time_utils import in_run_window, now_vn
 
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 PAGE_URL  = "https://camandaulung.github.io/morning"
@@ -57,20 +58,22 @@ def html_escape(s: str) -> str:
     return (s or "").replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")
 
 
-def mark_evening_notified(cards: list, path: str = "cards.json") -> None:
-    """Persist the evening send-once marker on cards[0], writing cards.json in the
-    canonical format (matches card_pipeline.write_cards_file → no git-diff churn).
-    The evening job's 'Commit and push' step then carries the flag to main so a
-    duplicate evening run checks it out and short-circuits before re-sending."""
-    cards[0]["eveningNotified"] = True
+def mark_notified(cards: list, flags: list, path: str = "cards.json") -> None:
+    """Store the send-once flags on cards[0], in the same format as
+    card_pipeline.write_cards_file. The workflow commits them after this script."""
+    cards[0].update(dict.fromkeys(flags, True))
     with open(path, "w", encoding="utf-8") as f:
         json.dump(cards, f, ensure_ascii=False, indent=2)
     write_latest_file(cards, path)   # keep latest.json in step with cards.json
 
 
-def build_morning_message(card: dict) -> str:
-    """Full morning digest — sections by topic."""
-    lines = [f"{site_title} — <b>{card.get('dateLabel','')}</b> ({card.get('dayLabel','')})", ""]
+def build_morning_message(card: dict, late: bool = False) -> str:
+    """Full digest — sections by topic. late: sent at 22h because the morning failed."""
+    if late:
+        lines = [f"🌙 <b>Bản tin cả ngày</b> — <b>{card.get('dateLabel','')}</b>",
+                 "Sáng nay bản tin bị lỗi, đây là bản đầy đủ.", ""]
+    else:
+        lines = [f"{site_title} — <b>{card.get('dateLabel','')}</b> ({card.get('dayLabel','')})", ""]
 
     # Sections per topic (skip if empty)
     for field in list_item_fields(card):
@@ -114,7 +117,7 @@ def build_evening_message(card: dict) -> str | None:
     for field, x in evening_items:
         by_field.setdefault(field, []).append(x)
 
-    lines = [f"🌙 <b>Cập nhật tối</b> — tin mới từ sáng — <b>{card.get('dateLabel','')}</b>", ""]
+    lines = [f"🌙 <b>Cập nhật tối</b> — tin mới trong ngày — <b>{card.get('dateLabel','')}</b>", ""]
     for field in list_item_fields(card):
         arr = by_field.get(field)
         if not arr:
@@ -129,25 +132,24 @@ def build_evening_message(card: dict) -> str | None:
     return "\n".join(lines)
 
 
-if MODE == "evening":
-    # Idempotency guard: the evening workflow can fire more than once per day
-    # (GitHub Actions schedule cron + Cloudflare Worker backup cron, both at
-    # 0 15 * * *; GitHub's cron lag makes them run ~1h apart). generate_card.py
-    # already no-ops the 2nd run via eveningDone, but notify runs unconditionally
-    # and would re-send the same addedEvening items. eveningNotified — set only
-    # after a successful send below — makes the notification itself send-once.
-    if card.get("eveningNotified"):
-        print("Evening digest already sent for today — skipping (avoid duplicate)")
-        sys.exit(0)
-    message = build_evening_message(card)
-    if message is None:
-        print("No new evening items — skipping notification (avoid spam)")
-        sys.exit(0)
-else:
-    if not collect_items(card):
-        print("Morning card has no items — skipping notification (avoid empty digest)")
-        sys.exit(0)
-    message = build_morning_message(card)
+MIN_ITEMS, MIN_TOPICS = 5, 2   # smallest card worth a 9h message; 22h sends any size
+
+
+def choose_message(card: dict, mode: str) -> tuple[str | None, list]:
+    """(message, flags to store once it is sent); message is None if there is nothing to
+    send. One message per slot: 9h the digest, 22h the new items — or the whole card if
+    the digest never went out."""
+    items = collect_items(card)
+    if mode == "evening":
+        if card.get("eveningNotified") or not items:
+            return None, []
+        if card.get("morningNotified"):
+            return build_evening_message(card), ["eveningNotified"]
+        return build_morning_message(card, late=True), ["morningNotified", "eveningNotified"]
+    if card.get("morningNotified") or len(items) < MIN_ITEMS or len({f for f, _ in items}) < MIN_TOPICS:
+        return None, []
+    return build_morning_message(card), ["morningNotified"]
+
 
 url      = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 TG_LIMIT = 4000   # safety margin under Telegram's 4096-char hard cap per message
@@ -186,33 +188,40 @@ def send_chunk(chat_id: str, text: str) -> bool:
         return bool(json.loads(resp.read()).get("ok"))
 
 
-# Send to every chat_id — split long digests into multiple messages, partial failure OK
-chunks = split_message(message)
-ok_count = fail_count = 0
-for chat_id in CHAT_IDS:
-    try:
-        if all(send_chunk(chat_id, c) for c in chunks):
-            print(f"✓ Sent {MODE} to chat {chat_id} ({len(chunks)} msg)")
-            ok_count += 1
-        else:
-            print(f"✗ chat {chat_id}: Telegram returned not-ok")
+def main() -> None:
+    now = now_vn()
+    if card.get("date") != now.strftime("%Y-%m-%d") or not in_run_window(MODE, now):
+        print(f"No {MODE} message at {now:%Y-%m-%d %H:%M} VN (newest card: {card.get('date')})")
+        return
+    message, flags = choose_message(card, MODE)
+    if message is None:
+        print(f"Nothing to send for {MODE}: already sent, or not enough items")
+        return
+
+    # Send to every chat_id — split long digests into multiple messages, partial failure OK
+    chunks = split_message(message)
+    ok_count = fail_count = 0
+    for chat_id in CHAT_IDS:
+        try:
+            if all(send_chunk(chat_id, c) for c in chunks):
+                print(f"✓ Sent {MODE} to chat {chat_id} ({len(chunks)} msg)")
+                ok_count += 1
+            else:
+                print(f"✗ chat {chat_id}: Telegram returned not-ok")
+                fail_count += 1
+        except Exception as e:
+            print(f"✗ chat {chat_id}: {e}")
             fail_count += 1
-    except Exception as e:
-        print(f"✗ chat {chat_id}: {e}")
-        fail_count += 1
 
-print(f"Total: {ok_count} ok / {fail_count} fail / {len(CHAT_IDS)} recipients")
+    print(f"Total: {ok_count} ok / {fail_count} fail / {len(CHAT_IDS)} recipients")
 
-# Persist the send-once marker so a duplicate evening run skips notifying. Only
-# after ≥1 successful send: if EVERY recipient failed we leave the flag unset so a
-# later retry/backup run can still deliver. A persistently-failing recipient (e.g.
-# blocked the bot) is intentionally accepted as "misses this digest" rather than
-# re-sending to the healthy recipients every hour. NOTE: serialization holds only
-# when run 1 pushes before run 2 checks out (the observed ~1h GitHub-cron lag);
-# truly simultaneous triggers could still double-send — acceptable for this cadence.
-if MODE == "evening" and ok_count > 0 and not card.get("eveningNotified"):
-    mark_evening_notified(cards)
-    print("Marked eveningNotified=true in cards.json")
+    # If every recipient failed, the flags stay unset so a later run can deliver. One
+    # failing recipient misses this digest: the healthy ones must not get it twice.
+    if ok_count == 0:
+        sys.exit(1)
+    mark_notified(cards, flags)
+    print(f"Marked {flags} in cards.json")
 
-if ok_count == 0 and fail_count:
-    sys.exit(1)
+
+if __name__ == "__main__":
+    main()
