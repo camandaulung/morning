@@ -141,16 +141,23 @@ class TestMain:
     """What actually leaves the machine: send_chunk is the only network call."""
 
     @staticmethod
-    def _run(monkeypatch, tmp_path, card, mode, hour, ok=True, event="workflow_dispatch"):
+    def _run(monkeypatch, tmp_path, card, mode, hour, ok=True, event="workflow_dispatch", chats=("1", "2")):
         sent = []
+
+        def send_chunk(chat, text):
+            sent.append(chat)
+            if isinstance(ok, Exception):
+                raise ok
+            return ok
+
         monkeypatch.chdir(tmp_path)
         monkeypatch.setenv("GITHUB_EVENT_NAME", event)
         monkeypatch.setattr(notify_telegram, "MODE", mode)
         monkeypatch.setattr(notify_telegram, "card", card)
         monkeypatch.setattr(notify_telegram, "cards", [card])
-        monkeypatch.setattr(notify_telegram, "CHAT_IDS", ["1", "2"])
+        monkeypatch.setattr(notify_telegram, "CHAT_IDS", list(chats))
         monkeypatch.setattr(notify_telegram, "now_vn", lambda: datetime(2026, 12, 25, hour, 30, tzinfo=VN_TZ))
-        monkeypatch.setattr(notify_telegram, "send_chunk", lambda chat, text: sent.append(chat) or ok)
+        monkeypatch.setattr(notify_telegram, "send_chunk", send_chunk)
         notify_telegram.main()
         return sent
 
@@ -172,3 +179,15 @@ class TestMain:
 
     def test_yesterdays_card_is_never_sent(self, monkeypatch, tmp_path):
         assert self._run(monkeypatch, tmp_path, {**_card(), "date": "2026-12-24"}, "morning", 9) == []
+
+    @pytest.mark.parametrize("ok", [True, False, OSError("HTTP Error 403: Forbidden")])
+    def test_log_never_shows_a_chat_id(self, monkeypatch, tmp_path, capsys, ok):
+        """The repo is public, so anyone can read the Actions log."""
+        chats = ("555000111", "555000222")
+        try:
+            self._run(monkeypatch, tmp_path, _card(), "morning", 9, ok=ok, chats=chats)
+        except SystemExit:
+            pass
+        log = capsys.readouterr().out
+        assert "Total:" in log
+        assert not [c for c in chats if c in log]

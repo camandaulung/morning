@@ -201,16 +201,16 @@ def main() -> None:
     # Send to every chat_id — split long digests into multiple messages, partial failure OK
     chunks = split_message(message)
     ok_count = fail_count = 0
-    for chat_id in CHAT_IDS:
+    for n, chat_id in enumerate(CHAT_IDS, 1):
         try:
             if all(send_chunk(chat_id, c) for c in chunks):
-                print(f"✓ Sent {MODE} to chat {chat_id} ({len(chunks)} msg)")
+                print(f"✓ Sent {MODE} to recipient {n} ({len(chunks)} msg)")
                 ok_count += 1
             else:
-                print(f"✗ chat {chat_id}: Telegram returned not-ok")
+                print(f"✗ recipient {n}: Telegram returned not-ok")
                 fail_count += 1
         except Exception as e:
-            print(f"✗ chat {chat_id}: {e}")
+            print(f"✗ recipient {n}: {e}")
             fail_count += 1
 
     print(f"Total: {ok_count} ok / {fail_count} fail / {len(CHAT_IDS)} recipients")
