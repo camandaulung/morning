@@ -645,7 +645,8 @@
       }
     ],
     "morningNotified": true,
-    "eveningDone": true
+    "eveningDone": true,
+    "eveningNotified": true
   },
   {
     "date": "2026-12-24",
