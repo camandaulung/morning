@@ -1,5 +1,331 @@
 [
   {
+    "date": "2026-12-25",
+    "dayLabel": "Thứ Sáu",
+    "dateLabel": "25/12/2026",
+    "vietnam": [
+      {
+        "title": "✈️ Diễn tập bay thật tại sân bay Long Thành",
+        "desc": "Sân bay Long Thành chính thức diễn tập với máy bay thật Airbus A321 để kiểm tra toàn bộ quy trình vận hành trước khi đi vào khai thác thương mại.",
+        "detail": "Sáng 25/12, chương trình ORAT tại Long Thành huy động máy bay thật cùng nhân viên đóng vai hành khách để kiểm tra sự phối hợp giữa hệ thống sinh trắc học, AI quét hành lý và quy trình phục vụ. Việc hoàn thành kiểm chứng là bước ngoặt quan trọng giúp đảm bảo tiến độ mở cửa đại dự án hàng không này. Hành khách miền Nam sẽ sớm được trải nghiệm hạ tầng di chuyển hiện đại bậc nhất trong thời gian tới.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "25/12/2026·VnExpress",
+        "url": "https://vnexpress.net/san-bay-long-thanh-dien-tap-phuc-vu-chuyen-bay-quoc-te-5159947.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/1798163842146be4ae7c1294db5743-9479-2445-1798165325.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=i1FeW5AsZL9rpKdcJ9w8nQ"
+      },
+      {
+        "title": "🛏️ Gần 31.000 trụ sở dôi dư được đưa vào sử dụng",
+        "desc": "Cả nước đã đưa vào khai thác 92% cơ sở nhà đất dôi dư sau sắp xếp bộ máy, ưu tiên cho giáo dục, y tế và sinh hoạt cộng đồng.",
+        "detail": "Tính đến giữa tháng 12/2026, hàng nghìn công trình công cộng sau tái cấu trúc hành chính đã được chuyển đổi năng động thành trường học, trạm y tế và không gian văn hóa. Việc giải quyết triệt để tài sản dôi dư giúp tối ưu hóa ngân sách và tránh lãng phí nguồn lực đất đai. Người dân tại các địa phương sẽ trực tiếp hưởng lợi từ những tiện ích cộng đồng gia tăng này.",
+        "tag": "society",
+        "tagLabel": "🏙️ XÃ HỘI",
+        "source": "25/12/2026·VnExpress",
+        "url": "https://vnexpress.net/gan-31-000-tru-so-doi-du-duoc-dua-vao-khai-thac-5160084.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/anh-top-1-1798178699.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3MAxON2yWJg6NUSLNDdBQw"
+      },
+      {
+        "title": "🗺️ Tra cứu quy hoạch giao thông đa trung tâm TP.HCM",
+        "desc": "TP.HCM định hướng chuyển từ giao thông dồn về vùng lõi sang mạng lưới đa trung tâm với 7 vành đai và nhiều cao tốc nối thẳng.",
+        "detail": "Theo quy hoạch tầm nhìn đến năm 2050, thành phố giảm tải cho khu vực trung tâm bằng cách phân bổ dòng xe qua các tuyến vành đai và hành lang kết nối vùng. Độc giả hiện có thể tra cứu trực tiếp các tuyến đường mở rộng gần nơi mình sinh sống trên bản đồ quy hoạch. Thay đổi này tác động lớn đến xu hướng dịch chuyển nhà ở và quy hoạch hạ tầng bất động sản khu ven.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "25/12/2026·VnExpress",
+        "url": "https://vnexpress.net/tra-cuu-ban-o-dau-trong-quy-hoach-giao-thong-tp-hcm-5154078.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/20261225095943-1798167796-6744-1798167818.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=GNpwBs5ygheLTl3bU5yQHg&t=image"
+      },
+      {
+        "title": "⚡ Nghiên cứu tăng nhập khẩu điện cho miền Bắc",
+        "desc": "Bộ Công Thương được giao triển khai ngay các hạ tầng truyền tải nhằm tăng lượng điện nhập khẩu từ Lào và Trung Quốc cho năm 2027.",
+        "detail": "Dự báo miền Bắc có thể đối mặt nguy cơ thiếu hụt công suất từ 1.000 đến 4.700 MW trong các tháng cao điểm hè 2027. Do đó, việc khẩn trương đầu tư lưới truyền tải liên kết biên giới được xem là giải pháp cấp bách nhằm bảo đảm an ninh năng lượng cho sản xuất và sinh hoạt. Doanh nghiệp sản xuất tại các KCN phía Bắc có thể yên tâm hơn về phương án dự phòng điện năng áp dụng từ năm sau.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "25/12/2026·VnExpress",
+        "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/24/wm31-wm31-base641798120291600207452-9780-3856-1798130580.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=6_AvzJxMfvGiFmM_qtMwWA"
+      }
+    ],
+    "finance": [
+      {
+        "title": "🧾 Thuế VAT trở lại mốc 10% từ đầu năm 2027",
+        "desc": "Chính sách giảm 2% thuế giá trị gia tăng sẽ kết thúc vào cuối năm 2026, đưa phần lớn hàng hóa, dịch vụ quay về mức thuế suất 10%.",
+        "detail": "Từ ngày 1/1/2027, việc chấm dứt ưu đãi thuế VAT đồng nghĩa với chi phí tiêu dùng của người dân và đầu vào của doanh nghiệp sẽ nhích tăng nhẹ. Riêng mặt hàng xăng dầu, Bộ Tài chính đề xuất tiếp tục kéo dài một số ưu đãi thuế đến hết tháng 3/2027 nhằm giảm bớt áp lực lạm phát giai đoạn đầu năm. Người tiêu dùng và các đơn vị kinh doanh cần chủ động cập nhật lại hóa đơn và kế hoạch tài chính cá nhân.",
+        "tag": "tax",
+        "tagLabel": "💸 THUẾ",
+        "source": "25/12/2026·VnEconomy",
+        "url": "https://vneconomy.vn/hang-hoa-dich-vu-tro-lai-thue-vat-10-ngay-dau-nam-2027.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/25/a06c2f800c054dfba24dd05287f1e4e6-146384.jpg?w=1200&h=630&mode=crop"
+      },
+      {
+        "title": "💵 NHNN dự kiến bơm gần 24.500 tỷ đồng trước Tết",
+        "desc": "Ngân hàng Nhà nước tiếp tục nghiệp vụ hoán đổi ngoại tệ quy mô 1 tỷ USD nhằm bổ sung thanh khoản chi phí thấp cho hệ thống ngân hàng.",
+        "detail": "Đây là đợt hoán đổi ngoại tệ thứ 3 trong 10 ngày qua và là đợt thứ 5 kể từ đầu tháng 11/2026. Động thái bơm tiền kịp thời giúp hạ nhiệt căng thẳng thanh khoản VND trước thềm năm mới 2027, hỗ trợ ổn định mặt bằng lãi suất liên ngân hàng. Nhờ vậy, người đi vay và doanh nghiệp sẽ bớt lo ngại áp lực lãi suất nhích tăng mạnh cuối năm.",
+        "tag": "rate",
+        "tagLabel": "💵 LÃI SUẤT",
+        "source": "25/12/2026·CafeBiz",
+        "url": "https://cafebiz.vn/ngan-hang-nha-nuoc-du-kien-bom-them-gan-24500-ty-dong-chi-phi-thap-cho-he-thong-ngan-hang-truoc-them-nam-moi-2027-176261225153109259.chn",
+        "image": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/25/avatar1798187421041-17981874228491151899311.png"
+      },
+      {
+        "title": "🪙 Vàng nhẫn và vàng miếng SJC chênh lệch kỷ lục",
+        "desc": "Giá vàng nhẫn 9999 có nơi thấp hơn vàng miếng SJC tới 13,5 triệu đồng/lượng, tạo ra khoảng cách giá rất lớn trên thị trường.",
+        "detail": "Trong phiên giao dịch hôm nay, mức chênh lệch giữa hai loại vàng tại một số thương hiệu lớn kéo rộng bất thường so với mức 200.000 - 5,5 triệu đồng/lượng phổ biến trên thị trường. Trong khi đó, giá vàng thế giới duy trì quanh mốc 3.600 USD/oz trước kỳ nghỉ lễ. Nhà đầu tư cá nhân tích trữ tài sản cần hết sức tỉnh táo, tránh mua đuổi ở các phân khúc đang có chênh lệch giá quá cao.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "24/12/2026·VnEconomy",
+        "url": "https://vneconomy.vn/chenh-lech-gia-vang-nhan-9999-va-vang-mieng-sjc-co-noi-len-toi-135-trieu-dongluong.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/24/1cf00a9647cb4703881310b4a90b3d26-146245.jpg?w=1200&h=630&mode=crop"
+      }
+    ],
+    "tech": [
+      {
+        "title": "💻 VNPT ra mắt AI Laptop xử lý dữ liệu offline",
+        "desc": "Mẫu laptop AI do đội ngũ kỹ sư Việt Nam phát triển tích hợp khả năng xử lý trí tuệ nhân tạo trực tiếp trên phần cứng không cần kết nối Internet.",
+        "detail": "Thiết bị được tối ưu cho người dùng làm việc văn phòng và doanh nghiệp có yêu cầu cao về bảo mật thông tin. Việc chạy các mô hình AI ngay trên thiết bị (on-device) giúp tăng tốc độ phản hồi và loại bỏ rủi ro rò rỉ dữ liệu qua điện toán đám mây. Đây là bước tiến đáng chú ý của các doanh nghiệp công nghệ trong nước trên thị trường phần cứng AI.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "25/12/2026·VnExpress",
+        "url": "https://vnexpress.net/ai-laptop-do-ky-su-viet-phat-trien-5159899.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/24/vnpt-ai-laptop-1798117083-6262-1798117355.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=iLkEE4B9xNEI-oKbDMNodA"
+      },
+      {
+        "title": "🤖 AI giúp nhà khoa học tiết kiệm 8 giờ mỗi tuần",
+        "desc": "Các công cụ AI đang giải phóng đáng kể thời gian làm việc thủ công, nhưng người dùng lại tốn thêm thời gian để kiểm chứng lại đầu ra.",
+        "detail": "Khảo sát thực tế cho thấy AI hỗ trợ đắc lực trong việc viết mã phân tích, tổng hợp tài liệu và gợi ý ý tưởng. Tuy nhiên, hiện tượng AI đưa thông tin sai lệch buộc giới chuyên môn phải dành nhiều giờ kiểm tra chéo dữ liệu. Đây là bài học thực tế cho dân văn phòng 30-40 tuổi: sử dụng AI để tăng tốc công việc nhưng không bao giờ bỏ qua bước duyệt lại kết quả.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "25/12/2026·Tinh tế",
+        "url": "https://tinhte.vn/thread/nha-khoa-hoc-dung-ai-ranh-ra-8-gio-moi-tuan-roi-lai-ton-thoi-gian-kiem-chung-ai.4203932/"
+      },
+      {
+        "title": "📱 iPhone 18 Pro Max trở thành lựa chọn thực dụng",
+        "desc": "Sở hữu chip A20 Pro và thời lượng pin 43 giờ xem video, iPhone 18 Pro Max được đánh giá cao nhờ mức giá hợp lý hơn mẫu Duo màn hình gập.",
+        "detail": "Với mức giá khởi điểm từ 41,49 triệu đồng, mẫu Pro Max rẻ hơn phiên bản gập iPhone Duo khoảng 23,5 triệu đồng nhưng vẫn đem lại cấu hình flagship đỉnh cao. Chip A20 Pro cùng thời lượng pin cải tiến mạnh đáp ứng trọn vẹn nhu cầu công việc cường độ cao của người dùng chuyên nghiệp. Đối với những ai ưu tiên tính ổn định và thời lượng pin thì đây vẫn là sự lựa chọn đáng nâng cấp.",
+        "tag": "review",
+        "tagLabel": "⭐ REVIEW",
+        "source": "25/12/2026·GenK",
+        "url": "https://genk.vn/chiec-iphone-dang-mua-hon-ca-iphone-duo-16526122512153593.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/25/avatar1798175700202-17981757004681875463046.png"
+      }
+    ],
+    "trending": [
+      {
+        "title": "🐾 Sốt trào lưu tìm con thú giống mình",
+        "desc": "Cõi mạng đang rần rần thử thách dùng A.I. tìm linh vật phản chiếu chính xác tính cách bản thân.",
+        "detail": "Trào lưu này nhanh chóng leo lên top đầu các xu hướng cuối năm nhờ sự kết hợp thú vị giữa công nghệ và tính giải trí cá nhân. Người dùng chỉ cần vài thao tác đơn giản trên ứng dụng để nhận về hình ảnh con vật mang thần thái giống mình đến kỳ lạ. Đây cũng là cách vui vẻ để dân tình tổng kết lại một năm nhiều biến động.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "24/12·Tin tức 24h",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZVNKblFZNnlKTWdYc01yeGEwUnNJZWl5dVNOTlZuVXpsMW5mb0J3bUNfdUl2d2dCcFAwTEVxb2NMN0dWblBKVDJ6N09JcUJhWktZYk5NRUtGTldlNkd3NE5neUlNNWtINHQwUmFnb2ZnYjlWVDdoMzBIX3Q0YlR3T2dlLUxIZkMxT0l5emJ0RVVWTUNpYVpwOEpXWXlBaks5YlVvYXNfVjNBaUJ4bWo2RVFTQnZmNGlUNW1aQXo4YzU1Y0h3dU51YkZXQlg5QQ?oc=5"
+      },
+      {
+        "title": "💼 Trend 'ước mơ nghề nghiệp' gây bão",
+        "desc": "Loạt nghệ sĩ và người nổi tiếng đồng loạt khoe nghề nghiệp ngỡ ngàng trong tưởng tượng khiến dân tình thích thú.",
+        "detail": "Trend mới này thu hút lượng tương tác khủng khi nhiều cái tên quen thuộc như ca sĩ, á hậu bất ngờ 'chuyển hướng' sang làm những công việc cực kỳ đời thường. Trò đùa thông minh và hài hước này phản ánh góc nhìn dí dỏm của người trẻ về công việc và áp lực cuộc sống hiện đại. Qua đó, ai cũng có dịp cười sảng khoái và tự vẽ ra phiên bản khác của chính mình.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "24/12·Phụ nữ Mới",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZGZpWkFNN3NYY1NHOUc1SUpWcTdJZ29Zd0I5aExFSUtaWFZBLVFjSmhvVmFiUDlFdmJiWndGWmdrYmI1SWx6SWlyU003dDRybUhlSDBJSGp6dWRScVQxSFl1ZHB0Nmd4TnZLZ2VPMDBOOGZ2bzgxa2RYaWVsS0RxWDd5M1lUUjV1b2lhdmxOMU1Ua0h4NTlEU1BOR050UThfaFliZzVGV3ZtVjNWLW10RzBtUDZsQUc5V292S1ZZSjViREVlT0x6cUszTk5Id19nVnVlYnhIZ0NpWkwtSUE5NWlkY0JIV1N1WDVhZnVySzQ?oc=5"
+      },
+      {
+        "title": "🛠️ Nữ sinh Gen Z vừa học đại học vừa sửa xe",
+        "desc": "Hình ảnh cô bạn sinh năm 2008 tự tay sửa chữa xe máy đang thu hút hàng triệu lượt xem trên mạng xã hội.",
+        "detail": "Câu chuyện truyền cảm hứng về một bóng hồng chọn học ngành kinh tế nhưng có tay nghề thợ máy cừ khôi khiến nhiều người trầm trồ. Bài đăng trên mạng xã hội ghi lại khoảnh khắc làm việc nghiêm túc của cô bạn nhanh chóng nhận về hàng nghìn lời khen ngợi. Đây là minh chứng rõ nét cho thấy thế hệ trẻ ngày nay không ngại thử sức ở những lĩnh vực vốn chỉ dành cho nam giới.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "25/12·Kênh 14",
+        "url": "https://kenh14.vn/danh-tinh-co-ban-sn-2008-vua-hoc-dai-hoc-kinh-te-tphcm-vua-lam-nghe-sua-xe-215261225132348442.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/-gai-ban-ngay-sua-xe-ban-dem-len-do-xinh-nhu-hot-girl-sn-2008-la-sinh-vien-dai-hoc-kinh-te-tphcm-130339-179817972770623506597-0-0-355-568-crop-17981797328751375642133.jpg"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "❤️ Xuyên đêm cứu bé trai nhờ tim hiến",
+        "desc": "Trái tim của người hiến tạng từ Phú Thọ đã được vận chuyển hơn 1.500 km vào TP.HCM ghép thành công cho bệnh nhi.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/dua-trai-tim-hien-vuot-nghin-km-dem-giang-sinh-ve-tp-hcm-cuu-be-trai-5160154.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/25/a-nh-viber-1798179919-6561-1798180307.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VIX7BBbW8fm4pkPkIcLI8w"
+      },
+      {
+        "title": "🍇 Cảnh báo mỡ gan vì ăn nhiều trái cây ngọt",
+        "desc": "Bác sĩ lưu ý lượng đường fructose dư thừa từ việc ăn quá nhiều trái cây có vị ngọt đậm dễ dẫn đến tích tụ mỡ ở gan.",
+        "detail": "Nhiều người lầm tưởng ăn nhiều hoa quả thay cơm là lành mạnh, nhưng thực tế lượng đường tự nhiên cao vẫn gây áp lực lớn cho gan. Trường hợp tăng men gan sau khi ăn liên tục trái cây ngọt là hồi chuông cảnh tỉnh cho chế độ ăn uống thiếu cân bằng. Bạn nên điều chỉnh lượng tiêu thụ hợp lý thay vì lạm dụng một loại thực phẩm duy nhất.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/mo-gan-tang-vot-boi-an-trai-cay-sieu-ngot-5159659.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/24/photo-jpg-1798087591-3190-1798088394.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=IrRjmuFvSjzZbpL4T66nfA"
+      },
+      {
+        "title": "🚂 Trải nghiệm tàu hơi nước vượt đèo Hải Vân",
+        "desc": "Đoạn tuyến Đà Nẵng - Huế chuẩn bị đón dòng khách du lịch trải nghiệm đầu máy hơi nước phục chế từ thập niên 1960.",
+        "detail": "Dự án tàu hoả hoài cổ này hứa hẹn mang đến làn gió mới cho du lịch miền Trung vào đầu năm 2027. Du khách sẽ có cơ hội ngắm nhìn khung cảnh hùng vĩ của đèo Hải Vân qua góc nhìn chậm rãi, đậm chất điện ảnh. Đây là sản phẩm du lịch độc đáo kết hợp giữa hoài niệm và bảo tồn di sản đường sắt.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/tau-hoi-nuoc-thap-nien-1960-dua-khach-vuot-deo-hai-van-5159809.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/25/anh-man-hinh-luc-1798173867-9620-1798174213.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=icojdPRw70wvSz7mRbZ8FA"
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚽ Công an Hà Nội được FIFA gỡ án phạt",
+        "desc": "CLB Công an Hà Nội đã hoàn tất thanh toán khoản nợ ngoại binh Andrey Ramos và chính thức được FIFA dỡ lệnh cấm chuyển nhượng.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/fifa-go-an-phat-cho-cong-an-ha-noi-5160155.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/25/1792326286932c61b1d94fc0fd51c4-2754-5667-1798179196.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VldMkffV3KmCXT2QHbDcRA"
+      },
+      {
+        "title": "🥊 YouTuber Jake Paul bất ngờ thua knock-out",
+        "desc": "Trận đấu quyền anh tâm điểm dịp Giáng sinh chứng kiến Jake Paul ngã ngựa trước đối thủ Cedric Doumbe ngay hiệp sáu.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/youtuber-jake-paul-thua-knock-out-dem-giang-sinh-5160003.html"
+      },
+      {
+        "title": "🔄 Vụ Nam Định để Xuân Son đá Giải hạng nhất",
+        "desc": "Thương vụ đem tiền đạo nhập tịch đi cho mượn tại giải hạng nhất đang tạo ra nhiều tranh cãi lớn trong dư luận.",
+        "tag": "transfer",
+        "tagLabel": "🔄 CHUYỂN NHƯỢNG",
+        "source": "25/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/vi-sao-nam-dinh-de-xuan-son-xuong-da-o-giai-hang-nhat-100261225102017028.html"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "🎮 Săn sale cuối năm trên Steam",
+        "desc": "Mùa giảm giá cuối năm đã chính thức khởi động với hàng loạt tựa game nhập vai giảm giá chạm đáy. 📉",
+        "detail": "Anh em game thủ đang có cơ hội sở hữu nhiều bom tấn RPG chất lượng với mức giá rẻ chưa từng thấy trên nền tảng Steam. Đây là thời điểm vàng để bổ sung vào thư viện những tựa game từng làm mưa làm gió mà chưa có dịp trải nghiệm. Chương trình ưu đãi kéo dài qua kỳ nghỉ lễ với số lượng tựa game tham gia cực kỳ phong phú. Các nhà phát hành lớn đều đồng loạt giảm giá sâu để tri ân cộng đồng dịp cuối năm.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "21/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR0dXZTVfU01seTl5dFVKdHFkSkZMZ1RPWkNNYjZoRUwyQjNhajV4NDc0VnViSWtlVUR4YzFkQ3FJczhoRHNvcTFFRnZ2ZEpZclVTRkdsSHZNQTNPQVBoTEtFUlZhRWFaTkRjVGtVeTBueFFJVmhaenduOUFqTWNTcXFVbFdxQVk1b2VOZDBIenNOVFp6alNxSmwzRVRIbkdnNEwxUmZEUndIMDlqRmg0UXpGekpTWlBmTjYzN1hnbmZqOEFtbXlQcFhfRGtJekhhNldfV1VjeTVPMkRzckY0YXpGVjRrNHJpeTZrQ3JkUHdHdw?oc=5"
+      },
+      {
+        "title": "🔥 Mẹo chạy GTA VI thiết bị lạ",
+        "desc": "Cộng đồng game thủ vừa tìm ra một phương thức trải nghiệm độc đáo cho tựa game bom tấn này. 🤯",
+        "detail": "Dù trò chơi chưa chính thức ra mắt trên mọi nền tảng truyền thống, sự sáng tạo của người hâm mộ không có giới hạn. Nhiều người đã thử sức với các thiết bị phần cứng không tưởng để giả lập hoặc kết nối chơi game. Thông tin này nhanh chóng thu hút hàng trăm nghìn lượt thảo luận trên các diễn đàn công nghệ lớn. Dù mang tính thử nghiệm giải trí là chính, nó cho thấy sức hút khủng khiếp của thương hiệu GTA trong lòng cộng đồng.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "23/12·Lag.vn",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVFFbzBsQjYxZ1pUZUo1blFQSDVhTHFMcHRfdHFOV2YxdlNwSHRwT01aOXZzOHViYjZ4VFVwTm1na3JjX0xnaHJtQjYxVE1QUVhmSzZ2cmdrdTJ1MGZPRWkzdER6NkZ3V0haZWFXYjFfNU5CWnJ2TkFMdlFxYmRRUW9vSU5NUkdZSjFKYWdETUVpSEJrU2Nza0JEZzN5LVJqemfSAaABQVVfeXFMUDJXcFVKNW1IcWtTZnphZjRLS1ZpcTBFRk5vamlnbUo4WDh4YnhnUjBHNzBuRV8xb1ZNc2Qzc0lOOERzakV5WmxDNFdVUEdFcVNhbGI4Vmk0QVk1OGtRazJVMnBXdVIxODlocGowVnFLZ21rSXZsVzJjX3RsZElaZXBXLXI4bnloelVkZUFiSGJXUjgxMGp5M0NRaVExMkFfUg?oc=5"
+      },
+      {
+        "title": "⚔️ TSW tạo bất ngờ lớn năm 2026",
+        "desc": "Đội tuyển TSW vừa có một năm thi đấu cực kỳ thăng hoa khi vượt qua nhiều ông lớn làng LMHT. 🌟",
+        "detail": "Thành tích này khiến giới chuyên môn và người hâm mộ không khỏi ngỡ ngàng trước phong độ ổn định của đội. Họ đã đánh bại hàng loạt tên tuổi sừng sỏ từ khu vực LCK cũng như các đối thủ mạnh tại Trung Quốc. Sự tiến bộ vượt bậc về chiến thuật lẫn kỹ năng cá nhân là chìa khóa giúp họ viết nên câu chuyện cổ tích trong năm. Đây hứa hẹn sẽ là cú hích lớn để họ tự tin bước vào mùa giải mới với nhiều kỳ vọng từ người hâm mộ nước nhà.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "24/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3VOTUNXQTVCTTdRdjF6Q3pZcHliZkEyemx6U3B4RGlRZzdMZ3dKQi1ibE1qM2VpRGhuR3pILVJ2NVlhZGl3M1RYZXozdVRSUEJaN3pWRmx5ZDFLdmpRLVZ4bUIyOFo2V3ZFMm9Sd1ZuMXlibE1oVm5OUTlTZUxOaTF4R2dXSENQdnJzMTF2WUJPWm5ZZlZjMURYZ0dIWGVzcS1RbktPM0h3NUVLS2F3?oc=5"
+      },
+      {
+        "title": "🗡️ Hollow Knight Silksong mở rộng",
+        "desc": "Tựa game phiêu lưu hành động đình đám tiếp tục nhận được những đánh giá tích cực từ giới phê bình. ✨",
+        "detail": "Bản mở rộng mới mang đến nhiều thử thách cam go cùng hệ thống bản đồ rộng lớn hơn cho người chơi khám phá. Cảm giác chiến đấu dồn dập cùng âm nhạc ma mị tiếp tục là điểm sáng giữ chân game thủ hàng giờ liền. Đội ngũ phát triển đã chăm chút từng chi tiết nhỏ để nâng cao trải nghiệm khám phá thế giới ngầm kỳ bí. Tựa game tiếp tục khẳng định vị thế vững chắc trong dòng game Indie suốt thời gian qua.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "22/12·trainghiemso.vn",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKSWZsaWZUNEVqWTRzNWVsb2Y1bDZxSGY5WmtlMF9TRWY3UFdKMU5WYWJHalhidkdoSHowZlU3ajM1Y3pCU1RNd0plR1JQbHhGLTl2TGY3X09SUGNTdXZWZ2xQUDIwM3Jfa0x4M3N0bkF4aW9PNXN3?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "⭐ Lisa tỏa sáng rực rỡ năm 2026",
+        "desc": "Thành viên nhóm BLACKPINK tiếp tục khẳng định vị thế biểu tượng thời trang hàng đầu châu Á. 👑",
+        "detail": "Phong cách táo bạo và gu thẩm mỹ đỉnh cao giúp cô vượt qua nhiều tên tuổi lớn để giành danh hiệu sao mặc đẹp nhất năm. Những bộ cánh cắt xẻ tinh tế luôn trở thành tâm điểm chú ý mỗi khi cô xuất hiện tại các sự kiện quốc tế. Giới mộ điệu không tiếc lời ca ngợi khả năng biến hóa đa dạng trong mọi tạo hình của nữ nghệ sĩ. Đây là thành quả xứng đáng cho những nỗ lực không ngừng nghỉ trong việc định hình phong cách cá nhân.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/lisa-la-sao-chau-a-mac-dep-nhat-nam-2026-5160109.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/lisa-1798184952.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QxrFz46R5L68V8_sBA7OjA"
+      },
+      {
+        "title": "🎵 Điểm mặt 10 gương mặt Gen Z nhạc Việt",
+        "desc": "Làng nhạc Việt năm qua ghi nhận sự bứt phá mạnh mẽ của thế hệ nghệ sĩ trẻ tài năng đầy triển vọng. 🎤",
+        "detail": "Dẫn đầu các bảng xếp hạng nghe nhạc là những cái tên quen thuộc như Dangrangto hay Quang Hùng MasterD. Các bạn trẻ không ngần ngại thử nghiệm dòng nhạc mới, kết hợp giữa truyền thống và hiện đại để tạo dấu ấn riêng. Phương Mỹ Chi cũng gây tiếng vang lớn khi làm mới các chất liệu dân ca quen thuộc với khán giả trẻ. Sự đổ bộ của thế hệ Gen Z đang mang lại làn gió tươi mới và sức sống bền bỉ cho thị trường âm nhạc trong nước.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/10-guong-mat-gen-z-noi-bat-nhac-viet-2026-5159937.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/top-1-1798163861.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=FQ2JvW7U0Jj-4lq-0F6hjg"
+      },
+      {
+        "title": "🎄 Jisoo khuấy đảo thảm đỏ Giáng sinh",
+        "desc": "Nữ thần tượng nhà BLACKPINK lập tức chiếm trọn spotlight tại sự kiện âm nhạc cuối năm. ✨",
+        "detail": "Xuất hiện trong đêm hội giải trí lớn, Jisoo ghi điểm tuyệt đối nhờ nhan sắc ngọt ngào và vóc dáng thon gọn. Dù chỉ là những bức ảnh chụp cam thường từ người hâm mộ, góc nghiêng thần thánh của cô vẫn khiến cõi mạng dậy sóng. Bộ trang phục vừa quyến rũ vừa thanh lịch giúp cô nàng nổi bật giữa dàn sao đình đám. Khoảnh khắc này nhanh chóng đạt hàng triệu lượt tương tác trên khắp các nền tảng mạng xã hội.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "25/12·Kênh 14",
+        "url": "https://kenh14.vn/jisoo-blackpink-can-quet-tham-do-ngay-giang-sinh-sexy-khoe-chan-dai-non-na-visual-cam-thuong-cuc-cuon-215261225150105394.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798185390334-1798185390982154442189-0-0-400-640-crop-17981855269982093402467.gif"
+      },
+      {
+        "title": "🎧 Cuộc khẩu chiến âm nhạc giữa SlimV và chuyên gia",
+        "desc": "Cộng đồng mạng đang bàn tán xôn xao trước màn tranh luận thẳng thắn giữa hai tên tuổi lớn. 🔥",
+        "detail": "Phát ngôn liên quan đến chuyên môn âm nhạc của TS. Phạm Hy Hiếu đã vấp phải phản hồi không khoan nhượng từ nhà sản xuất âm nhạc SlimV. Sự việc nhanh chóng lan rộng và trở thành chủ đề nóng thu hút sự quan tâm của giới nghệ sĩ lẫn khán giả. Nhiều người bày tỏ sự chú ý trước góc nhìn chuyên môn đa chiều từ hai phía trong ngành công nghiệp âm nhạc. Câu chuyện vẫn chưa có dấu hiệu hạ nhiệt khi các diễn đàn âm nhạc liên tục đưa ra mổ xẻ phân tích.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "25/12·Kênh 14",
+        "url": "https://kenh14.vn/phat-ngon-cua-ts-pham-hy-hieu-khien-ca-lang-nhac-day-song-slimv-phan-phao-thang-mat-215261225093330955.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798165885798-1798165886445769775592.gif"
+      },
+      {
+        "title": "🎬 Emily In Paris mùa 6 gây tranh cãi lớn",
+        "desc": "Phần mới nhất của series phim đình đám tiếp tục vấp phải nhiều ý kiến trái chiều từ khán giả toàn cầu. 🍿",
+        "detail": "Ra mắt đúng dịp nghỉ lễ cuối năm, bộ phim nhanh chóng leo lên top thịnh hành nhưng đi kèm không ít lời chê bai. Nhân vật chính bị một số khán giả nhận xét là có diễn biến tâm lý gây ức chế và thiếu điểm nhấn mới mẻ. Trái lại, các tuyến nhân vật phụ lại cứu vớt phần nào tổng thể nhờ nét duyên dáng và phong cách thời trang ấn tượng. Dù gây tranh cãi lớn về nội dung, sức hút thương mại của thương hiệu này vẫn chưa hề suy giảm.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "25/12·Kênh 14",
+        "url": "https://kenh14.vn/dang-hot-emily-in-paris-6-nhu-cuc-hinh-tra-tan-khan-gia-nu-chinh-bi-che-bai-cay-nghiet-nu-phu-cuu-ca-phim-215261225090857843.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798164388780-17981643904461772997468-0-65-419-735-crop-1798164408427956287115.jpg"
+      }
+    ],
+    "gamedev": [
+      {
+        "title": "🕹️ rehan-remade/universal-modder",
+        "name": "rehan-remade/universal-modder",
+        "url": "https://github.com/rehan-remade/universal-modder",
+        "stars": "10.3K+",
+        "desc": "Công cụ tích hợp Claude Code giúp mod hầu như mọi tựa game PC thông qua AI. 🤖",
+        "detail": "Dự án cung cấp bộ kỹ năng, công cụ và kết nối Model Context Protocol để trợ lý ảo hỗ trợ toàn diện việc tinh chỉnh game. Bạn có thể dùng AI để phân tích mã nguồn, tạo tài sản 3D, âm thanh hoặc kiểm tra trực tiếp trong game. Bộ công cụ hỗ trợ Python, phù hợp cho lập trình viên thích khám phá chiều sâu kỹ thuật game. Đây là bước tiến thú vị trong việc ứng dụng trí tuệ nhân tạo vào quy trình mod game cá nhân.",
+        "reason": "Công cụ đột phá giúp tự động hóa quá trình mod game PC bằng trợ lý AI Claude.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 10.3K+ · GitHub"
+      },
+      {
+        "title": "🕹️ CoplayDev/unity-mcp",
+        "name": "CoplayDev/unity-mcp",
+        "url": "https://github.com/CoplayDev/unity-mcp",
+        "stars": "17.0K+",
+        "desc": "Cầu nối thông minh kết nối trực tiếp trợ lý AI với Unity Editor để tự động hóa tác vụ. 🔌",
+        "detail": "Thư viện C# này cung cấp khả năng điều khiển toàn diện cho LLM để quản lý tài sản, chỉnh sửa cảnh và viết kịch bản trong Unity. Các lập trình viên có thể tiết kiệm hàng giờ thao tác thủ công nhờ khả năng tự động hóa mượt mà. Dự án tích hợp hoàn hảo với các môi trường quen thuộc như Claude, Cursor hay GitHub Copilot. Rất đáng thử cho các team indie muốn tăng tốc độ phát triển game trên nền tảng Unity.",
+        "reason": "Giúp tối ưu hóa năng suất làm việc với Unity Editor thông qua trợ lý AI thông minh.",
+        "tag": "mcp",
+        "tagLabel": "🔌 MCP",
+        "source": "⭐ 17.0K+ · GitHub"
+      },
+      {
+        "title": "🕹️ HarukiExplorer/TsubuNova",
+        "name": "HarukiExplorer/TsubuNova",
+        "url": "https://github.com/HarukiExplorer/TsubuNova",
+        "stars": "373",
+        "desc": "Trình chỉnh sửa hiệu ứng hình ảnh 3D chạy trực tiếp ngay trên trình duyệt web. 🎨",
+        "detail": "Công cụ mã nguồn mở này cho phép kết hợp các hạt hiệu ứng và shader một cách trực quan ngoại tuyến. Người dùng có thể xuất dữ liệu sang Unreal Engine, Unity, Godot hoặc dạng chuỗi hình ảnh PNG linh hoạt. Hệ thống hỗ trợ tùy chọn mở rộng qua giao thức MCP tích hợp AI tiện lợi. Đây là lựa chọn tuyệt vời cho các nghệ sĩ VFX và lập trình viên muốn thiết kế hiệu ứng nhanh gọn.",
+        "reason": "Trình chỉnh sửa VFX 3D trực quan trên nền web hỗ trợ đa engine cực kỳ tiện lợi.",
+        "tag": "asset",
+        "tagLabel": "🎨 ASSET",
+        "source": "⭐ 373 · GitHub"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "dayLabel": "Thứ Năm",
     "dateLabel": "24/12/2026",
