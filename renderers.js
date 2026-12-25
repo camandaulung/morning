@@ -43,11 +43,14 @@ function shortHash(value) {
   return (hash >>> 0).toString(36);
 }
 
+// Sections of the weekly and monthly rollups (not topics, so not in config.json).
+const ROLLUP_LABELS = { highlights: 'Tin nổi bật', topNews: 'Tin nổi bật', topRepos: 'Repo nổi bật', topGaming: 'Game nổi bật' };
+
 function topicMeta(field) {
   const config = TOPICS[field] || {};
   return {
     field,
-    label: stripLeadingSymbols(config.section_label || field.replace(/([A-Z])/g, ' $1').replace(/^./, char => char.toUpperCase()))
+    label: stripLeadingSymbols(config.section_label || ROLLUP_LABELS[field] || field.replace(/([A-Z])/g, ' $1').replace(/^./, char => char.toUpperCase()))
   };
 }
 

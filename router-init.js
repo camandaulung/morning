@@ -318,13 +318,9 @@ function applyConfig(config) {
 
 // Cheap change signature — skips a redundant re-render (and its flicker/scroll reset)
 // when revalidation returns data identical to what is already painted.
+// Only the newest entry of each file ever changes, so compare its content, not its size.
 function dataSig(daily, weekly, monthly) {
-  const first = (daily && daily[0]) || {};
-  const firstItems = Object.values(first).reduce((n, v) => n + (Array.isArray(v) ? v.length : 0), 0);
-  return [
-    (daily || []).length, first.date || '', firstItems, first.eveningNotified ? 1 : 0,
-    (weekly || []).length, (monthly || []).length
-  ].join('|');
+  return JSON.stringify([daily, weekly, monthly].map(list => [(list || []).length, (list || [])[0]]));
 }
 
 // Set once the reader intentionally navigates (see hashchange listener), so a fresh
@@ -382,8 +378,9 @@ async function init() {
   try { localStorage.removeItem(DATA_CACHE_PREFIX + ARCHIVE_PATH); } catch (_) {}
 
   // Config: instant from cache, revalidate in the background (title / topic labels).
-  applyConfig(readCache('config.json'));
-  fetchJson('config.json').then(applyConfig).catch(() => {});
+  const cachedConfig = readCache('config.json');
+  applyConfig(cachedConfig);
+  const configReady = fetchJson('config.json').then(applyConfig).catch(() => {});
 
   const cachedLatest = readCache(LATEST_PATH);
   let daily = hasCards(cachedLatest) ? cachedLatest : [];
@@ -409,6 +406,8 @@ async function init() {
     fresh = await fetchJson(ARCHIVE_PATH, { required: !daily.length, persist: false });
     archiveLoaded = hasCards(fresh);
   }
+  // First visit: without the config the topics would be painted with raw field names.
+  if (!cachedConfig) await configReady;
   if (hasCards(fresh)) {
     daily = fresh;
     paint({ forceLatest: true });

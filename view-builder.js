@@ -12,7 +12,7 @@ function buildViews(daily, weekly, monthly) {
 
   const weeklyByKey = {};
   (weekly || []).forEach(summary => {
-    if (summary.fromDate) weeklyByKey[monthWeekKey(summary.fromDate)] = summary;
+    if (summary.toDate) weeklyByKey[weekSummaryKey(summary.toDate)] = summary;
   });
 
   const weekKeys = Object.keys(weekGroups).sort().reverse();
@@ -259,7 +259,7 @@ function renderSelectedReader() {
     const isRead = UI.readIds.has(row.dataset.storyId);
     row.classList.toggle('active', selected);
     row.classList.toggle('read', isRead);
-    row.toggleAttribute('aria-current', selected);
+    if (selected) row.setAttribute('aria-current', 'true'); else row.removeAttribute('aria-current');
     if (candidate) row.setAttribute('aria-label', `${candidate.title} · ${isRead ? 'Đã đọc' : 'Chưa đọc'}`);
   });
   updateMarkAllButton();

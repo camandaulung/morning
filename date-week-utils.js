@@ -2,7 +2,8 @@
 
 const MONTHS_VI = ['','Tháng 1','Tháng 2','Tháng 3','Tháng 4','Tháng 5','Tháng 6','Tháng 7','Tháng 8','Tháng 9','Tháng 10','Tháng 11','Tháng 12'];
 
-function todayStr() { return new Date().toISOString().slice(0,10); }
+// Vietnam date (UTC+7, no DST) — card dates are Vietnam dates.
+function todayStr() { return new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0,10); }
 function monthKey(s) { return s.slice(0,7); }
 function monthLabelVi(key) { const [y,m]=key.split('-'); return `${MONTHS_VI[parseInt(m,10)]}/${y}`; }
 
@@ -24,6 +25,13 @@ function monthWeekRange(key) {
   const endDay   = (w === 5) ? lastDay : Math.min(w * 7, lastDay);
   const pad = n => String(n).padStart(2,'0');
   return {from: `${ym}-${pad(startDay)}`, to: `${ym}-${pad(endDay)}`};
+}
+// A weekly digest runs Monday–Sunday and can straddle two slots: file it under the
+// slot of its Thursday, which holds at least four of its days.
+function weekSummaryKey(toDate) {
+  const d = new Date(`${toDate}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + 3 - (d.getUTCDay() + 6) % 7);
+  return monthWeekKey(d.toISOString().slice(0,10));
 }
 function weekLabelText(key) {
   const r = monthWeekRange(key);
