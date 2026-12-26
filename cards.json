@@ -1,5 +1,284 @@
 [
   {
+    "date": "2026-12-26",
+    "dayLabel": "Thứ Bảy",
+    "dateLabel": "26/12/2026",
+    "vietnam": [
+      {
+        "title": "🚦 17 km Vành đai 3 trên cao cho phép ô tô chạy từ 28/12",
+        "desc": "Từ 9h ngày 28/12, ô tô có thể lưu thông trên 17 km tuyến Vành đai 3 trên cao với tốc độ tối đa 80 km/h.",
+        "detail": "Các phương tiện ô tô cá nhân sẽ được phép di chuyển với tốc độ từ 60-80 km/h trên đoạn tuyến vừa hoàn thành. Tuy nhiên, xe tải có khối lượng chuyên chở trên 1,5 tấn và xe khách trên 16 chỗ vẫn bị cấm lưu thông để bảo đảm an toàn giao thông và tải trọng. Việc đưa vào vận hành phân đoạn này được kỳ vọng sẽ giải tỏa lượng lớn áp lực giao thông cho khu vực cửa ngõ.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "26/12/2026·VnExpress",
+        "url": "https://vnexpress.net/oto-di-the-nao-khi-17-km-vanh-dai-3-tren-cao-thong-xe-5160133.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/12JPG-1798174127-5893-1798174133.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=1T-d2nJH2fYyA6F8rF4Ytg"
+      },
+      {
+        "title": "💼 Gen Y2 đang gánh thêm 16% khối lượng công việc",
+        "desc": "Nhân sự thế hệ Y2 (sinh năm 1990-1996) đang là lực lượng chịu nhiều áp lực nhất khi các doanh nghiệp đẩy mạnh tái cấu trúc.",
+        "detail": "Theo khảo sát nhân sự mới nhất, nhóm nhân sự gen Y2 đang phải kiêm nhiệm thêm trung bình 16% công việc so với trước. Mức độ 'gánh việc' này cao gấp rưỡi so với lực lượng lao động gen Z trong cùng tổ chức. Nguyên nhân xuất phát từ việc các công ty tinh gọn bộ máy cấp trung, buộc lực lượng nhân sự có kinh nghiệm cứng cáp phải đảm nhận thêm vai trò quản lý lẫn vận hành.",
+        "tag": "society",
+        "tagLabel": "🏙️ XÃ HỘI",
+        "source": "26/12/2026·VnExpress",
+        "url": "https://vnexpress.net/nhan-su-gen-y-dang-phai-om-viec-nhieu-hon-5160248.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/1784556058217d5d90a67a519743b1-7625-4909-1798190223.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HNvgHHAoft7MWaC9kulooA"
+      },
+      {
+        "title": "✈️ Kiều bào nợ thuế gốc dưới 50 triệu được tạm dừng hoãn xuất cảnh",
+        "desc": "Chính phủ vừa chính thức tạm ngưng áp dụng biện pháp hoãn xuất cảnh với người nợ thuế gốc nhỏ và bị mạo danh.",
+        "detail": "Quy định mới mở đường tháo gỡ khó khăn cho nhiều kiều bào và cá nhân bị mạo danh đăng ký thuế. Cụ thể, trường hợp có số tiền nợ thuế gốc dưới 50 triệu đồng sẽ được gỡ hoãn xuất cảnh đến hết tháng 6/2028. Đối với các khoản nợ thuế gốc từ 50 triệu đồng trở lên, cơ quan chức năng tạm ngưng biện pháp này trong 180 ngày để phục vụ việc rà soát lại nghĩa vụ thuế.",
+        "tag": "tax",
+        "tagLabel": "💸 THUẾ",
+        "source": "25/12/2026·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/chinh-thuc-go-vuong-tam-hoan-xuat-canh-cho-kieu-bao-nguoi-no-thue-100261225231647934.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/18/tam-hoan-xuat-canh-vi-nghia-vu-thue-17949878148971829942809-1797309190313862559600-8-0-464-730-crop-17975856547011909892145.png"
+      },
+      {
+        "title": "💼 Thưởng Tết Bình quân ở Hải Phòng tăng 11%, đạt 8,18 triệu đồng",
+        "desc": "Mức thưởng Tết Nguyên đán 2027 tại Hải Phòng ghi nhận sự tăng trưởng ổn định ở nhóm doanh nghiệp sản xuất.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "25/12/2026·VnExpress",
+        "url": "https://vnexpress.net/thuong-tet-o-hai-phong-tu-475-000-den-143-trieu-dong-5160325.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/25/1798196787719a5feac18378f346e6-7898-7759-1798203708.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4s-BfMkR8_M6t4vaUAXYUg"
+      }
+    ],
+    "finance": [
+      {
+        "title": "📈 HoSE chính thức phân loại 153 cổ phiếu vào bảng Prime Board",
+        "desc": "Từ ngày 28/12, 712 cổ phiếu niêm yết trên HoSE sẽ được chia tách rõ ràng thành hai bảng hàng đầu và tiêu chuẩn.",
+        "detail": "Sở Giao dịch Chứng khoán TP.HCM (HoSE) đã hoàn tất danh sách phân loại toàn bộ cổ phiếu thị trường. Bảng chính (Prime Board) quy tụ 153 mã cổ phiếu đáp ứng các tiêu chuẩn khắt khe về vốn hóa, thanh khoản và quản trị doanh nghiệp, trong đó có 22 mã mới chuyển sàn từ HNX. Các mã còn lại sẽ nằm trong bảng tiêu chuẩn (Standard Board), giúp nhà đầu tư định hình khẩu vị rủi ro rõ ràng hơn.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "26/12/2026·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/hose-chinh-thuc-cong-bo-153-co-phieu-vao-bang-chinh-co-nhung-ma-nao-100261226005226954.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/qdchungkhoanocbs12-1798220104809206123755-49-0-1649-2560-crop-17982206991232000758428.jpg"
+      },
+      {
+        "title": "💵 Dragon Capital dự báo chứng khoán 2027 vẫn có sóng dù lãi suất đi ngang",
+        "desc": "Quỹ đầu tư Dragon Capital cho rằng mặt bằng lãi suất tiền gửi năm 2027 sẽ khó giảm thêm nhưng chứng khoán vẫn hấp dẫn.",
+        "detail": "Theo phân tích từ Dragon Capital, lãi suất huy động ngân hàng sẽ duy trì trạng thái ổn định quanh mức hiện tại trong suốt năm 2027. Dù vậy, kênh chứng khoán vẫn giữ được sức hút mạnh mẽ nhờ đà tăng trưởng lợi nhuận của các doanh nghiệp niêm yết hồi phục. Định giá thị trường đang ở mức hợp lý sẽ là động lực thu hút dòng vốn cá nhân và tổ chức giải ngân.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "26/12/2026·CafeF",
+        "url": "https://cafef.vn/dragon-capital-du-bao-bat-ngo-ve-chung-khoan-nam-2027-1882612252213052.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/25/avatar1798211549219-17982115496962019680038.png"
+      },
+      {
+        "title": "📈 Ngân hàng An Bình nộp hồ sơ chuyển gần 1,8 tỷ cổ phiếu sang HoSE",
+        "desc": "ABBank dự kiến bước vào lộ trình rời sàn UPCoM để niêm yết chính thức toàn bộ cổ phiếu trên HoSE trong năm 2027.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "26/12/2026·CafeBiz",
+        "url": "https://cafebiz.vn/ong-vu-van-tien-va-hdqt-phe-duyet-trien-khai-dua-gan-18-ty-co-phieu-ngan-hang-an-binh-len-hose-176261226070055927.chn",
+        "image": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/26/avatar1798243209672-179824320999915209837.jpg"
+      }
+    ],
+    "tech": [
+      {
+        "title": "🚀 X mở tính năng viết bài viết dài cho toàn bộ tài khoản miễn phí",
+        "desc": "Mạng xã hội X (Twitter) vừa dỡ bỏ rào cản chi phí đối với tính năng đăng bài viết dạng báo chí (Articles).",
+        "detail": "Người dùng không cần trả phí đăng ký tài khoản X Premium vẫn có thể soạn thảo và xuất bản các bài viết Articles dung lượng lớn. Định dạng này hỗ trợ trình bày văn bản chuyên sâu, chèn hình ảnh, tệp GIF và video linh hoạt. Bước đi mới của X giúp người dùng tự do sáng tạo nội dung dài mà không gặp hạn chế ký tự như trước.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "25/12/2026·Tinh tế",
+        "url": "https://tinhte.vn/thread/x-cho-moi-tai-khoan-dang-bai-viet-dai-ke-ca-tai-khoan-mien-phi.4204255/",
+        "image": "https://imgproxy7.tinhte.vn/GEMlORLb2n8RVDdrsTyPib-awMnKOWgpY0qThZx29rw/w:400/plain/https://photo2.tinhte.vn/data/attachment-files/2026/12/9167174_anh-1-x-articles-tren-bang-tin.jpg"
+      },
+      {
+        "title": "🤖 Ngón tay cái robot thứ 3: Não người thích nghi chỉ sau thời gian ngắn",
+        "desc": "Nghiên cứu từ Đại học Cambridge khẳng định bộ não con người có khả năng điều khiển thiết bị chi giả robot kinh ngạc.",
+        "detail": "Thí nghiệm thực hiện trên hơn 100 người đeo thiết bị 'Third Thumb' (Ngón tay cái thứ ba) cho thấy hệ thần kinh phản hồi cực nhanh với các phản hồi cảm giác. Người dùng có thể cầm nắm đồ vật phức tạp hoặc thao tác đa nhiệm bằng một tay gần như ngay lập tức. Phát minh mở ra triển vọng lớn cho các thiết bị hỗ trợ vận động và tăng cường sức mạnh lao động trong tương lai.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "26/12/2026·Tinh tế",
+        "url": "https://tinhte.vn/thread/deo-them-ngon-cai-robot-nao-nguoi-gan-nhu-hieu-ngay-no-dang-cham-vao-cai-gi.4204252/"
+      },
+      {
+        "title": "⚠️ Hơn 1.000 tỷ USD rót vào AI nhưng người trẻ bắt đầu quay lưng",
+        "desc": "Khảo sát mới tại Mỹ chỉ ra làn sóng phản đối công nghệ AI gia tăng trong nhóm dân số dưới 30 tuổi.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "26/12/2026·GenK",
+        "url": "https://genk.vn/the-gioi-rot-nghin-ty-usd-vao-ai-nhung-khao-sat-moi-he-lo-phan-ung-bat-ngo-tu-nguoi-tre-16526122608143424.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/26/avatar1798247664553-1798247665247732288172.jpg"
+      }
+    ],
+    "trending": [
+      {
+        "title": "🔥 Hot trend ngôn ngữ Gen Z cuối năm",
+        "desc": "Những từ lóng mới như Chị Bờ Vai hay ăm chã húi đang phủ sóng khắp các nền tảng mạng xã hội.",
+        "detail": "Cuối năm chứng kiến sự xuất hiện của loạt từ lóng và cụm từ độc lạ được giới trẻ nhiệt tình lăng xê trong các video ngắn. Những cách gọi hài hước này nhanh chóng trở thành câu cửa miệng trong phần bình luận của cộng đồng mạng. Dù mang tính giải trí cao, một số cụm từ mang sắc thái khá lạ cũng khiến nhiều người lớn tuổi phải tò mò. Đây là cách thú vị để người trẻ tạo dấu ấn trước thềm năm mới.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "26/12·Hoa học trò",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaE45UFBhdlFkZHRlclZ0cEYxejZ3RW9Mby1wZHhWUjB3OFZKLWJ2dkppTERTNFlRbmZ2M3RFcURQejEzQzh2SmVqYU9xc1dJUTJqSFROaml1WXdMVTRBeEtGSWE1bk9famhwM0JHbmt0ZFZEZkxtOFdnQXhEeFMwQmJaWl9BelZTSXJ3NTlxV0diWHpyVnFKOUJVdFI3TWNXUUdNempxYXNKSHFFNHV0b201MG9uZTY5d2c?oc=5"
+      },
+      {
+        "title": "🎯 Nghề giúp việc cận Tết nâng cấp dịch vụ",
+        "desc": "Thị trường giúp việc dịp Tết 2027 cạnh tranh gay gắt khi đòi hỏi kỹ năng pha matcha hay cắm hoa nghệ thuật.",
+        "detail": "Thị trường lao động thời điểm cận Tết đang chứng kiến sự chuyển dịch thú vị khi nhu cầu tìm người giúp việc ngày càng khắt khe hơn. Không chỉ dọn dẹp nhà cửa thông thường, các cô giúp việc thời đại mới còn phải biết pha chế đồ uống theo gu trẻ hoặc cắm hoa bài trí không gian. Sự đổi mới này giúp nâng tầm chất lượng dịch vụ nhưng cũng đặt ra yêu cầu cao hơn về mức thù lao và kỹ năng mềm.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "26/12·Kênh 14",
+        "url": "https://kenh14.vn/thi-truong-giup-viec-can-tet-2027-canh-tranh-khong-chi-don-nha-con-biet-pha-matcha-cam-hoa-nhu-dau-hao-mon-thiet-ke-noi-that-dinh-215261225174013269.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/tet-2027-tay-nghe-nang-cap-pha-matcha-che-chu-nha-chua-sanh-cam-hoa-nhu-dau-hao-mon-thiet-ke-noi-that-dinh-luon-135036-179819-0-17-355-585-crop-1798195136889584029834.jpg"
+      },
+      {
+        "title": "📱 Dịch vụ trợ lý tốt nghiệp hot rần rần",
+        "desc": "Giới trẻ rộ mốt thuê trợ lý tốt nghiệp để lo trọn gói từ chụp ảnh, giữ đồ đến đón tiếp người thân.",
+        "detail": "Ngày lễ tốt nghiệp nay đã chuyên nghiệp hơn rất nhiều nhờ sự xuất hiện của dịch vụ trợ lý trọn gói cho tân cử nhân. Thay vì tự loay hoay, nhiều bạn trẻ sẵn sàng chi tiền triệu để thuê người hỗ trợ sắp xếp lịch trình và ghi lại khoảnh khắc đẹp. Mô hình này vừa tạo thêm việc làm thời vụ có thu nhập tốt cho sinh viên năng động, vừa giúp ngày vui thêm phần trọn vẹn.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "26/12·Thanh Niên",
+        "url": "https://thanhnien.vn/nghe-la-tro-ly-tot-nghiep-giup-ban-tre-kiem-tien-trieu-185261225202555315.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/25/ngay-tot-nghiep-voi-nhieu-thu-can-chuan-bi-nen-ban-tre-co-nhu-cau-tim-nguoi-de-ho-troanh-mai-quynh-179820497074310290751-108-0-1708-2560-crop-1798205025655388576350.jpg"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "💪 Mẹo squat ngược 30 giây từ Nhật Bản",
+        "desc": "Bài tập squat ngược diễn ra trong 30 giây đang thịnh hành giúp kích hoạt cơ bắp và hỗ trợ giảm cân cho dân văn phòng.",
+        "detail": "Xuất phát từ Nhật Bản, động tác squat ngược trong nửa phút mỗi ngày đang được chia sẻ nhờ tính tiện lợi và hiệu quả bất ngờ. Bài tập này tập trung tác động sâu vào nhóm cơ mông và chân, rất phù hợp với những người ít vận động do ngồi làm việc nhiều giờ liền. Dù không thể thay thế hoàn toàn các buổi tập nặng, đây là khởi đầu tốt để duy trì vóc dáng và cải thiện tuần hoàn.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "26/12·VnExpress",
+        "url": "https://vnexpress.net/bai-tap-squat-nguoc-30-giay-cua-nguoi-nhat-ho-tro-giam-3-kg-moi-thang-5159370.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/23/00-1798015788-3191-1798016901.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=t3MH-jtAUdewcoDXCb4DiQ"
+      },
+      {
+        "title": "✈️ 5 hành trình du lịch Trung Quốc không cần visa",
+        "desc": "Khách Việt có thể lên kế hoạch khám phá Hải Nam, Tây Song Bản Nạp hay Quảng Đông theo diện không cần visa.",
+        "detail": "Cơ hội xách balo lên và đi du lịch nước ngoài cuối năm nay trở nên dễ dàng hơn với các chính sách mở cửa mới. Du khách Việt Nam có thể tận dụng hình thức quá cảnh hoặc đi theo tour đoàn đến các địa danh nổi tiếng mà không cần thủ tục rườm rà. Đây là lựa chọn lý tưởng cho kỳ nghỉ ngắn ngày với chi phí hợp lý và cảnh sắc đa dạng.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "26/12·VnExpress",
+        "url": "https://vnexpress.net/5-hanh-trinh-du-lich-trung-quoc-khong-can-visa-5160037.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/25/screenshot-1798180172-8228-1798180520.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4TZ3Ky52kOmG1u40giSvHg"
+      },
+      {
+        "title": "🏨 Lô Lô Chải cháy phòng dịp Tết Dương lịch",
+        "desc": "Lượng khách đổ về ngôi làng cổ Lô Lô Chải tăng mạnh khiến nhiều homestay đã kín chỗ từ rất sớm.",
+        "detail": "Sức hút của các bản làng vùng cao phía Bắc chưa bao giờ hạ nhiệt, đặc biệt là Lô Lô Chải tại Hà Giang trong dịp nghỉ lễ sắp tới. Nhiều cơ sở lưu trú tại đây xác nhận đã nhận đơn đặt phòng từ đầu tháng và hiện không còn chỗ trống. Khách du lịch đến đây để tận hưởng không khí lạnh giá, check-in những ngôi nhà trình tường độc đáo và tìm khoảng lặng bình yên.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "26/12·VnExpress",
+        "url": "https://vnexpress.net/lo-lo-chai-kin-phong-toi-tet-du-lich-5160101.html"
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚽ Justin Hubner lọt top trung vệ xuất sắc Hà Lan",
+        "desc": "Tuyển thủ Indonesia Justin Hubner vinh dự nhận đề cử trung vệ hay nhất lượt đi giải vô địch quốc gia Hà Lan.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "26/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/tuyen-thu-indonesia-tung-ca-khia-cau-thu-viet-nam-duoc-de-cu-trung-ve-xuat-sac-nhat-ha-lan-100261226060713365.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/25/fortuna-sittard-vs-bayer-leverkusen-1754089288100169-17982387610381797965409-0-64-366-650-crop-17982398928921498106479.jpeg"
+      },
+      {
+        "title": "🔄 Điểm mặt bom xịt tại Ngoại hạng Anh mùa này",
+        "desc": "Báo chí Anh gọi tên các tân binh gây thất vọng lớn từ đầu mùa như Carlos Baleba hay Andrey Santos.",
+        "tag": "transfer",
+        "tagLabel": "🔄 CHUYỂN NHƯỢNG",
+        "source": "26/12·VnExpress",
+        "url": "https://vnexpress.net/10-ban-hop-dong-te-nhat-ngoai-hang-anh-mua-nay-5160326.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/25/Thumb-5x3-khong-chu-1798208633.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=rmL5GG8NDof3OWT94IV-8g"
+      },
+      {
+        "title": "⚽ Thách thức giữ top 100 FIFA của tuyển Việt Nam",
+        "desc": "Thầy trò HLV Kim Sang-sik đứng trước nhiệm vụ duy trì vị trí top 100 trước lễ bốc thăm vòng loại World Cup 2030.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "26/12·Thanh Niên",
+        "url": "https://thanhnien.vn/doi-tuyen-viet-nam-phai-giu-duoc-top-100-fifa-truoc-le-boc-tham-world-cup-2030-vff-dau-dou-185261226083718788.htm"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "📉 Game tệ nhất năm",
+        "desc": "Tựa game từng đạt 175.000 lượt wishlist bất ngờ nhận về phản hồi thất vọng từ cộng đồng. 🎮",
+        "detail": "Từng tạo được tiếng vang lớn và thu hút lượng quan tâm khổng lồ trước ngày phát hành, sản phẩm này lại vướng phải vô số lỗi kỹ thuật trầm trọng. Trải nghiệm thực tế của người chơi hoàn toàn trái ngược với những lời quảng cáo hào nhoáng ban đầu. Giới chuyên môn nhận định đây là bài học đắt giá cho các nhà phát triển trong việc quản lý kỳ vọng của cộng đồng.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "25/12·GameK",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOemxwYTNLcmdnQmstYzR2RW9WV0VwQ052Y1BQWkNJTklNeGJ3NDlJZWtBQmhtMml1LU9xeXVSV0JDWk81bk81WXlZMllMWWZNYWhNM0w4VW5EM2E0SnY1eW5FZzlXeW1qejJpZGFKenpMc3p4TlVzc3J5YTVxN3l5dTczT3Ztckp4OVMxbldnVFhrZHJ2RXphbVpsX3R5ZUJuZ3FDdmRGeVZBLU1LNHJ3TEVzOGcwUnNtSlBnM2RmTlMtZkJGUkhoUExDbXgwVkprQlE?oc=5"
+      },
+      {
+        "title": "🤖 Khoảnh khắc của Faker",
+        "desc": "Pha xử lý thần sầu của Quỷ vương khiến cả hệ thống trí tuệ nhân tạo phải chào thua. ⚡",
+        "detail": "Trong một phân tích gần đây về các tình huống đỉnh cao của Liên Minh Huyền Thoại, các công cụ hiện đại đã bất lực trước độ tinh tế của Faker. Thao tác xử lý tình huống diễn ra trong tích tắc, vượt qua cả mô hình dự đoán xác suất thông thường của máy tính. Điều này một lần nữa khẳng định đẳng cấp độc tôn và tư duy chiến thuật vượt thời gian của tuyển thủ kỳ cựu này.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "25/12·GameK",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONXpZWjNodjN1Uk1aMGo1ZFNFdWFUbTJOak5halN2UFcya0xUc09rUXRVMDJPRnZTWm1Md3FxWVlLLVRYSlc2Vzd3T1ZoeVRpUVFya0hYb3F2U3UwM1hYcWV4OEZEamJUcW1pZHVLS0tGMkxyOEU1alItM1kwTmlIU0JHSlpRQXg3ZF9hWFhUaTE3VHdRTTM4YTdqcW8xdm5VQ0NrTDRJTDRKcGpKZGlHTmdlRHJFUUJK?oc=5"
+      },
+      {
+        "title": "✨ Cosplay Yena cực đỉnh",
+        "desc": "Màn hóa thân thành nhân vật quen thuộc khiến người xem không khỏi trầm trồ khen ngợi. 📱",
+        "detail": "Cộng đồng game thủ Liên Quân Mobile đang truyền tay nhau bộ ảnh mới nhất của một cosplayer nổi tiếng trong tạo hình Yena. Tác phẩm được chăm chút tỉ mỉ từ trang phục chiến đấu đến thần thái sắc sảo mang lại cảm giác sống động như bước ra từ trò chơi. Sức hút của bộ ảnh nhanh chóng thu hút hàng chục nghìn lượt tương tác chỉ sau thời gian ngắn đăng tải.",
+        "tag": "mobile",
+        "tagLabel": "📱 MOBILE",
+        "source": "25/12·GameK",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQWVGZFpfLVU0X3EyU0IyY0NrSElneGdxSXJFVGpSMzJVbHdLbnRyck00VC1WcERzczRYWWQxR0dtRnpsdTVETnBTZ0pCdjE5OFBlWUpVdGdGS3BTWHZfOG9XaDMtR0hLcVlOV1lmRk9fN1g3ZDZ6YmtCcm1ObmU2R25ONzQtV1pSU001Wko0SmRpYmVHb2dN?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "❄️ Thời trang của Chu Châu",
+        "desc": "Nữ diễn viên nhiều lần vào top gương mặt đẹp nhất thế giới gây ấn tượng với phong cách thanh lịch. 👗",
+        "detail": "Xuất hiện trên đường phố trong trang phục thu đông, Chu Châu tiếp tục chứng minh gu thẩm mỹ tinh tế và đẳng cấp nhan sắc vượt thời gian. Các món đồ được phối hợp khéo léo vừa giữ ấm vừa tôn lên vóc dáng quyến rũ đặc trưng của cô. Người hâm mộ liên tục dành lời khen ngợi cho thần thái sang trọng và phong cách thời trang mang tính ứng dụng cao này.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "26/12·VnExpress",
+        "url": "https://vnexpress.net/trang-phuc-dao-pho-mua-dong-cua-sao-dep-nhat-trung-quoc-5160184.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/top-chu-chau-4-1798186870.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vzrNgJys5C5KCk50FFIfXA"
+      },
+      {
+        "title": "🎬 Bruce Willis kiên cường",
+        "desc": "Gia đình luôn sát cánh cùng tài tử Hollywood trong hành trình chống chọi với bệnh sa sút trí tuệ. ❤️",
+        "detail": "Sau khi giải nghệ vì lý do sức khỏe, ngôi sao loạt phim hành động đình đám đối mặt với việc dần mất khả năng giao tiếp. Vợ và các con đã nỗ lực tạo ra môi trường sống tích cực để duy trì sự kết nối tinh thần với ông mỗi ngày. Câu chuyện về tình cảm gia đình ấm áp này nhận được sự đồng cảm sâu sắc từ đông đảo khán giả trên toàn thế giới.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "25/12·VnExpress",
+        "url": "https://vnexpress.net/bruce-willis-song-chung-benh-sa-sut-tri-tue-5160008.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/25/bruce-va-con-gai-lon-rumer-179-6584-6838-1798191185.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=y5oarXlgl2-fuMmi7VEHgw"
+      },
+      {
+        "title": "🚗 Bi kịch của Go Kyung Pyo",
+        "desc": "Nam diễn viên Hàn Quốc đối mặt nguy cơ sụp đổ sự nghiệp vì sự cố say rượu lái xe. ⚠️",
+        "detail": "Sự việc lập tức vấp phải làn sóng chỉ trích dữ dội từ công chúng xứ kim chi ngay khi cơ quan cảnh sát tiếp nhận điều tra. Toàn bộ các dự án phim ảnh và lịch trình công việc sắp tới của nam tài tử đều bị hủy bỏ hoặc đình chỉ vô thời hạn. Đây tiếp tục là bài học cay đắng cho các nghệ sĩ khi vướng vào những lỗi lầm nghiêm trọng liên quan đến pháp luật.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "26/12·Kênh14",
+        "url": "https://kenh14.vn/dien-bien-moi-nhat-vu-go-kyung-pyo-say-ruou-lai-xe-co-nguy-co-danh-mat-su-nghiep-21526122522541795.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/chrome-capture-2026-11-24-2-1798213968933836681207-0-67-460-803-crop-1798213984342700280762.gif"
+      },
+      {
+        "title": "🏆 Oscar 2027 công bố danh sách",
+        "desc": "Bom tấn The Odyssey tạm dẫn đầu danh sách rút gọn với 7 hạng mục đề cử tiềm năng. 🎥",
+        "detail": "Viện Hàn lâm Khoa học và Nghệ thuật Điện ảnh Mỹ vừa hé lộ danh sách bước đầu cho mùa giải thưởng danh giá sắp tới. Trong đó, The Odyssey gây chú ý lớn khi xuất hiện ở nhiều hạng mục quan trọng nhờ chất lượng nghệ thuật xuất sắc. Cuộc đua năm nay hứa hẹn sẽ vô cùng khốc liệt khi có sự góp mặt của nhiều tác phẩm đình đám khác như Dune: Part Three.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "26/12·Kênh14",
+        "url": "https://kenh14.vn/oscar-2027-cong-bo-danh-sach-rut-gon-the-odyssey-dan-dau-voi-7-hang-muc-215261225165338427.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798192269807-1798192270235434317468.png"
+      },
+      {
+        "title": "💰 Ca sĩ giàu nhất Hàn Quốc",
+        "desc": "Vị trí quán quân khối tài sản khủng gọi tên nghệ sĩ sở hữu giá trị ước tính 3.119 tỷ đồng. 💎",
+        "detail": "Bảng thống kê tài chính giới nghệ sĩ Hàn Quốc ghi nhận con số ấn tượng từ một gương mặt hoạt động lâu năm trong ngành âm nhạc. Không chỉ thành công trên sân khấu, nhân vật này còn sở hữu tư duy đầu tư nhạy bén và nền tảng học thuật vững chắc. Thành tích này giữ vững vị thế độc tôn suốt nhiều năm qua mà chưa có đối thủ nào vượt qua.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "25/12·Kênh14",
+        "url": "https://kenh14.vn/giao-su-co-khi-so-huu-3119-ty-dong-la-ca-si-giau-nhat-han-quoc-2026-215261225205406539.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/25/avatar1798206711023-17982067112431142043238.png"
+      }
+    ],
+    "gamedev": []
+  },
+  {
     "date": "2026-12-25",
     "dayLabel": "Thứ Sáu",
     "dateLabel": "25/12/2026",
