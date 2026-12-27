@@ -1,5 +1,186 @@
 [
   {
+    "date": "2026-12-27",
+    "dayLabel": "Chủ Nhật",
+    "dateLabel": "27/12/2026",
+    "vietnam": [
+      {
+        "title": "🚦 Thang máy khách sạn rơi từ tầng 9, 7 người bị thương",
+        "desc": "Sự cố thang máy xảy ra tại một khách sạn ở Vũng Tàu khiến 7 du khách phải nhập viện cấp cứu chiều 26/12.",
+        "detail": "Vụ việc xảy ra khi thang máy chở 8 du khách bất ngờ mất kiểm soát và rơi tự do từ tầng 9 xuống tầng trệt. Hậu quả làm 7 người bị thương, trong đó có nhiều trường hợp phải chuyển lên bệnh viện tuyến trên để điều trị chuyên sâu. Cơ quan chức năng tỉnh Bà Rịa - Vũng Tàu đang phối hợp phong tỏa hiện trường, trích xuất dữ liệu và kiểm định kỹ thuật để làm rõ nguyên nhân. Sự việc gióng lên hồi chuông cảnh báo về công tác bảo trì, kiểm định định kỳ các thiết bị chịu tải trọng lớn tại các cơ sở lưu trú du lịch.",
+        "tag": "society",
+        "tagLabel": "🏙️ XÃ HỘI",
+        "source": "26/12·VnExpress",
+        "url": "https://vnexpress.net/thang-may-khach-san-bach-duong-vung-tau-roi-tu-tang-9-5160580.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/KhachsanBachDuongVungTau-17982-4758-6438-1798292543.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Od2JkIbmbzO-lAASmHgI0g"
+      },
+      {
+        "title": "💼 Hơn 140 cổ phiếu có tỷ suất cổ tức cao hơn lãi tiết kiệm",
+        "desc": "Thị trường ghi nhận hơn 140 mã cổ phiếu trả cổ tức hấp dẫn hơn lãi suất ngân hàng 12 tháng, thu hút nhà đầu tư trung dài hạn.",
+        "detail": "Trong bối cảnh lãi suất tiền gửi duy trì ở mức thấp, dòng tiền đầu tư đang có xu hướng dịch chuyển sang kênh cổ phiếu có tỷ suất cổ tức cao bằng tiền mặt. Thống kê cho thấy có hơn 140 doanh nghiệp đáp ứng tiêu chí này, tuy nhiên bộ lọc khắt khe chỉ ra chỉ có khoảng 47 mã vừa duy trì được mức sinh lời tốt vừa có đà tăng trưởng bền vững. Đây là nhóm tài sản phòng thủ đáng chú ý cho nhà đầu tư cá nhân trong chiến lược tích sản năm 2027. Dù vậy, chuyên gia vẫn khuyến nghị cần đánh giá kỹ dòng tiền kinh doanh thay vì chỉ nhìn vào tỷ suất cổ tức quá khứ.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "27/12·VnExpress",
+        "url": "https://vnexpress.net/hon-140-co-phieu-co-ty-suat-co-tuc-cao-hon-lai-tiet-kiem-5160473.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/26/wm1-wm1-cotuctren8thumbnail-179825-5936-6381-1798258552.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=3ANZXFo74sNcc2QCihStzw"
+      }
+    ],
+    "finance": [
+      {
+        "title": "💵 Doanh nghiệp chi hơn 11.000 tỷ mua lại trái phiếu trước hạn",
+        "desc": "Thị trường trái phiếu doanh nghiệp ghi nhận động thái xả dòng tiền lớn khi một đại gia bất động sản tất toán trước hạn.",
+        "detail": "Bất chấp nhiều khó khăn chung của nền kinh tế và thị trường bất động sản, một doanh nghiệp địa ốc vừa gây chú ý khi chi ra hơn 11.000 tỷ đồng để mua lại các lô trái phiếu trước hạn. Động thái này cho thấy nỗ lực tái cấu trúc tài chính, giảm thiểu áp lực nợ vay ngắn hạn và khôi phục niềm tin với nhà đầu tư trái chủ. Giới phân tích đánh giá đây là tín hiệu tích cực, phản ánh khả năng thanh khoản đang dần hồi phục ở một số chủ đầu tư có tiềm lực tài chính khỏe mạnh. Tuy nhiên, áp lực đáo hạn toàn ngành vẫn là yếu tố cần theo dõi sát trong giai đoạn quý I/2027.",
+        "tag": "realestate",
+        "tagLabel": "🏠 BĐS",
+        "source": "27/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/tin-tuc-sang-27-12-mot-doanh-nghiep-bat-dong-san-chi-hon-11000-ti-dong-mua-lai-trai-phieu-truoc-han-100261226164044347.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/26/qdi0568-1790813704011436725660-107-0-1707-2560-crop-17982894941421750816072.jpg"
+      }
+    ],
+    "tech": [
+      {
+        "title": "🤖 Bill Gates cảnh báo AI khiến nhân viên văn phòng mất việc",
+        "desc": "Tỷ phú Bill Gates dự báo trí tuệ nhân tạo sẽ tạo ra cú sốc lớn cho thị trường lao động văn phòng trong 4 năm tới.",
+        "detail": "Trong nhận định mới đây, nhà đồng sáng lập Microsoft chỉ ra rằng làn sóng tự động hóa và các mô hình AI tạo sinh sẽ thay đổi hoàn toàn cách vận hành của các doanh nghiệp. Nhóm nhân sự trẻ ở các vị trí sơ cấp và trung cấp trong khối văn phòng sẽ là đối tượng chịu ảnh hưởng trực tiếp và rõ rệt nhất. Thay vì lo sợ mất việc hoàn toàn, chuyên gia khuyến nghị người lao động cần chủ động nâng cao kỹ năng sử dụng công cụ AI để chuyển dịch từ thao tác thủ công sang giám sát hệ thống. Đây là bước chuẩn bị sống còn để duy trì lợi thế cạnh tranh trong kỷ nguyên công nghệ số.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "27/12·GenK",
+        "url": "https://genk.vn/bill-gates-canh-bao-ai-se-khien-nhan-vien-van-phong-mat-viec-trong-4-nam-toi-16526122708322634.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/27/avatar1798335137670-17983351379081459664247.png"
+      },
+      {
+        "title": "🚀 Apple chuẩn bị lập kỷ lục vốn hóa 6.000 tỷ USD",
+        "desc": "Tập đoàn công nghệ khổng lồ Apple đang tiến gần mốc vốn hóa lịch sử chưa từng có trên thị trường tài chính toàn cầu.",
+        "detail": "Nhờ đà tăng trưởng ổn định của dòng sản phẩm phần cứng và hệ sinh thái dịch vụ số, giá cổ phiếu Apple tiếp tục leo dốc mạnh mẽ trong những phiên giao dịch gần đây. Hãng công nghệ có trụ sở tại Cupertino đang đứng trước cơ hội trở thành doanh nghiệp đầu tiên trong lịch sử nhân loại đạt mức định giá thị trường 6.000 tỷ USD. Khoảng cách giữa Apple và các đối thủ bám đuổi như Nvidia hay Microsoft ngày càng được nới rộng. Thành tựu này minh chứng cho sức mạnh tài chính vững vàng và lòng trung thành của người dùng toàn cầu đối với thương hiệu Táo khuyết.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "27/12·GenK",
+        "url": "https://genk.vn/apple-sap-lap-ky-luc-vo-tien-khoang-hau-von-hoa-6000-ty-usd-165261227083753099.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/27/avatar1798335182712-1798335182943594208928.png"
+      }
+    ],
+    "trending": [
+      {
+        "title": "🎵 Trào lưu 'Chị Bờ Vai' và cụm từ 'khá niche' phủ sóng rầm rộ",
+        "desc": "Mạng xã hội những ngày cuối năm 2026 đang rộ lên phong cách xưng呼 'Chị Bờ Vai' cùng loạt từ vựng mới độc lạ.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "26/12·Hoa học trò",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaE45UFBhdlFkZHRlclZ0pEYxejZ3RW9Mby1wZHhWUjB3OFZKLWJ2dkppTERTNFlRbmZ2M3RFcURQejEzQzh2SmVqYU9xc1dJUTJqSFROaml1WXdMVTRBeEtGSWE1bk9famhwM0JHbmt0ZFZEZkxtOFdnQXhEeFMwQmJaWl9BelZTSXJ3NTlxV0diWHpyVnFKOUJVdFI3TWNXUUdNempxYXNKSHFFNHV0b2om50om50ong69wZw?oc=5"
+      },
+      {
+        "title": "❄️ Mốt 'Miêu đông' của giới trẻ: Trùm chăn dày ăn sủi cảo phơi tuyết",
+        "desc": "Trào lưu nghỉ dưỡng đông cực độc lạ đang khiến giới trẻ mê mẩn vì không cần đi xa vẫn có hình sống ảo tuyệt đỉnh.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "24/12·CafeBiz",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSVBDZEQ2QlZNb3BRLUpEcFZ6ME5heDRuUEtheXBQRnNxUnNTUWZBZlNEdlBnd1BlajJGck1fRG0tZlFidjJhS0F1SGRfU0pCd3JDZjQ2bUtrMWlJNFBXVmpfTVVKZXlOcXlpRjJYbTNfSFRVX3l2RkJCZ1FWZUwxYXpKa2EwT0Z1dXJJLVViLTZUUkNQWUthdTg0azhBRmplb1VpaVVVOWcwV3BzWGF4WTVacGpnb1RrRDVjY3Mxb2xGN1pGMER4WXBnQVFIaEVRUXV4MmtZVVJ6ZFlMVmthZUw5MC1SWkZuTk5xdl_mbkpEZC1sclNETkZGVGJ6Ul82bG9jN0h0aw?oc=5"
+      },
+      {
+        "title": "📱 Giới trẻ Mỹ săn lùng điện thoại 'cục gạch' để detox mạng xã hội",
+        "desc": "Xu hướng tìm lại sự bình yên đang khiến những chiếc điện thoại cơ bản trở thành món đồ công nghệ cực hot.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "22/12·Báo Dân trí",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaEVWcDNhSVE2M2xwR1MzX1ZCQ3BTOEtZSUZwS1BWSjZ6T1U0MjZTbW1adU9nMTc4TzI5X0FSbVo1ci0tTU1qcDFWRVBaV1Z6ZjVzY3lOMXBDU0cyelk4YU1qZF9OMEVKNVMyUFpiNzVmcVRxYnpxS1NWOTJ6RDZfZHY4VGlyNmNkUjZCek1odXE2WGdYVnhmWm9sQm81NnVCZHlMc0lUOG9IQXZiYWtyTXpuTjI0azd2TGdWSVlJb3NIMHc?oc=5"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "☕ Người bị tăng huyết áp có thực sự phải kiêng hẳn cà phê?",
+        "desc": "Chuyên gia y tế đưa ra góc nhìn khoa học giúp bạn thưởng thức tách cà phê buổi sáng mà vẫn an toàn cho tim mạch.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "27/12·VnExpress",
+        "url": "https://vnexpress.net/bi-tang-huyet-ap-co-can-kieng-ca-phe-5160527.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/image001-1798271078-9211-1798273596.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=w4bmSyImxx-atVIbYYVZqg"
+      },
+      {
+        "title": "🍲 Thói quen ăn món quá nóng có nguy cơ ảnh hưởng thực quản?",
+        "desc": "Cảnh báo từ bác sĩ về thói quen vừa gắp thức ăn ngay khi vừa sôi trong các buổi ăn lẩu ngày đông.",
+        "detail": "Thời tiết lạnh khiến các món lẩu hay súp nóng trở thành lựa chọn hàng đầu, nhưng ăn thức ăn ở nhiệt độ trên 65 độ C có thể gây tổn thương niêm mạc thực quản. Việc bị bỏng lặp đi lặp lại nhiều lần làm tăng nguy cơ viêm nhiễm mãn tính. Bạn nên chờ thức ăn nguội bớt vài phút trước khi thưởng thức để bảo vệ sức khỏe hệ tiêu hóa.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "27/12·VnExpress",
+        "url": "https://vnexpress.net/an-mon-qua-nong-co-bi-ung-thu-5159259.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/24/anvatHN-huongchiVNE-3-8019-164-2532-3149-1798078216.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=aQsGJ-YdcChKMvwfEbHBhQ"
+      },
+      {
+        "title": "🌄 Bakhan - Điểm săn mây đẹp như mơ ngay gần Hà Nội",
+        "desc": "Chỉ cách Hà Nội 130 km, vùng Bakhan trên hồ Hòa Bình đang là tọa độ trốn khói bụi cực chill.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "27/12·VnExpress",
+        "url": "https://vnexpress.net/san-may-tren-ho-hoa-binh-5159566.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/25/955798631-n-1798193778.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TIHXu10nMToPjRRuJJAwcQ"
+      }
+    ],
+    "sports": [],
+    "gaming": [
+      {
+        "title": "🎯 Đột Kích tiếp tục đồng hành cùng EWC 2027",
+        "desc": "Tựa game bắn súng huyền thoại Đột Kích (Crossfire) chính thức xác nhận sự góp mặt tại Esports World Cup 2027.",
+        "detail": "Sau màn thể hiện thành công và nhận được sự quan tâm lớn từ cộng đồng esports toàn cầu, Đột Kích tiếp tục duy trì vị thế của mình tại đấu trường Esports World Cup 2027. Sự kiện này khẳng định sức sống bền bỉ của tựa game FPS kinh điển này trên bản đồ thể thao điện tử thế giới. Các đội tuyển Việt Nam hứa hẹn sẽ có thêm cơ hội cọ xát và tranh tài ở cấp độ quốc tế trong năm tới.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "25/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkRjXzBOakdZRlBQWmd6V0FYWXNoa3kzZlFuQ1prS0dFUHBsOHNkbkpmYmFDbDRYVTdMR3Z5VmVzUVo4MUt1RWVCMVdmTGdMME5KVEpTVWhBblZKVGtfcVFoczZLYzZhcHZhV2QtVEM5UFRpM29oRlI1V3A1V2xZUWFjVHpZejJfZ3c?oc=5"
+      },
+      {
+        "title": "✨ Dragon Ball hé lộ tạo hình hiếm của Goku",
+        "desc": "Bức ảnh phác thảo diện mạo hiếm thấy của Goku trong tác phẩm 39 năm tuổi của cố tác giả Toriyama vừa được công bố.",
+        "detail": "Cộng đồng người hâm mộ Bảy Viên Ngọc Rồng vừa được dịp xôn xao khi một bản vẽ hiếm hoi của Goku xuất hiện. Đây là tài liệu quý giá ghi lại nét vẽ từ những năm đầu phát triển thương hiệu của cố tác giả Akira Toriyama. Sự kiện này mang lại nhiều cảm xúc cho các fan lâu năm của bộ truyện cũng như loạt game ăn theo.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "23/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSkpzb2ZCSGxkaE1QUTFuWG12bWR1YWJLblBBVjM3Q2I3WXpmaS1FWGFWd0ZkUVozSjE3SnVwTnMtN3NfZXV3ZFFuRWZkQnNISWFPZUZFQ3luTXpjMVlCQ0FHV0IzZTI4R21XNFpUZ0VFNXNWczBFZkktSDZkZkY0eG1QM1pOaE9hU1NlOFIxQnl0eXJWb19qeGZMVDBtZ3o0RXBua3lBaDgtYWtRcXVKeUZwbkdqeHdyaThBU1BCN0UyeGs?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "🎭 Ba gương mặt xuất sắc bước vào Chung kết Ca sĩ mặt nạ 2026",
+        "desc": "Khỉ Xù Mì, Báo Berry và Mad Long chính thức ghi tên mình vào đêm tranh tài cuối cùng của Ca sĩ mặt nạ 2026.",
+        "detail": "Trải qua vòng Bán kết đầy kịch tính, chương trình đã tìm ra 3 mascot xuất sắc nhất tranh cúp vô địch. Cậu Tư Lành (ca sĩ Phạm Anh Duy) đã phải dừng chân đầy tiếc nuối trong sự vỗ tay của khán giả. Đêm chung kết hứa hẹn sẽ mang đến những màn bùng nổ âm nhạc cùng các tiết mục lộ diện gây bất ngờ.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "27/12·VnExpress",
+        "url": "https://vnexpress.net/ba-ung-vien-vao-chung-ket-ca-si-mat-na-2026-5160616.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/27/ngvinQunquncasmtn2026-17983252-5196-6351-1798325842.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TB3WUW1kGaWrwZPgkiJNUA"
+      },
+      {
+        "title": "🎬 Diễn viên gốc Hà Nội lộ diện trong hậu trường Avengers: Doomsday",
+        "desc": "Nam diễn viên Tiến Hoàng chia sẻ khoảnh khắc hậu trường bom tấn Marvel và bật lộ anh đảm nhận tới 2 vai trò.",
+        "detail": "Sự xuất hiện của gương mặt gốc Việt trong siêu phẩm Avengers: Doomsday đang thu hút nhiều sự chú ý của người hâm mộ điện ảnh trong nước. Tiến Hoàng tiết lộ anh không chỉ tham gia diễn xuất mà còn đảm nhận vai trò chỉ đạo/thực hiện các màn stunt kỹ thuật cao. Những hình ảnh nét căng từ hậu trường cho thấy sự chuẩn bị công phu cho bom tấn Marvel này.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "27/12·Kênh14",
+        "url": "https://kenh14.vn/hau-truong-net-cang-cua-dien-vien-goc-ha-noi-dong-avengers-doomsday-tiet-lo-han-2-vai-tro-trong-phim-215261226234819765.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/26/avatar1798303411399-1798303412086690598517-16-53-402-671-crop-17983034621502005571996.gif"
+      },
+      {
+        "title": "👑 Nữ NSƯT 39 tuổi tốt nghiệp thủ khoa Thạc sĩ",
+        "desc": "Nữ nghệ sĩ xinh đẹp hoàn thành xuất sắc luận văn thạc sĩ chuyên ngành Nghệ thuật Điện ảnh - Truyền hình sau 3 năm miệt mài.",
+        "detail": "Vừa duy trì hoạt động nghệ thuật vừa kiên trì theo học, nữ NSƯT đã chính thức bảo vệ thành công luận văn loại xuất sắc với vị trí thủ khoa. Đây là thành quả xứng đáng cho nỗ lực không ngừng nghỉ ở tuổi 39 của cô. Sự kiện nhận được nhiều lời chúc mừng từ đồng nghiệp và người hâm mộ.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "27/12·Kênh14",
+        "url": "https://kenh14.vn/nu-nsut-xinh-dep-vua-tot-nghiep-thu-khoa-thac-si-o-tuoi-39-la-ai-215261226180414969.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/26/avatar1798282844166-1798282844820184529966.jpeg"
+      },
+      {
+        "title": "👗 Tăng Thanh Hà khoe phong cách thanh lịch tại sự kiện",
+        "desc": "Ngọc nữ màn ảnh Việt tiếp tục chứng minh gu thời trang đẳng cấp với các thiết kế cổ điển và ánh kim.",
+        "detail": "Mỗi lần xuất hiện trước công chúng, Tăng Thanh Hà đều thu hút ánh nhìn nhờ phong cách thời trang tối giản nhưng tinh tế. Từ đầm ren cổ điển đến váy ánh kim sang trọng, cô luôn biết cách làm nổi bật thần thái quyến rũ. Các outfit của cô tại các triển lãm và sự kiện công chiếu phim liên tục trở thành chủ đề bàn luận của giới mộ điệu.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "27/12·VnExpress",
+        "url": "https://vnexpress.net/phong-cach-tang-thanh-ha-khi-du-su-kien-5160240.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/26/phong-cach-tang-thanh-ha-1798282524.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=u9gPvSgKtrPr0xTZCg6lNA"
+      }
+    ],
+    "gamedev": []
+  },
+  {
     "date": "2026-12-26",
     "dayLabel": "Thứ Bảy",
     "dateLabel": "26/12/2026",
