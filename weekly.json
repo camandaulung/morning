@@ -1,5 +1,65 @@
 [
   {
+    "weekLabel": "Tuần 52/2026",
+    "fromDate": "2026-12-21",
+    "toDate": "2026-12-27",
+    "highlights": [
+      {
+        "title": "🤖 Bill Gates cảnh báo AI khiến nhân viên văn phòng mất việc",
+        "desc": "Tỷ phú Bill Gates dự báo trí tuệ nhân tạo sẽ tạo ra cú sốc lớn cho thị trường lao động văn phòng trong 4 năm tới. Đây là lời cảnh báo đáng chú ý về sự thay đổi cấu trúc việc làm trong tương lai gần.",
+        "tag": "model",
+        "tagLabel": "🧠 MODEL",
+        "url": "https://genk.vn/bill-gates-canh-bao-ai-se-khien-nhan-vien-van-phong-mat-viec-trong-4-nam-toi-16526122708322634.chn"
+      },
+      {
+        "title": "📈 Việt Nam vươn lên vị trí thứ 2 ASEAN",
+        "desc": "Việt Nam chính thức vượt qua Singapore và Thái Lan để trở thành nền kinh tế lớn thứ 2 khu vực ASEAN theo sức mua (PPP) trong năm 2026. Đây là cột mốc quan trọng khẳng định vị thế kinh tế của quốc gia.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://cafebiz.vn/vuot-singapore-thai-lan-viet-nam-thanh-nen-kinh-te-lon-thu-2-asean-theo-suc-mua-17626122620221475.chn"
+      },
+      {
+        "title": "🚀 Apple chuẩn bị lập kỷ lục vốn hóa 6.000 tỷ USD",
+        "desc": "Tập đoàn công nghệ Apple đang tiến gần đến cột mốc vốn hóa lịch sử 6.000 tỷ USD, con số chưa từng có trên thị trường tài chính toàn cầu. Điều này phản ánh sức mạnh tăng trưởng không ngừng của đế chế công nghệ này.",
+        "tag": "hot",
+        "tagLabel": "🔥 HOT",
+        "url": "https://genk.vn/apple-sap-lap-ky-luc-vo-tien-khoang-hau-von-hoa-6000-ty-usd-165261227083753099.chn"
+      }
+    ],
+    "topRepos": [
+      {
+        "name": "CoplayDev/unity-mcp",
+        "url": "https://github.com/CoplayDev/unity-mcp",
+        "desc": "Cầu nối thông minh kết nối trực tiếp trợ lý AI với Unity Editor để tự động hóa các tác vụ phát triển game.",
+        "stars": "17.0K+",
+        "verdict": "yes"
+      },
+      {
+        "name": "rehan-remade/universal-modder",
+        "url": "https://github.com/rehan-remade/universal-modder",
+        "desc": "Công cụ tích hợp Claude Code giúp mod hầu như mọi tựa game PC thông qua sức mạnh của AI.",
+        "stars": "10.3K+",
+        "verdict": "yes"
+      }
+    ],
+    "topGaming": [
+      {
+        "title": "🎯 Đột Kích tiếp tục đồng hành cùng EWC 2027",
+        "desc": "Tựa game bắn súng huyền thoại Crossfire chính thức xác nhận sự góp mặt tại giải đấu Esports World Cup 2027, khẳng định vị thế trong làng thể thao điện tử.",
+        "tag": "gameplay",
+        "tagLabel": "🎮 GAMEPLAY",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkRjXzBOakdZRlBQWmd6V0FYWXNoa3kzZlFuQ1prS0dFUHBsOHNkbkpmYmFDbDRYVTdMR3Z5VmVzUVo4MUt1RWVCMVdmTGdMME5KVEpTVWhBblZKVGtfcVFoczZLYzZhcHZhV2QtVEM5UFRpM29oRlI1V3A1V2xZUWFjVHpZejJfZ3c?oc=5"
+      },
+      {
+        "title": "🎮 Săn sale cuối năm trên Steam",
+        "desc": "Mùa giảm giá cuối năm trên Steam đã chính thức khởi động với hàng loạt tựa game nhập vai bom tấn giảm giá chạm đáy, thu hút đông đảo game thủ.",
+        "tag": "chart",
+        "tagLabel": "📊 CHART",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR0dXZTVfU01seTl5dFVKdHFkSkZMZ1RPWkNNYjZoRUwyQjNhajV4NDc0VnViSWtlVUR4YzFkQ3FJczhoRHNvcTFFRnZ2ZEpZclVTRkdsSHZNQTNPQVBoTEtFUlZhRWFaTkRjVGtVeTBueFFJVmhaenduOUFqTWNTcXFVbFdxQVk1b2VOZDBIenNOVFp6alNxSmwzRVRIbkdnNEwxUmZEUndIMDlqRmg0UXpGekpTWlBmTjYzN1hnbmZqOEFtbXlQcFhfRGtJekhhNldfV1VjeTVPMkRzckY0YXpGVjRrNHJpeTZrQ3JkUHdHdw?oc=5"
+      }
+    ]
+  },
+  {
     "weekLabel": "Tuần 51/2026",
     "fromDate": "2026-12-14",
     "toDate": "2026-12-20",
@@ -872,72 +932,6 @@
         "tag": "gameplay",
         "tagLabel": "🎮 GAMEPLAY",
         "url": "https://kenh14.vn/di-lam-8-tieng-full-chu-nhat-len-game-lam-chu-tich-trend-ban-tra-sua-ca-vien-chien-chay-tiem-mi-cay-dang-hot-215260930071700000.chn"
-      }
-    ]
-  },
-  {
-    "weekLabel": "Tuần 39/2026",
-    "fromDate": "2026-09-21",
-    "toDate": "2026-09-27",
-    "highlights": [
-      {
-        "title": "🤖 Thiên tài AI 29 tuổi được Zuckerberg chi 371 nghìn tỷ đồng",
-        "desc": "Alexandr Wang, 29 tuổi, Giám đốc AI của Meta, được Mark Zuckerberg chi 14,3 tỷ USD (hơn 371 nghìn tỷ đồng) để chiêu dụ về Meta, cho thấy tầm quan trọng của nhân tài AI.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://genk.vn/chan-dung-alexandr-wang-thien-tai-ai-duoc-zuckerberg-chi-371-nghin-ty-dong-chieu-du-ve-meta-165260927082059853.chn"
-      },
-      {
-        "title": "💸 Giá RAM laptop tăng sáu lần sau một năm",
-        "desc": "Giá RAM DDR5 SO-DIMM cho laptop đã tăng gấp sáu lần trong 12 tháng qua, dự kiến tiếp tục khan hiếm trong năm 2027, ảnh hưởng lớn đến thị trường công nghệ.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://vnexpress.net/gia-ram-laptop-tang-sau-lan-sau-mot-nam-5124978.html"
-      },
-      {
-        "title": "📈 Đại 'di cư' cổ phiếu từ HNX sang HoSE",
-        "desc": "Hơn 300 mã cổ phiếu đang trong giai đoạn nước rút chuyển giao từ HNX sang HoSE, mở ra không gian thanh khoản mới và cơ hội cho nhà đầu tư.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://cafef.vn/dai-di-cu-co-phieu-don-dong-tien-lon-qua-mang-loc-khat-khe-188260927081652141.chn"
-      },
-      {
-        "title": "📜 Đề xuất sàn giao đồ ăn liên đới bồi thường ATTP",
-        "desc": "Bộ Công Thương đề xuất sàn giao đồ ăn phải liên đới bồi thường khi vi phạm an toàn thực phẩm, nhằm bảo vệ quyền lợi người tiêu dùng và nâng cao trách nhiệm của các nền tảng.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://tuoitre.vn/tin-tuc-sang-27-9-de-xuat-san-giao-do-an-lien-doi-boi-thuong-khi-vi-pham-an-toan-thuc-pham-100260926225812029.htm"
-      },
-      {
-        "title": "⭐ Nửa giới giải trí tiếc thương Lưu Hoan",
-        "desc": "Ca sĩ Lưu Hoan, người thể hiện 'Hảo hán ca' trong phim 'Thủy hử', đột ngột qua đời ở tuổi 63, để lại niềm tiếc thương vô hạn trong giới giải trí.",
-        "tag": "hot",
-        "tagLabel": "🔥 HOT",
-        "url": "https://kenh14.vn/nua-gioi-giai-tri-tiec-thuong-nghe-si-luu-hoan-qua-doi-215260926224010952.chn"
-      }
-    ],
-    "topRepos": [],
-    "topGaming": [
-      {
-        "title": "🏆 Esports Việt làm nên lịch sử tại ASIAD 20",
-        "desc": "Đội tuyển Esports Việt Nam đã có màn ra quân ấn tượng tại ASIAD 20, hứa hẹn nhiều chiến tích lớn trong tương lai.",
-        "tag": "chart",
-        "tagLabel": "📊 CHART",
-        "url": "https://gamek.vn/esports-viet-lam-nen-lich-su-tai-asiad-20-cho-doi-loat-chien-tich-khac-178260924221915934.chn"
-      },
-      {
-        "title": "💻 Khủng hoảng PUBG PC: Hơn 6000 tỷ vốn hoá bốc hơi",
-        "desc": "Vụ khủng hoảng PUBG PC tại Việt Nam đã khiến Krafton mất hơn 6000 tỷ vốn hoá, đối mặt nguy cơ bị chặn toàn diện.",
-        "tag": "gameplay",
-        "tagLabel": "🎮 GAMEPLAY",
-        "url": "https://gamek.vn/tu-tien-le-an-do-den-khung-hoang-pubg-pc-o-viet-nam-cua-krafton-hon-6000-ty-von-hoa-boc-hoi-kho-long-quay-tro-lai-178260924193030729.chn"
-      },
-      {
-        "title": "💻 Drama PUBG: Sự nghiệp Himass và TanVuu khép lại",
-        "desc": "Sự nghiệp PUBG của hai tuyển thủ Việt Nam Himass và TanVuu đã chính thức kết thúc sau những lùm xùm gần đây.",
-        "tag": "gameplay",
-        "tagLabel": "🎮 GAMEPLAY",
-        "url": "https://gamek.vn/su-nghiep-pubg-cua-cap-tuyen-thu-viet-nam-chinh-thuc-khep-lai-178260923170726943.chn"
       }
     ]
   }
