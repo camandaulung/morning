@@ -1,5 +1,321 @@
 [
   {
+    "date": "2026-12-28",
+    "dayLabel": "Thứ Hai",
+    "dateLabel": "28/12/2026",
+    "vietnam": [
+      {
+        "title": "✂️ Bộ Chính trị yêu cầu giảm 10% biên chế toàn hệ thống đến năm 2031",
+        "desc": "Bộ Chính trị vừa ban hành kết luận mới về vị trí việc làm, đặt mục tiêu giảm khoảng 10% biên chế toàn hệ thống chính trị so với mốc năm 2026.",
+        "detail": "Theo kết luận mới nhất từ Bộ Chính trị, mức giảm 10% biên chế không phải là giới hạn cuối cùng. Các cơ quan, địa phương còn dư địa hoặc năng suất làm việc tăng nhờ ứng dụng công nghệ được khuyến khích tiếp tục tinh gọn bộ máy. Quyết định này tác động trực tiếp đến lộ trình vị trí việc làm và chính sách tuyển dụng trong khối công chức, viên chức 5 năm tới.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "28/12/2026·VnExpress",
+        "url": "https://vnexpress.net/bo-chinh-tri-giam-10-bien-che-chua-phai-gioi-han-cuoi-cung-5160809.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/233a4900-1798399372-8865-1798399378.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=YP-yfZsaNUw4v35u4_5gmw"
+      },
+      {
+        "title": "🎆 Hà Nội bắn pháo hoa 5 điểm và mở cửa miễn phí 17 di tích dịp năm mới 2027",
+        "desc": "Thủ đô sẽ tổ chức bắn pháo hoa tại 5 địa điểm cùng các đại nhạc hội đếm ngược hoành tráng để chào đón Tết Dương lịch 2027.",
+        "detail": "Người dân và du khách tại Hà Nội sẽ có cơ hội tham quan miễn phí 17 di tích, danh thắng nổi tiếng trong ngày đầu năm mới 2027. Các chương trình đếm ngược (countdown) quy mô lớn được tập trung tại khu vực Hồ Gươm và sân vận động Mỹ Đình. Đây là chuỗi sự kiện kích cầu du lịch và giải trí lớn nhất dịp cuối năm của thành phố.",
+        "tag": "society",
+        "tagLabel": "🏙️ XÃ HỘI",
+        "source": "27/12/2026·VnExpress",
+        "url": "https://vnexpress.net/ha-noi-to-chuc-loat-chuong-trinh-don-nam-moi-2027-5160753.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/Phaohoa-1798366061-6425-1798366171.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IVRCjTANTC9cxEWvid1gPQ"
+      },
+      {
+        "title": "📉 Vốn đầu tư mạo hiểm vào startup Việt rơi xuống đáy 9 năm",
+        "desc": "Tổng dòng vốn mạo hiểm và khoản vay cho doanh nghiệp khởi nghiệp tại Việt Nam năm 2026 chỉ đạt gần 164 triệu USD.",
+        "detail": "Theo số liệu vừa công bố, tổng giá trị vốn mạo hiểm (VC) rót vào các startup Việt Nam trong năm 2026 đã ghi nhận mức thấp nhất kể từ năm 2018. Làn sóng thắt chặt chi tiêu và tâm lý thận trọng của các quỹ quốc tế khiến các công ty khởi nghiệp gặp nhiều thách thức trong việc gọi vốn vòng mới. Nhiều đơn vị buộc phải chuyển sang mô hình tự chủ dòng tiền để duy trì vận hành.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "28/12/2026·VnExpress",
+        "url": "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/27/HUY-3709-9816-1798368967.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EZ20hgEUdpT5Vg-oGlNwRw"
+      },
+      {
+        "title": "🚇 Hoàn thành tường vây ga ngầm Phạm Văn Bạch thuộc tuyến Metro số 2",
+        "desc": "Nhà thầu vừa hoàn tất 86 tấm tường vây thân chính ga ngầm Phạm Văn Bạch sau hơn 5 tháng thi công liên tục.",
+        "detail": "Dự án Metro Bến Thành - Tham Lương vừa đạt cột mốc quan trọng khi hoàn thành hơn 500 m tường vây tại ga ngầm Phạm Văn Bạch. Hạng mục này có độ sâu tối đa lên tới 42 m và dày 1,2 m, tạo nền móng vững chắc để bắt đầu công tác đào hố móng và thi công kết cấu bê tông cốt thép bên trong ga. Tiến độ này giúp gia tăng sự tin tưởng vào lộ trình hoàn thành của tuyến metro thứ hai tại TP.HCM.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "27/12/2026·VnExpress",
+        "url": "https://vnexpress.net/hoan-thanh-hon-500-m-tuong-vay-ga-ngam-dau-tien-metro-ben-thanh-tham-luong-5160713.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/MAUR11-1798352866-2296-1798352893.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=3fTrnofz4pnD8Ws9PKPc0g"
+      }
+    ],
+    "finance": [
+      {
+        "title": "🎫 Vietnam Airlines tung mã giảm 30% vé máy bay trong khung giờ 20h tối nay",
+        "desc": "Hãng hàng không quốc gia mở đợt khuyến mại lớn giảm đến 30% giá vé, áp dụng cho các hành trình bay kéo dài đến hết tháng 3/2027.",
+        "detail": "Khách hàng có cơ hội săn vé ưu đãi trong chương trình diễn ra chưa đầy 28 tiếng từ 20h ngày 28/12. Tuy nhiên, hành khách muốn mua vé di chuyển dịp Tết Nguyên đán cần kiểm tra kỹ điều kiện áp dụng vì một số giai đoạn cao điểm sẽ nằm trong danh mục loại trừ. Đây là động lực lớn cho người tiêu dùng có nhu cầu di chuyển du lịch hoặc công tác đầu năm 2027.",
+        "tag": "rate",
+        "tagLabel": "💵 LÃI SUẤT",
+        "source": "28/12/2026·CafeF",
+        "url": "https://cafef.vn/dung-20h-toi-nay-28-12-hang-hang-khong-tung-ma-giam-toi-30-gia-ve-may-bay-khach-hang-chi-co-chua-day-28-tieng-188261227232455564.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798388641787-17983886422441528544844.jpg"
+      },
+      {
+        "title": "📊 Quản lý quỹ tiết lộ tỷ trọng tài sản: Chỉ 10% cổ phiếu, 90% phân bổ vào thu nhập cố định",
+        "desc": "Lãnh đạo công ty quản lý quỹ chia sẻ chiến lược dịch chuyển dòng tiền sang tài sản an toàn để tối ưu rủi ro cuối năm.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "28/12/2026·CafeF",
+        "url": "https://cafef.vn/ceo-mot-cong-ty-quan-ly-quy-bat-ngo-tiet-lo-chi-10-tai-san-nam-o-co-phieu-90-o-mot-nhom-tai-san-khac-188261227220631526.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/27/avatar1798383929733-17983839303391680382612.jpg"
+      },
+      {
+        "title": "📋 Thuế TP.HCM đưa ra loạt mốc thời gian và lưu ý quan trọng cho kỳ quyết toán thuế 2026",
+        "desc": "Cơ quan thuế lưu ý một số khoản thu nhập dù thuộc diện miễn giảm thuế vẫn bắt buộc phải thực hiện kê khai hồ sơ đúng hạn.",
+        "tag": "realestate",
+        "tagLabel": "🏠 BĐS",
+        "source": "28/12/2026·CafeBiz",
+        "url": "https://cafebiz.vn/thue-tphcm-canh-bao-loat-moc-thoi-gian-quan-trong-khi-quyet-toan-thue-2026-co-khoan-duoc-mien-nhung-van-phai-nop-ho-so-176261228084504793.chn",
+        "image": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/28/avatar1798422225827-1798422226312648463796.jpg"
+      }
+    ],
+    "tech": [
+      {
+        "title": "📡 SpaceX bán ra Starlink Mini 2 tích hợp pin và cổng USB-C",
+        "desc": "Phiên bản bộ phát vệ tinh di động thế hệ mới cải tiến vượt bậc về tính linh hoạt, cho phép cấp nguồn trực tiếp qua cổng USB-C.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "28/12/2026·VnExpress",
+        "url": "https://vnexpress.net/starlink-mini-vua-ban-tai-viet-nam-da-co-ban-ke-nhiem-5160802.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/27/ntg07199-1798389849-2711-1798390344.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=tMZwmFkTj6W29dX2yIIjWA"
+      },
+      {
+        "title": "🥽 Kính Android XR XREAL AURA chốt giá từ 1.099 USD trước thềm CES 2027",
+        "desc": "Mẫu kính thực tế tăng cường phát triển cùng Google được vinh danh tại CES 2027 Innovation Awards và đã cho đặt hàng trước.",
+        "detail": "XREAL AURA là thiết bị đeo đi đầu trong hệ sinh thái Android XR do XREAL hợp tác sản xuất cùng Google. Sản phẩm sở hữu khả năng điện toán không gian ấn tượng, tích hợp sâu các ứng dụng AI và giao diện Android quen thuộc. Thiết bị này hướng tới đối tượng người dùng chuyên nghiệp muốn trải nghiệm không gian làm việc đa màn hình ảo sống động.",
+        "tag": "deal",
+        "tagLabel": "💸 DEAL",
+        "source": "27/12/2026·Tinh tế",
+        "url": "https://tinhte.vn/thread/ces27-kinh-android-xr-xreal-aura-duoc-vinh-danh-gia-tu-1-099-usd.4204493/",
+        "image": "https://imgproxy7.tinhte.vn/Bm55a_yoKCvCV7EE4iDZRvsJ2m3B8x4vDTBoeyyPPSc/w:400/plain/https://photo2.tinhte.vn/data/attachment-files/2026/12/9167848_01.jpg"
+      },
+      {
+        "title": "🤖 Figure AI ra mắt trung tâm đào tạo 400 robot hình người làm việc nhà",
+        "desc": "Hệ thống The Loop cho phép hàng trăm robot liên tục thực hành công việc rửa bát và tự chia sẻ dữ liệu học máy cho nhau.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "28/12/2026·VnExpress",
+        "url": "https://vnexpress.net/trung-tam-day-400-robot-hinh-nguoi-rua-bat-5160566.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/26/120067528418833602841883317980-4672-1284-1798287959.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=xUxwyzXI2vWKtApACN-4Mw"
+      }
+    ],
+    "trending": [
+      {
+        "title": "📊 Cơn sốt Year-end recap phủ sóng mạng xã hội",
+        "desc": "Những ngày cuối năm 2026, dân tình đồng loạt chia sẻ bảng tổng kết một năm rực rỡ hoặc hài hước trên các nền tảng mạng xã hội.",
+        "detail": "Trào lưu Year-end recap trở thành nét văn hóa quen thuộc mỗi dịp tháng 12 khép lại. Người dùng mạng xã hội thi nhau tận dụng các mẫu template hoặc tính năng thống kê từ ứng dụng để điểm lại những chuyến đi, cột mốc công việc và cả những khoảnh khắc đời thường. Khác với sự hào nhoáng trước đây, recap năm 2026 thiên về tính tự trào, chân thật và chia sẻ cảm xúc bình dị. Đây là dịp để hội văn phòng lẫn giới trẻ nhìn nhận hành trình vượt khó của bản thân trước thềm năm mới.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "24/12·DuyenDangVietNam",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdlRrRUlYS1lHWjZWQ1dWOUhqTWdESHYwYUlLMHBNU0tYYndLWVBOZE1vRTNIRDU5MmU4dnkzUVpfTmdkRzdyXzloSW1nZU9mdGQtWTNMSFF0OFpHYkxHTHVxdEdwVnRQNjF2bEk4dkdwd0pVSVp2N0J1VWZHRGwxb0VqSGI5VjVfWHgzQ0U2TQ?oc=5"
+      },
+      {
+        "title": "💜 Bí mật nút like màu tím khiến cư dân mạng tò mò",
+        "desc": "Biểu tượng lượt thích bất ngờ chuyển sang sắc tím trên mạng xã hội khiến hàng loạt người dùng thích thú tìm cách kích hoạt.",
+        "detail": "Mạng xã hội bỗng rộ lên những bài đăng chia sẻ hình ảnh nút tương tác mang màu tím lạ mắt thay vì màu xanh truyền thống. Trào lưu nhanh chóng thu hút hàng trăm nghìn lượt bình luận với nhiều câu hỏi làm sao để tài khoản xuất hiện giao diện này. Thực chất, đây là thử nghiệm giao diện mới của nền tảng kết hợp các tính năng kỷ niệm cuối năm ở một số khu vực. Sự thay đổi nhỏ về mặt hình ảnh nhưng đánh trúng tâm lý tò mò và thích sự mới lạ của cộng đồng mạng.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "23/12·Báo Hà Tĩnh",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFI0SlRkbHNKeFVNMWdwZk9xaXlPemtrS1lNVmoyWVpVRHlDV2xYbVRUNXZzZ0FQd1o1SDZySi0xV1FqalFieE5HTkU3UFRfWEVQb0Nxay1DWXZ1dDJ6N3lJaFNZNWdzc0N6cEtjRzRmd0dBMlFYLTlfR250b2I3YWtJTGFMQ3M?oc=5"
+      },
+      {
+        "title": "💼 Trăn trở thưởng Tết không giữ được chân người kiệt sức",
+        "desc": "Làn sóng nhân sự chấp nhận buông khoản thưởng cuối năm để nghỉ việc sớm đang tạo nên nhiều cuộc thảo luận sôi nổi chốn công sở.",
+        "detail": "Thay vì cắn răng bám trụ chờ khoản lương tháng 13 như thông lệ, nhiều nhân sự trẻ và giới văn phòng quyết định nộp đơn nghỉ việc ngay trước Tết. Trạng thái kiệt sức tích tụ sau một năm làm việc căng thẳng khiến sức khỏe tinh thần trở thành ưu tiên hàng đầu. Nhiều người lựa chọn khoảng nghỉ vài tháng để nạp lại năng lượng và sẵn sàng tìm kiếm định hướng mới trong năm 2027. Câu chuyện phản ánh sự dịch chuyển rõ nét trong tư duy ưu tiên cuộc sống hơn là chỉ chăm chăm vào quyền lợi tài chính ngắn hạn.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "28/12·Kenh14",
+        "url": "https://kenh14.vn/thuong-tet-khong-giu-duoc-chan-nguoi-kiet-suc-215261228065303859.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/0456d870-1f55-4581-ac30-b8bc4ea5fcf6-179841642304945521346.png"
+      },
+      {
+        "title": "❤️ Chuyện người anh 12 năm lặng lẽ nuôi em thành thủ khoa",
+        "detail": "Ở vùng quê Đắk Pơ, Gia Lai, câu chuyện người anh cả Thạch làm đủ mọi nghề để nuôi nấng em trai ăn học nên người đã lay động cộng đồng mạng. Dù hoàn cảnh gian khó, người anh chưa từng than vãn, còn người em cũng giữ vững quyết tâm học tập đến cùng. Kết quả thủ khoa đại học là phần thưởng xứng đáng cho tình cảm gia đình bền bỉ và nghị lực phi thường. Bài viết đang nhận về hàng chục nghìn lượt tương tác, lan tỏa năng lượng tích cực những ngày cuối năm.",
+        "desc": "Câu chuyện xúc động về tình anh em tại Gia Lai chạm đến trái tim nhiều người trước thềm năm mới.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "27/12·Kenh14",
+        "url": "https://kenh14.vn/ve-gia-lai-gap-nguoi-anh-thuong-em-12-nam-nuoi-em-thanh-thu-khoa-toi-cu-lang-le-lam-con-em-chua-bao-gio-nghi-den-chuyen-nghi-hoc-21526122720013745.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/27/avatar1798376232406-17983762326091671718380.png"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "☕ Có nên uống cà phê ngay khi vừa thức dậy?",
+        "desc": "Thói quen nạp caffeine ngay khi rời giường giúp tỉnh táo tức thì nhưng có thể vô tình làm tăng áp lực lên hormone căng thẳng.",
+        "detail": "Nhiều người có thói quen nhấp ngay một tách cà phê lúc vừa mở mắt để khởi động ngày mới tràn đầy năng lượng. Tuy nhiên, thời điểm sáng sớm là lúc nồng độ hormone cortisol tự nhiên của cơ thể đang ở mức đỉnh để giúp bạn tỉnh giấc. Uống caffeine vào lúc này dễ làm tăng cortisol đột ngột, kéo theo huyết áp và đường huyết dao động tạm thời. Các chuyên gia sức khỏe khuyên bạn nên uống một ly nước lọc trước và lùi cữ cà phê lại sau khi thức dậy khoảng 60 đến 90 phút.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/dieu-gi-xay-ra-khi-ban-uong-ca-phe-ngay-sau-thuc-day-5160469.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/26/cafe-den-1798258360-1782-1798258381.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=kh4aowtVhst3fxN-75o2jg"
+      },
+      {
+        "title": "🏃 Cụ bà 99 tuổi truyền cảm hứng sống vui khỏe",
+        "desc": "Ở tuổi đại thọ, cụ bà tại Hà Tĩnh vẫn đều đặn dậy sớm chạy bộ, làm việc nhà và giữ tinh thần lạc quan đáng ngưỡng mộ.",
+        "detail": "Cụ Nguyễn Thị Huynh (99 tuổi, Hà Tĩnh) khiến nhiều người kinh ngạc khi vẫn duy trì lịch thức dậy lúc 4 giờ sáng để chạy bộ và vận động nhẹ. Không chỉ tự tay quán xuyến việc nhà, cụ còn có niềm yêu thích đặc biệt với môn quyền anh và luôn hào hứng đi du lịch cùng con cháu. Tinh thần yêu đời và lối sống năng động giúp cụ trở thành hiện tượng mạng xã hội với gần 700.000 người theo dõi. Đây là minh chứng rõ nét cho thấy vận động hợp lý và tâm lý vui vẻ chính là liều thuốc vàng kéo dài tuổi thọ.",
+        "tag": "wellness",
+        "tagLabel": "🧘 WELLNESS",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/cu-ba-99-tuoi-o-ha-tinh-van-chay-bo-va-me-xem-quyen-anh-5160220.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/27/cutu1-1798309903-9772-1798311260.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=jYyeW6rOlPwqjX2CYlIqPg"
+      },
+      {
+        "title": "🧂 Cảnh báo thói quen ăn sáng nhiều muối gây hại thận",
+        "desc": "Bữa sáng với thức ăn nhanh, thịt nguội hay đồ hộp tiện lợi có thể chứa lượng natri vượt chuẩn, tạo gánh nặng lớn cho thận.",
+        "detail": "Cuộc sống bận rộn khiến nhiều người chọn đồ ăn chế biến sẵn, xúc xích, thịt nguội hoặc đồ hộp nhiều gia vị cho bữa sáng. Những món ăn này thường chứa hàm lượng muối và chất bảo quản natri rất cao, buộc thận phải làm việc cật lực để đào thải. Về lâu dài, thói quen ăn mặn sáng sớm làm gia tăng nguy cơ tăng huyết áp và suy giảm chức năng lọc của thận. Để bảo vệ cơ thể, bạn nên ưu tiên bữa sáng tươi với yến mạch, trứng luộc, ngũ cốc nguyên hạt và nhiều rau xanh.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/bua-sang-nhieu-muoi-hai-than-the-nao-5155318.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/12/436589501-n-1797044556-9308-1797044567.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pkjeWfr_tcsEzR-Ru7iwng"
+      },
+      {
+        "title": "🏨 10 nguyên nhân ngớ ngẩn khiến bạn bị mời ra khỏi khách sạn",
+        "desc": "Nấu nướng sai quy định, tự ý mang thú cưng hay làm ồn quá mức có thể khiến bạn mất tiền phòng mà vẫn bị từ chối phục vụ.",
+        "detail": "Nhiều du khách lầm tưởng đã trả tiền phòng trọn gói thì có thể thoải mái làm mọi điều mình muốn bên trong khách sạn. Tuy nhiên, các hành vi như mở tiệc gây ồn ào lúc nửa đêm, lén đem vật nuôi vào phòng không đăng ký, hay dùng bếp tự nấu ăn đều vi phạm nội quy nghiêm ngặt. Hệ thống báo cháy và khiếu nại từ phòng bên cạnh có thể khiến ban quản lý quyết định hủy kỳ lưu trú của bạn ngay lập tức. Hãy luôn tìm hiểu kỹ quy định của cơ sở lưu trú trước khi nhận phòng để kỳ nghỉ không bị gián đoạn đáng tiếc.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/10-dieu-khien-ban-co-the-bi-duoi-khoi-khach-san-du-da-tra-tien-5157469.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/18/ks1-1797561326-9944-1797561357.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=H7lgfM6QxtoiGtIKNzCcFw"
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚽ MU hạ Nottingham 2-0, chính thức thoát đáy bảng",
+        "desc": "Marcus Rashford tỏa sáng với bàn thắng ấn định tỷ số 2-0 trước Nottingham Forest, giúp Man Utd tạm thoát khỏi nhóm xuống hạng Ngoại hạng Anh.",
+        "detail": "Trận đấu vòng 18 Ngoại hạng Anh chứng kiến màn trình diễn khởi sắc hiếm hoi của thầy trò HLV Pochettino trước Nottingham Forest. Điểm nhấn lớn nhất là bàn thắng quý giá của Marcus Rashford từ đường kiến tạo của nhạc trưởng Bruno Fernandes, chấm dứt chuỗi ngày dài tịt ngòi tại sân Old Trafford. Thắng lợi 2-0 giúp Quỷ đỏ tạm thời trút bỏ áp lực nhóm đèn đỏ và cải thiện đáng kể tâm lý thi đấu. Dù vậy, HLV Pochettino vẫn thận trọng khẳng định đội bóng còn rất nhiều việc phải làm để lấy lại vị thế vốn có.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/man-utd-thoat-nhom-xuong-hang-5160810.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/28/ap26361681394749-1798404602-6006-1798404702.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=sI2Fwiq6lxV599b99K6NQA"
+      },
+      {
+        "title": "⚽ Arsenal sẩy chân 1-1 trước Crystal Palace",
+        "desc": "Bàn mở tỷ số gây tranh cãi của Kai Havertz không đủ giúp Arsenal giành trọn 3 điểm khi bị đội bét bảng Crystal Palace cầm hòa 1-1.",
+        "detail": "Arsenal đã có một trận đấu đầy thất vọng khi hành quân tới sân của đối thủ đang đứng chót bảng Crystal Palace ở vòng 17 Ngoại hạng Anh. Dù Kai Havertz ghi bàn đưa Pháo thủ vươn lên dẫn trước, hàng thủ của họ lại không bảo toàn được lợi thế và để chủ nhà gỡ hòa 1-1. Tiền đạo người Đức sau đó còn bỏ lỡ cơ hội ngon ăn để định đoạt trận đấu trong sự tiếc nuối của người hâm mộ. Kết quả hòa tai hại này khiến HLV Mikel Arteta vô cùng giận dữ vì vị trí dẫn đầu của Arsenal đang bị các đối thủ bám đuổi đe dọa dữ dội.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/arsenal-mat-diem-truoc-doi-bet-bang-ngoai-hang-anh-5160811.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/28/ap26361745432264-1798408676-5845-1798408897.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=5tV_BOc3vRWMR1qdXPzYvg"
+      },
+      {
+        "title": "⚽ Chelsea thắng Coventry 3-1 nhờ hat-trick của Joao Pedro",
+        "desc": "Tiền đạo Joao Pedro rực sáng với cú hat-trick đẳng cấp, giúp Chelsea vượt qua Coventry 3-1 tại Ngoại hạng Anh.",
+        "detail": "Chelsea có màn thị uy sức mạnh trên sân cỏ nhờ phong độ chói sáng của Joao Pedro trong chiến thắng 3-1 trước Coventry. Tiền đạo này đã có một ngày thi đấu thăng hoa khi tận dụng triệt để mọi cơ hội để hoàn tất cú hat-trick cá nhân. Sau bàn thắng thứ ba, anh còn gây chú ý với màn ăn mừng hướng về ống kính truyền hình cùng thông điệp khẳng định sự trở lại mạnh mẽ. Ba điểm trọn vẹn giúp The Blues tiếp tục củng cố vững chắc vị thế trong nhóm dẫn đầu giải đấu.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/lap-hat-trick-joao-pedro-noi-toi-da-tro-lai-nhu-ronaldo-5160803.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/27/joao-pedro-tro-la-i-1798389872-9992-1798389880.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bz-DGtAuzALJRM4Z4SEoCQ"
+      },
+      {
+        "title": "♟️ Đầu Khương Duy thắng liên tiếp 3 ván cờ thế giới",
+        "desc": "Kỳ thủ trẻ Việt Nam Đầu Khương Duy có màn lội ngược dòng ấn tượng với 3 chiến thắng liên tiếp tại Giải vô địch cờ nhanh thế giới 2026.",
+        "detail": "Sau ngày ra quân gặp nhiều khó khăn trước các đối thủ hàng đầu, tài năng trẻ cờ vua Việt Nam Đầu Khương Duy đã có màn trở lại đầy bản lĩnh. Đêm 27/12, kỳ thủ này thi đấu xuất sắc và giành trọn vẹn 3 chiến thắng liên tiếp ở các ván đấu bản lề của Giải vô địch cờ nhanh và cờ chớp thế giới 2026. Những nước đi sắc bén và tâm lý thi đấu vững vàng giúp Khương Duy cải thiện đáng kể thứ hạng trên bảng tổng sắp quốc tế. Đây là tín hiệu rất tích cực cho thế hệ cờ vua kế cận của thể thao nước nhà.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "28/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/dau-khuong-duy-thang-lien-tiep-3-van-tai-giai-co-nhanh-the-gioi-2026-100261227232458064.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/27/82527386516202171262402167704689455107869208n11zon-1798388530054738002886-0-0-1280-2048-crop-17983886298281563839053.jpg"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "🎮 Game thủ Việt bất ngờ xuất hiện trong video tổng kết năm 2026 của VTV",
+        "desc": "Cộng đồng PUBG Việt Nam vinh dự góp mặt trong clip nhìn lại 2026 của Đài truyền hình Việt Nam.",
+        "detail": "Những hình ảnh bùng nổ của game thủ Việt tại giải đấu PUBG Asia Stars 2026 đã chính thức xuất hiện trong video tổng kết năm của VTV. Đây là minh chứng cho thấy eSports ngày càng nhận được sự ghi nhận nghiêm túc và lan tỏa mạnh mẽ trên sóng truyền hình quốc gia. Khoảnh khắc này đang khiến cộng đồng game thủ Việt không khỏi tự hào và chia sẻ rầm rộ trên các diễn đàn.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "26/12/2026·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnVTSHJCVTRKLWE2RWcxUmZyaW5sM3cxYlNzaG10cFRRZktVbXNhUGNzMlpnaG5CMXVoa3NVdG9KaTdmbmxCMGNEWUpPbzN5aW53NjgwbEFyZ1phQTZ0Q1Z0eVJ5MHBYMF8zbjVjbEdBc2NIY2dtc09LTW5sUGhuRE80TjBJR1k0Y0JxeUg4SXFzRUVxYzZiVy1DYmRNRGlSamZ2c2VlUFNGSmRWT0gxX09rb0NSYzdTM1Byb3pScE1iTVlLX2lsWXBHcmxyb0lXVldZ?oc=5"
+      },
+      {
+        "title": "📺 Top 5 Anime 2026 đốn tim fan nhờ cơ chế game đỉnh cao",
+        "desc": "Điểm qua 5 bộ phim hoạt hình Nhật Bản gây sốt năm nay nhờ lồng ghép lối chơi game sáng tạo.",
+        "detail": "Năm 2026 đánh dấu bước tiến lớn của thể loại anime chuyển thể hoặc lấy chủ đề game với sự đầu tư chỉn chu về mặt ý tưởng. Không chỉ dừng lại ở yếu tố fantasy thông thường, các tác phẩm này xây dựng hẳn hệ thống skill, quy tắc combat và logic tương tác chẳng kém gì các tựa game bom tấn thực thụ. Danh sách này cực kỳ thích hợp cho các game thủ muốn tìm cảm giác đổi gió dịp cuối năm.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "24/12/2026·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVFhaGtGeS1RbUYxTmZNN216eUdYNHc4dlVEQjRzTHU3ZzZ2MmxKZmpZaEZGMDdOY0pidjRRbWJkSW9uQlg2a0ZFWk5WQk9BZmtPbDR1b29wWTFTalJqeUhhRnJzaDF0TE5yUFhiR1lTOVY4RWt3cTdrVUJyQzdtQWlWWGlGeDJBcWhlU25nLWtoRFk0S2hYNzZkQnI1YWRBcGIxeFNfMWhHTDNZVkxlS3VIR3pqVE9W?oc=5"
+      },
+      {
+        "title": "🎬 6 Điểm tương đồng thú vị giữa Avengers: Doomsday và Infinity War",
+        "desc": "Cùng mổ xẻ những chi tiết trùng hợp bất ngờ giữa hai bom tấn siêu anh hùng đình đám.",
+        "detail": "Dù trải qua nhiều giai đoạn phát triển, Avengers: Doomsday vẫn khiến fan cứng Marvel thích thú khi phát hiện ra nhiều điểm chung trong cách xây dựng kịch bản với Infinity War. Từ nhịp phim dồn dập, cách chia nhóm siêu anh hùng cho đến áp lực cực lớn từ tuyến phản diện đều gợi nhớ đến bom tấn năm 2018. Những sự so sánh này đang tạo nên vô số thảo luận sôi nổi trên các hội nhóm điện ảnh và gaming.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "24/12/2026·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHEwdHpQcGFleUJHS2t3a0M5dzlfMVgwY1RGWjgtV24xYUFoVHgtWjNPUFVyN1lrQkVQTGJPbEtvSGR4Z29uelgwMEdJdGU0dEdlNDZWWjlsbEJhTE4tdGVxZnZaWW9rcnVWMkQ4Y0FvdzJCdGtUQVhJOVpibllCemtCVWdLQUZzRk4xdlhWOHBaTjVMTjE3Zm03Q0lMdXpTRG9ZNGVyWWR1T3k2RDVMVnhwT1RxUEE?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "✨ Mỹ nhân Việt 2K2 gây bất ngờ khi lọt Top 20 đẹp nhất thế giới 2026",
+        "desc": "Nhiều đại diện Việt Nam xuất hiện ấn tượng trên bảng xếp hạng nhan sắc quốc tế năm nay.",
+        "detail": "Bảng xếp hạng 100 gương mặt đẹp nhất thế giới 2026 vừa chính thức công bố với nhiều bất ngờ lớn dành cho khán giả Việt. Trong đó, một mỹ nhân Gen Z sinh năm 2002 của V-biz đã xuất sắc vinh danh trong top 20, vượt qua hàng loạt tên tuổi đình đám như Lisa, Jisoo hay Jennie. Sự thăng hạng nhan sắc của các sao Việt trên bản đồ thế giới đang nhận được sự ủng hộ nhiệt tình từ cư dân mạng.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "28/12/2026·kenh14.vn",
+        "url": "https://kenh14.vn/100-guong-mat-dep-nhat-the-gioi-2026-my-nhan-viet-2k2-lot-top-20-vuot-mat-lisa-jisoo-jennie-hang-1-xuat-sac-khoi-ban-215261228072332892.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/avatar1798417287276-1798417288702129209998-0-0-400-640-crop-17984173208871749055626.jpg"
+      },
+      {
+        "title": "💥 Avengers: Doomsday đuối sức tại thị trường Trung Quốc",
+        "desc": "Hollywood tiếp tục gặp khó trước sự vươn lên mạnh mẽ của các tác phẩm nội địa xứ Trung.",
+        "detail": "Thành tích phòng vé không như kỳ vọng của Avengers: Doomsday tại Trung Quốc cho thấy sức hút của dòng phim siêu anh hùng Mỹ đang giảm dần tại đây. Khán giả xứ tỷ dân hiện có xu hướng ủng hộ các bộ phim nội địa có kịch bản gần gũi và chất lượng kỹ xảo ngày càng nâng cao. Đây được xem là bài toán khó đòi hỏi các nhà sản xuất Hollywood phải tính toán lại chiến lược phát hành quốc tế.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "27/12/2026·kenh14.vn",
+        "url": "https://kenh14.vn/biet-doi-sieu-anh-hung-cung-bat-luc-o-trung-quoc-215261227085511724.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/27/avatar1798336393090-1798336393544794291193.webp"
+      },
+      {
+        "title": "🎵 BTS khẳng định thế lực toàn cầu với Arirang World Tour",
+        "desc": "Nhóm nhạc nam nhà Hybe tiếp tục phá vỡ các kỷ lục doanh thu tour diễn thế giới.",
+        "detail": "Thành công rực rỡ từ tour diễn Arirang World Tour đã giúp BTS chiếm thị phần doanh thu áp đảo trên các bảng xếp hạng âm nhạc quốc tế năm 2026. Bất chấp sự cạnh tranh gay gắt, vị thế nhóm nhạc hàng đầu Kpop của BTS vẫn vô cùng vững chắc. Sức hút khủng khiếp này chứng minh BTS không chỉ là một hiện tượng mà đã trở thành biểu tượng âm nhạc toàn cầu.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "28/12/2026·kenh14.vn",
+        "url": "https://kenh14.vn/the-luc-dang-sau-ky-tich-mang-ten-bts-21526122808053085.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/avatar1798419743182-17984197445941297110335-0-70-630-1078-crop-1798419875401609596463.webp"
+      },
+      {
+        "title": "❤️ Cặp đôi phim giờ vàng 'phim giả tình thật' sau 15 lần đóng tình nhân",
+        "desc": "Showbiz cuối năm đón tin mừng khi hai ngôi sao visual cực phẩm chính thức công khai hẹn hò.",
+        "detail": "Khán giả yêu thích phim truyền hình Việt vừa nhận thông tin cực hỉ khi cặp đôi ăn ý trên màn ảnh xác nhận chuyện hẹn hò vào ngày 27/12. Từng hợp tác chung qua 15 dự án với phản ứng hóa học ngọt ngào, việc cả hai về chung một nhà ngoài đời thực khiến người hâm mộ vỡ òa phấn khích. Cư dân mạng đang liên tục gửi lời chúc phúc cho mối tình bền chặt của đôi tiên đồng ngọc nữ.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "28/12/2026·kenh14.vn",
+        "url": "https://kenh14.vn/showbiz-cuoi-nam-them-1-doi-moi-la-cap-dien-vien-visual-cuc-pham-phai-long-nhau-15-lan-dong-vai-tinh-nhan-215261227152533723.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/27/avatar1798359776980-1798359780737712366060-0-0-400-640-crop-17983598013701344279068.gif"
+      }
+    ],
+    "gamedev": [
+      {
+        "title": "🕹️ kanaworksai-hue/effekseer-vfx-skill",
+        "name": "kanaworksai-hue/effekseer-vfx-skill",
+        "url": "https://github.com/kanaworksai-hue/effekseer-vfx-skill",
+        "stars": "316",
+        "desc": "Skill AI giúp tạo hiệu ứng VFX thời gian thực cho Godot và Unity thông qua Effekseer.",
+        "detail": "Bộ skill mở rộng dành cho Claude Code và Codex cho phép tự động hóa quy trình tạo VFX trong game. Tool hỗ trợ tạo các hiệu ứng dạng procedural Effekseer hoặc flipbook từ mô hình video, sau đó tích hợp trực tiếp để chạy trong hai engine phổ biến là Godot và Unity. Đây là công cụ đắc lực giúp các technical artist rút ngắn thời gian làm concept và render hiệu ứng.",
+        "reason": "Giải pháp AI cực hữu ích giúp dân dev game tạo nhanh VFX chất lượng cao mà không tốn nhiều công sức.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 316 · GitHub"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "dayLabel": "Chủ Nhật",
     "dateLabel": "27/12/2026",
