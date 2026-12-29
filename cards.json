@@ -1,5 +1,288 @@
 [
   {
+    "date": "2026-12-29",
+    "dayLabel": "Thứ Ba",
+    "dateLabel": "29/12/2026",
+    "vietnam": [
+      {
+        "title": "📱 Đóng tiền điện, nước và BHXH tự nguyện trực tiếp qua VNeID",
+        "desc": "Người dân có tài khoản định danh mức độ 2 nay có thể quét mã QR ngân hàng ngay trên ứng dụng để thanh toán các hóa đơn thiết yếu.",
+        "detail": "Tính năng mới vừa cập nhật trên ứng dụng VNeID cho phép người dân tra cứu và thanh toán nhanh chóng tiền điện, tiền nước, cước viễn thông cũng như bảo hiểm xã hội tự nguyện. Người dùng chỉ cần sử dụng tài khoản định danh điện tử mức 2 và liên kết quét mã QR thanh toán qua ứng dụng ngân hàng. Tiện ích này giúp tiết kiệm đáng kể thời gian giao dịch hành chính công và thanh toán sinh hoạt phí định kỳ cho các gia đình. Đồng thời, việc đồng bộ này giảm thiểu tối đa rủi ro chuyển nhầm số tài khoản hoặc gặp phải các chiêu trò lừa đảo qua tin nhắn giả mạo thu tiền tiện ích.",
+        "tag": "society",
+        "tagLabel": "🏙️ XÃ HỘI",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/nguoi-dan-co-the-dong-tien-dien-nuoc-bao-hiem-qua-vneid-5161195.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/qua-ng-ca-o-vneid-giu-a-sa-nh-7991-8357-1798458656.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=T3DaNzL5mHkFbwFicuht4g"
+      },
+      {
+        "title": "🚇 Quy hoạch mạng lưới 18 tuyến metro TP.HCM dài 960 km",
+        "desc": "Đề án tầm nhìn 100 năm mở rộng mạng lưới đường sắt đô thị kết nối trực tiếp từ trung tâm ra Cần Giờ, Vũng Tàu và Bình Dương.",
+        "detail": "Quy hoạch tổng thể phát triển mạng lưới đường sắt đô thị TP.HCM đặt mục tiêu xây dựng 18 tuyến metro với tổng chiều dài khoảng 960 km vào năm 2050. Quy mô này gấp gần 50 lần so với hiện tại, tạo ra trục kết nối giao thông liền mạch giữa khu vực lõi trung tâm tới các vùng kinh tế vệ tinh. Động thái quy hoạch đồng bộ là đòn bẩy hạ tầng cực lớn nhằm giải quyết triệt để tình trạng kẹt xe và phân bổ lại mật độ dân cư đô thị. Đây cũng là tín hiệu dài hạn định hình lại thị trường bất động sản dọc các vành đai và hành lang giao thông công cộng.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/18-tuyen-metro-tp-hcm-se-di-qua-nhung-dau-5159655.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/20261228215245-1798469602-7410-1798469616.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=I9rrGcw1c-Dbtx3EN1Lx5A&t=image"
+      },
+      {
+        "title": "🚧 Lùi mốc hoàn thành toàn tuyến cao tốc Cam Lộ - La Sơn sang cuối năm 2027",
+        "desc": "Dự án nâng cấp mở rộng dài hơn 98 km vừa được điều chỉnh tiến độ, dự kiến xong tuyến chính vào quý II/2027.",
+        "detail": "Dự án mở rộng cao tốc Cam Lộ - La Sơn từ quy mô 2 làn xe hạn chế lên hoàn chỉnh 4 làn xe đã chính thức được điều chỉnh lại mốc thời gian hoàn thành. Theo kế hoạch mới, hạng mục tuyến chính sẽ về đích vào quý II/2027, trong khi các công trình phụ trợ còn lại sẽ dứt điểm vào cuối năm 2027. Việc kéo dài tiến độ nhằm đảm bảo chất lượng thi công và đồng bộ hệ thống an toàn giao thông trên cung đường miền Trung phức tạp này. Lái xe di chuyển trên tuyến Bắc - Nam qua khu vực Quảng Trị và Thừa Thiên Huế cần tiếp tục lưu ý biển báo tốc độ và giữ khoảng cách an toàn trong thời gian dự án đang triển khai.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "28/12·VnExpress",
+        "url": "https://vnexpress.net/lui-moc-hoan-thanh-cao-toc-cam-lo-la-son-den-cuoi-nam-2027-5161204.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-wm1-caotoc-11-jpg-1798461296-3740-1798461426.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=02nVrsB9BElbmM9dn1brJw"
+      }
+    ],
+    "finance": [
+      {
+        "title": "₿ Nhà đầu tư còn 6 tháng để rút vốn khỏi các sàn crypto không phép",
+        "desc": "Sau khi sàn tiền mã hóa đầu tiên được cấp phép tại Việt Nam, nhà đầu tư giao dịch trên nền tảng không phép có thể bị phạt tới 25 triệu đồng.",
+        "detail": "Thị trường tài sản số trong nước bước vào giai đoạn thanh lọc pháp lý mạnh mẽ khi sàn crypto đầu tiên chính thức nhận giấy phép hoạt động từ cơ quan quản lý. Nhà đầu tư cá nhân có thời hạn chuyển tiếp 6 tháng để tất toán hoặc chuyển dịch tài sản sang các kênh hợp lệ. Sau thời gian này, các hành vi tiếp tục mua bán trên hệ thống chưa cấp phép sẽ bị xử phạt hành chính lên tới 25 triệu đồng mỗi lần vi phạm. Đây là bước đi quan trọng giúp bảo vệ tài sản nhà đầu tư, hạn chế tình trạng rửa tiền và lừa đảo xuyên biên giới đang diễn biến phức tạp.",
+        "tag": "crypto",
+        "tagLabel": "₿ CRYPTO",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/nha-dau-tu-con-6-thang-de-dung-giao-dich-tren-san-crypto-khong-phep-5161198.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/bitcoin17439344752432174393540-7367-5959-1798458640.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=LhKMz4HszLIryyP6sRS4nw"
+      },
+      {
+        "title": "📊 Việt Nam nhập siêu gần 995 triệu USD, chấm dứt chuỗi 5 kỳ xuất siêu liên tiếp",
+        "desc": "Thâm hụt cán cân thương mại trong nửa đầu tháng 12 chủ yếu đến từ việc khối doanh nghiệp trong nước nhập siêu gần 4 tỷ USD.",
+        "detail": "Số liệu thống kê nửa đầu tháng 12/2026 ghi nhận cán cân thương mại đảo chiều nhập siêu gần 995 triệu USD, ngắt mạch 5 kỳ xuất siêu liên tục trước đó. Mặc dù khối doanh nghiệp FDI vẫn giữ vững phong độ khi xuất siêu gần 3 tỷ USD, khối nội địa lại nhập siêu gần 4 tỷ USD do nhu cầu gom nguyên phụ liệu phục vụ đơn hàng cuối năm. Sự chênh lệch này phản ánh rõ nét sức ép ngoại tệ và nhu cầu dự trữ vật tư sản xuất của các doanh nghiệp trong nước. Diễn biến này cũng tác động trực tiếp đến thanh khoản tiền đồng và tâm lý điều hành tỷ giá giai đoạn cận Tết.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "28/12·VnEconomy",
+        "url": "https://vneconomy.vn/nhap-sieu-tro-lai-sau-5-ky-xuat-sieu-lien-tiep.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/28/b76bc718f24748df9a217469ae092c95-147062.jpg?w=1200&h=630&mode=crop"
+      },
+      {
+        "title": "🏦 Ngân hàng bán đấu giá khoản nợ gần 439 tỷ đồng của Ba Huân Long An",
+        "desc": "VietinBank Quang Trung vừa phát thông báo xử lý nợ xấu với tài sản bảo đảm gồm hệ thống trại gà và lượng lớn cổ phần doanh nghiệp.",
+        "detail": "Ngân hàng TMCP Công Thương Việt Nam (VietinBank) chi nhánh Quang Trung công bố bán đấu giá toàn bộ khoản nợ của Công ty cổ phần Ba Huân Long An với mức giá khởi điểm gần 439 tỷ đồng. Tài sản thế chấp bảo đảm cho nghĩa vụ nợ bao gồm quyền sử dụng đất, nhà xưởng, hệ thống trang trại chăn nuôi gia cầm công nghệ cao và cổ phần liên quan. Động thái quyết liệt xử lý nợ xấu diễn ra trong bối cảnh các nhà băng đẩy mạnh làm sạch bảng cân đối tài sản trước ngày chốt sổ tài chính năm. Sự kiện cũng gióng lên hồi chuông cảnh báo về áp lực chi phí tài chính và chu kỳ vốn đối với các doanh nghiệp ngành nông nghiệp - thực phẩm quy mô lớn.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "28/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/ngan-hang-rao-ban-khoan-no-gan-439-ti-cua-ba-huan-long-an-tai-san-the-chap-co-trai-ga-co-phan-100261228210528218.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/28/ba-huan-17909239489581321735801-105-0-1536-2290-crop-17909239706271735199556-74-0-1090-1626-crop-1798474594215757738620.jpg"
+      }
+    ],
+    "tech": [
+      {
+        "title": "📱 Nothing Phone (4c) ra mắt với pin 5.200 mAh, giá mềm khoảng 6,5 triệu đồng",
+        "desc": "Mẫu máy mới sở hữu chip Dimensity 6300 cùng màn hình 120Hz mượt mà, hướng thẳng đến phân khúc người dùng phổ thông.",
+        "detail": "Nothing tiếp tục mở rộng dải sản phẩm với sự xuất hiện của Phone (4c), mang ngôn ngữ thiết kế tối giản đặc trưng xuống phân khúc giá dễ tiếp cận. Thiết bị trang bị vi xử lý Dimensity 6300, màn hình tần số quét 120Hz đáp ứng tốt nhu cầu làm việc và giải trí hàng ngày. Điểm cộng lớn của máy là viên pin dung lượng 5.200 mAh, đảm bảo thời lượng onscreen thoải mái trọn vẹn một ngày làm việc bận rộn mà không lo sập nguồn. Mức giá quy đổi chỉ khoảng 6,5 triệu đồng hứa hẹn tạo ra sự cạnh tranh gay gắt trong nhóm smartphone tầm trung cuối năm.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "29/12·GenK",
+        "url": "https://genk.vn/nothing-phone-4c-ra-mat-man-hinh-120hz-pin-5200-mah-gia-khoang-65-trieu-dong-165261228190103154.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/28/avatar1798459230405-179845923060493439516.jpg"
+      },
+      {
+        "title": "🤖 'Bị AI thay thế' trở thành Từ của năm 2026 tại Nhật Bản",
+        "desc": "Nhà xuất bản từ điển lớn nhất xứ phù tang Sanseido đã chọn từ lóng 'gyurareru' làm biểu tượng ngôn ngữ cho sự chuyển dịch lao động năm nay.",
+        "detail": "Thuật ngữ 'gyurareru' bắt nguồn từ văn hóa mạng Nhật Bản, phản ánh trạng thái lo lắng của người lao động khi công việc chuyên môn dần bị các mô hình trí tuệ nhân tạo tiếp quản. Việc một đơn vị xuất bản hàn lâm như Sanseido vinh danh từ này cho thấy AI không còn là câu chuyện lý thuyết công nghệ mà đã tác động sâu sắc đến tâm lý xã hội. Làn sóng tự động hóa lan rộng từ lập trình, dịch thuật đến thiết kế đồ họa đang thúc đẩy giới văn phòng phải nhanh chóng tái đào tạo kỹ năng. Đối với người đi làm, việc học cách làm chủ các công cụ AI để nâng cao năng suất cá nhân đang trở thành yêu cầu bắt buộc để duy trì lợi thế cạnh tranh.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/bi-ai-thay-the-thanh-tu-cua-nam-2026-tai-nhat-ban-5161153.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/dsc00693jpg1-1798451093-2417-1798451504.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=QjSk-BAL2CviFV6TWsiLvQ"
+      },
+      {
+        "title": "🎬 CapCut Pad tối ưu giao diện cho máy tính bảng và màn hình gập",
+        "desc": "Ứng dụng biên tập video phổ biến vừa vượt mốc 1 triệu lượt tải nhờ nhãn tối ưu riêng cho các dòng thiết bị foldable.",
+        "detail": "CapCut vừa chính thức triển khai phiên bản CapCut Pad trên Google Play với chứng nhận tối ưu riêng cho máy tính bảng và điện thoại màn hình gập. Giao diện mới tận dụng triệt để không gian hiển thị lớn, cho phép người dùng kéo thả timeline, quản lý layer hiệu ứng và chỉnh sửa video trực quan hơn hẳn màn hình điện thoại truyền thống. Phiên bản này giúp dân làm nội dung, marketing và người đi làm dễ dàng biên tập nhanh các clip ngắn phục vụ công việc khi đang di chuyển ngoài văn phòng. Đây là bước cải tiến đáng giá, giúp biến các thiết bị gập thành một trạm làm việc di động thực thụ.",
+        "tag": "review",
+        "tagLabel": "⭐ REVIEW",
+        "source": "29/12·Tinh tế",
+        "url": "https://tinhte.vn/thread/capcut-pad-cho-tablet-may-gap-duoc-gan-nhan-made-for-foldables.4203641/"
+      }
+    ],
+    "trending": [
+      {
+        "title": "🛍️ Trào lưu dạo chơi tổ hợp cuối năm chi tiền triệu của giới trẻ",
+        "desc": "Các khu tổ hợp sáng tạo tại Hà Nội và TP.HCM đang thu hút đông đảo bạn trẻ đổ về mua sắm đồ thiết kế và chụp hình check-in trước thềm năm mới.",
+        "detail": "Không chỉ dừng lại ở việc cà phê tụ tập, nhiều bạn trẻ và cả khách nước ngoài sẵn sàng chi mạnh từ vài trăm nghìn đến hơn 6,5 triệu đồng cho một lần dạo phố mua sắm quần áo tại đây. Xu hướng không gian phức hợp 'tất cả trong một' mang đến trải nghiệm liền mạch từ ăn uống, giải trí đến mua sắm thời trang local brand. Đây đang là điểm hẹn sôi động nhất dịp cận Tết Dương lịch tại hai thành phố lớn.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "29/12·Kenh14",
+        "url": "https://kenh14.vn/video-hoi-thich-du-thu-o-tphcm-ha-noi-keo-nhau-ra-to-hop-cuoi-nam-khach-tay-cung-me-sam-cai-quan-cai-ao-het-65-trieu-215261229081532311.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/29/ava-ngang-2-17985062253951935268850.jpg"
+      },
+      {
+        "title": "💸 Trào lưu trải nghiệm '0 đồng' gây bão trong giới trẻ",
+        "desc": "Xu hướng săn tìm những dịch vụ dùng thử, vé tham quan miễn phí và hoạt động cộng đồng không tốn phí đang lan rộng mạnh mẽ trên mạng xã hội.",
+        "detail": "Thay vì chi tiêu mạnh tay cho những chuyến đi đắt đỏ, nhiều bạn trẻ lựa chọn lối sống tối ưu tài chính bằng cách tận dụng các ưu đãi trải nghiệm 0 đồng từ doanh nghiệp và địa phương. Trào lưu này phản ánh sự chuyển dịch trong tư duy tiêu dùng thực tế hơn của thế hệ trẻ sau một năm nhiều biến động kinh tế. Lối sống này nhanh chóng trở thành đề tài thảo luận sôi nổi với hàng triệu lượt tương tác chia sẻ bí kíp.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "28/12·VnEconomy",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUV9ONWRwR1UxakRlVnBVSEtXeWpsQUtneUUzMUFPeG9XaWJSVFlEaVk4NjU4RkFLdFpEVkRSQkxueXFQbUtMZVRIYlh6a0gxSkxKMjgzUGZsOTFQc3RGTjYzajJtSDRnajF4VVI4dU9mcU56X2NmSVY0Y0U1c0trUXZB?oc=5"
+      },
+      {
+        "title": "🥤 Cơn sốt trà sữa quá khổ và đồ ăn siêu dài đổ bộ hè phố",
+        "desc": "Những ly trà sữa dài cả mét cùng các món ăn vặt size 'khổng lồ' đang trở thành tâm điểm 'sống ảo' mới của giới trẻ khắp các trang mạng.",
+        "detail": "Trào lưu khởi nguồn từ các video thử thách uống hết ly trà sữa siêu dài hoặc ăn một mình phần đồ ăn quá khổ trên TikTok. Hình thức độc lạ, bắt mắt giúp các quán áp dụng mô hình này nhanh chóng thu hút hàng dài khách xếp hàng trải nghiệm. Dù vậy, không ít ý kiến chuyên gia cũng nhắc nhở người dùng nên cân nhắc lượng đường và calo khổng lồ nạp vào cơ thể sau những màn bắt trend này.",
+        "tag": "tiktok",
+        "tagLabel": "📱 TIKTOK",
+        "source": "23/12·Báo Tiền Phong",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWUdXem5HZ2NhdWhEckRjdHNDOXg5Z0hsdzFDMWtyNkhXaFloeHJjS1JCMVp5eFU4ZHJONEVDVks5SF9DUF9mTUc4U1VBemFCeV9OaUV4MVpWZDlIb1MwdjBOaW85aTJWTW96LXdUUXNzVHFGZk5Scm5iTHExd2VWOE1NUWVGM292N1B2M2xVcE8tTG1GWm8xSg?oc=5"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "🥗 Những cặp thực phẩm kết hợp cùng nhau giúp nhân đôi dinh dưỡng",
+        "desc": "Nhiều món ăn quen thuộc khi đi cùng nhau sẽ tạo nên phản ứng tương hỗ, giúp cơ thể hấp thụ vi chất dinh dưỡng tốt hơn gấp nhiều lần.",
+        "detail": "Theo các chuyên gia dinh dưỡng, lòng đỏ trứng giàu vitamin tan trong chất béo kết hợp hoàn hảo cùng các chất chống oxy hóa trong rau củ rực rỡ sắc màu. Hoạt chất piperine trong hạt tiêu đen giúp tăng khả năng hấp thu curcumin trong tinh bột nghệ lên tới 2.000%, hỗ trợ kháng viêm hiệu quả. Bên cạnh đó, việc vắt thêm vài giọt chanh tươi vào trà xanh sẽ bảo toàn lượng catechin tối đa cho cơ thể.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/nhung-thuc-pham-an-cung-nhau-them-bo-duong-5160938.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/28/image001-1798430493-5150-1798430514.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=lrUFyYF3wLzMRmNc6eOaww"
+      },
+      {
+        "title": "🍜 Lộ trình food tour Hà Nội - Hải Phòng - Hạ Long dịp nghỉ Tết",
+        "desc": "Gợi ý lịch trình ẩm thực 2 ngày nối liền 3 điểm đến hấp dẫn miền Bắc với chi phí hợp lý và hương vị địa phương đậm đà.",
+        "detail": "Chuyến hành trình bắt đầu với bát bún thang thanh tao phố cổ Hà Nội, sau đó di chuyển nhanh trên cao tốc đến Hải Phòng để thưởng thức bánh đa cua bể và pate cột đèn nức tiếng. Chặng cuối dừng chân tại vịnh Hạ Long với đặc sản bún cù kỳ ngọt nước và chả mực giòn dai mới rán. Đây là lựa chọn lý tưởng cho các gia đình hoặc nhóm bạn trẻ muốn đổi gió ngắn ngày mà không tốn quá nhiều thời gian di chuyển.",
+        "tag": "food",
+        "tagLabel": "🍜 FOOD",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/food-tour-ha-noi-hai-phong-ha-long-dip-tet-duong-lich-5158335.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/22/938597066-n-1797935843-1649-1797937630.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6FXOy0gjgTTzXRfpRzqNzQ"
+      },
+      {
+        "title": "⚠️ Cảnh báo suy thận cấp ở người trẻ vì lạm dụng nạp protein quá mức",
+        "desc": "Một nam thanh niên 24 tuổi vừa nhập viện cấp cứu do tổn thương thận nặng sau 4 tháng liên tục nạp hơn 200g protein mỗi ngày để tăng cơ.",
+        "detail": "Người bệnh nhập viện trong tình trạng mệt mỏi li bì, buồn nôn kéo dài và lượng nước tiểu giảm rõ rệt. Thói quen nạp lượng bột đạm quá tải kết hợp chế độ ăn thừa thịt đỏ khiến thận phải làm việc quá công suất dẫn đến suy cấp tính. Bác sĩ khuyến cáo người tập gym chỉ nên bổ sung đạm theo chỉ dẫn y khoa và phân bổ phù hợp với thể trạng cá nhân.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/chang-trai-suy-than-cap-sau-4-thang-an-lam-dung-protein-5161261.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/bs-thu-y-1798502815-3852-1798502999.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=stC-U5pG4OJ2HSoJkD30ug"
+      },
+      {
+        "title": "✈️ Tăng mức phạt vi phạm trên máy bay lên tới 40 triệu đồng",
+        "desc": "Quy định xử phạt mới sắp có hiệu lực sẽ tăng chế tài răn đe đối với các hành vi vi phạm an toàn hàng không của hành khách.",
+        "detail": "Từ giữa tháng 2 tới, hành khách cố tình hút thuốc hoặc không tuân thủ chỉ dẫn an toàn của phi hành đoàn sẽ đối mặt mức phạt tối đa 10 triệu đồng. Nghiêm trọng hơn, hành vi tự ý mở cửa thoát hiểm khi chưa có yêu cầu sẽ bị phạt kịch khung lên đến 40 triệu đồng. Hành khách đi máy bay trong mùa cao điểm Tết cần đặc biệt lưu ý để tránh các sự cố pháp lý đáng tiếc.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/nhung-loi-sap-bi-phat-nang-hon-khi-di-may-bay-5160926.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/29/soi-chieu-noi-bai-t2-179847902-2219-3593-1798479056.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=MVsKrWGfE6OR_663jBiiow"
+      }
+    ],
+    "sports": [
+      {
+        "title": "🏆 Cristiano Ronaldo nhận giải The Greatest đính 992 viên pha lê",
+        "desc": "Siêu sao người Bồ Đào Nha vừa được vinh danh là Cầu thủ vĩ đại nhất lịch sử tại lễ trao giải Globe Soccer Awards 2026 ở Dubai.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/ronaldo-nhan-giai-cau-thu-vi-dai-nhat-5161248.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/29/hapnaaexmaaydtz1-1798488764-2684-1798488837.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=pGNFdTSenEuRKhsLWTwAmw"
+      },
+      {
+        "title": "♟️ Magnus Carlsen vuột mất ngôi vô địch cờ nhanh thế giới vào tay kỳ thủ 20 tuổi",
+        "desc": "Kỳ thủ số 1 thế giới bỏ lỡ chiến thắng ở ván đấu quyết định, ngậm ngùi nhường cúp vô địch FIDE 2026 cho Pranav Venkatesh.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/carlsen-mat-chuc-vo-dich-co-nhanh-the-gioi-vao-ky-thu-20-tuoi-5161280.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/29/carlsen-1798506879-8417-1798506997.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=bRVsMIe9JBzXfUQMYMuklg"
+      },
+      {
+        "title": "🏃 Runner Trung Quốc mất chức vô địch 100km vì quên mang dây sạc",
+        "desc": "Vận động viên Chen Lin bị hủy kết quả về nhất cự ly 100km tại Thâm Quyến và mất trắng khoản thưởng 50.000 NDT chỉ vì thiếu phụ kiện bắt buộc.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "29/12·VnExpress",
+        "url": "https://vnexpress.net/runner-trung-quoc-mat-chuc-vo-dich-100-km-vi-thieu-day-sac-5161249.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/29/a-nh-ma-n-hi-nh-lu-c-179849721-6591-6211-1798497297.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=vUxtlAAKPkvuAt4m0wzfFg"
+      },
+      {
+        "title": "⭐ AFC công nhận công tác đào tạo bóng đá trẻ Việt Nam đạt chuẩn 3 sao",
+        "desc": "Việt Nam vinh dự nằm trong nhóm 11 nền bóng đá hàng đầu châu lục đạt chuẩn đánh giá cao nhất từ Liên đoàn Bóng đá châu Á.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "28/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/afc-xep-viet-nam-vao-nhom-3-sao-ngang-nhieu-cuong-quoc-bong-da-100261228204133694.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/28/92425771911537431303531061886411343375637989n11zon-17956078607472088225645-196-169-1271-1890-crop-17984667772551292617827.jpg"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "🕹️ Hướng dẫn cài Roblox bản quốc tế mượt mà trên đa nền tảng",
+        "desc": "Người chơi trong nước có thể dễ dàng tải và trải nghiệm Roblox quốc tế trên Android, iOS lẫn PC chỉ với vài bước đơn giản.",
+        "detail": "Phiên bản quốc tế giúp bạn tiếp cận trọn vẹn kho minigame phong phú và các cập nhật mới nhất từ nhà phát triển toàn cầu. Tùy thuộc vào thiết bị, bạn có thể chuyển vùng tài khoản kho ứng dụng hoặc cài đặt file từ trang chủ để tối ưu tốc độ đường truyền. Đây là giải pháp hữu ích cho anh chị em muốn chiến game cùng bạn bè quốc tế mà không lo rào cản kết nối.",
+        "tag": "mobile",
+        "tagLabel": "📱 MOBILE",
+        "source": "24/12/2026 · Phong Vũ",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLUFBVRVVXUjN6dXhSREYwSDNwWEh4Wl96WnFGTEJ5Wl9Jb0kyc0ViYjRWQzloMlhWYXBId1FoMmo3YnByLXVxemdkbDJXb2NpMnEydG5CLXBLMlcy?oc=5"
+      },
+      {
+        "title": "🎮 Top 8 phần mềm giả lập PlayStation chuẩn chỉ nhất cho PC",
+        "desc": "Tổng hợp các trình giả lập PS1, PS2 đến PS3 ổn định nhất hiện nay, biến chiếc máy tính thành cỗ máy console đa năng.",
+        "detail": "Với sự phát triển của công nghệ giả lập, việc thưởng thức lại các siêu phẩm độc quyền một thời của Sony trên PC đã trở nên mượt mà hơn bao giờ hết. Các công cụ này hỗ trợ nâng độ phân giải lên 4K, tinh chỉnh tay cầm linh hoạt và lưu game tức thì. Dù anh em mê dòng game JRPG kinh điển hay hành động chặt chém, danh sách này đều đáp ứng trọn vẹn nhu cầu cày cuốc.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "24/12/2026 · QuanTriMang.com",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LTFBndjhXQ3ZDcnJYY2FPQ1ZVUkZZemlHYnJLM0JTNW0yQ0s3ZVljMk1UTmhVRnNXcy1YeWdjQzlGQzZVTkdEY3FQWWFjaXloYzloWk9ncEJxZGQwWUVkV1U1aTk2TnNsclp1QUhIU1k2Ykhf?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "🤖 AI bùng nổ mạnh mẽ, tạo sức ép cạnh tranh lên thị trường nhạc Việt",
+        "desc": "Hàng loạt ca khúc sáng tác và thể hiện bằng trí tuệ nhân tạo đạt hàng chục triệu lượt nghe, mở ra cuộc đua khốc liệt tại V-pop.",
+        "detail": "Công nghệ AI ngày càng hoàn thiện cho phép tạo ra giai điệu bắt tai và phối khí hoàn chỉnh chỉ trong vài phút, đe dọa trực tiếp đến quy trình sản xuất âm nhạc truyền thống. Không ít nhạc sĩ và ca sĩ Việt đang phải nhanh chóng thích nghi hoặc tìm cách làm mới bản thân để giữ chân khán giả. Làn sóng này vừa mở ra cơ hội thử nghiệm phong cách mới, vừa đặt ra bài toán lớn về bản quyền và cảm xúc thực trong nghệ thuật.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "29/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/ai-can-quet-nhac-viet-5161200.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/28/tu-do-nhu-co-n-gio-1798459207-8155-1798459412.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=-tWwXK0WQEyll5r95wuHeg"
+      },
+      {
+        "title": "🎬 Ấn bản mới 'Thiên long bát bộ' thay đổi cái kết của Đoàn Dự và Vương Ngữ Yên",
+        "desc": "Bản dịch tiếng Việt mới bám sát chỉnh sửa cuối đời của cố nhà văn Kim Dung, khiến mối duyên kinh điển rẽ sang hướng hoàn toàn khác.",
+        "detail": "Theo chỉnh lý cuối cùng từ Kim Dung, 'thần tiên tỷ tỷ' Vương Ngữ Yên không ở bên Đoàn Dự như nhiều bản phim quen thuộc, mà quay về chăm sóc Mộ Dung Phục điên dại. Sự thay đổi này phản ánh góc nhìn hiện thực và khắc nghiệt hơn về chữ 'ái' và sự chấp niệm trong tiểu thuyết kiếm hiệp. Chi tiết mới hiện đang tạo nên làn sóng tranh luận sôi nổi giữa các thế hệ độc giả yêu mến bộ truyện.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "29/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/thien-long-bat-bo-ban-moi-doi-ket-cuc-doan-du-vuong-ngu-yen-5161173.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/28/bia-thien-long-bat-bo-17984536-3233-5794-1798453814.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=zhWAuSBEVHlBlCP-mrs8HQ"
+      },
+      {
+        "title": "👑 Ái nữ nhà Monica Bellucci trở thành gương mặt đẹp nhất thế giới 2026",
+        "desc": "Deva Cassel, cô gái 22 tuổi mang vẻ đẹp Địa Trung Hải quyến rũ, chính thức dẫn đầu danh sách bình chọn thường niên của TC Candler.",
+        "detail": "Thừa hưởng nét đẹp kiêu kỳ từ mẹ ruột Monica Bellucci và thần thái của tài tử Vincent Cassel, Deva Cassel đang là gương mặt sáng giá hàng đầu làng mốt thế giới. Ngoài sàn catwalk quốc tế, mỹ nhân trẻ tuổi này còn lấn sân sang điện ảnh và nhanh chóng tạo được dấu ấn cá nhân rõ nét. Chiến thắng thuyết phục của cô nhận được nhiều lời khen ngợi nhờ nét đẹp tự nhiên, cuốn hút và cổ điển.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "29/12/2026 · Kênh 14",
+        "url": "https://kenh14.vn/xuat-than-cua-co-gai-22-tuoi-co-guong-mat-dep-nhat-the-gioi-21526122908122966.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/29/avatar1798506618224-17985066236671657241150-0-163-630-1171-crop-17985066432911637742681.webp"
+      },
+      {
+        "title": "🚨 Làng giải trí Hàn chấn động vì vụ triệt phá đường dây chất cấm quy mô lớn",
+        "desc": "Cảnh sát vừa tạm giữ 71 đối tượng liên quan đến ma túy, trong đó có sự xuất hiện của một số nghệ sĩ có tiếng tại Kbiz.",
+        "detail": "Vụ việc lập tức làm rúng động truyền thông xứ kim chi và người hâm mộ khắp châu Á bởi mức độ nghiêm trọng và số lượng người bị điều tra. Danh tính của các nghệ sĩ liên quan hiện vẫn đang được cơ quan chức năng giữ kín để phục vụ công tác mở rộng chuyên án. Vụ bê bối này dự kiến sẽ kéo theo làn sóng thanh lọc gắt gao và ảnh hưởng lớn đến lịch trình của nhiều dự án giải trí dịp đầu năm.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "29/12/2026 · Kênh 14",
+        "url": "https://kenh14.vn/bat-giu-71-doi-tuong-lien-quan-den-ma-tuy-co-cac-nghe-si-noi-tieng-kbiz-215261229004608101.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/28/avatar1798479874388-17984798757511033295169-0-0-418-669-crop-1798479925415733686094.jpg"
+      },
+      {
+        "title": "🛍️ 'Vietnam haul' trở thành trào lưu mua sắm cực thịnh của du khách quốc tế",
+        "desc": "Thời trang nội địa giá hợp lý, mẫu mã trendy đang biến Việt Nam thành điểm đến săn quần áo hấp dẫn trên mạng xã hội toàn cầu.",
+        "detail": "Nhiều du khách nước ngoài sang Việt Nam với mục tiêu chính là mua sắm trang phục thiết kế nội địa rồi chia sẻ video 'bóc hộp' lên TikTok và Instagram. Sức lan tỏa của các xu hướng này giúp các thương hiệu may mặc vừa và nhỏ trong nước đón lượng khách quốc tế tăng vọt. Sự kết hợp giữa chi phí phải chăng, đường may khéo léo và tốc độ bắt trend nhanh đã tạo nên lợi thế xuất khẩu tại chỗ rất tiềm năng.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "28/12/2026 · VnExpress",
+        "url": "https://vnexpress.net/vietnam-haul-con-sot-khach-quoc-te-san-do-viet-5154858.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/28/vietnamhaul2-1798426951-7365-1798427044.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=9qIe4FXisgMAqZW4cAPheQ"
+      }
+    ],
+    "gamedev": []
+  },
+  {
     "date": "2026-12-28",
     "dayLabel": "Thứ Hai",
     "dateLabel": "28/12/2026",
