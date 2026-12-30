@@ -1,5 +1,288 @@
 [
   {
+    "date": "2026-12-30",
+    "dayLabel": "Thứ Tư",
+    "dateLabel": "30/12/2026",
+    "vietnam": [
+      {
+        "title": "📜 Nhìn lại 10 dấu ấn chính trị - xã hội Việt Nam năm 2026",
+        "desc": "Năm đầu tiên của nhiệm kỳ mới ghi nhận quy mô giao thương vượt 1.000 tỷ USD và kinh tế tiến sát mức tăng trưởng hai chữ số.",
+        "detail": "Năm 2026 khép lại với nhiều bước ngoặt lớn khi các chủ trương cải cách thể chế đi sâu vào đời sống xã hội. Kim ngạch xuất nhập khẩu lần đầu tiên vượt mốc 1.000 tỷ USD nhờ sự bùng nổ của các ngành chủ lực. Việc đẩy mạnh cắt giảm thủ tục hành chính và số hóa dịch vụ công đã giúp cải thiện môi trường đầu tư, tạo đà bứt phá cho cộng đồng doanh nghiệp bước sang năm 2027.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/10-dau-an-chinh-tri-xa-hoi-nam-2026-5161225.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/thumbnail10sk-1798535759-8811-1798535873.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=yMya4IjusAijhZRNQ3zroQ"
+      },
+      {
+        "title": "🚦 Metro Bến Thành - Cần Giờ lộ diện hình thù sau một năm",
+        "desc": "Tuyến metro dài 54 km đã thành hình những trụ cầu đầu tiên xuyên qua rừng ngập mặn Cần Giờ.",
+        "detail": "Sau đúng 12 tháng khởi công, dự án hạ tầng trọng điểm nối trung tâm TP.HCM với huyện biển Cần Giờ đã đạt tiến độ quan trọng. Tuyến metro 54 km không chỉ thu hẹp khoảng cách di chuyển mà còn hứa hẹn tạo cú huých phát triển kinh tế sinh thái và bất động sản khu vực phía Nam. Công trình đang được tập trung thi công với các giải pháp bảo vệ tối đa hệ sinh thái rừng ngập mặn.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/metro-xuyen-rung-ngap-man-can-gio-sau-mot-nam-thi-cong-5160781.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/28/wm1-dji-d-1798424223.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=s311fPjv0iZOCMi2QukoGQ"
+      },
+      {
+        "title": "🏙️ Hơn 53% lao động trẻ thà chọn ổn định thay vì áp lực lương cao",
+        "desc": "Khảo sát mới ghi nhận xu hướng Gen Z từ chối thu nhập cao nếu phải đối mặt với áp lực công việc gia tăng.",
+        "detail": "Kết quả khảo sát đối với lao động từ 21-25 tuổi cho thấy sự thay đổi lớn trong tư duy sự nghiệp. Có tới 53% người tham gia sẵn sàng từ chối các cơ hội gia tăng thu nhập nếu công việc mới đi kèm áp lực vượt ngưỡng, và 60% ưu tiên sự ổn định dài hạn hơn là thăng tiến nhanh. Xu hướng này đặt ra thách thức cho các nhà tuyển dụng trong việc thiết kế chế độ đãi ngộ và môi trường làm việc cân bằng.",
+        "tag": "society",
+        "tagLabel": "🏙️ XÃ HỘI",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/lao-dong-tre-co-the-tu-choi-luong-cao-vi-ap-luc-5161448.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/29/congso-1798527271-9201-1798527294.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TXF0LaLTfVFkLqGkY3rZRw"
+      },
+      {
+        "title": "💸 Chú ý các khoản thuế và phí thay đổi từ năm 2027",
+        "desc": "Nhiều mặt hàng quay lại mức VAT 10%, rượu bia tăng thuế và đất bỏ hoang bắt đầu chịu thuế 0,2%.",
+        "detail": "Người dân và doanh nghiệp cần rà soát lại kế hoạch tài chính khi bước sang năm 2027. Thuế giá trị gia tăng đối với hàng loạt nhóm hàng hóa dịch vụ sẽ kết thúc thời gian ưu đãi để quay về mốc 10%. Đáng chú ý, các mặt hàng rượu, bia và nước ngọt có đường chịu mức thuế tiêu thụ đặc biệt cao hơn, trong khi chính sách đánh thuế 0,2% đối với diện tích đất bỏ hoang chính thức có hiệu lực nhằm hạn chế đầu cơ.",
+        "tag": "tax",
+        "tagLabel": "💸 THUẾ",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/28/wm1-wm1-dsc2035-1798437547-9373-1798437628.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=VVBaBgEdD48CEnAPHb_prw"
+      }
+    ],
+    "finance": [
+      {
+        "title": "📈 VPBankS dự báo VN-Index có thể đạt 1.850 điểm năm 2027",
+        "desc": "Kịch bản cơ sở dành xác suất 60% cho khả năng VN-Index bứt phá lên vùng 1.750–1.850 điểm.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "30/12/2026·CafeF",
+        "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798557154130-1798557155018541285461.jpg"
+      },
+      {
+        "title": "🪙 Vàng thế giới lùi sâu dưới 3.600 USD/ounce",
+        "desc": "Giá vàng quốc tế giảm mạnh gần 40% so với đỉnh đầu năm, trong khi giá vàng miếng SJC đi ngang.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/gia-vang-the-gioi-xuong-thap-nhat-hon-1-thang-5161636.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/screenshot20260528223038-17985-9890-9910-1798591341.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=PIVBWqtSAedxYUq2d6WS5w"
+      },
+      {
+        "title": "🏠 Chủ tịch Novaland Bùi Cao Nhật Quân bị giải chấp 5 triệu cổ phiếu",
+        "desc": "Lệnh bán giải chấp được đưa ra sau khi cổ phiếu NVL giảm liền 3 phiên mất 13% thị giá.",
+        "detail": "Thị trường bất động sản và chứng khoán ghi nhận thông tin bán giải chấp đối với 5 triệu cổ phiếu NVL thuộc sở hữu của ông Bùi Cao Nhật Quân. Áp lực call margin xuất hiện sau chuỗi giảm giá kéo dài từ ngày 24 đến 28/12. Sự việc này tiếp tục phản ánh áp lực thanh khoản và biến động giá cổ phiếu nhóm bất động sản trong giai đoạn chốt sổ cuối năm.",
+        "tag": "realestate",
+        "tagLabel": "🏠 BĐS",
+        "source": "29/12/2026·CafeF",
+        "url": "https://cafef.vn/chu-tich-novaland-bui-cao-nhat-quan-bi-call-margin-5-trieu-co-phieu-188261229230649062.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/29/avatar1798560375778-1798560375989188397307.png"
+      }
+    ],
+    "tech": [
+      {
+        "title": "🤖 Anthropic thử nghiệm công cụ soi thiết bị trên Claude Desktop",
+        "desc": "Hãng thừa nhận đang kiểm tra máy tính người dùng ứng dụng desktop nhằm mục đích chống gian lận.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "30/12/2026·GenK",
+        "url": "https://genk.vn/anthropic-am-tham-kiem-tra-may-tinh-nguoi-dung-claude-desktop-165261230080713113.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/30/avatar1798592827501-17985928278801566084856.jpg"
+      },
+      {
+        "title": "🚀 Dự án WinRust tái thiết kế giao diện Windows 11 bằng Rust",
+        "desc": "Lập trình viên khởi chạy dự án mã nguồn mở giúp giao diện Windows mượt mà và nhẹ hơn.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "30/12/2026·Tinhte",
+        "url": "https://tinhte.vn/thread/du-an-ma-nguon-mo-winrust-tai-thiet-lap-giao-dien-windows-bang-ngon-ngu-rust.4204900/",
+        "image": "https://imgproxy7.tinhte.vn/WS1P1rFJuBXGQIGeh1P68Bas97ZwUWU5PZGx8HLzUg4/w:400/plain/https://photo2.tinhte.vn/data/attachment-files/2026/12/9168841_winrust-explorer.webp"
+      },
+      {
+        "title": "⭐ Thử nghiệm SSD Samsung 9100 PRO PCIe Gen 5 đạt 15 GB/s",
+        "desc": "Ổ cứng thế hệ mới cán mốc tốc độ truyền dữ liệu gấp đôi Gen 4, nhắm tới tệp khách hàng làm đồ họa và AI.",
+        "tag": "review",
+        "tagLabel": "⭐ REVIEW",
+        "source": "29/12/2026·Tinhte",
+        "url": "https://tinhte.vn/thread/tinhtetest-thu-nghiem-samsung-ssd-9100-pro-pcie-gen-5-danh-cho-ai.4083714/"
+      }
+    ],
+    "trending": [
+      {
+        "title": "👗 Trend AI ngồi hàng ghế đầu xem show thời trang của Lisa",
+        "desc": "Lisa khởi xướng trào lưu ghép ảnh bản thân ngồi front row tại các tuần lễ thời trang bằng AI, khiến dàn sao Việt đua nhau bắt nhịp.",
+        "detail": "Bằng cách dùng các công cụ tạo ảnh AI, người dùng có thể dễ dàng biến mình thành khách mời VIP diện đồ hiệu ngồi cạnh các ngôi sao quốc tế. Trào lưu bùng nổ mạnh mẽ khi Lisa chia sẻ loạt ảnh mô phỏng dự fashion show cực mượt mà. Không chỉ giới trẻ mà hàng loạt hoa hậu, nghệ sĩ Việt cũng nhập cuộc thử sức với những concept đồ hiệu lộng lẫy. Đây là cách giải trí thú vị cho các tín đồ đam mê thời trang mà không tốn kém chi phí.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "30/12/2026·Kenh14",
+        "url": "https://kenh14.vn/lisa-khoi-mao-trend-ai-di-xem-show-thoi-trang-ca-dan-my-nhan-viet-nhap-cuoc-duoc-bua-manh-ai-nay-dep-215261230081606591.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/00-17985933018581301066241.png"
+      },
+      {
+        "title": "🚴 Hành trình đạp xe sang Anh gây quỹ hơn 800 triệu đồng",
+        "desc": "Chàng trai 33 tuổi quê Quảng Trị thực hiện chuyến đạp xe xuyên lục địa sang Anh nhằm hỗ trợ những mảnh đời khó khăn.",
+        "detail": "Bắt đầu bén duyên với bộ môn xe đạp từ đợt dịch Covid-19, anh Phạm Công Luật đã quyết định nâng thử thách lên tầm quốc tế. Mục tiêu của chuyến đi dài hơi này là gây quỹ hơn 800 triệu đồng giúp đỡ người yếu thế vượt qua nghịch cảnh. Tinh thần bền bỉ cùng những thước phim ghi lại cung đường gian nan của anh đang truyền cảm hứng mạnh mẽ trên mạng xã hội. Dự án thiện nguyện độc đáo này nhận được nhiều sự ủng hộ và lời chúc bình an từ cộng đồng mạng.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "30/12/2026·Báo Thanh Niên",
+        "url": "https://thanhnien.vn/chang-trai-dap-xe-sang-anh-gay-quy-giup-nguoi-yeu-the-18526122922044684.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/29/b1-1798556393247368840479-76-0-1676-2560-crop-17985565399871997229815.jpg"
+      },
+      {
+        "title": "🎨 Nghệ thuật gấp giấy Origami sống động của chàng trai 23 tuổi",
+        "desc": "Chàng trai trẻ tại Hà Nội gây ấn tượng khi dùng kỹ thuật xếp giấy tỉ mỉ để tái hiện các nhân vật truyền thuyết và lịch sử.",
+        "detail": "Từ các tờ giấy đơn thuần, nghệ nhân trẻ 23 tuổi đã sáng tạo nên những mô hình 3D tinh xảo về các biểu tượng văn hóa và danh tướng Việt Nam. Mỗi tác phẩm đều đòi hỏi hàng tuần nghiên cứu cấu trúc hình học, tính toán nếp gấp phức tạp và thử nghiệm độ bền vật liệu. Các video chia sẻ quá trình sáng tạo từng nếp gấp đang thu hút lượng tương tác lớn trên các nền tảng video ngắn. Người xem đặc biệt ấn tượng trước sự kiên nhẫn và niềm đam mê gìn giữ chất liệu truyền thống qua lăng kính hiện đại.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "29/12/2026·Báo Thanh Niên",
+        "url": "https://thanhnien.vn/an-tuong-nhung-tac-pham-gap-giay-cua-chang-trai-23-tuoi-185261228205830627.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/29/95827745216935287756076822379304082134891690n-1798464976818945173398-192-0-1356-1862-crop-17985265759631183758918.jpg"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "⚠️ Thủng đường tiêu hóa vì nhịn ăn và lạm dụng cà phê giảm cân",
+        "desc": "Cô gái 27 tuổi phải nhập viện cấp cứu vì thủng dạ dày sau hai tháng duy trì chế độ ép cân chỉ uống cà phê thay bữa.",
+        "detail": "Bệnh nhân chỉ ăn một bữa mỗi ngày, thời gian còn lại liên tục nạp nước lọc và cà phê đậm đặc để giảm mỡ nhanh. Lượng axit và caffeine lớn kích thích dạ dày rỗng kéo dài dẫn đến viêm loét nặng rồi thủng đường tiêu hóa nguy hiểm. Các bác sĩ cảnh báo cà phê có thể hỗ trợ trao đổi chất nhưng không thể thay thế bữa chính, tuyệt đối không uống lúc bụng đói. Việc giảm cân an toàn luôn cần dựa trên thâm hụt calo hợp lý kết hợp đủ nhóm chất dinh dưỡng.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/giam-can-bang-ca-phe-co-gai-27-tuoi-thung-duong-tieu-hoa-5161601.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/nuoc-1798558830-9871-1798559242.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BW7eGWtaItL628Gxc7NRDg"
+      },
+      {
+        "title": "🩺 Bộ Y tế khuyến cáo tầm soát đái tháo đường sớm từ 35 tuổi",
+        "desc": "Độ tuổi khuyến nghị xét nghiệm phát hiện đái tháo đường được hạ xuống mốc 35 tuổi, sớm hơn 10 năm so với hướng dẫn cũ.",
+        "detail": "Hướng dẫn mới từ Bộ Y tế áp dụng cho cả những người trưởng thành khỏe mạnh, không có triệu chứng lâm sàng hay tiền sử nguy cơ đặc biệt. Nguyên nhân chính đến từ tình trạng bệnh chuyển hóa và tiểu đường tuýp 2 đang ngày càng trẻ hóa do lối sống ít vận động. Việc tầm soát sớm giúp phát hiện giai đoạn tiền đái tháo đường, thời điểm có thể đảo ngược bằng việc điều chỉnh ăn uống và tập luyện. Anh chị từ tuổi 35 nên chủ động bổ sung chỉ số đường huyết và HbA1c vào gói khám định kỳ hàng năm.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/bo-y-te-khuyen-cao-tam-soat-dai-thao-duong-tu-35-tuoi-5161588.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/29/td5-1798548528-7824-1798548586.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fVMnQIaP-Gv4rUm-gF0JFg"
+      },
+      {
+        "title": "🍜 Quán phở vịt quay lá mắc mật bán 150 con mỗi ngày tại Lạng Sơn",
+        "desc": "Tồn tại hơn 40 năm, quán phở Hải Xồm nức tiếng xứ Lạng luôn đông nghịt khách nhờ hương vị vịt quay đậm đà chuẩn bài.",
+        "detail": "Mở cửa từ năm 1980, quán là điểm đến ẩm thực quen thuộc của người dân bản địa lẫn khách du lịch khi ghé thăm Lạng Sơn. Vịt được tẩm ướp lá mắc mật cùng các loại gia vị gia truyền, quay da giòn rụm bên ngoài nhưng thịt bên trong vẫn mọng nước. Bát phở kết hợp giữa bánh phở mềm, nước dùng thanh ngọt nấu từ xương và những miếng thịt vịt béo ngậy. Vào những khung giờ cao điểm sáng hoặc trưa, quán thường xuyên lấp kín cả hai tầng lầu.",
+        "tag": "food",
+        "tagLabel": "🍜 FOOD",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/quan-pho-ngay-ban-150-con-vit-quay-o-lang-son-5161330.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/29/vi-t-1798546390.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IyaOXVoJw1t-LZyk9OsFnA"
+      },
+      {
+        "title": "✈️ Chi phí 14 triệu đồng dịp Tết: Cân nhắc giữa Thái Lan và Phú Quốc",
+        "desc": "Với ngân sách xấp xỉ 14 triệu đồng cho 4 ngày nghỉ, du khách đang đứng trước sự lựa chọn giữa Bangkok và đảo ngọc Phú Quốc.",
+        "detail": "Dữ liệu từ các công ty lữ hành cho thấy tour Bangkok 4 ngày từ Hà Nội dịp Tết 2027 có giá khoảng 13,9 triệu đồng, trong khi Phú Quốc rơi vào khoảng 14,3 triệu đồng. Sự tương đồng về mức chi phí khiến nhiều gia đình đắn đo giữa trải nghiệm mua sắm, văn hóa nước bạn và kỳ nghỉ dưỡng biển nội địa. Tuy nhiên, chuyến bay quốc tế đòi hỏi thủ tục xuất nhập cảnh kỹ lưỡng hơn, trong khi Phú Quốc thuận tiện hơn cho người lớn tuổi và trẻ nhỏ. Tùy thuộc vào nhu cầu vui chơi sôi động hay thư giãn thuần túy, bạn có thể chọn lộ trình phù hợp.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/14-trieu-dong-moi-nguoi-di-thai-lan-hay-phu-quoc-dip-tet-5161115.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/28/phu-quoc-1798447636-7401-1798447873.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=q44yyrgXIu-Tblg4OGZ2fw"
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚽ Erling Haaland bị xé rách toạc áo trong trận hòa bế tắc với Everton",
+        "desc": "Man City bị Everton cầm chân 0-0 ở vòng 18 Ngoại hạng Anh, trong trận cầu mà Haaland phải thay áo đấu sau pha tranh chấp quyết liệt.",
+        "detail": "Chuyến làm khách tới sân của Everton diễn ra vô cùng khó khăn với nhà đương kim vô địch khi họ hoàn toàn bế tắc trước hàng thủ lùi sâu. Tiền đạo Erling Haaland bị kèm cặp gắt gao đến mức rách toạc áo từ cổ xuống bụng sau một pha kéo người của hậu vệ đối phương. Việc chia điểm thất vọng này khiến Man City đối mặt với nguy cơ bị Arsenal nới rộng khoảng cách lên 6 điểm trên bảng xếp hạng. Quyết định cất thủ môn Gianluigi Donnarumma trên ghế dự bị của ban huấn luyện cũng để lại nhiều dấu hỏi.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/haaland-bi-xe-toac-ao-5161625.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/30/haaland-1798585184-5141-1798585397.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=utwCysCj7hoxjXwGKaP01A"
+      },
+      {
+        "title": "🎾 Novak Djokovic đứng trước cơ hội ẵm 6 triệu USD tiền thưởng ở tuổi 39",
+        "desc": "Huyền thoại người Serbia chỉ còn cách khoản tiền thưởng kỷ lục sự nghiệp đúng một trận thắng tại giải Six Kings Slam 2026.",
+        "detail": "Dù đã bước sang tuổi 39, Novak Djokovic vẫn chứng minh đẳng cấp đỉnh cao khi đánh bại tay vợt số 1 thế giới Alexander Zverev. Chiến thắng thuyết phục này giúp Nole tiến thẳng vào trận chung kết giải đấu biểu diễn quy mô lớn tại Trung Đông. Nếu giành chức vô địch, tay vợt sở hữu 24 Grand Slam sẽ bỏ túi trọn vẹn số tiền thưởng lên tới 6 triệu USD. Đây sẽ là mức thưởng trong một giải đấu cao nhất mà Djokovic từng nhận xuyên suốt sự nghiệp thi đấu lẫy lừng của mình.",
+        "tag": "tennis",
+        "tagLabel": "🎾 TENNIS",
+        "source": "30/12/2026·Báo Tuổi Trẻ",
+        "url": "https://tuoitre.vn/djokovic-co-co-hoi-kiem-tien-thuong-lon-nhat-su-nghiep-o-tuoi-39-100261230082200572.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/30/djokovic-1771134681180257784709-15-0-467-723-crop-1798593627783191413637.jpg"
+      },
+      {
+        "title": "♟️ Nữ kỳ thủ Kim Phụng quật ngã ứng viên ngôi vương cờ chớp thế giới",
+        "desc": "Nữ Đại kiện tướng Võ Thị Kim Phụng tạo bất ngờ lớn khi đánh bại ngôi sao Vaishali Rameshbabu ngay tại ván 1 giải vô địch thế giới.",
+        "detail": "Tại giải cờ chớp thế giới 2026, đại diện Việt Nam Võ Thị Kim Phụng đã có màn mở màn không thể ấn tượng hơn. Đối thủ của cô là kỳ thủ người Ấn Độ Vaishali Rameshbabu, người vừa thách thức danh hiệu Nữ hoàng cờ vua năm nay. Tận dụng tốt những nước đi chính xác ở thời điểm then chốt và khả năng xử lý thời gian nhạy bén, Kim Phụng đã buộc đối thủ chịu gác cờ. Chiến thắng này tạo đà tâm lý cực lớn cho đoàn cờ vua Việt Nam ở các vòng đấu tiếp theo.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "30/12/2026·Báo Tuổi Trẻ",
+        "url": "https://tuoitre.vn/nu-dai-kien-tuong-viet-nam-danh-bai-nguoi-thach-thuc-ngoi-nu-hoang-co-vua-10026122923451297.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/29/82055439521159126423414358265990048478579953n11zon-1798559714497986607844-0-0-1280-2048-crop-17985625876021649148171.jpg"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "⚡ Cuộc thử nghiệm đưa 21 game PC lên máy Nintendo Switch 2 hack",
+        "desc": "Một modder vừa phô diễn khả năng chạy mượt mà 21 tựa game PC trên Nintendo Switch 2 bị bẻ khóa thông qua lớp tương thích. Động thái này đang làm dấy lên làn sóng bàn tán sôi nổi trong giới công nghệ và game thủ handheld.",
+        "detail": "Khai thác công cụ Steamgrator và lớp dịch Wine, nhóm nghiên cứu đã ép phần cứng Switch 2 gánh vác các tựa game đồ họa tương đối nặng vốn dành riêng cho máy tính. Dù tốc độ khung hình và độ ổn định chưa đạt mức thương mại hoàn hảo, thử nghiệm chứng minh tiềm năng phần cứng thế hệ mới của Nintendo vượt trội đáng kể. Tuy nhiên, hành động này đối mặt rủi ro pháp lý lớn từ Nintendo vốn nổi tiếng bảo vệ bản quyền cực kỳ gắt gao.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "29/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSlJYUW1TRmlYay11bEdDWUotdjB5dnBZWC1MQ29tMHQ4QldOUFAtQ1ZwaXNMMTd0YUdUMXQ1ZnpjU1lvMGVSYks0Ql9KRWQ4YW9FSktkT0ZoSFBOcThmaEFkWDdaU09JRzllWWdxUEMzQUs3akJNVjB0Nk12U2tvZTYyb0d2Y3YzQS1pMExNcmJ2YmdfbWw5blgtcjl6VzA2M2x6ZmJYeTE0eTA?oc=5"
+      },
+      {
+        "title": "📱 Tuyển tập 5 tựa game mobile mới đáng trải nghiệm tuần cuối năm 2026",
+        "desc": "Thị trường game di động khép lại năm 2026 với loạt tân binh trải dài từ chiến thuật, nhập vai đến giải đố thư giãn. Đây là những lựa chọn giải trí bỏ túi rất đáng để bạn tải về trải nghiệm trong kỳ nghỉ Tết sắp tới.",
+        "detail": "Danh sách tuần này ghi nhận sự cân bằng giữa các sản phẩm độc lập sáng tạo và những dự án chuyển thể có chiều sâu gameplay. Đa số trò chơi đều tối ưu hóa dung lượng nhẹ, hỗ trợ chơi mượt trên cả Android lẫn iOS tầm trung mà không đòi hỏi cấu hình quá cao cấp. Sự đa dạng này giúp game thủ có thêm nhiều lựa chọn cày cuốc hấp dẫn trong lúc đón chào năm mới.",
+        "tag": "mobile",
+        "tagLabel": "📱 MOBILE",
+        "source": "29/12·Techz.vn",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUVOejVzLWx2Yk1rWUpJcWpRc2UwejliNjhTWVJBa1ZyV21QRV9wV0dpRktHdU5ZX2lBa1VJZWdjal80M192TExzXzZwOWMzbWNLUzZvNy12bmlGb3A3WDV3Ynl3cXVwOVRzSlZMek1zWFJNYmMzdkpyemtJQi1xZmlveDVkSW82UUxxZHhxUERZbU51NGpXcktWdi16VlQzM1lMYWpDUXUwNkU?oc=5"
+      },
+      {
+        "title": "🔥 Tác giả Masashi Kishimoto tiết lộ cấm thuật Naruto lấy cảm hứng từ Dragon Ball",
+        "desc": "Họa sĩ Masashi Kishimoto vừa chia sẻ chi tiết thú vị khi thừa nhận một cấm thuật ninja mới được lấy cảm hứng trực tiếp từ các chiêu thức của bộ truyện Dragon Ball. Tiết lộ này nhanh chóng gây bão cộng đồng độc giả shonen lẫn game thủ anime.",
+        "detail": "Kishimoto cho biết ông luôn coi cố họa sĩ Akira Toriyama là nguồn cảm hứng lớn nhất trong suốt sự nghiệp sáng tạo của mình. Việc lồng ghép các nguyên lý luân chuyển năng lượng tương tự Ki vào hệ thống Chakra mang lại cảm giác hoài niệm nhưng vẫn giàu tính chiến thuật. Cú bắt tay tinh thần giữa hai tượng đài văn hóa đại chúng Nhật Bản tiếp tục hâm nóng các cuộc tranh luận về sức mạnh nhân vật trên nhiều diễn đàn game đối kháng.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "29/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG1mbV9FcmlxdDlLMnNmeGJyOXBlNElHbkxwWlFMdlBuMVAyMjNfT2IzcVV3dV9McFFxaWhXOWJvVGhTUVU1U0c5R3hXeG5OZlpxanFnOWlYeXRmNmFyMkdHaHNzUXQ4eXdVdWk0Y0c3b0JYUkRDdmN1el9FNGtGMV91ZUJaSWlHLWxoYmNPVW9XaTNRTFBmRkNhX0x3VEhpWnU1OWFjUQ?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "❤️ NSND Trung Anh trải lòng về cuộc hôn nhân bền chặt gần ba thập niên",
+        "desc": "NSND Trung Anh chia sẻ bí quyết giữ lửa hôn nhân gần 30 năm cùng người vợ kém 10 tuổi dựa trên nguyên lý bù trừ tính cách. Chuyện tình giản dị của 'ông bố quốc dân' khiến đông đảo khán giả ngưỡng mộ giữa showbiz xô bồ.",
+        "detail": "Nam nghệ sĩ bộc bạch bản thân là người ít nói, trầm tính và có phần vụng về trong sinh hoạt, trong khi bạn đời lại cực kỳ nhanh nhẹn, tháo vát và chu toàn chuyện gia đình. Suốt gần ba thập kỷ bên nhau, sự thấu hiểu và tôn trọng không gian riêng đã giúp cả hai vượt qua nhiều thăng trầm cuộc sống. Những chia sẻ chân thành này tạo nên nốt trầm ấm áp, đầy cảm xúc trong những ngày cuối năm 2026.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "30/12·vnexpress.net",
+        "url": "https://vnexpress.net/hon-nhan-gan-ba-thap-nien-cua-nsnd-trung-anh-5161179.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/29/trung-anh-va-vo-1798543450-7128-1798545410.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BX0_J5DXVI9mepf_rJaVhQ"
+      },
+      {
+        "title": "🎤 Ca sĩ gốc Việt thăng hoa với hơn 5,19 tỷ lượt nghe toàn cầu gây sốt tại TP.HCM",
+        "desc": "Từ một cựu điều dưỡng khoa ung thư, nghệ sĩ gốc Việt đã vươn lên thành hiện tượng quốc tế với tổng cộng hơn 5,19 tỷ lượt stream nhạc trước khi có đêm diễn bùng nổ trước hàng nghìn fan ở TP.HCM.",
+        "detail": "Hành trình từ phòng bệnh đến các sân khấu âm nhạc lớn thế giới của nghệ sĩ này được xem là câu chuyện truyền cảm hứng phi thường. Âm nhạc mang màu sắc chữa lành kết hợp giai điệu hiện đại đã chinh phục đông đảo người nghe trên toàn cầu, đặc biệt là thế hệ trẻ. Sự kiện trở về biểu diễn tại quê nhà không chỉ thu hút lượng khán giả khổng lồ mà còn chứng minh sức hút của nghệ sĩ gốc Việt trên bản đồ âm nhạc thế giới.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "29/12·kenh14.vn",
+        "url": "https://kenh14.vn/ca-si-goc-viet-co-hon-519-ty-luot-nghe-tung-lam-dieu-duong-khoa-ung-thu-chay-show-toan-the-gioi-den-tphcm-hut-nghin-khan-gia-215261229152923418.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/29/ava-tbtr-800-25-17985312946651331183336.png"
+      },
+      {
+        "title": "📉 Loạt bom tấn Hollywood lỗ nặng khép lại bức tranh phòng vé 2026",
+        "desc": "Năm 2026 chứng kiến nhiều dự án kinh phí khủng từ Hollywood ngã ngựa đau đớn ngoài rạp, phơi bày bài toán rủi ro nan giải về khâu quản lý ngân sách và kịch bản.",
+        "detail": "Các dự án được đầu tư hàng trăm triệu USD như Digger hay Desert Warrior đều không thể hòa vốn khi thị hiếu khán giả ngày càng khắt khe và phân hóa. Việc phụ thuộc quá mức vào kỹ xảo mà lơ là chiều sâu câu chuyện đã khiến nhiều bom xịt nhận phản hồi tiêu cực từ tuần đầu ra rạp. Cú trượt dài này buộc các hãng phim lớn phải tái cơ cấu chiến lược phát hành, giảm chi phí sản xuất để thích ứng với xu hướng xem phim mới.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "30/12·kenh14.vn",
+        "url": "https://kenh14.vn/nhung-that-bai-phong-ve-lon-nhat-hollywood-nam-2026-215261229190928536.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/29/avatar1798545993337-1798545994226980337230-37-21-398-598-crop-1798546160292327430900.png"
+      },
+      {
+        "title": "🔥 Thị trường Countdown 2026 bùng nổ cuộc đua chạy show đêm giao thừa",
+        "desc": "Các đại nhạc hội đếm ngược chào năm mới đang chứng kiến màn đổ bộ dày đặc của dàn sao đỉnh lưu, tạo nên cuộc cạnh tranh không khí lễ hội cực kỳ sôi động tại các thành phố lớn.",
+        "detail": "Bên cạnh những cái tên quen thuộc như Sơn Tùng M-TP hay HIEUTHUHAI, bảng lịch trình dày đặc của nhiều nghệ sĩ trẻ cho thấy nhu cầu giải trí trực tiếp dịp cuối năm tăng vọt. Các sân khấu được đầu tư hệ thống âm thanh ánh sáng ngoài trời quy mô lớn để sẵn sàng phục vụ hàng chục vạn khán giả trẻ. Đây được xem là cú hích doanh thu và hình ảnh quan trọng bậc nhất của làng giải trí nội địa trước thềm năm mới.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "29/12·kenh14.vn",
+        "url": "https://kenh14.vn/sao-viet-dat-show-nhat-mua-countdown-2026-son-tung-ra-dong-so-ke-voi-hieuthuhai-nhung-guong-mat-kin-lich-nhat-moi-gay-bat-ngo-215261229171325652.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/29/avatar1798539074488-1798539075226571970967.png"
+      }
+    ],
+    "gamedev": []
+  },
+  {
     "date": "2026-12-29",
     "dayLabel": "Thứ Ba",
     "dateLabel": "29/12/2026",
@@ -11947,51 +12230,5 @@
     ],
     "eveningDone": true,
     "eveningNotified": true
-  },
-  {
-    "date": "2026-11-27",
-    "dayLabel": "Thứ Sáu",
-    "dateLabel": "27/11/2026",
-    "entertainment": [],
-    "trending": [],
-    "gaming": [],
-    "lifestyle": [],
-    "vietnam": [],
-    "tech": [],
-    "finance": [
-      {
-        "title": "🪙 Vàng SJC tăng giá nhưng chênh lệch mua - bán nới rộng tới 6,5 triệu đồng",
-        "desc": "Giá vàng miếng SJC tăng khoảng 1 triệu đồng/lượng trong sáng 27/11, nhưng khoảng cách giá mua vào và bán ra bị đẩy lên mức kỷ lục 6,5 triệu đồng.",
-        "detail": "Biến động chênh lệch giá mua - bán tại các đơn vị như Bảo Tín Minh Châu đã chạm mức cao nhất từ đầu năm đến nay. Biên độ an toàn của các nhà vàng dãn rộng đồng nghĩa phần lớn rủi ro biến động ngắn hạn bị đẩy hoàn toàn về phía người mua. Với anh chị đang có ý định lướt sóng vàng miếng lúc này, mức chênh lệch hơn 6 triệu đồng đòi hỏi giá thế giới phải tăng cực mạnh mới mong hòa vốn. Do đó, tích lũy phân bổ tỷ trọng nhỏ sẽ an toàn hơn nhiều so với việc mua đuổi theo sóng.",
-        "tag": "gold",
-        "tagLabel": "🪙 VÀNG",
-        "source": "27/11·VnEconomy",
-        "url": "https://vneconomy.vn/nguoi-mua-vang-sjc-doi-mat-chenh-lech-gia-mua-ban-len-toi-65-trieu-dong.htm",
-        "image": "https://premedia.vneconomy.vn/files/uploads/2026/08/21/523c14d077b14f64bcb1b156c7056558-113926.jpg?w=1200&h=630&mode=crop"
-      },
-      {
-        "title": "📈 Khối ngoại bất ngờ gom ròng hơn 600 tỷ đúng dịp 30 năm ngành chứng khoán",
-        "desc": "Dòng vốn ngoại bất ngờ đảo chiều mua ròng hơn 600 tỷ đồng trên thị trường chứng khoán Việt Nam, dù áp lực xả vẫn tập trung cục bộ ở một vài mã.",
-        "detail": "Động thái mua ròng tích cực diễn ra ngay trong phiên kỷ niệm 30 năm ngày truyền thống ngành chứng khoán Việt Nam, tạo tâm lý giải tỏa đáng kể cho nhà đầu tư cá nhân. Dù vậy, lực bán vẫn khá phân hóa khi riêng cổ phiếu GMD đã chịu áp lực xả ròng gần 150 tỷ đồng. Thủ tướng cũng vừa đặt mục tiêu nâng quy mô vốn hóa thị trường cổ phiếu đạt 120% GDP vào năm 2030 và huy động 5,4 triệu tỷ đồng vốn trung dài hạn. Đây là tín hiệu củng cố niềm tin cho danh mục trung và dài hạn của anh chị sau chuỗi ngày khối ngoại liên tục rút ròng.",
-        "tag": "stock",
-        "tagLabel": "📈 CK",
-        "source": "27/11·CafeF",
-        "url": "https://cafef.vn/khoi-ngoai-bat-ngo-mua-rong-hon-600-ty-dong-trong-ngay-ky-niem-30-nam-chung-khoan-viet-nam-co-phieu-nao-duoc-gom-manh-nhat-188261127151754684.chn",
-        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/27/images-7-1795767148511839783774-0-0-424-679-crop-17957671576831766035142.jpeg"
-      },
-      {
-        "title": "💵 CII vừa huy động 5.218 tỷ đồng trái phiếu lãi suất 14,5%/năm đã vội đổi phương án vốn",
-        "desc": "Sau khi gom thành công gần 5.218 tỷ đồng trái phiếu với mức lãi suất lên tới 14,5%/năm, CII bất ngờ giảm vốn rót vào dự án cao tốc để chuyển hơn 1.200 tỷ đồng sang các bên liên quan.",
-        "detail": "Mức lãi suất 14,5%/năm là con số chi phí vốn rất đắt đỏ trong bối cảnh mặt bằng lãi suất hiện nay, thu hút hơn 3.160 nhà đầu tư tham gia gom lượng trái phiếu này. Tuy nhiên, việc doanh nghiệp lập tức điều chỉnh giảm tiền đầu tư tuyến cao tốc TP.HCM - Trung Lương - Mỹ Thuận và điều chuyển 1.200 tỷ đồng góp vốn/hợp tác kinh doanh đặt ra dấu hỏi về tiến độ dự án hạ tầng trọng điểm. Với các nhà đầu tư trái phiếu doanh nghiệp, việc theo dõi sát sao mục đích sử dụng vốn và dòng tiền trả nợ thực tế của các tổ chức phát hành hạ tầng vẫn là ưu tiên sống còn.",
-        "tag": "rate",
-        "tagLabel": "💵 LÃI SUẤT",
-        "source": "27/11·CafeF",
-        "url": "https://cafef.vn/vua-huy-dong-5218-ty-dong-trai-phieu-voi-lai-suat-len-toi-145-nam-cii-bat-ngo-doi-phuong-an-phan-bo-von-188261127144413015.chn",
-        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/27/avatar1795765422954-17957654345351059907780.jpg"
-      }
-    ],
-    "sports": [],
-    "gamedev": [],
-    "eveningDone": true
   }
 ]
