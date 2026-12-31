@@ -19,7 +19,7 @@ Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 | `/duyet <code>` | Test and merge that branch into `main` | — |
 | `/model [name] [effort]` | Show or set the Claude model chat and `/sua` use, shared by both users (KV `edit_model`, default Opus 5.6 medium) | — |
 | `/nhantin` | Morning and evening digests and cron alerts go to this group; in a private chat: back to private messages | — |
-| `/doan [number\|thua]` | Guess a number from 1 to 100, one game per chat (KV, 24h TTL); `thua` gives up | — |
+| `/doan [number\|thua]` | Guess a number from 1 to 9, one game per chat (KV, 24h TTL); `thua` gives up | — |
 | `/clear` | Wipe history | — |
 | Voice message | STT → chat | OpenAI whisper-1 |
 | Photo | Same chat; caption is the question, or how to change the photo | Claude Code |
@@ -49,7 +49,7 @@ All outbound HTTP calls (OpenAI/GitHub/Telegram) use a timeout so the Worker nev
    duyet - Đưa bản sửa lên bản chính
    model - Model Claude đang dùng
    nhantin - Gửi bản tin vào chat này
-   doan - Chơi đoán số từ 1 đến 100
+   doan - Chơi đoán số từ 1 đến 9
    clear - Xóa lịch sử chat
    ```
 
