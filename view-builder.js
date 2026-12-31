@@ -72,7 +72,7 @@ function viewLabel(view) {
   if (!view) return { kicker: 'Bản tin', title: 'Chưa có dữ liệu', summary: '' };
   if (view.type === 'daily') {
     // An empty day leaves the summary blank; the state panel below explains it.
-    const summary = flattenCard(view.data).length ? 'Tin chọn lọc trong ngày, mở nhanh ở khung đọc bên phải.' : '';
+    const summary = flattenCard(view.data).length ? 'Tin chọn lọc trong ngày. Chọn một tin để đọc nhanh.' : '';
     return { kicker: view.data.date === todayStr() ? 'Hôm nay' : view.data.dayLabel, title: view.data.dateLabel || view.data.date, summary };
   }
   if (view.type === 'monthly') {

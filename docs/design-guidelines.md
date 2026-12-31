@@ -31,7 +31,7 @@ The six above-the-fold slots are presentation-diversified after ranking: when at
 - **Secondary**: supporting stories with a 16:9 image/topic visual and headline.
 - **Headline**: dense scan rows for additional priority stories, each with a square thumbnail or topic tile. Above `1180px` the rows sit in two columns inside one surface panel.
 - **Compact**: remaining stories in a responsive card grid. A card with an image shows a left thumbnail; an image-less card shows a narrow topic marker and a two-line summary. Cards in one row stretch to the same height.
-- The compact section labels each consecutive run of one topic with a heading (topic color key, name, count). The labels never reorder stories. A lone card on a group's last row spans the row.
+- The compact section labels each consecutive run of one topic with a heading (topic color key, name, count). The labels never reorder stories. When a group does not fill its last row, its first card widens to absorb the empty slots, with the photo beside the text.
 - Only hero, primary, and secondary cards carry the “Đọc nhanh” action; the whole card is the control everywhere.
 - Search results use compact cards and preserve the same source, topic, and read-state semantics.
 
