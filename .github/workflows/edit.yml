@@ -1,0 +1,211 @@
+name: Edit from Telegram
+
+# Started by the bot (/sua, /duyet — bot/src/repo-edit.ts). The repo and its logs are
+# public: the request and the chat id are read from the event file, never printed.
+"on":
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        options: ['edit', 'merge']
+        default: 'edit'
+      code:
+        description: 'Existing edit/<code> branch (required for merge)'
+        type: string
+        default: ''
+      request:
+        type: string
+        default: ''
+      chat_id:
+        type: string
+        required: true
+
+permissions: {}
+
+jobs:
+  # Claude gets a read-only checkout and file tools only. Its result leaves as a patch.
+  claude:
+    if: github.event.inputs.action == 'edit'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - &code
+        name: Check the code
+        env:
+          CODE: ${{ github.event.inputs.code }}
+          ACTION: ${{ github.event.inputs.action }}
+        run: |
+          [[ "$CODE" =~ ^[0-9]+$ ]] || { [ -z "$CODE" ] && [ "$ACTION" = edit ]; }
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.inputs.code && format('edit/{0}', github.event.inputs.code) || 'main' }}
+          persist-credentials: false
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - name: Edit
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "Repo chưa có secret CLAUDE_CODE_OAUTH_TOKEN nên Claude Code chưa chạy được." > "$RUNNER_TEMP/out/summary.txt"
+            exit 0
+          fi
+          jq -r '.inputs.request' "$GITHUB_EVENT_PATH" |
+            timeout 20m claude -p --model opus --restricted \
+              --tools "Read,Edit,Write,Glob,Grep" --permission-mode acceptEdits --permission-prompts none \
+              --strict-mcp-config --disable-slash-commands --no-session-persistence --max-budget-usd 8 \
+              --append-system-prompt-file .github/edit-prompt.md --output-format json > "$RUNNER_TEMP/result.json" || true
+          if jq -e '.is_error == false' "$RUNNER_TEMP/result.json" > /dev/null; then
+            jq -r '.result' "$RUNNER_TEMP/result.json" > "$RUNNER_TEMP/out/summary.txt"
+            git add -A
+            git diff --cached --binary > "$RUNNER_TEMP/out/change.patch"
+          else
+            echo "Claude Code dừng giữa chừng (lỗi hoặc hết hạn mức), chưa sửa gì." > "$RUNNER_TEMP/out/summary.txt"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: change
+          path: ${{ runner.temp }}/out
+          retention-days: 1
+
+  publish:
+    needs: claude
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    env:
+      CODE: ${{ github.event.inputs.code || github.run_id }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.inputs.code && format('edit/{0}', github.event.inputs.code) || 'main' }}
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: change
+          path: ${{ runner.temp }}/out
+      - name: Apply
+        id: apply
+        run: |
+          patch="$RUNNER_TEMP/out/change.patch"
+          if [ ! -s "$patch" ]; then echo "state=none" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git apply --index --binary "$patch"
+          if git diff --cached --name-only | grep -q '^\.github/'; then
+            echo "state=refused" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # Before the push: a pushed branch is already public.
+          if ! { git diff --cached | grep '^+'; cat "$RUNNER_TEMP/out/summary.txt"; } | bash .github/secret-scan.sh; then
+            echo "state=secret" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          { echo "edit #$CODE from Telegram"; echo; cat "$RUNNER_TEMP/out/summary.txt"; echo
+            echo "Co-Authored-By: Claude <noreply@anthropic.com>"; } | git commit -q -F -
+          echo "state=ok" >> "$GITHUB_OUTPUT"
+      - name: Push
+        if: steps.apply.outputs.state == 'ok'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/edit/$CODE"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test
+        id: test
+        if: steps.apply.outputs.state == 'ok'
+        continue-on-error: true
+        run: bash .github/edit-check.sh HEAD~1
+      - name: Reply
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          STATE: ${{ steps.apply.outputs.state }}
+          TEST: ${{ steps.test.outcome }}
+          URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          {
+            jq -Rrs '.[0:2800]' "$RUNNER_TEMP/out/summary.txt"
+            case "$STATE" in
+              ok)
+                echo "Xem thay đổi: $URL/compare/main...edit/$CODE"
+                if [ "$TEST" = success ]; then
+                  echo "✅ Test qua. Đưa lên bản chính: /duyet $CODE"
+                else
+                  echo "❌ Test lỗi: $URL/actions/runs/$GITHUB_RUN_ID"
+                fi
+                echo "Sửa tiếp: /sua #$CODE <yêu cầu>" ;;
+              refused) echo "⛔ Bản sửa đụng tới .github/ nên em không nhận." ;;
+              secret) echo "⛔ Bản sửa có chứa token, email hoặc chat ID. Repo công khai nên em không đẩy lên." ;;
+              *) echo "(Không có file nào thay đổi.)" ;;
+            esac
+          } | bash .github/edit-notify.sh
+
+  merge:
+    if: github.event.inputs.action == 'merge'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # Same queue as the digest runs: both push to main.
+    concurrency:
+      group: digest
+      queue: max
+    permissions:
+      contents: write
+      actions: write
+    env:
+      CODE: ${{ github.event.inputs.code }}
+    steps:
+      - *code
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Merge
+        run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git fetch -q origin "refs/heads/edit/$CODE"
+          if git diff --name-only main...FETCH_HEAD | grep -q '^\.github/'; then echo "touches .github/"; exit 1; fi
+          git merge --no-ff -m "Merge edit #$CODE from Telegram" FETCH_HEAD
+      - name: Test the merged result
+        run: bash .github/edit-check.sh origin/main
+      - name: Push
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remote="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"
+          bot=$(git diff --name-only origin/main HEAD -- bot | head -1)
+          git push -q "$remote" HEAD:main
+          git push -q "$remote" --delete "edit/$CODE" || true
+          # A push made with this token does not start deploy-bot.yml by itself.
+          note="🚀 Đã đưa #$CODE lên bản chính. Web cập nhật sau vài phút."
+          if [ -n "$bot" ]; then
+            gh workflow run deploy-bot.yml --ref main || note="$note Bot chưa tự deploy được: chạy tay deploy-bot.yml."
+          fi
+          echo "$note" > "$RUNNER_TEMP/note.txt"
+      - name: Reply
+        if: success()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: bash .github/edit-notify.sh < "$RUNNER_TEMP/note.txt"
+
+  failed:
+    needs: [claude, publish, merge]
+    if: failure()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          persist-credentials: false
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: echo "😅 Lệnh vừa rồi bị lỗi, bản chính không đổi. Chi tiết $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" | bash .github/edit-notify.sh

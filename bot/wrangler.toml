@@ -16,7 +16,7 @@ id = "REPLACE_WITH_KV_NAMESPACE_ID"
 
 # Public env (safe to commit — no secrets, no user-identifying data here)
 [vars]
-BOT_USERNAME       = "caman_bot"
+BOT_USERNAME       = "ambitionvegetabot"
 SITE_BASE_URL      = "https://camandaulung.github.io/morning"
 GEMINI_MODEL       = "gemini-3.5-flash-lite"   # not the digest's model: free quota is per model
 OPENAI_CHAT_MODEL  = "gpt-4o-mini"

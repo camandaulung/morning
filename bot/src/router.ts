@@ -32,8 +32,10 @@ export async function handleUpdate(update: TgUpdate, env: Env): Promise<void> {
 }
 
 async function dispatch(msg: TgMessage, chatId: number, userId: number, env: Env, token: string): Promise<void> {
-  // Whitelist gate (private bot)
-  if (!isAllowed(chatId, env.ALLOWED_CHAT_IDS)) {
+  // Whitelist gate: the sender decides, so the bot also works in a group. Other group
+  // members get silence instead of a refusal on every message.
+  if (!isAllowed(userId, env.ALLOWED_CHAT_IDS)) {
+    if (chatId !== userId) return;
     await sendMessage(token, chatId, '🔒 Bot riêng, chỉ dành cho tài khoản được cấp quyền.');
     return;
   }
@@ -56,7 +58,8 @@ async function dispatch(msg: TgMessage, chatId: number, userId: number, env: Env
     text = r.text;
   }
 
-  const trimmed = (text || '').trim();
+  // In a group people address the bot by name: "@bot câu hỏi".
+  const trimmed = (text || '').replace(new RegExp(`^\\s*@${env.BOT_USERNAME}\\b`, 'i'), '').trim();
 
   // ── Command routing ──────────────────────────────────────────────────────
   if (trimmed.startsWith('/')) {

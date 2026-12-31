@@ -49,6 +49,8 @@ Gõ tin bất kỳ để chat, hoặc:
 /month — tổng kết tháng
 /deep &lt;câu hỏi&gt; — dùng GPT-4o cho câu hỏi khó
 /img &lt;prompt&gt; — sinh ảnh
+/sua &lt;yêu cầu&gt; — Claude Code sửa web/bot/bản tin này
+/duyet &lt;mã&gt; — đưa bản sửa lên bản chính
 /clear — xóa lịch sử chat
 /help — menu
 

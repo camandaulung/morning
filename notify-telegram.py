@@ -30,10 +30,10 @@ site       = config.get("site", {})
 site_title = site.get("title", "Morning Digest")
 topics     = config.get("topics", {})
 
-# Chat ID resolution: env var (comma-sep) > config.telegram.chat_ids > fallback
+# Chat IDs come from the env (comma-separated): the repo is public, so they are not in config.json.
 env_ids = [x.strip() for x in os.environ.get("TELEGRAM_CHAT_IDS", "").split(",") if x.strip()]
 config_ids = config.get("telegram", {}).get("chat_ids", []) or []
-CHAT_IDS = env_ids or config_ids or ["655323886"]
+CHAT_IDS = env_ids or config_ids
 
 
 def section_meta(field: str) -> tuple[str, str]:
@@ -201,6 +201,9 @@ def main() -> None:
     # Send to every chat_id — split long digests into multiple messages, partial failure OK
     chunks = split_message(message)
     ok_count = fail_count = 0
+    if not CHAT_IDS:
+        print("::error::No recipients: set the ALLOWED_CHAT_IDS repo secret")
+        sys.exit(1)
     for n, chat_id in enumerate(CHAT_IDS, 1):
         try:
             if all(send_chunk(chat_id, c) for c in chunks):

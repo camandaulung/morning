@@ -7,3 +7,7 @@ test-results/
 .qa-*.png
 .vite-*.log
 .worktrees/
+.env*
+.dev.vars
+.claude/settings.local.json
+.claude/agent-memory/

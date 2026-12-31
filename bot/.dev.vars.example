@@ -10,7 +10,7 @@ GEMINI_API_KEY=
 OPENAI_API_KEY=
 
 # Not secret (already public in config.json) — pre-filled:
-ALLOWED_CHAT_IDS=655323886,782194719
+ALLOWED_CHAT_IDS=111111111,222222222
 
 # Optional — only if you have a paid Jina key (URL summary):
 JINA_API_KEY=

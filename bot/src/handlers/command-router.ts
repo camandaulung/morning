@@ -6,6 +6,7 @@ import {
   cmdStart, cmdHelp, cmdDigest, cmdTopic, cmdWeek, cmdMonth,
   cmdDeep, cmdImg, cmdClear,
 } from '../commands';
+import { cmdEdit, cmdMerge } from '../repo-edit';
 
 const DIGEST_COMMANDS = new Set(['/digest', '/topic', '/week', '/month', '/deep']);
 
@@ -33,6 +34,8 @@ export async function routeCommand(
     case '/month':  reply = cmdMonth(data as DigestData); break;
     case '/deep':   reply = await cmdDeep(env, data as DigestData, arg); break;
     case '/img':    photo = await cmdImg(env, arg); break;
+    case '/sua':    reply = await cmdEdit(env, chatId, userId, trimmedText.slice(rawCmd.length)); break;
+    case '/duyet':  reply = await cmdMerge(env, chatId, userId, arg); break;
     default:
       reply = `❓ Không nhận diện lệnh <code>${esc(cmd)}</code>. Gõ /help để xem menu.`;
   }

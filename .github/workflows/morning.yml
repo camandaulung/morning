@@ -92,6 +92,8 @@ jobs:
 
       - name: Notify Telegram
         if: env.TELEGRAM_BOT_TOKEN != ''
+        env:
+          TELEGRAM_CHAT_IDS: ${{ secrets.ALLOWED_CHAT_IDS }}
         run: python notify-telegram.py
 
       - name: Commit the sent flag
@@ -138,6 +140,8 @@ jobs:
       - name: Notify Telegram
         id: notify
         if: ${{ !cancelled() && env.TELEGRAM_BOT_TOKEN != '' }}
+        env:
+          TELEGRAM_CHAT_IDS: ${{ secrets.ALLOWED_CHAT_IDS }}
         run: python notify-telegram.py
 
       - name: Commit the sent flag

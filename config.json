@@ -6,10 +6,7 @@
     "footer": "🐟 Cá Mặn Đau Lưng · Sáng 9h · Cập nhật tối 22h · Không tin lá cải"
   },
   "telegram": {
-    "chat_ids": [
-      "655323886",
-      "782194719"
-    ]
+    "chat_ids": []
   },
   "topics": {
     "vietnam_news": {
