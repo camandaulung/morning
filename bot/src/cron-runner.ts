@@ -4,6 +4,7 @@
 
 import type { Env, DailyCard } from './types';
 import { dispatchWorkflow, planDispatch, vnDate } from './dispatch';
+import { digestChat } from './digest-chat';
 import { fetchJson } from './http';
 import { sendMessage, esc, getWebhookUrl, setWebhook } from './telegram';
 
@@ -47,7 +48,8 @@ export async function alertOwner(env: Env, issues: string[]): Promise<void> {
 export async function runCron(env: Env, cron: string, now: Date): Promise<void> {
   try {
     const plan = planDispatch(cron, now);
-    const issues = await dispatchWorkflow(env, plan, now);
+    const chat = plan.run_mode === 'morning' ? await digestChat(env) : '';
+    const issues = await dispatchWorkflow(env, plan, now, chat);
     issues.push(...await ensureWebhook(env));
     if (plan.run_mode === 'evening') issues.push(...await checkMorningPublished(env, now));
     if (issues.length) await alertOwner(env, issues);

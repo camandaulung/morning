@@ -191,3 +191,23 @@ class TestMain:
         log = capsys.readouterr().out
         assert "Total:" in log
         assert not [c for c in chats if c in log]
+
+    @pytest.mark.parametrize("mode,hour,good,expected", [
+        ("morning", 9, True, ["-100"]),               # the group instead of private messages
+        ("evening", 22, True, ["1", "2"]),            # evening stays private
+        ("morning", 9, "private only", ["-100", "1", "2"]),   # e.g. bot removed from the group
+    ])
+    def test_group_gets_the_morning_digest(self, monkeypatch, tmp_path, mode, hour, good, expected):
+        event = tmp_path / "event.json"
+        event.write_text(json.dumps({"inputs": {"digest_chat": "-100"}}), encoding="utf-8")
+        monkeypatch.setenv("GITHUB_EVENT_PATH", str(event))
+        card = _card(evening=2)
+        if good is True:
+            assert self._run(monkeypatch, tmp_path, card, mode, hour) == expected
+            return
+        sent = []
+        real_all = notify_telegram.send_all
+        monkeypatch.setattr(notify_telegram, "send_all",
+                            lambda ids, chunks: sent.extend(ids) or (0 if ids == ["-100"] else real_all(ids, chunks)))
+        self._run(monkeypatch, tmp_path, card, mode, hour)
+        assert sent == expected and card["morningNotified"]

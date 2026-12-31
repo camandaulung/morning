@@ -188,6 +188,18 @@ def send_chunk(chat_id: str, text: str) -> bool:
         return bool(json.loads(resp.read()).get("ok"))
 
 
+def group_chat() -> str:
+    """The chat picked with /nhantin, passed by the Worker's morning dispatch. Read from
+    the event file because workflow inputs in `env:` are printed in the public log."""
+    if MODE != "morning":
+        return ""
+    try:
+        with open(os.environ.get("GITHUB_EVENT_PATH", ""), encoding="utf-8") as f:
+            return str((json.load(f).get("inputs") or {}).get("digest_chat") or "")
+    except (OSError, ValueError):
+        return ""
+
+
 def main() -> None:
     now = now_vn()
     if card.get("date") != now.strftime("%Y-%m-%d") or not in_run_window(MODE, now):
@@ -200,11 +212,28 @@ def main() -> None:
 
     # Send to every chat_id — split long digests into multiple messages, partial failure OK
     chunks = split_message(message)
-    ok_count = fail_count = 0
-    if not CHAT_IDS:
-        print("::error::No recipients: set the ALLOWED_CHAT_IDS repo secret")
+    group = group_chat()
+    ok_count = send_all([group], chunks) if group else 0
+    if group and not ok_count:
+        print("::warning::The group did not get the digest — sending it privately")
+    if not ok_count:
+        if not CHAT_IDS:
+            print("::error::No recipients: set the ALLOWED_CHAT_IDS repo secret")
+            sys.exit(1)
+        ok_count = send_all(CHAT_IDS, chunks)
+
+    # If every recipient failed, the flags stay unset so a later run can deliver. One
+    # failing recipient misses this digest: the healthy ones must not get it twice.
+    if ok_count == 0:
         sys.exit(1)
-    for n, chat_id in enumerate(CHAT_IDS, 1):
+    mark_notified(cards, flags)
+    print(f"Marked {flags} in cards.json")
+
+
+def send_all(chat_ids: list, chunks: list) -> int:
+    """Returns how many chats got every chunk. The log is public: no ids in it."""
+    ok_count = fail_count = 0
+    for n, chat_id in enumerate(chat_ids, 1):
         try:
             if all(send_chunk(chat_id, c) for c in chunks):
                 print(f"✓ Sent {MODE} to recipient {n} ({len(chunks)} msg)")
@@ -216,14 +245,8 @@ def main() -> None:
             print(f"✗ recipient {n}: {e}")
             fail_count += 1
 
-    print(f"Total: {ok_count} ok / {fail_count} fail / {len(CHAT_IDS)} recipients")
-
-    # If every recipient failed, the flags stay unset so a later run can deliver. One
-    # failing recipient misses this digest: the healthy ones must not get it twice.
-    if ok_count == 0:
-        sys.exit(1)
-    mark_notified(cards, flags)
-    print(f"Marked {flags} in cards.json")
+    print(f"Total: {ok_count} ok / {fail_count} fail / {len(chat_ids)} recipients")
+    return ok_count
 
 
 if __name__ == "__main__":
