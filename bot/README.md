@@ -18,6 +18,7 @@ Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 | `/img <prompt>` | Image gen (returns URL; code also handles base64 for gpt-image-1) | OpenAI dall-e-3 |
 | `/sua <request>` | Edit this repo on a side branch (`edit.yml`) | Claude Code, owner's plan |
 | `/duyet <code>` | Test and merge that branch into `main` | — |
+| `/model [name] [effort]` | Show or set the Claude model `/sua` uses, shared by both users (KV `edit_model`, default Opus 5.6 medium) | — |
 | `/nhantin` | Morning and evening digests and cron alerts go to this group; in a private chat: back to private messages | — |
 | `/clear` | Wipe history | — |
 | Voice message | STT → chat | OpenAI whisper-1 |
@@ -47,6 +48,7 @@ All outbound HTTP calls (Gemini/OpenAI/Jina/Telegram) use a timeout so the Worke
    img - Sinh ảnh
    sua - Nhờ Claude Code sửa repo
    duyet - Đưa bản sửa lên bản chính
+   model - Model Claude dùng cho /sua
    nhantin - Gửi bản tin vào chat này
    clear - Xóa lịch sử chat
    ```

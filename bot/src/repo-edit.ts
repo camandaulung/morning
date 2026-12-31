@@ -5,6 +5,7 @@ import type { Env } from './types';
 import { esc } from './telegram';
 import { isAllowed } from './access';
 import { postDispatch } from './dispatch';
+import { currentModel, modelLabel } from './edit-model';
 
 const EDIT_HELP = `Cú pháp:
 /sua &lt;yêu cầu&gt; — ví dụ: /sua đổi màu nút lưu sang xanh
@@ -34,8 +35,9 @@ export async function cmdEdit(env: Env, chatId: number, userId: number, text: st
   if (no) return no;
   const [, code = '', request = ''] = text.trim().match(/^(?:#(\d+)(?:\s+|$))?([\s\S]*)$/) || [];
   if (!request.trim()) return EDIT_HELP;
-  return start(env, { action: 'edit', code, request: request.trim(), chat_id: String(chatId) },
-    `🛠️ Đã nhận${code ? ` (sửa tiếp #${esc(code)})` : ''}. Claude Code đang sửa, xong em nhắn lại.`);
+  const m = await currentModel(env);
+  return start(env, { action: 'edit', code, request: request.trim(), chat_id: String(chatId), model: m.model, effort: m.effort },
+    `🛠️ Đã nhận${code ? ` (sửa tiếp #${esc(code)})` : ''}. Claude Code (${modelLabel(m)}) đang sửa, xong em nhắn lại.`);
 }
 
 export async function cmdMerge(env: Env, chatId: number, userId: number, arg: string): Promise<string> {

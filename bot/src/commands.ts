@@ -51,6 +51,7 @@ Gõ tin bất kỳ để chat, hoặc:
 /img &lt;prompt&gt; — sinh ảnh
 /sua &lt;yêu cầu&gt; — Claude Code sửa web/bot/bản tin này
 /duyet &lt;mã&gt; — đưa bản sửa lên bản chính
+/model — xem hoặc đổi model Claude cho /sua
 /nhantin — gửi bản tin sáng và tối vào chat đang gõ lệnh
 /clear — xóa lịch sử chat
 /help — menu

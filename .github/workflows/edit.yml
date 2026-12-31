@@ -19,6 +19,15 @@ name: Edit from Telegram
       chat_id:
         type: string
         required: true
+      # Keep in step with bot/src/edit-model.ts
+      model:
+        type: choice
+        options: ['claude-opus-5-6', 'claude-sonnet-5-6', 'claude-haiku-5-5', 'claude-fable-5-2']
+        default: 'claude-opus-5-6'
+      effort:
+        type: choice
+        options: ['low', 'medium', 'high', 'xhigh', 'max']
+        default: 'medium'
 
 permissions: {}
 
@@ -47,6 +56,8 @@ jobs:
       - name: Edit
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          MODEL: ${{ github.event.inputs.model }}
+          EFFORT: ${{ github.event.inputs.effort }}
         run: |
           mkdir -p "$RUNNER_TEMP/out"
           if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
@@ -54,7 +65,7 @@ jobs:
             exit 0
           fi
           jq -r '.inputs.request' "$GITHUB_EVENT_PATH" |
-            timeout 20m claude -p --model opus --restricted \
+            timeout 20m claude -p --model "$MODEL" --effort "$EFFORT" --restricted \
               --tools "Read,Edit,Write,Glob,Grep" --permission-mode acceptEdits --permission-prompts none \
               --strict-mcp-config --disable-slash-commands --no-session-persistence --max-budget-usd 8 \
               --append-system-prompt-file .github/edit-prompt.md --output-format json > "$RUNNER_TEMP/result.json" || true
