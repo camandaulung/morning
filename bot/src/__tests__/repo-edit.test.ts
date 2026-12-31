@@ -2,7 +2,7 @@ import { describe, it, expect, vi, afterEach } from 'vitest';
 import { cmdEdit, cmdMerge } from '../repo-edit';
 import type { Env } from '../types';
 
-const env = { GH_REPO: 'o/r', GH_DISPATCH_TOKEN: 'tok', ALLOWED_CHAT_IDS: '111,222', STATE: { get: async () => null } } as unknown as Env;
+const env = { GH_REPO: 'o/r', GH_DISPATCH_TOKEN: 'tok', ALLOWED_CHAT_IDS: '111,222', TELEGRAM_WEBHOOK_SECRET: 's', STATE: { get: async () => null } } as unknown as Env;
 
 function mockGithub(status = 204) {
   const f = vi.fn(async (_url: string, _init: RequestInit) => new Response(null, { status }));
@@ -17,7 +17,7 @@ describe('/sua', () => {
     const gh = mockGithub();
     expect(await cmdEdit(env, id, id, ' đổi màu\nnút lưu')).toContain('Đã nhận');
     expect(gh.f.mock.calls[0][0]).toBe('https://api.github.com/repos/o/r/actions/workflows/edit.yml/dispatches');
-    expect(gh.inputs()).toEqual({ action: 'edit', code: '', request: 'đổi màu\nnút lưu', chat_id: String(id), model: 'claude-opus-5-6', effort: 'medium' });
+    expect(gh.inputs()).toEqual({ action: 'edit', code: '', request: 'đổi màu\nnút lưu', chat_id: String(id), model: 'claude-opus-5-6', effort: 'medium', reply_key: expect.any(String) });
   });
   it('works in a group and replies there', async () => {
     const gh = mockGithub();

@@ -7,12 +7,17 @@ import { sendMessage, sendChatAction } from './telegram';
 import { isAllowed } from './access';
 import { isAddressed } from './addressed';
 import { followMigration } from './digest-chat';
+import { onRepoButton } from './repos';
 import { checkRateLimit } from './memory';
 import { transcribeVoice } from './handlers/voice-handler';
 import { routeCommand } from './handlers/command-router';
 import { handleChat } from './handlers/chat-handler';
 
 export async function handleUpdate(update: TgUpdate, env: Env): Promise<void> {
+  if (update.callback_query) {
+    await onRepoButton(env, update.callback_query);
+    return;
+  }
   const msg = getUpdateMessage(update);
   if (!msg) return;
 

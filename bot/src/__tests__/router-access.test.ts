@@ -3,7 +3,7 @@ import { handleUpdate } from '../router';
 import type { Env } from '../types';
 
 const env = {
-  TELEGRAM_BOT_TOKEN: 'bot', BOT_USERNAME: 'ambitionvegetabot', ALLOWED_CHAT_IDS: '111,222', GH_REPO: 'o/r', GH_DISPATCH_TOKEN: 'tok',
+  TELEGRAM_BOT_TOKEN: 'bot', TELEGRAM_WEBHOOK_SECRET: 's', BOT_USERNAME: 'ambitionvegetabot', ALLOWED_CHAT_IDS: '111,222', GH_REPO: 'o/r', GH_DISPATCH_TOKEN: 'tok',
   STATE: { get: async () => null, put: async () => {}, delete: async () => {} },
 } as unknown as Env;
 

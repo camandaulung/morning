@@ -47,6 +47,7 @@ All outbound HTTP calls (OpenAI/GitHub/Telegram) use a timeout so the Worker nev
    img - Sinh ảnh
    sua - Nhờ Claude Code sửa repo
    duyet - Đưa bản sửa lên bản chính
+   repo - Chọn repo để chat và sửa
    model - Model Claude đang dùng
    nhantin - Gửi bản tin vào chat này
    doan - Chơi đoán số từ 1 đến 9
@@ -170,8 +171,8 @@ and was only `console.error`'d, so runs drifted to GitHub's late schedule for
 
 The Worker cannot run Claude Code, so it reacts 👀 and starts `chat.yml` with the message, the
 chat history and likely related news. Claude Code (read-only tools + web, no shell) answers
-with `bot/chat-prompt.md`; the workflow posts the answer to `POST /chat-reply` (protected by
-`TELEGRAM_WEBHOOK_SECRET`), and the Worker sends it and stores the history. Messages and answers
+with `bot/chat-prompt.md`; the workflow posts the answer to `POST /chat-reply` (with a key
+signed for that chat), and the Worker sends it and stores the history. Messages and answers
 never go into the public logs. Usage counts against the owner's Claude plan.
 
 Claude answers with `.github/chat-schema.json`: `reply`, plus `image` when a picture is wanted
@@ -187,6 +188,14 @@ of its messages, "caman" / "cá mặn" anywhere, or "cá" as the first word / "c
 
 Hearing its name without an @mention needs privacy mode off: @BotFather → `/setprivacy` →
 the bot → Disable, then remove the bot from the group and add it again.
+
+## Several repos
+
+`/repo` shows buttons to pick the repo for chat, `/sua` and `/duyet` (KV `repo:<chat>`, list in
+`src/repos.ts`). Runs for this repo stay here. This repo's logs are public, so runs for any
+other repo go to the private repo `caman`: its `run.yml` is a copy of `.github/caman-run.yml`
+and calls the same workflows. Needs `GH_DISPATCH_TOKEN` to cover `caman`, and in `caman` the
+secrets named in that file. Answers come back with a key signed for that chat (`src/reply-key.ts`).
 
 ## Where the digest goes
 

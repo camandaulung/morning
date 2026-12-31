@@ -1,0 +1,38 @@
+# Goes into the PRIVATE repo camandaulung/caman as .github/workflows/run.yml. Work on
+# private repos runs there, so their code and logs stay private; the steps live in the
+# public repo morning. Secrets there: CLAUDE_CODE_OAUTH_TOKEN, TELEGRAM_BOT_TOKEN,
+# REPO_TOKEN (contents read/write on the target repos), OPENAI_API_KEY (pictures).
+name: Caman
+"on":
+  workflow_dispatch:
+    inputs:
+      action: { type: choice, options: ['chat', 'edit', 'merge'], default: 'chat' }
+      target: { type: string, required: true }
+      key: { type: string, default: '' }
+      chat_id: { type: string, required: true }
+      user_id: { type: string, default: '' }
+      message_id: { type: string, default: '' }
+      reply_key: { type: string, default: '' }
+      prompt: { type: string, default: '' }
+      question: { type: string, default: '' }
+      photo: { type: string, default: '' }
+      code: { type: string, default: '' }
+      request: { type: string, default: '' }
+      model: { type: string, default: 'claude-opus-5-6' }
+      effort: { type: string, default: 'medium' }
+permissions: {}
+jobs:
+  chat:
+    if: github.event.inputs.action == 'chat'
+    permissions: { contents: read }
+    uses: camandaulung/morning/.github/workflows/chat.yml@main
+    secrets: &secrets
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      REPO_TOKEN: ${{ secrets.REPO_TOKEN }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+  edit:
+    if: github.event.inputs.action != 'chat'
+    permissions: { contents: write, actions: write }
+    uses: camandaulung/morning/.github/workflows/edit.yml@main
+    secrets: *secrets

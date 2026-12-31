@@ -43,10 +43,18 @@ export interface TgMessage {
   migrate_to_chat_id?: number;
 }
 
+export interface TgCallback {
+  id: string;
+  from: TgUser;
+  message?: TgMessage;
+  data?: string;
+}
+
 export interface TgUpdate {
   update_id: number;
   message?: TgMessage;
   edited_message?: TgMessage;
+  callback_query?: TgCallback;
 }
 
 // Pulls the effective message out of an update (message or edited_message).

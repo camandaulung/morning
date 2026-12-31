@@ -7,6 +7,8 @@
 
 import type { Env } from './types';
 import { fetchWithTimeout } from './http';
+import { isHome, RUNNER, type Repo } from './repos';
+import { makeReplyKey } from './reply-key';
 
 export type RunMode = 'morning' | 'evening';
 
@@ -48,8 +50,8 @@ function tokenExpiryIssue(header: string | null, now: Date): string | null {
 }
 
 // Start a workflow of this repo on main. Throws on network errors.
-export function postDispatch(env: Env, workflow: string, inputs: Record<string, string>): Promise<Response> {
-  return fetchWithTimeout(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/${workflow}/dispatches`, {
+export function postDispatch(env: Env, workflow: string, inputs: Record<string, string>, repo = env.GH_REPO): Promise<Response> {
+  return fetchWithTimeout(`https://api.github.com/repos/${repo}/actions/workflows/${workflow}/dispatches`, {
     method: 'POST',
     headers: {
       authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
@@ -63,12 +65,18 @@ export function postDispatch(env: Env, workflow: string, inputs: Record<string, 
 }
 
 // For runs a user started from Telegram: null when GitHub took it, else what to tell them.
-export async function startRun(env: Env, workflow: string, inputs: Record<string, string>): Promise<string | null> {
+// Work on another repo goes to the private runner repo (see repos.ts).
+export async function startRun(env: Env, workflow: 'chat.yml' | 'edit.yml', repo: Repo, inputs: Record<string, string>): Promise<string | null> {
   if (!env.GH_DISPATCH_TOKEN) return '⚠️ Bot chưa có GH_DISPATCH_TOKEN nên chưa gọi được GitHub.';
   try {
-    const res = await postDispatch(env, workflow, inputs);
+    const reply_key = await makeReplyKey(env, inputs.chat_id, inputs.user_id ?? '');
+    const all = { ...inputs, reply_key };
+    const res = isHome(repo)
+      ? await postDispatch(env, workflow, all)
+      : await postDispatch(env, 'run.yml', { action: 'chat', ...all, target: repo.name, key: repo.key }, RUNNER);
     if (res.status === 204 || res.status === 200) return null;
     console.error('[dispatch]', workflow, res.status, (await res.text().catch(() => '')).slice(0, 200));
+    if (!isHome(repo) && [403, 404].includes(res.status)) return `🔌 Em chưa nối xong với ${repo.label}: GH_DISPATCH_TOKEN chưa có quyền trên repo ${RUNNER}, hoặc repo đó chưa có run.yml.`;
     return `😅 GitHub không nhận lệnh (HTTP ${res.status}). Anh/chị thử lại sau nhé.`;
   } catch (e) {
     console.error('[dispatch]', workflow, e);

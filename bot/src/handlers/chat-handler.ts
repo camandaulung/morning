@@ -8,6 +8,7 @@ import { retrieveContext, formatContextForPrompt, digestOverview } from '../rag'
 import { loadDigest } from '../digest';
 import { startRun } from '../dispatch';
 import { currentModel } from '../edit-model';
+import { currentRepo, findRepo, REPOS } from '../repos';
 import { cmdEdit } from '../repo-edit';
 
 const PREFETCH_TOP_K = 10;
@@ -16,7 +17,7 @@ const PHOTO_PROMPT = 'Mô tả ngắn gọn ảnh này. Nếu ảnh có chữ, t
 const MAX_HISTORY_MSG = 1500;
 const MAX_CONTEXT = 12000;
 
-export interface ChatReply { chat_id: string; user_id?: string; message_id?: string; question: string; reply: string; edit?: string | null }
+export interface ChatReply { chat_id: string; user_id?: string; message_id?: string; question: string; reply: string; edit?: string | null; repo?: string; reply_key: string }
 
 function historyText(history: Msg[]): string {
   return history.map(m => `${m.role === 'user' ? 'Người dùng' : 'Caman'}: ${m.text.slice(0, MAX_HISTORY_MSG)}`).join('\n\n');
@@ -30,12 +31,13 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
   const photo = (msg.photo ?? quoted?.photo)?.at(-1)?.file_id ?? '';
   const question = text || (photo ? PHOTO_PROMPT : 'Trả lời tin nhắn được trích.');
 
-  const [history, data, m] = await Promise.all([
-    getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env),
+  const [history, data, m, repo] = await Promise.all([
+    getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env), currentRepo(env, chatId),
   ]);
   const now = new Date();
   const related = formatContextForPrompt(retrieveContext(data, question, PREFETCH_TOP_K, now)).slice(0, MAX_CONTEXT);
   const prompt = [
+    `REPO ĐANG CHỌN: ${repo.label} (${repo.name})`,
     `KHO TIN\n${digestOverview(data, now)}\nWeb: ${env.SITE_BASE_URL}`,
     `TIN CÓ THỂ LIÊN QUAN (lấy sẵn từ kho, có thể không đúng ý hỏi)\n${related}`,
     history.length ? `LỊCH SỬ CHAT\n${historyText(history)}` : '',
@@ -44,7 +46,7 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
     `TIN NHẮN CẦN TRẢ LỜI${msg.from?.first_name ? ` (từ ${msg.from.first_name})` : ''}\n${question}`,
   ].filter(Boolean).join('\n\n');
 
-  const error = await startRun(env, 'chat.yml', {
+  const error = await startRun(env, 'chat.yml', repo, {
     prompt, question, photo, chat_id: String(chatId), user_id: String(msg.from?.id ?? ''),
     message_id: String(msg.message_id), model: m.model, effort: m.effort,
   });
@@ -60,7 +62,7 @@ export async function deliverReply(env: Env, r: ChatReply): Promise<void> {
   let said = r.reply;
   if (r.edit) {
     // Same path and same permission check as /sua: a draft branch, live only after /duyet.
-    const note = await cmdEdit(env, Number(r.chat_id), Number(r.user_id), r.edit);
+    const note = await cmdEdit(env, Number(r.chat_id), Number(r.user_id), r.edit, findRepo(r.repo || '') ?? REPOS[0]);
     await sendLongMessage(env.TELEGRAM_BOT_TOKEN, r.chat_id, note);
     said += `\n[Đã gửi yêu cầu sửa: ${r.edit}]`;
   }

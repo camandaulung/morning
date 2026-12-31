@@ -22,6 +22,10 @@ name: Chat from Telegram
       user_id:
         type: string
         default: ''
+      reply_key:
+        description: 'Lets this run answer in this chat only'
+        type: string
+        default: ''
       message_id:
         type: string
         default: ''
@@ -34,6 +38,13 @@ name: Chat from Telegram
         type: choice
         options: ['low', 'medium', 'high', 'xhigh', 'max']
         default: 'medium'
+  # Also called by the private repo caman (see .github/caman-run.yml) for private repos.
+  workflow_call:
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: { required: false }
+      TELEGRAM_BOT_TOKEN: { required: false }
+      REPO_TOKEN: { required: false }
+      OPENAI_API_KEY: { required: false }
 
 permissions:
   contents: read
@@ -45,7 +56,20 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          repository: ${{ github.event.inputs.target || github.repository }}
+          token: ${{ secrets.REPO_TOKEN || github.token }}
           persist-credentials: false
+      # Scripts and prompts always come from morning's main, whatever repo is worked on.
+      - uses: actions/checkout@v5
+        with:
+          repository: camandaulung/morning
+          ref: main
+          path: .caman-tools
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            bot
+      - run: mv .caman-tools "$RUNNER_TEMP/tools"
       - name: Install Claude Code
         run: npm install -g --no-audit --no-fund @anthropic-ai/claude-code@2.1.358
       - name: Get the photo
@@ -71,13 +95,13 @@ jobs:
             echo "Repo chưa có secret CLAUDE_CODE_OAUTH_TOKEN." > "$RUNNER_TEMP/why.txt"; exit 1
           fi
           plugins=()
-          while read -r p; do plugins+=(--plugin-dir "$p"); done < <(bash .github/get-plugins.sh "$RUNNER_TEMP/plugins")
+          while read -r p; do plugins+=(--plugin-dir "$p"); done < <(bash "$RUNNER_TEMP/tools/.github/get-plugins.sh" "$RUNNER_TEMP/plugins")
           jq -r '.inputs.prompt' "$GITHUB_EVENT_PATH" |
             timeout 8m claude -p --model "$MODEL" --effort "$EFFORT" --restricted \
               --tools "$TOOLS" --allowedTools "$TOOLS" --permission-prompts none \
               --strict-mcp-config "${plugins[@]}" --no-session-persistence --max-budget-usd 5 \
-              --system-prompt-file bot/chat-prompt.md --output-format json \
-              --json-schema "$(cat .github/chat-schema.json)" > "$out" 2> /dev/null || true
+              --system-prompt-file "$RUNNER_TEMP/tools/bot/chat-prompt.md" --output-format json \
+              --json-schema "$(cat "$RUNNER_TEMP/tools/.github/chat-schema.json")" > "$out" 2> /dev/null || true
           if ! jq -e '.is_error == false and (.structured_output.reply | length > 0)' "$out" > /dev/null 2>&1; then
             jq -r '(.result // "Claude Code dừng giữa chừng.")[0:300]' "$out" > "$RUNNER_TEMP/why.txt" 2> /dev/null || true
             exit 1
@@ -86,24 +110,22 @@ jobs:
           jq -r '"\(.num_turns) turns, \(.duration_ms / 1000 | floor)s"' "$out"
       # The Worker sends it (HTML, long messages), keeps the chat history and starts an edit.
       - name: Reply
-        env:
-          SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
         run: |
           jq -n --slurpfile event "$GITHUB_EVENT_PATH" --slurpfile out "$RUNNER_TEMP/result.json" \
-            '($event[0].inputs | {chat_id, user_id, message_id, question}) + ($out[0].structured_output | {reply, edit})' |
+            '($event[0].inputs | {chat_id, user_id, message_id, question, reply_key, repo: (.key // "")}) + ($out[0].structured_output | {reply, edit})' |
             curl -fsS -m 60 -o /dev/null -w 'worker: %{http_code}\n' -H 'content-type: application/json' \
-              -H "X-Telegram-Bot-Api-Secret-Token: $SECRET" --data-binary @- \
+              --data-binary @- \
               https://caman-bot.minhducdl87.workers.dev/chat-reply
       - name: Draw
         if: steps.answer.outputs.image == 'true'
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: python3 .github/chat_image.py "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/result.json" photo.jpg "$RUNNER_TEMP/why.txt"
+        run: python3 "$RUNNER_TEMP/tools/.github/chat_image.py" "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/result.json" photo.jpg "$RUNNER_TEMP/why.txt"
       - name: Say it failed
         if: failure()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           { echo "😅 Em chưa làm xong, anh/chị thử lại sau nhé."; cat "$RUNNER_TEMP/why.txt" 2> /dev/null || true; } |
-            bash .github/edit-notify.sh
+            bash "$RUNNER_TEMP/tools/.github/edit-notify.sh"

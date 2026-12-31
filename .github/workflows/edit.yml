@@ -28,8 +28,23 @@ name: Edit from Telegram
         type: choice
         options: ['low', 'medium', 'high', 'xhigh', 'max']
         default: 'medium'
+      reply_key:
+        type: string
+        default: ''
+  # Also called by the private repo caman (see .github/caman-run.yml) for private repos.
+  workflow_call:
+    secrets:
+      CLAUDE_CODE_OAUTH_TOKEN: { required: false }
+      TELEGRAM_BOT_TOKEN: { required: false }
+      REPO_TOKEN: { required: false }
+      OPENAI_API_KEY: { required: false }
 
 permissions: {}
+
+env:
+  TARGET: ${{ github.event.inputs.target || github.repository }}
+  # Named in the /duyet and /sua lines sent back, so they work whatever /repo is set to.
+  KEY: ${{ github.event.inputs.key || 'morning' }}
 
 jobs:
   # Claude gets a read-only checkout and file tools only. Its result leaves as a patch.
@@ -49,8 +64,21 @@ jobs:
           [[ "$CODE" =~ ^[0-9]+$ ]] || { [ -z "$CODE" ] && [ "$ACTION" = edit ]; }
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.inputs.code && format('edit/{0}', github.event.inputs.code) || 'main' }}
+          ref: ${{ github.event.inputs.code && format('edit/{0}', github.event.inputs.code) || '' }}
+          repository: ${{ github.event.inputs.target || github.repository }}
+          token: ${{ secrets.REPO_TOKEN || github.token }}
           persist-credentials: false
+      # Scripts and prompts always come from morning's main, whatever repo is worked on.
+      - uses: actions/checkout@v5
+        with:
+          repository: camandaulung/morning
+          ref: main
+          path: .caman-tools
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            bot
+      - run: mv .caman-tools "$RUNNER_TEMP/tools"
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code@2.1.358
       - name: Edit
@@ -64,13 +92,15 @@ jobs:
             echo "Repo chưa có secret CLAUDE_CODE_OAUTH_TOKEN nên Claude Code chưa chạy được." > "$RUNNER_TEMP/out/summary.txt"
             exit 0
           fi
+          prompt="$RUNNER_TEMP/tools/.github/edit-prompt.md"
+          [ "$TARGET" = camandaulung/morning ] || prompt="${prompt%.md}-other.md"
           plugins=()
-          while read -r p; do plugins+=(--plugin-dir "$p"); done < <(bash .github/get-plugins.sh "$RUNNER_TEMP/plugins")
+          while read -r p; do plugins+=(--plugin-dir "$p"); done < <(bash "$RUNNER_TEMP/tools/.github/get-plugins.sh" "$RUNNER_TEMP/plugins")
           jq -r '.inputs.request' "$GITHUB_EVENT_PATH" |
             timeout 20m claude -p --model "$MODEL" --effort "$EFFORT" --restricted \
               --tools "Read,Edit,Write,Glob,Grep,Skill" --allowedTools Skill --permission-mode acceptEdits --permission-prompts none \
               --strict-mcp-config "${plugins[@]}" --no-session-persistence --max-budget-usd 8 \
-              --append-system-prompt-file .github/edit-prompt.md --output-format json > "$RUNNER_TEMP/result.json" || true
+              --append-system-prompt-file "$prompt" --output-format json > "$RUNNER_TEMP/result.json" || true
           if jq -e '.is_error == false' "$RUNNER_TEMP/result.json" > /dev/null; then
             jq -r '.result' "$RUNNER_TEMP/result.json" > "$RUNNER_TEMP/out/summary.txt"
             git add -A
@@ -87,7 +117,7 @@ jobs:
   publish:
     needs: claude
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: write
     env:
@@ -95,8 +125,21 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.inputs.code && format('edit/{0}', github.event.inputs.code) || 'main' }}
+          ref: ${{ github.event.inputs.code && format('edit/{0}', github.event.inputs.code) || '' }}
+          repository: ${{ github.event.inputs.target || github.repository }}
+          token: ${{ secrets.REPO_TOKEN || github.token }}
           persist-credentials: false
+      # Scripts and prompts always come from morning's main, whatever repo is worked on.
+      - uses: actions/checkout@v5
+        with:
+          repository: camandaulung/morning
+          ref: main
+          path: .caman-tools
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            bot
+      - run: mv .caman-tools "$RUNNER_TEMP/tools"
       - uses: actions/download-artifact@v4
         with:
           name: change
@@ -107,11 +150,11 @@ jobs:
           patch="$RUNNER_TEMP/out/change.patch"
           if [ ! -s "$patch" ]; then echo "state=none" >> "$GITHUB_OUTPUT"; exit 0; fi
           git apply --index --binary "$patch"
-          if git diff --cached --name-only | grep -q '^\.github/'; then
+          if git diff --cached --name-only | grep -qE '^\.(github|claude)/'; then
             echo "state=refused" >> "$GITHUB_OUTPUT"; exit 0
           fi
           # Before the push: a pushed branch is already public.
-          if ! { git diff --cached | grep '^+'; cat "$RUNNER_TEMP/out/summary.txt"; } | bash .github/secret-scan.sh; then
+          if ! { git diff --cached | grep '^+'; cat "$RUNNER_TEMP/out/summary.txt"; } | bash "$RUNNER_TEMP/tools/.github/secret-scan.sh"; then
             echo "state=secret" >> "$GITHUB_OUTPUT"; exit 0
           fi
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -122,8 +165,8 @@ jobs:
       - name: Push
         if: steps.apply.outputs.state == 'ok'
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "HEAD:refs/heads/edit/$CODE"
+          GH_TOKEN: ${{ secrets.REPO_TOKEN || github.token }}
+        run: git push -q "https://x-access-token:$GH_TOKEN@github.com/$TARGET" "HEAD:refs/heads/edit/$CODE"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -131,35 +174,35 @@ jobs:
         id: test
         if: steps.apply.outputs.state == 'ok'
         continue-on-error: true
-        run: bash .github/edit-check.sh HEAD~1
+        run: bash "$RUNNER_TEMP/tools/.github/edit-check.sh" HEAD~1
       - name: Reply
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           STATE: ${{ steps.apply.outputs.state }}
           TEST: ${{ steps.test.outcome }}
-          URL: ${{ github.server_url }}/${{ github.repository }}
+          URL: https://github.com/${{ github.event.inputs.target || github.repository }}
         run: |
           {
             jq -Rrs '.[0:2800]' "$RUNNER_TEMP/out/summary.txt"
             case "$STATE" in
               ok)
-                echo "Xem thay đổi: $URL/compare/main...edit/$CODE"
+                echo "Xem thay đổi: $URL/compare/edit/$CODE"
                 if [ "$TEST" = success ]; then
-                  echo "✅ Test qua. Đưa lên bản chính: /duyet $CODE"
+                  echo "✅ Test qua. Đưa lên bản chính: /duyet $KEY $CODE"
                 else
-                  echo "❌ Test lỗi: $URL/actions/runs/$GITHUB_RUN_ID"
+                  echo "❌ Test lỗi: https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
                 fi
-                echo "Sửa tiếp: /sua #$CODE <yêu cầu>" ;;
-              refused) echo "⛔ Bản sửa đụng tới .github/ nên em không nhận." ;;
-              secret) echo "⛔ Bản sửa có chứa token, email hoặc chat ID. Repo công khai nên em không đẩy lên." ;;
+                echo "Sửa tiếp: /sua $KEY #$CODE <yêu cầu>" ;;
+              refused) echo "⛔ Bản sửa đụng tới .github/ hoặc .claude/ nên em không nhận." ;;
+              secret) echo "⛔ Bản sửa có chứa token, email hoặc chat ID. Em không đẩy lên GitHub." ;;
               *) echo "(Không có file nào thay đổi.)" ;;
             esac
-          } | bash .github/edit-notify.sh
+          } | bash "$RUNNER_TEMP/tools/.github/edit-notify.sh"
 
   merge:
     if: github.event.inputs.action == 'merge'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     # Same queue as the digest runs: both push to main.
     concurrency:
       group: digest
@@ -173,31 +216,50 @@ jobs:
       - *code
       - uses: actions/checkout@v5
         with:
-          ref: main
+          repository: ${{ github.event.inputs.target || github.repository }}
+          token: ${{ secrets.REPO_TOKEN || github.token }}
           fetch-depth: 0
           persist-credentials: false
+      # Scripts and prompts always come from morning's main, whatever repo is worked on.
+      - uses: actions/checkout@v5
+        with:
+          repository: camandaulung/morning
+          ref: main
+          path: .caman-tools
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            bot
+      - run: mv .caman-tools "$RUNNER_TEMP/tools"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
       - name: Merge
+        env:
+          GH_TOKEN: ${{ secrets.REPO_TOKEN || github.token }}
         run: |
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git fetch -q origin "refs/heads/edit/$CODE"
-          if git diff --name-only main...FETCH_HEAD | grep -q '^\.github/'; then echo "touches .github/"; exit 1; fi
+          base=$(git branch --show-current)
+          echo "BASE=$base" >> "$GITHUB_ENV"
+          git fetch -q "https://x-access-token:$GH_TOKEN@github.com/$TARGET" "refs/heads/edit/$CODE"
+          if git diff --name-only "$base"...FETCH_HEAD | grep -qE '^\.(github|claude)/'; then echo "touches .github/ or .claude/"; exit 1; fi
           git merge --no-ff -m "Merge edit #$CODE from Telegram" FETCH_HEAD
       - name: Test the merged result
-        run: bash .github/edit-check.sh origin/main
+        run: bash "$RUNNER_TEMP/tools/.github/edit-check.sh" "origin/$BASE"
       - name: Push
         env:
+          REPO_TOKEN: ${{ secrets.REPO_TOKEN || github.token }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          remote="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"
-          bot=$(git diff --name-only origin/main HEAD -- bot | head -1)
-          git push -q "$remote" HEAD:main
+          remote="https://x-access-token:$REPO_TOKEN@github.com/$TARGET"
+          bot=$(git diff --name-only "origin/$BASE" HEAD -- bot | head -1)
+          [ "$TARGET" = camandaulung/morning ] || bot=
+          git push -q "$remote" "HEAD:$BASE"
           git push -q "$remote" --delete "edit/$CODE" || true
           # A push made with this token does not start deploy-bot.yml by itself.
-          note="🚀 Đã đưa #$CODE lên bản chính. Web cập nhật sau vài phút."
+          note="🚀 Đã đưa #$CODE lên bản chính."
+          if [ "$TARGET" = camandaulung/morning ]; then note="$note Web cập nhật sau vài phút."; else note="$note Chưa deploy: việc này vẫn làm trên máy."; fi
           if [ -n "$bot" ]; then
             gh workflow run deploy-bot.yml --ref main || note="$note Bot chưa tự deploy được: chạy tay deploy-bot.yml."
           fi
@@ -206,7 +268,7 @@ jobs:
         if: success()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-        run: bash .github/edit-notify.sh < "$RUNNER_TEMP/note.txt"
+        run: bash "$RUNNER_TEMP/tools/.github/edit-notify.sh" < "$RUNNER_TEMP/note.txt"
 
   failed:
     needs: [claude, publish, merge]
@@ -217,6 +279,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          repository: camandaulung/morning
           ref: main
           persist-credentials: false
       - env:

@@ -46,8 +46,9 @@ Chat với em ở đây là Claude Code trả lời, mất khoảng 1 phút. Tro
 /week — tổng kết tuần
 /month — tổng kết tháng
 /img &lt;prompt&gt; — sinh ảnh
-/sua &lt;yêu cầu&gt; — Claude Code sửa web/bot/bản tin này
+/sua &lt;yêu cầu&gt; — Claude Code sửa repo đang chọn
 /duyet &lt;mã&gt; — đưa bản sửa lên bản chính
+/repo — chọn repo để chat và sửa
 /model — xem hoặc đổi model Claude
 /nhantin — gửi bản tin sáng và tối vào chat đang gõ lệnh
 /doan — chơi đoán số từ 1 đến 9

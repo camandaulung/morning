@@ -114,7 +114,7 @@ jobs:
               -d "url=$WORKER_URL/webhook" \
               -d "secret_token=$TELEGRAM_WEBHOOK_SECRET" \
               -d "drop_pending_updates=true" \
-              -d 'allowed_updates=["message","edited_message"]' \
+              -d 'allowed_updates=["message","edited_message","callback_query"]' \
               "$API/setWebhook")
             echo "attempt $i: $resp"
             echo "$resp" | grep -q '"ok":true' && exit 0

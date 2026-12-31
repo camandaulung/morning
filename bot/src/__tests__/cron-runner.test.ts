@@ -160,7 +160,7 @@ describe('runCron', () => {
     });
     await runCron(wenv, '0 2 * * *', MONDAY_MORNING);
     const setBody = JSON.parse((sends(m, 'setWebhook')[0][1] as RequestInit).body as string);
-    expect(setBody).toEqual({ url: 'https://w.test/webhook', secret_token: 's', allowed_updates: ['message', 'edited_message'] });
+    expect(setBody).toEqual({ url: 'https://w.test/webhook', secret_token: 's', allowed_updates: ['message', 'edited_message', 'callback_query'] });
     const msg = JSON.parse((sends(m, 'sendMessage')[0][1] as RequestInit).body as string);
     expect(msg.text).toContain('Webhook bị lệch (&quot;&quot;) — đã đăng ký lại https://w.test/webhook.');
   });

@@ -7,6 +7,7 @@ import { assertEnv } from './env-guard';
 import { handleUpdate } from './router';
 import { digestChat } from './digest-chat';
 import { deliverReply, type ChatReply } from './handlers/chat-handler';
+import { checkReplyKey } from './reply-key';
 import { runCron } from './cron-runner';
 
 export default {
@@ -41,10 +42,9 @@ export default {
 
     // chat.yml hands back Claude's answer (see chat-handler.ts)
     if (request.method === 'POST' && url.pathname === '/chat-reply') {
-      if (request.headers.get('X-Telegram-Bot-Api-Secret-Token') !== env.TELEGRAM_WEBHOOK_SECRET) {
-        return new Response('forbidden', { status: 403 });
-      }
-      await deliverReply(env, await request.json() as ChatReply);
+      const r = await request.json().catch(() => ({})) as ChatReply;
+      if (!await checkReplyKey(env, r.reply_key, r.chat_id, r.user_id ?? '')) return new Response('forbidden', { status: 403 });
+      await deliverReply(env, r);
       return new Response('ok');
     }
 

@@ -2,6 +2,7 @@ import { describe, it, expect, vi, afterEach } from 'vitest';
 import worker from '../index';
 import { handleUpdate } from '../router';
 import { isAddressed } from '../addressed';
+import { makeReplyKey } from '../reply-key';
 import { resetDigestMemo } from '../digest';
 import type { Env } from '../types';
 import type { TgMessage } from '../telegram-types';
@@ -27,10 +28,12 @@ function setup(github = 204) {
   const say = (chat: number, from: number, m: Partial<TgMessage>) =>
     handleUpdate({ update_id: 1, message: { message_id: 7, date: 0, chat: { id: chat, type: 'x' }, from: { id: from, first_name: 'An' }, ...m } }, env);
   const run = () => calls.find(c => c.url.includes('chat.yml'))?.body.inputs;
-  const reply = (body: unknown, secret = 's') => worker.fetch(new Request('https://w.test/chat-reply', {
-    method: 'POST', headers: { 'X-Telegram-Bot-Api-Secret-Token': secret }, body: JSON.stringify(body),
+  const reply = async (body: { chat_id: string; user_id?: string; [k: string]: unknown }, key?: string) => worker.fetch(new Request('https://w.test/chat-reply', {
+    method: 'POST', body: JSON.stringify({ reply_key: key ?? await makeReplyKey(env, body.chat_id, body.user_id ?? ''), ...body }),
   }), env, {} as ExecutionContext);
-  return { env, kv, calls, say, run, reply };
+  const tap = (from: number, data: string) => handleUpdate({ update_id: 2, callback_query: {
+    id: 'cb', from: { id: from }, data, message: { message_id: 9, date: 0, chat: { id: -5, type: 'group' } } } }, env);
+  return { env, kv, calls, say, run, reply, tap };
 }
 
 afterEach(() => { vi.unstubAllGlobals(); resetDigestMemo(); });
@@ -123,9 +126,55 @@ describe('/chat-reply', () => {
     expect(!!edit).toBe(starts);
     if (starts) expect(edit?.body.inputs).toMatchObject({ action: 'edit', request: 'đổi màu nút sang xanh', chat_id: '-5' });
   });
-  it('needs the secret', async () => {
-    const { reply, calls } = setup();
-    expect((await reply({ chat_id: '-5', question: 'q', reply: 'r' }, 'wrong')).status).toBe(403);
+  it('needs a fresh key made for that chat and user', async () => {
+    const { env, reply, calls } = setup();
+    const r = { chat_id: '-5', user_id: '222', question: 'q', reply: 'r' };
+    for (const key of ['', 'wrong', `${Date.now() + 1000}.00`, await makeReplyKey(env, '-6', '222'), await makeReplyKey(env, '-5', '111'), await makeReplyKey(env, '-5', '222', Date.now() - 3 * 3600_000)]) {
+      expect((await reply(r, key)).status).toBe(403);
+    }
     expect(calls).toEqual([]);
+  });
+});
+
+describe('/repo', () => {
+  const runs = (calls: { url: string; body: any }[]) => calls.filter(c => c.url.includes('/dispatches'));
+  it('shows a button per repo; a tap switches chat, /sua and /duyet to the private runner', async () => {
+    const { say, tap, calls } = setup();
+    await say(-5, 111, { text: '/repo' });
+    expect(calls.at(-1)?.body.reply_markup.inline_keyboard.flat().map((b: any) => b.callback_data)).toEqual(['repo:morning', 'repo:badminton', 'repo:caman']);
+    await tap(222, 'repo:badminton');
+    await say(-5, 111, { text: 'cá ơi xem code' });
+    await say(-5, 111, { text: '/sua chữ to hơn' });
+    await say(-5, 111, { text: '/duyet 42' });
+    expect(runs(calls).every(c => c.url.includes('/camandaulung/caman/actions/workflows/run.yml/'))).toBe(true);
+    expect(runs(calls).map(c => c.body.inputs)).toMatchObject([
+      { action: 'chat', target: 'camandaulung/zbadminton', key: 'badminton' }, { action: 'edit', request: 'chữ to hơn' }, { action: 'merge', code: '42' },
+    ]);
+  });
+  it('is kept per chat, and strangers cannot tap', async () => {
+    const { say, tap, calls } = setup();
+    await tap(999, 'repo:badminton');
+    await say(-5, 111, { text: '/sua a' });
+    await say(-5, 111, { text: '/repo badminton' });
+    await say(111, 111, { text: '/sua b' });
+    expect(runs(calls).every(c => c.url.includes('/o/r/actions/workflows/edit.yml/'))).toBe(true);
+  });
+  it('a command from the result message works after switching repo', async () => {
+    const { say, calls } = setup();
+    await say(-5, 111, { text: '/duyet badminton 42' });
+    await say(-5, 111, { text: '/sua badminton #42 to hơn' });
+    await say(-5, 111, { text: '/sua morning card to hơn' });
+    expect(runs(calls).map(c => [c.url.includes('/caman/'), c.body.inputs.code, c.body.inputs.request])).toEqual([[true, '42', ''], [true, '42', 'to hơn'], [false, '', 'morning card to hơn']]);
+  });
+  it('an edit from chat goes to the repo that chat was about', async () => {
+    const { reply, calls } = setup();
+    await reply({ chat_id: '-5', user_id: '222', question: 'q', reply: 'dạ', edit: 'x', repo: 'badminton' });
+    expect(runs(calls)[0].body.inputs).toMatchObject({ action: 'edit', target: 'camandaulung/zbadminton' });
+  });
+  it('says what is missing while the runner repo is not set up', async () => {
+    const { say, calls } = setup(404);
+    await say(-5, 111, { text: '/repo caman' });
+    await say(-5, 111, { text: '/sua x' });
+    expect(calls.at(-1)?.body.text).toContain('chưa nối xong');
   });
 });

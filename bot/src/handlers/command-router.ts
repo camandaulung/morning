@@ -11,6 +11,7 @@ import { cmdDigestHere } from '../digest-chat';
 import { handleChat } from './chat-handler';
 import { cmdModel } from '../edit-model';
 import { cmdGuess } from '../guess-game';
+import { cmdRepo } from '../repos';
 import { cmdEdit, cmdMerge } from '../repo-edit';
 
 const DIGEST_COMMANDS = new Set(['/digest', '/topic', '/week', '/month']);
@@ -42,6 +43,7 @@ export async function routeCommand(
       reply = 'Cú pháp: /img mô tả ảnh. Muốn chế ảnh có sẵn: gửi ảnh kèm lời nhờ, hoặc trả lời tấm ảnh đó.';
       break;
     case '/sua':    reply = await cmdEdit(env, chatId, userId, trimmedText.slice(rawCmd.length)); break;
+    case '/repo':   reply = await cmdRepo(env, chatId, arg); break;
     case '/nhantin': reply = await cmdDigestHere(env, chatId, userId); break;
     case '/model':  reply = await cmdModel(env, userId, arg); break;
     case '/duyet':  reply = await cmdMerge(env, chatId, userId, arg); break;

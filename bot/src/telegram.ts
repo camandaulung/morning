@@ -82,7 +82,7 @@ export async function getWebhookUrl(token: string): Promise<string | null> {
 
 export async function setWebhook(token: string, url: string, secret: string): Promise<boolean> {
   const ok = await call<boolean>(token, 'setWebhook', {
-    url, secret_token: secret, allowed_updates: ['message', 'edited_message'],
+    url, secret_token: secret, allowed_updates: ['message', 'edited_message', 'callback_query'],
   });
   return ok === true;
 }
@@ -93,6 +93,14 @@ export function sendChatAction(token: string, chatId: number | string, action = 
 
 export function setReaction(token: string, chatId: number | string, messageId: number, emoji: string) {
   return call(token, 'setMessageReaction', { chat_id: chatId, message_id: messageId, reaction: [{ type: 'emoji', emoji }] });
+}
+
+export function answerCallback(token: string, id: string, text: string) {
+  return call(token, 'answerCallbackQuery', { callback_query_id: id, text });
+}
+
+export function editMessage(token: string, chatId: number | string, messageId: number, text: string, keyboard: unknown) {
+  return call(token, 'editMessageText', { chat_id: chatId, message_id: messageId, text, parse_mode: 'HTML', reply_markup: keyboard });
 }
 
 export async function getFileUrl(token: string, fileId: string): Promise<string | null> {
