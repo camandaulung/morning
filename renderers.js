@@ -144,8 +144,9 @@ function storyVisualHtml(item, compact = false, eager = false) {
 function storyCardHtml(item, variant, selectedId, readIds, rank = 0) {
   const isRead = readIds.has(item.id);
   const summary = item.detail && item.detail.trim() !== item.desc.trim() ? item.detail : item.desc;
-  // Image-less compact cards carry their summary so they hold the row height of photo cards.
-  const showSummary = variant === 'hero' || variant === 'primary' || (variant === 'compact' && !item.image);
+  // Secondary and compact cards always carry the summary; CSS shows it when the card has no
+  // photo (also after a photo fails to load) or is wide enough for both.
+  const showSummary = variant !== 'headline';
   const hasThumb = (variant === 'headline' || variant === 'compact') && item.image;
   return `<button class="story-card story-${variant} tone-${topicTone(item)}${hasThumb ? ' has-thumb' : ''}${isRead ? ' read' : ''}${item.id === selectedId ? ' active' : ''}" type="button" data-story-id="${item.id}" aria-label="${escapeHtml(item.title)} · ${isRead ? 'Đã đọc' : 'Chưa đọc'}"${item.id === selectedId ? ' aria-current="true"' : ''}>
     ${variant === 'hero' || variant === 'primary' || variant === 'secondary' ? storyVisualHtml(item, variant !== 'hero', variant === 'hero') : ''}
@@ -155,7 +156,7 @@ function storyCardHtml(item, variant, selectedId, readIds, rank = 0) {
       ${storyMetaHtml(item)}
       <span class="story-title">${escapeHtml(item.title)}</span>
       ${showSummary && summary ? `<span class="story-summary">${escapeHtml(summary)}</span>` : ''}
-      <span class="story-action">Đọc nhanh <span class="action-arrow" aria-hidden="true">→</span></span>
+      ${variant === 'headline' ? '' : '<span class="story-action">Đọc nhanh <span class="action-arrow" aria-hidden="true">→</span></span>'}
     </span>
     <span class="read-pill" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Đã đọc</span>
   </button>`;

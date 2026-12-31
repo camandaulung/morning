@@ -39,7 +39,7 @@ function setTheme(theme) {
   document.body.toggleAttribute('data-theme', isDark);
   if (isDark) document.body.setAttribute('data-theme', 'dark');
   document.getElementById('theme-toggle').setAttribute('aria-pressed', String(isDark));
-  document.querySelector('meta[name="theme-color"]').content = isDark ? '#101512' : '#f4f7f5';
+  document.querySelector('meta[name="theme-color"]').content = isDark ? '#101512' : '#edf2ef';
   try { localStorage.setItem(THEME_STORE, isDark ? 'dark' : 'light'); } catch (_) {}
 }
 

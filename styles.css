@@ -1,11 +1,11 @@
 :root {
-  --bg: #f4f7f5;
+  --bg: #edf2ef;
   --surface: #ffffff;
-  --surface-soft: #eef3f0;
+  --surface-soft: #e6ede9;
   --ink: #17201d;
-  --muted: #53615b;
-  --faint: #64716b;
-  --line: #dce4e0;
+  --muted: #4c5a54;
+  --faint: #5b6862;
+  --line: #d6dfda;
   --line-strong: #c8d4ce;
   --accent: #066b58;
   --accent-soft: #dff2ec;
@@ -669,17 +669,88 @@ body[data-theme='dark'] .visual-img, body[data-theme='dark'] .story-thumb img, b
 .topic-group + .topic-group { margin-top: 22px; }
 .topic-group-head { display: flex; align-items: center; gap: 8px; margin: 0 2px 10px; color: var(--ink); font-size: 13px; font-weight: 700; }
 .topic-group-head small { color: var(--faint); font-size: 11px; font-weight: 600; }
-/* A lone card on a group's last row spans the row instead of leaving empty slots. */
+/* When a group does not divide evenly into the columns, its first card widens to absorb
+   the empty slots, so every row is full and the group opens on a feature story. */
 @media (min-width: 601px) and (max-width: 1180px) {
-  .topic-group .compact-grid > .story-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .topic-group .compact-grid:has(> :last-child:nth-child(odd)) > :first-child { grid-column: 1 / -1; }
 }
 @media (min-width: 1181px) and (max-width: 1799px) {
-  .topic-group .compact-grid > .story-card:last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+  .topic-group .compact-grid:has(> :last-child:nth-child(3n + 1)) > :first-child { grid-column: 1 / -1; }
+  .topic-group .compact-grid:has(> :last-child:nth-child(3n + 2)) > :first-child { grid-column: span 2; }
 }
 @media (min-width: 1800px) {
-  .topic-group .compact-grid > .story-card:last-child:nth-child(4n + 1) { grid-column: 1 / -1; }
+  .topic-group .compact-grid:has(> :last-child:nth-child(4n + 1)) > :first-child { grid-column: 1 / -1; }
+  .topic-group .compact-grid:has(> :last-child:nth-child(4n + 2)) > :nth-child(-n + 2),
+  .topic-group .compact-grid:has(> :last-child:nth-child(4n + 3)) > :first-child { grid-column: span 2; }
+}
+/* A widened card puts its photo beside the text; stacked, the photo would fill the screen. */
+.topic-group .story-compact { container-type: inline-size; }
+.story-compact .story-thumb + .story-card-body .story-summary { display: none; }
+@container (min-width: 600px) {
+  .topic-group .story-compact .story-thumb { position: absolute; inset: 0 58% 0 0; aspect-ratio: auto; }
+  .topic-group .story-compact .story-thumb + .story-card-body { min-height: 240px; margin-left: 42%; padding: 24px 26px; }
+  .topic-group .story-compact .story-card-body .story-title { max-width: 32ch; margin: 10px 0 14px; font-size: 28px; }
+  .topic-group .story-compact .story-card-body .story-summary { display: -webkit-box; max-width: 68ch; -webkit-line-clamp: 3; }
 }
 
 /* Reader sheet shows the story photo under the headline. */
 .reader-figure { margin: 24px 0 0; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--surface-soft); }
 .reader-figure img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 30%; }
+
+/* ── Layout pass 2026-12: legibility, photo shape, full rows ─────────────────── */
+.story-meta, .topic-count, .archive-note, .brand-copy span { font-size: 12px; }
+.story-summary { font-size: 14px; }
+.hot-tag, .read-pill, .archive-link small, .story-visual.has-image .visual-label { font-size: 11px; }
+
+/* Topic runs open with a display-face heading and a rule, so the long tail has sections. */
+.topic-group + .topic-group { margin-top: 36px; }
+.topic-group-head { gap: 10px; margin-bottom: 14px; font: 600 24px/1.1 var(--font-display); letter-spacing: -0.018em; }
+.topic-group-head .chip-dot { width: 10px; height: 10px; }
+.topic-group-head::after { content: ''; flex: 1; order: 1; height: 1px; background: var(--line-strong); }
+.topic-group-head small { order: 2; font: 600 12px/1 var(--font-body); letter-spacing: 0; }
+
+/* Secondary cards: 16:9 photo, or the summary when there is no photo to fill the height. */
+.story-secondary .story-visual.has-image + .story-card-body .story-summary { display: none; }
+.story-secondary .story-summary { margin: -4px 0 14px; -webkit-line-clamp: 4; }
+@media (min-width: 601px) {
+  .story-secondary { display: flex; flex-direction: column; }
+  .story-secondary .story-visual { flex: 0 0 auto; }
+  .story-secondary .story-visual.has-image { aspect-ratio: 16 / 9; }
+  .story-secondary .story-card-body { flex: 1; }
+  .masthead-stats dt { font-size: 11px; }
+}
+/* Two columns, three stories: the third takes the whole row with its photo at the side. */
+@media (min-width: 601px) and (max-width: 1180px) {
+  .secondary-grid > .story-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .secondary-grid > .story-card:last-child:nth-child(odd) .story-visual.has-image { position: absolute; inset: 0 58% 0 0; min-height: 0; aspect-ratio: auto; }
+  .secondary-grid > .story-card:last-child:nth-child(odd) .story-visual.has-image + .story-card-body { min-height: 210px; margin-left: 42%; }
+}
+
+@media (min-width: 901px) {
+  .lead-grid { min-height: clamp(400px, 54vh, 600px); }
+}
+
+/* Headline rows pair up on desktop: a full-width row leaves most of its line empty. */
+@media (min-width: 1181px) {
+  .headline-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .headline-list .story-headline:nth-child(2) { border-top: 0; }
+  .headline-list .story-headline:nth-child(even) { border-left: 1px solid var(--line); }
+  .headline-list .story-headline:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .story-headline .story-card-body { display: block; padding-block: 10px; }
+  .story-headline .story-title { margin-top: 5px; }
+  .story-headline .story-thumb { width: 104px; height: 78px; }
+}
+
+/* Reader: source, copy and close stay reachable while the article scrolls. */
+.reader-article { padding-top: 0; }
+.reader-toolbar { position: sticky; top: 0; z-index: 2; margin-bottom: 24px; padding-block: 12px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.reader-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; color: var(--muted); font-size: 13px; }
+.reader-facts span { padding: 5px 10px; border-radius: 8px; background: var(--surface-soft); }
+.reader-facts strong { color: var(--ink); }
+
+@media (max-width: 1180px) {
+  .home-back { height: 44px; }
+}
+@media (max-width: 900px) {
+  .home-back { width: 44px; }
+}

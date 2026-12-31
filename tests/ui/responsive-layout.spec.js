@@ -294,11 +294,14 @@ test('wide dashboard keeps a balanced lead row and fills supporting sections', a
     const secondaryCards = Array.from(document.querySelectorAll('.secondary-grid .story-card'));
     const lastSecondary = secondaryCards.at(-1).getBoundingClientRect();
     const headlinePanel = document.querySelector('.headline-panel').getBoundingClientRect();
-    const firstHeadline = document.querySelector('.headline-list .story-card').getBoundingClientRect();
+    const headlineList = document.querySelector('.headline-list');
+    const lastHeadline = headlineList.querySelector('.story-card:last-child').getBoundingClientRect();
     return {
+      headlineColumns: getComputedStyle(headlineList).gridTemplateColumns.split(' ').length,
+      headlineGap: Math.abs(headlineList.getBoundingClientRect().right - lastHeadline.right),
       leadRatio: hero.width / primary.width,
       secondaryGap: Math.abs(secondary.right - lastSecondary.right),
-      headlineFill: firstHeadline.width / headlinePanel.width
+      headlineFill: headlineList.getBoundingClientRect().width / headlinePanel.width
     };
   });
 
@@ -306,6 +309,35 @@ test('wide dashboard keeps a balanced lead row and fills supporting sections', a
   expect(metrics.leadRatio).toBeLessThan(1.65);
   expect(metrics.secondaryGap).toBeLessThan(2);
   expect(metrics.headlineFill).toBeGreaterThan(0.98);
+  expect(metrics.headlineColumns).toBe(2);
+  expect(metrics.headlineGap).toBeLessThan(3);
+});
+
+test('long-tail rows are full and widened cards keep the photo beside the text', async ({ page }) => {
+  await useFixtureDigest(page);
+  for (const width of [900, 1366, 1920]) {
+    await page.setViewportSize({ width, height: 900 });
+    await waitForDigest(page);
+    const result = await page.evaluate(() => ({
+      gaps: Array.from(document.querySelectorAll('.topic-group .compact-grid')).map(grid =>
+        Math.abs(grid.getBoundingClientRect().right - grid.lastElementChild.getBoundingClientRect().right)),
+      wideThumbShares: Array.from(document.querySelectorAll('.topic-group .story-compact'))
+        .filter(card => card.clientWidth >= 600)
+        .map(card => card.querySelector('.story-thumb').getBoundingClientRect().width / card.clientWidth)
+    }));
+    expect(result.gaps.length).toBeGreaterThan(0);
+    for (const gap of result.gaps) expect(gap).toBeLessThan(2);
+    for (const share of result.wideThumbShares) expect(share).toBeLessThan(0.5);
+  }
+});
+
+test('reader close button stays visible while a long article scrolls', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 600 });
+  await useFixtureDigest(page);
+  await waitForDigest(page);
+  await page.locator('.story-hero').click();
+  await page.locator('.reader-scroll').evaluate(node => { node.scrollTop = node.scrollHeight; });
+  await expect(page.locator('[data-close-reader]')).toBeInViewport();
 });
 
 test('image-less cards use compact topic markers while real images retain visual space', async ({ page }) => {
