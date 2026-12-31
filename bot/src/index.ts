@@ -5,6 +5,7 @@ import type { Env } from './types';
 import type { TgUpdate } from './telegram-types';
 import { assertEnv } from './env-guard';
 import { handleUpdate } from './router';
+import { digestChat } from './digest-chat';
 import { runCron } from './cron-runner';
 
 export default {
@@ -27,6 +28,14 @@ export default {
     // Health check
     if (request.method === 'GET' && url.pathname === '/') {
       return new Response(`caman-bot up. hooked to https://t.me/${env.BOT_USERNAME}`, { status: 200 });
+    }
+
+    // morning.yml asks where the digest goes (see digest-chat.ts)
+    if (request.method === 'GET' && url.pathname === '/digest-chat') {
+      if (request.headers.get('X-Telegram-Bot-Api-Secret-Token') !== env.TELEGRAM_WEBHOOK_SECRET) {
+        return new Response('forbidden', { status: 403 });
+      }
+      return new Response(await digestChat(env), { headers: { 'cache-control': 'no-store' } });
     }
 
     if (url.pathname !== '/webhook' || request.method !== 'POST') {

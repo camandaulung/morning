@@ -5,6 +5,7 @@ import type { TgMessage, TgUpdate } from './telegram-types';
 import { getUpdateMessage } from './telegram-types';
 import { sendMessage, sendChatAction } from './telegram';
 import { isAllowed } from './access';
+import { followMigration } from './digest-chat';
 import { checkRateLimit } from './memory';
 import { transcribeVoice } from './handlers/voice-handler';
 import { handlePhoto } from './handlers/photo-handler';
@@ -15,6 +16,11 @@ import { handleChat } from './handlers/chat-handler';
 export async function handleUpdate(update: TgUpdate, env: Env): Promise<void> {
   const msg = getUpdateMessage(update);
   if (!msg) return;
+
+  if (msg.migrate_to_chat_id) {
+    await followMigration(env, msg.chat.id, msg.migrate_to_chat_id);
+    return;
+  }
 
   const chatId = msg.chat?.id;
   const userId = msg.from?.id;

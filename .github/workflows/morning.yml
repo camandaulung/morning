@@ -25,10 +25,6 @@ name: Morning Digest
         description: 'Backfill specific month YYYY-MM (skip daily if set)'
         type: string
         default: ''
-      digest_chat:
-        description: 'Set by the bot: the group that gets the morning digest (/nhantin)'
-        type: string
-        default: ''
 
 # One run at a time, none dropped: each run reads the card and the "sent" flags
 # that the run before it pushed.
@@ -98,6 +94,8 @@ jobs:
         if: env.TELEGRAM_BOT_TOKEN != ''
         env:
           TELEGRAM_CHAT_IDS: ${{ secrets.ALLOWED_CHAT_IDS }}
+          DIGEST_CHAT_URL: https://caman-bot.minhducdl87.workers.dev/digest-chat
+          TELEGRAM_WEBHOOK_SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
         run: python notify-telegram.py
 
       - name: Commit the sent flag
@@ -146,6 +144,8 @@ jobs:
         if: ${{ !cancelled() && env.TELEGRAM_BOT_TOKEN != '' }}
         env:
           TELEGRAM_CHAT_IDS: ${{ secrets.ALLOWED_CHAT_IDS }}
+          DIGEST_CHAT_URL: https://caman-bot.minhducdl87.workers.dev/digest-chat
+          TELEGRAM_WEBHOOK_SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
         run: python notify-telegram.py
 
       - name: Commit the sent flag

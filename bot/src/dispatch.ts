@@ -62,7 +62,7 @@ export function postDispatch(env: Env, workflow: string, inputs: Record<string, 
   }, 10000);
 }
 
-export async function dispatchWorkflow(env: Env, plan: DispatchPlan, now: Date, digestChat = ''): Promise<string[]> {
+export async function dispatchWorkflow(env: Env, plan: DispatchPlan, now: Date): Promise<string[]> {
   if (!env.GH_DISPATCH_TOKEN) {
     return ['GH_DISPATCH_TOKEN chưa set trên Worker — cron không dispatch được, chỉ còn GitHub schedule (trễ vài giờ).'];
   }
@@ -71,7 +71,6 @@ export async function dispatchWorkflow(env: Env, plan: DispatchPlan, now: Date, 
     run_mode: plan.run_mode,
     run_weekly: String(plan.run_weekly),
     run_monthly: String(plan.run_monthly),
-    ...(digestChat && { digest_chat: digestChat }),
   };
 
   try {

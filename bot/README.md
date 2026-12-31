@@ -18,7 +18,7 @@ Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 | `/img <prompt>` | Image gen (returns URL; code also handles base64 for gpt-image-1) | OpenAI dall-e-3 |
 | `/sua <request>` | Edit this repo on a side branch (`edit.yml`) | Claude Code, owner's plan |
 | `/duyet <code>` | Test and merge that branch into `main` | — |
-| `/nhantin` | Morning digest goes to this group; in a private chat: back to private messages | — |
+| `/nhantin` | Morning and evening digests and cron alerts go to this group; in a private chat: back to private messages | — |
 | `/clear` | Wipe history | — |
 | Voice message | STT → chat | OpenAI whisper-1 |
 | Photo | Describe/OCR content (caption becomes the question) | Gemini 3.5 flash-lite vision |
@@ -47,7 +47,7 @@ All outbound HTTP calls (Gemini/OpenAI/Jina/Telegram) use a timeout so the Worke
    img - Sinh ảnh
    sua - Nhờ Claude Code sửa repo
    duyet - Đưa bản sửa lên bản chính
-   nhantin - Gửi bản tin sáng vào chat này
+   nhantin - Gửi bản tin vào chat này
    clear - Xóa lịch sử chat
    ```
 
@@ -127,9 +127,6 @@ Message the bot on Telegram:
 `0 2 * * *` (9h VN) and `0 15 * * *` (22h VN). It runs `runCron()`
 (`src/cron-runner.ts`):
 
-0. Morning only: the group chosen with `/nhantin` (KV `digest_chat`) is passed as the
-   `digest_chat` input. Runs not started by the Worker have no group and send privately,
-   as does a run whose group message fails.
 1. `planDispatch()` picks inputs from the VN calendar date: `run_mode`
    morning/evening, plus `run_weekly=true` on Sunday and `run_monthly=true`
    on the 1st — so weekly/monthly also run on time instead of waiting for
@@ -168,6 +165,13 @@ gh workflow run deploy-bot.yml --repo camandaulung/morning   # syncs it to the W
 Incident 2026-10-13: the previous PAT expired after 90 days; dispatch got 401
 and was only `console.error`'d, so runs drifted to GitHub's late schedule for
 12 days unnoticed. The alert path above exists because of that.
+
+## Where the digest goes
+
+`/nhantin` stores the group id in KV (`digest_chat`). `notify-telegram.py` asks the Worker
+for it (`GET /digest-chat`, protected by `TELEGRAM_WEBHOOK_SECRET`), so every run sends to
+the group, whoever started it. If the Worker or the group is unreachable the run fails and
+nothing is sent privately. With no group set, digests go to `ALLOWED_CHAT_IDS`.
 
 ## Editing the repo from Telegram
 

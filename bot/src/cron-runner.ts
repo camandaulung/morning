@@ -1,6 +1,6 @@
 // Scheduled handler body: dispatch morning.yml, then (evening only) verify that
 // today's morning card actually reached the site. Any issue → Telegram alert to
-// the owner (first id in ALLOWED_CHAT_IDS). Never throws.
+// the group, else the owner (first id in ALLOWED_CHAT_IDS). Never throws.
 
 import type { Env, DailyCard } from './types';
 import { dispatchWorkflow, planDispatch, vnDate } from './dispatch';
@@ -42,14 +42,16 @@ export async function alertOwner(env: Env, issues: string[]): Promise<void> {
     return;
   }
   const text = `⚠️ <b>Cá Mặn cron có vấn đề</b>\n\n${issues.map(i => `• ${esc(i)}`).join('\n')}`;
+  // The group first; the owner privately only if there is no group or it is unreachable.
+  const group = await digestChat(env).catch(() => '');
+  if (group && await sendMessage(env.TELEGRAM_BOT_TOKEN, group, text)) return;
   await sendMessage(env.TELEGRAM_BOT_TOKEN, owner, text);
 }
 
 export async function runCron(env: Env, cron: string, now: Date): Promise<void> {
   try {
     const plan = planDispatch(cron, now);
-    const chat = plan.run_mode === 'morning' ? await digestChat(env) : '';
-    const issues = await dispatchWorkflow(env, plan, now, chat);
+    const issues = await dispatchWorkflow(env, plan, now);
     issues.push(...await ensureWebhook(env));
     if (plan.run_mode === 'evening') issues.push(...await checkMorningPublished(env, now));
     if (issues.length) await alertOwner(env, issues);

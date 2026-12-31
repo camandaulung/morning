@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Push morning/evening digest to Telegram channel. Topic-agnostic — reads config.json for section labels."""
-import json, os, sys, urllib.request, urllib.parse
+import json, os, sys, time, urllib.request, urllib.parse
 from digest_utils import list_item_fields
 from latest_utils import write_latest_file
 from time_utils import in_run_window, now_vn
@@ -189,15 +189,24 @@ def send_chunk(chat_id: str, text: str) -> bool:
 
 
 def group_chat() -> str:
-    """The chat picked with /nhantin, passed by the Worker's morning dispatch. Read from
-    the event file because workflow inputs in `env:` are printed in the public log."""
-    if MODE != "morning":
+    """The group picked with /nhantin, asked from the bot; "" if nobody picked one.
+    Raises when the bot cannot be asked: guessing "no group" would message people privately."""
+    link = os.environ.get("DIGEST_CHAT_URL", "")
+    if not link:
         return ""
-    try:
-        with open(os.environ.get("GITHUB_EVENT_PATH", ""), encoding="utf-8") as f:
-            return str((json.load(f).get("inputs") or {}).get("digest_chat") or "")
-    except (OSError, ValueError):
-        return ""
+    req = urllib.request.Request(link, headers={
+        "X-Telegram-Bot-Api-Secret-Token": os.environ.get("TELEGRAM_WEBHOOK_SECRET", ""),
+        "User-Agent": "morning-digest",
+    })
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                return resp.read().decode().strip()
+        except OSError:
+            if attempt == 2:
+                raise
+            time.sleep(5)
+    return ""
 
 
 def main() -> None:
@@ -212,15 +221,16 @@ def main() -> None:
 
     # Send to every chat_id — split long digests into multiple messages, partial failure OK
     chunks = split_message(message)
-    group = group_chat()
-    ok_count = send_all([group], chunks) if group else 0
-    if group and not ok_count:
-        print("::warning::The group did not get the digest — sending it privately")
-    if not ok_count:
-        if not CHAT_IDS:
-            print("::error::No recipients: set the ALLOWED_CHAT_IDS repo secret")
-            sys.exit(1)
-        ok_count = send_all(CHAT_IDS, chunks)
+    try:
+        group = group_chat()
+    except OSError as e:
+        print(f"::error::Cannot ask the bot which group gets the digest: {type(e).__name__}")
+        sys.exit(1)
+    recipients = [group] if group else CHAT_IDS   # private only while no group is set
+    if not recipients:
+        print("::error::No recipients: set the ALLOWED_CHAT_IDS repo secret")
+        sys.exit(1)
+    ok_count = send_all(recipients, chunks)
 
     # If every recipient failed, the flags stay unset so a later run can deliver. One
     # failing recipient misses this digest: the healthy ones must not get it twice.

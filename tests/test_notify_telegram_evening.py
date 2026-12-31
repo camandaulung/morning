@@ -192,22 +192,25 @@ class TestMain:
         assert "Total:" in log
         assert not [c for c in chats if c in log]
 
-    @pytest.mark.parametrize("mode,hour,good,expected", [
-        ("morning", 9, True, ["-100"]),               # the group instead of private messages
-        ("evening", 22, True, ["1", "2"]),            # evening stays private
-        ("morning", 9, "private only", ["-100", "1", "2"]),   # e.g. bot removed from the group
-    ])
-    def test_group_gets_the_morning_digest(self, monkeypatch, tmp_path, mode, hour, good, expected):
-        event = tmp_path / "event.json"
-        event.write_text(json.dumps({"inputs": {"digest_chat": "-100"}}), encoding="utf-8")
-        monkeypatch.setenv("GITHUB_EVENT_PATH", str(event))
-        card = _card(evening=2)
-        if good is True:
-            assert self._run(monkeypatch, tmp_path, card, mode, hour) == expected
-            return
-        sent = []
-        real_all = notify_telegram.send_all
-        monkeypatch.setattr(notify_telegram, "send_all",
-                            lambda ids, chunks: sent.extend(ids) or (0 if ids == ["-100"] else real_all(ids, chunks)))
-        self._run(monkeypatch, tmp_path, card, mode, hour)
-        assert sent == expected and card["morningNotified"]
+    @pytest.mark.parametrize("mode,hour", [("morning", 9), ("evening", 22)])
+    def test_group_replaces_private_messages(self, monkeypatch, tmp_path, mode, hour):
+        monkeypatch.setattr(notify_telegram, "group_chat", lambda: "-100")
+        assert self._run(monkeypatch, tmp_path, _card(evening=2), mode, hour) == ["-100"]
+
+    def test_group_failure_never_goes_private(self, monkeypatch, tmp_path):
+        monkeypatch.setattr(notify_telegram, "group_chat", lambda: "-100")
+        card, sent = _card(), []
+        monkeypatch.setattr(notify_telegram, "send_all", lambda ids, chunks: sent.extend(ids) or 0)
+        with pytest.raises(SystemExit):
+            self._run(monkeypatch, tmp_path, card, "morning", 9)
+        assert sent == ["-100"] and "morningNotified" not in card
+
+    def test_unreachable_bot_never_goes_private(self, monkeypatch, tmp_path):
+        def down(*a, **k):
+            raise OSError("down")
+        monkeypatch.setenv("DIGEST_CHAT_URL", "https://bot.test/digest-chat")
+        monkeypatch.setattr(notify_telegram.urllib.request, "urlopen", down)
+        monkeypatch.setattr(notify_telegram.time, "sleep", lambda s: None)
+        monkeypatch.setattr(notify_telegram, "send_all", lambda *a: pytest.fail("sent"))
+        with pytest.raises(SystemExit):
+            self._run(monkeypatch, tmp_path, _card(), "morning", 9)
