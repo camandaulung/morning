@@ -50,6 +50,7 @@ Chat với em ở đây là Claude Code trả lời, mất khoảng 1 phút. Tro
 /duyet &lt;mã&gt; — đưa bản sửa lên bản chính
 /model — xem hoặc đổi model Claude
 /nhantin — gửi bản tin sáng và tối vào chat đang gõ lệnh
+/doan — chơi đoán số từ 1 đến 100
 /clear — xóa lịch sử chat
 /help — menu
 

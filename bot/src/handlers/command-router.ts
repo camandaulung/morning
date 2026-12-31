@@ -10,6 +10,7 @@ import {
 import { cmdDigestHere } from '../digest-chat';
 import { handleChat } from './chat-handler';
 import { cmdModel } from '../edit-model';
+import { cmdGuess } from '../guess-game';
 import { cmdEdit, cmdMerge } from '../repo-edit';
 
 const DIGEST_COMMANDS = new Set(['/digest', '/topic', '/week', '/month']);
@@ -44,6 +45,7 @@ export async function routeCommand(
     case '/nhantin': reply = await cmdDigestHere(env, chatId, userId); break;
     case '/model':  reply = await cmdModel(env, userId, arg); break;
     case '/duyet':  reply = await cmdMerge(env, chatId, userId, arg); break;
+    case '/doan':   reply = await cmdGuess(env, chatId, arg); break;
     default:
       reply = `❓ Không nhận diện lệnh <code>${esc(cmd)}</code>. Gõ /help để xem menu.`;
   }
