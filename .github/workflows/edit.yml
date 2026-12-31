@@ -64,10 +64,12 @@ jobs:
             echo "Repo chưa có secret CLAUDE_CODE_OAUTH_TOKEN nên Claude Code chưa chạy được." > "$RUNNER_TEMP/out/summary.txt"
             exit 0
           fi
+          plugins=()
+          while read -r p; do plugins+=(--plugin-dir "$p"); done < <(bash .github/get-plugins.sh "$RUNNER_TEMP/plugins")
           jq -r '.inputs.request' "$GITHUB_EVENT_PATH" |
             timeout 20m claude -p --model "$MODEL" --effort "$EFFORT" --restricted \
-              --tools "Read,Edit,Write,Glob,Grep" --permission-mode acceptEdits --permission-prompts none \
-              --strict-mcp-config --disable-slash-commands --no-session-persistence --max-budget-usd 8 \
+              --tools "Read,Edit,Write,Glob,Grep,Skill" --allowedTools Skill --permission-mode acceptEdits --permission-prompts none \
+              --strict-mcp-config "${plugins[@]}" --no-session-persistence --max-budget-usd 8 \
               --append-system-prompt-file .github/edit-prompt.md --output-format json > "$RUNNER_TEMP/result.json" || true
           if jq -e '.is_error == false' "$RUNNER_TEMP/result.json" > /dev/null; then
             jq -r '.result' "$RUNNER_TEMP/result.json" > "$RUNNER_TEMP/out/summary.txt"

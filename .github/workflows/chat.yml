@@ -64,16 +64,18 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           MODEL: ${{ github.event.inputs.model }}
           EFFORT: ${{ github.event.inputs.effort }}
-          TOOLS: Read,Grep,Glob,WebSearch,WebFetch
+          TOOLS: Read,Grep,Glob,WebSearch,WebFetch,Skill
         run: |
           out="$RUNNER_TEMP/result.json"
           if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
             echo "Repo chưa có secret CLAUDE_CODE_OAUTH_TOKEN." > "$RUNNER_TEMP/why.txt"; exit 1
           fi
+          plugins=()
+          while read -r p; do plugins+=(--plugin-dir "$p"); done < <(bash .github/get-plugins.sh "$RUNNER_TEMP/plugins")
           jq -r '.inputs.prompt' "$GITHUB_EVENT_PATH" |
             timeout 8m claude -p --model "$MODEL" --effort "$EFFORT" --restricted \
               --tools "$TOOLS" --allowedTools "$TOOLS" --permission-prompts none \
-              --strict-mcp-config --disable-slash-commands --no-session-persistence --max-budget-usd 5 \
+              --strict-mcp-config "${plugins[@]}" --no-session-persistence --max-budget-usd 5 \
               --system-prompt-file bot/chat-prompt.md --output-format json \
               --json-schema "$(cat .github/chat-schema.json)" > "$out" 2> /dev/null || true
           if ! jq -e '.is_error == false and (.structured_output.reply | length > 0)' "$out" > /dev/null 2>&1; then

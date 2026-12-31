@@ -178,6 +178,9 @@ Claude answers with `.github/chat-schema.json`: `reply`, plus `image` when a pic
 (drawn by a later step, paid by `OPENAI_API_KEY`) and `edit` when a change to this repo is
 wanted (the Worker then does what `/sua` does; only `/duyet` makes it live).
 
+Chat and `/sua` can use the skills of four public Anthropic plugins (design, product-management,
+productivity, data), fetched at a fixed commit by `.github/get-plugins.sh`.
+
 In a group the bot answers a whitelisted user only for: a command, an @mention, a reply to one
 of its messages, "caman" / "cá mặn" anywhere, or "cá" as the first word / "cá ơi"
 (`src/addressed.ts`). Voice messages in a group are only transcribed when they reply to the bot.
