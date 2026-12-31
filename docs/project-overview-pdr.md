@@ -441,7 +441,7 @@ Tạo hệ thống bản tin tự động hàng ngày (Morning Digest) + chatbot
     "footer": "..."
   },
   "telegram": {
-    "chat_ids": ["655323886", "782194719"]
+    "chat_ids": []
   },
   "topics": {
     "tech_gadget": {

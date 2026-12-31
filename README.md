@@ -34,7 +34,7 @@ Hệ thống bản tin tự động hàng ngày (Morning Digest) + chatbot Teleg
         ▼              ▼              ▼
     ┌─────────┐  ┌──────────┐  ┌──────────────┐
     │Telegram │  │ Web site │  │ Chatbot      │
-    │ Notify  │  │ (GitHub  │  │ (@caman_bot) │
+    │ Notify  │  │ (GitHub  │  │ (@ambitionvegetabot) │
     │ (9h+22h)│  │  Pages)  │  │ Cloudflare   │
     └─────────┘  └──────────┘  │ Worker KV    │
                                 └──────────────┘

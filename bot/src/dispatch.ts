@@ -47,12 +47,26 @@ function tokenExpiryIssue(header: string | null, now: Date): string | null {
   return `GH_DISPATCH_TOKEN hết hạn sau ${daysLeft} ngày (${header}) — rotate sớm.`;
 }
 
+// Start a workflow of this repo on main. Throws on network errors.
+export function postDispatch(env: Env, workflow: string, inputs: Record<string, string>): Promise<Response> {
+  return fetchWithTimeout(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/${workflow}/dispatches`, {
+    method: 'POST',
+    headers: {
+      authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
+      accept: 'application/vnd.github+json',
+      'x-github-api-version': '2022-11-28',
+      'user-agent': 'caman-bot-cron',
+      'content-type': 'application/json',
+    },
+    body: JSON.stringify({ ref: 'main', inputs }),
+  }, 10000);
+}
+
 export async function dispatchWorkflow(env: Env, plan: DispatchPlan, now: Date): Promise<string[]> {
   if (!env.GH_DISPATCH_TOKEN) {
     return ['GH_DISPATCH_TOKEN chưa set trên Worker — cron không dispatch được, chỉ còn GitHub schedule (trễ vài giờ).'];
   }
 
-  const url = `https://api.github.com/repos/${env.GH_REPO}/actions/workflows/morning.yml/dispatches`;
   const inputs = {
     run_mode: plan.run_mode,
     run_weekly: String(plan.run_weekly),
@@ -60,17 +74,7 @@ export async function dispatchWorkflow(env: Env, plan: DispatchPlan, now: Date):
   };
 
   try {
-    const res = await fetchWithTimeout(url, {
-      method: 'POST',
-      headers: {
-        authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`,
-        accept: 'application/vnd.github+json',
-        'x-github-api-version': '2022-11-28',
-        'user-agent': 'caman-bot-cron',
-        'content-type': 'application/json',
-      },
-      body: JSON.stringify({ ref: 'main', inputs }),
-    }, 10000);
+    const res = await postDispatch(env, 'morning.yml', inputs);
     console.log(`[dispatch] ${JSON.stringify(inputs)} status=${res.status}`);
 
     const issues: string[] = [];

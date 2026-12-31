@@ -1,8 +1,8 @@
-# 🐟 Caman — @caman_bot
+# 🐟 Caman — @ambitionvegetabot
 
 AI chatbot cho Cá Mặn Đau Lưng. Cloudflare Worker + Gemini + OpenAI.
 
-Private bot (whitelist chat IDs): 655323886, 782194719.
+Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 
 ## Features
 
@@ -16,6 +16,8 @@ Private bot (whitelist chat IDs): 655323886, 782194719.
 | `/month` | Latest monthly card | — |
 | `/deep <question>` | Hard question | OpenAI gpt-4o |
 | `/img <prompt>` | Image gen (returns URL; code also handles base64 for gpt-image-1) | OpenAI dall-e-3 |
+| `/sua <request>` | Edit this repo on a side branch (`edit.yml`) | Claude Code, owner's plan |
+| `/duyet <code>` | Test and merge that branch into `main` | — |
 | `/clear` | Wipe history | — |
 | Voice message | STT → chat | OpenAI whisper-1 |
 | Photo | Describe/OCR content (caption becomes the question) | Gemini 3.5 flash-lite vision |
@@ -30,7 +32,7 @@ All outbound HTTP calls (Gemini/OpenAI/Jina/Telegram) use a timeout so the Worke
 
 ### 1. Create bot on Telegram
 
-1. Chat với [@BotFather](https://t.me/BotFather) → `/newbot` → username `caman_bot`
+1. Chat với [@BotFather](https://t.me/BotFather) → `/newbot` → username `ambitionvegetabot`
 2. Copy bot token → dùng bước 4
 3. `/setcommands` → paste:
    ```
@@ -42,6 +44,8 @@ All outbound HTTP calls (Gemini/OpenAI/Jina/Telegram) use a timeout so the Worke
    month - Tổng kết tháng
    deep - Câu hỏi sâu (GPT-4o)
    img - Sinh ảnh
+   sua - Nhờ Claude Code sửa repo
+   duyet - Đưa bản sửa lên bản chính
    clear - Xóa lịch sử chat
    ```
 
@@ -76,7 +80,7 @@ npx wrangler secret put TELEGRAM_BOT_TOKEN
 npx wrangler secret put TELEGRAM_WEBHOOK_SECRET   # any random string, e.g. openssl rand -hex 16
 npx wrangler secret put GEMINI_API_KEY
 npx wrangler secret put OPENAI_API_KEY
-npx wrangler secret put ALLOWED_CHAT_IDS          # comma-separated whitelist chat IDs, e.g. "655323886,782194719"
+npx wrangler secret put ALLOWED_CHAT_IDS          # comma-separated whitelist chat IDs, e.g. "111111111,222222222"
 npx wrangler secret put JINA_API_KEY              # optional, only if you have paid Jina
 npx wrangler secret put GH_DISPATCH_TOKEN         # optional — see "Cron trigger" section below
 ```
@@ -160,6 +164,24 @@ Incident 2026-10-13: the previous PAT expired after 90 days; dispatch got 401
 and was only `console.error`'d, so runs drifted to GitHub's late schedule for
 12 days unnoticed. The alert path above exists because of that.
 
+## Editing the repo from Telegram
+
+Both whitelisted users can change this repo, in a private chat or in a group with the bot.
+Only the sender counts: the bot stays silent for anyone else in the group.
+
+- `/sua đổi màu nút lưu sang xanh` → `edit.yml` runs Claude Code on a copy of `main`,
+  runs the tests, pushes `edit/<code>` and replies with a summary and a diff link.
+- `/sua #<code> chữ to hơn chút` → continues on that branch.
+- `/duyet <code>` → merges into `main`, tests the result, pushes, redeploys the bot if
+  `bot/` changed, deletes the branch.
+
+Claude can only read and edit files: no shell, no secrets besides its own token, no push.
+Changes under `.github/` are refused, and so is anything `secret-scan.sh` flags. The repo is public, so summaries and diffs are too:
+never put private data in a request.
+
+Needs `GH_DISPATCH_TOKEN` (below) and the repo secret `CLAUDE_CODE_OAUTH_TOKEN`
+(`claude setup-token`, uses the owner's Claude plan).
+
 ## Auto-deploy on push
 
 `.github/workflows/deploy-bot.yml` triggers wrangler deploy on push to `main` when `bot/**` files change. Set repo secrets:
@@ -182,7 +204,7 @@ Test via curl:
 curl -X POST http://localhost:8787/webhook \
   -H "X-Telegram-Bot-Api-Secret-Token: <SECRET>" \
   -H "content-type: application/json" \
-  -d '{"message":{"chat":{"id":655323886},"from":{"id":655323886},"text":"/start"}}'
+  -d '{"message":{"chat":{"id":111111111},"from":{"id":111111111},"text":"/start"}}'
 ```
 
 ## Cost (100 users hypothetical)
