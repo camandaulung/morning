@@ -79,6 +79,7 @@ Hệ thống bản tin tự động hàng ngày (Morning Digest) + chatbot Teleg
 | `_headers` | HTTP headers cho Cloudflare Pages — GitHub Pages không đọc file này |
 | `cards.json` | Rolling 32 ngày daily cards — data source cho bot + kho lưu trữ của web |
 | `latest.json` | 7 card mới nhất (minified) — web paint từ file này trước, `cards.json` tải nền sau. Ghi cùng lúc với `cards.json` qua `latest_utils.write_latest_file` |
+| `claude_enrich.py` | Bước tùy chọn của bản sáng: Claude Code đọc bài gốc, viết lại `detail` cho tối đa 15 tin mỏng nhất và tìm tin cho mục trống. Chạy bằng gói Claude, chỉ bật khi có secret `CLAUDE_CODE_OAUTH_TOKEN` (tạo bằng `claude setup-token`). Lỗi thì giữ nguyên bản tin gốc |
 | `weekly.json` | Tổng kết tuần (12 tuần gần nhất) |
 | `monthly.json` | Tổng kết tháng |
 | `.github/workflows/` | CI/CD pipelines (morning.yml, deploy-bot.yml) |
