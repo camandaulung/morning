@@ -6,6 +6,7 @@ import type { TgUpdate } from './telegram-types';
 import { assertEnv } from './env-guard';
 import { handleUpdate } from './router';
 import { digestChat } from './digest-chat';
+import { deliverReply, type ChatReply } from './handlers/chat-handler';
 import { runCron } from './cron-runner';
 
 export default {
@@ -36,6 +37,15 @@ export default {
         return new Response('forbidden', { status: 403 });
       }
       return new Response(await digestChat(env), { headers: { 'cache-control': 'no-store' } });
+    }
+
+    // chat.yml hands back Claude's answer (see chat-handler.ts)
+    if (request.method === 'POST' && url.pathname === '/chat-reply') {
+      if (request.headers.get('X-Telegram-Bot-Api-Secret-Token') !== env.TELEGRAM_WEBHOOK_SECRET) {
+        return new Response('forbidden', { status: 403 });
+      }
+      await deliverReply(env, await request.json() as ChatReply);
+      return new Response('ok');
     }
 
     if (url.pathname !== '/webhook' || request.method !== 'POST') {

@@ -2,9 +2,7 @@
 import type { Env, DigestData, DigestItem } from './types';
 import { esc } from './telegram';
 import { clearHistory } from './memory';
-import { openaiChat, openaiImage } from './llm/openai';
-import { systemPrompt } from './llm/persona';
-import { retrieveContext, formatContextForPrompt } from './rag';
+import { openaiImage } from './llm/openai';
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -42,24 +40,24 @@ export function cmdStart(env: Env): string {
 
 Em là <b>Caman</b>, trợ lý digest cho anh/chị.
 
-Gõ tin bất kỳ để chat, hoặc:
+Chat với em ở đây là Claude Code trả lời, mất khoảng 1 phút. Trong group: tag em, trả lời tin của em, hoặc gọi "cá ơi", "cá mặn", "caman".
+
 /digest — bảng tin hôm nay
 /topic ${TOPIC_NAMES}
 /week — tổng kết tuần
 /month — tổng kết tháng
-/deep &lt;câu hỏi&gt; — dùng GPT-4o cho câu hỏi khó
 /img &lt;prompt&gt; — sinh ảnh
 /sua &lt;yêu cầu&gt; — Claude Code sửa web/bot/bản tin này
 /duyet &lt;mã&gt; — đưa bản sửa lên bản chính
-/model — xem hoặc đổi model Claude cho /sua
+/model — xem hoặc đổi model Claude
 /nhantin — gửi bản tin sáng và tối vào chat đang gõ lệnh
 /clear — xóa lịch sử chat
 /help — menu
 
 Có thể gửi:
 • Voice message → em transcribe rồi trả lời
-• Link URL → em tóm bài viết
-• Ảnh → em mô tả nội dung
+• Link → em đọc và tóm tắt
+• Ảnh, có thể kèm câu hỏi
 
 Xem web: ${env.SITE_BASE_URL}`;
 }
@@ -140,17 +138,6 @@ export function cmdMonth(data: DigestData): string {
   return lines.join('\n');
 }
 
-// ── /deep <question> — OpenAI GPT-4o with RAG ────────────────────────────────
-
-export async function cmdDeep(env: Env, data: DigestData, question: string): Promise<string> {
-  if (!question.trim()) return 'Cú pháp: /deep câu hỏi phức tạp anh/chị muốn phân tích sâu.';
-  const items = retrieveContext(data, question, 15);
-  const ctx = formatContextForPrompt(items);
-  const system = systemPrompt(env.SITE_BASE_URL) + `\n\nDIGEST CONTEXT:\n${ctx}`;
-  const reply = await openaiChat(env.OPENAI_API_KEY, env.OPENAI_DEEP_MODEL, system, [], question);
-  return reply || '😅 OpenAI đang không trả lời (có thể hết credit). Anh/chị hỏi bằng tin nhắn thường giúp em nhé.';
-}
-
 // ── /img <prompt> — OpenAI image ─────────────────────────────────────────────
 
 export async function cmdImg(env: Env, prompt: string): Promise<{ imageUrl?: string; imageBytes?: Uint8Array; error?: string }> {
@@ -162,7 +149,7 @@ export async function cmdImg(env: Env, prompt: string): Promise<{ imageUrl?: str
 
 // ── /clear ───────────────────────────────────────────────────────────────────
 
-export async function cmdClear(env: Env, userId: number): Promise<string> {
-  await clearHistory(env.STATE, userId);
+export async function cmdClear(env: Env, chatId: number): Promise<string> {
+  await clearHistory(env.STATE, chatId);
   return '✅ Đã xóa lịch sử chat.';
 }

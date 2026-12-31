@@ -4,7 +4,7 @@
 import type { Env } from './types';
 import { esc } from './telegram';
 import { isAllowed } from './access';
-import { postDispatch } from './dispatch';
+import { startRun } from './dispatch';
 import { currentModel, modelLabel } from './edit-model';
 
 const EDIT_HELP = `Cú pháp:
@@ -14,20 +14,7 @@ const EDIT_HELP = `Cú pháp:
 // The router checks the sender too; an edit command must not depend on that alone.
 function refusal(env: Env, userId: number): string | null {
   if (!isAllowed(userId, env.ALLOWED_CHAT_IDS)) return '🔒 Lệnh này chỉ dành cho tài khoản được cấp quyền.';
-  if (!env.GH_DISPATCH_TOKEN) return '⚠️ Bot chưa có GH_DISPATCH_TOKEN nên chưa gọi được GitHub.';
   return null;
-}
-
-async function start(env: Env, inputs: Record<string, string>, ok: string): Promise<string> {
-  try {
-    const res = await postDispatch(env, 'edit.yml', inputs);
-    if (res.status === 204 || res.status === 200) return ok;
-    console.error('[repo-edit] dispatch', res.status, (await res.text().catch(() => '')).slice(0, 200));
-    return `😅 GitHub không nhận lệnh (HTTP ${res.status}). Anh/chị thử lại sau nhé.`;
-  } catch (e) {
-    console.error('[repo-edit] dispatch error:', e);
-    return '😅 Không gọi được GitHub. Anh/chị thử lại sau nhé.';
-  }
 }
 
 export async function cmdEdit(env: Env, chatId: number, userId: number, text: string): Promise<string> {
@@ -36,8 +23,8 @@ export async function cmdEdit(env: Env, chatId: number, userId: number, text: st
   const [, code = '', request = ''] = text.trim().match(/^(?:#(\d+)(?:\s+|$))?([\s\S]*)$/) || [];
   if (!request.trim()) return EDIT_HELP;
   const m = await currentModel(env);
-  return start(env, { action: 'edit', code, request: request.trim(), chat_id: String(chatId), model: m.model, effort: m.effort },
-    `🛠️ Đã nhận${code ? ` (sửa tiếp #${esc(code)})` : ''}. Claude Code (${modelLabel(m)}) đang sửa, xong em nhắn lại.`);
+  return await startRun(env, 'edit.yml', { action: 'edit', code, request: request.trim(), chat_id: String(chatId), model: m.model, effort: m.effort })
+    ?? `🛠️ Đã nhận${code ? ` (sửa tiếp #${esc(code)})` : ''}. Claude Code (${modelLabel(m)}) đang sửa, xong em nhắn lại.`;
 }
 
 export async function cmdMerge(env: Env, chatId: number, userId: number, arg: string): Promise<string> {
@@ -45,6 +32,6 @@ export async function cmdMerge(env: Env, chatId: number, userId: number, arg: st
   if (no) return no;
   const code = arg.trim().replace(/^#/, '');
   if (!/^\d+$/.test(code)) return 'Cú pháp: /duyet &lt;mã&gt; — mã nằm trong tin nhắn báo sửa xong.';
-  return start(env, { action: 'merge', code, request: '', chat_id: String(chatId) },
-    `🔎 Đang chạy test và gộp #${esc(code)}, xong em nhắn lại.`);
+  return await startRun(env, 'edit.yml', { action: 'merge', code, request: '', chat_id: String(chatId) })
+    ?? `🔎 Đang chạy test và gộp #${esc(code)}, xong em nhắn lại.`;
 }

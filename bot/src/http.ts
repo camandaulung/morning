@@ -1,5 +1,5 @@
 // Shared HTTP layer — fetch with timeout (AbortController) used by every
-// external call (Gemini/OpenAI/Jina/Telegram/digest). Prevents Worker from
+// external call (OpenAI/GitHub/Telegram/digest). Prevents Worker from
 // hanging inside ctx.waitUntil() when an upstream never responds.
 
 export async function fetchWithTimeout(url: string, opts: RequestInit = {}, timeoutMs = 20000): Promise<Response> {

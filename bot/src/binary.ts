@@ -1,13 +1,4 @@
-// Base64 <-> bytes helpers (Workers global btoa/atob operate on binary strings).
-
-export function bytesToBase64(bytes: Uint8Array): string {
-  let binary = '';
-  const chunkSize = 0x8000; // avoid call-stack overflow on large arrays
-  for (let i = 0; i < bytes.length; i += chunkSize) {
-    binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
-  }
-  return btoa(binary);
-}
+// Base64 → bytes (the Workers global atob gives a binary string).
 
 export function base64ToBytes(b64: string): Uint8Array {
   const binary = atob(b64);

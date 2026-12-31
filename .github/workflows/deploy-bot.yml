@@ -73,17 +73,13 @@ jobs:
           secrets: |
             TELEGRAM_BOT_TOKEN
             TELEGRAM_WEBHOOK_SECRET
-            GEMINI_API_KEY
             OPENAI_API_KEY
             ALLOWED_CHAT_IDS
-            JINA_API_KEY
         env:
           TELEGRAM_BOT_TOKEN:       ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_WEBHOOK_SECRET:  ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
-          GEMINI_API_KEY:           ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY:           ${{ secrets.OPENAI_API_KEY }}
           ALLOWED_CHAT_IDS:         ${{ secrets.ALLOWED_CHAT_IDS }}
-          JINA_API_KEY:             ${{ secrets.JINA_API_KEY }}
 
       # Optional — only synced when the repo secret exists, so the deploy stays
       # green before you create the PAT. Cloudflare cron dispatch is a no-op

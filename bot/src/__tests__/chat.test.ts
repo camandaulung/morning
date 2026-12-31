@@ -1,0 +1,113 @@
+import { describe, it, expect, vi, afterEach } from 'vitest';
+import worker from '../index';
+import { handleUpdate } from '../router';
+import { isAddressed } from '../addressed';
+import { resetDigestMemo } from '../digest';
+import type { Env } from '../types';
+import type { TgMessage } from '../telegram-types';
+
+const BOT = 'ambitionvegetabot';
+
+function setup(github = 204) {
+  const kv = new Map<string, string>();
+  const env = {
+    TELEGRAM_BOT_TOKEN: 'bot', TELEGRAM_WEBHOOK_SECRET: 's', OPENAI_API_KEY: 'o', BOT_USERNAME: BOT,
+    ALLOWED_CHAT_IDS: '111,222', SITE_BASE_URL: 'https://s.test', GH_REPO: 'o/r', GH_DISPATCH_TOKEN: 'tok',
+    STATE: {
+      get: async (k: string, type?: string) => { const v = kv.get(k) ?? null; return v && type === 'json' ? JSON.parse(v) : v; },
+      put: async (k: string, v: string) => { kv.set(k, v); }, delete: async (k: string) => { kv.delete(k); },
+    },
+  } as unknown as Env;
+  const calls: { url: string; body: any }[] = [];
+  vi.stubGlobal('fetch', vi.fn(async (url: string, init?: RequestInit) => {
+    calls.push({ url: String(url), body: init?.body ? JSON.parse(String(init.body)) : null });
+    if (String(url).includes('github')) return new Response(null, { status: github });
+    return String(url).startsWith('https://s.test') ? Response.json([]) : Response.json({ ok: true, result: {} });
+  }));
+  const say = (chat: number, from: number, m: Partial<TgMessage>) =>
+    handleUpdate({ update_id: 1, message: { message_id: 7, date: 0, chat: { id: chat, type: 'x' }, from: { id: from, first_name: 'An' }, ...m } }, env);
+  const run = () => calls.find(c => c.url.includes('chat.yml'))?.body.inputs;
+  const reply = (body: unknown, secret = 's') => worker.fetch(new Request('https://w.test/chat-reply', {
+    method: 'POST', headers: { 'X-Telegram-Bot-Api-Secret-Token': secret }, body: JSON.stringify(body),
+  }), env, {} as ExecutionContext);
+  return { env, kv, calls, say, run, reply };
+}
+
+afterEach(() => { vi.unstubAllGlobals(); resetDigestMemo(); });
+
+const msg = (text: string, extra: Partial<TgMessage> = {}): TgMessage => ({ message_id: 1, date: 0, chat: { id: -5, type: 'group' }, text, ...extra });
+
+describe('called in a group', () => {
+  it.each([
+    'cá ơi hôm nay có gì', 'Cá, tóm tắt đi', 'cá', 'ê cá coi giúp', 'hôm nay có gì cá ơi', 'CÁ MẶN đâu rồi', 'nhờ caman xem', 'Caman?',
+    `@${BOT} chào`, `hỏi @${BOT} thử`, '/digest', `/digest@${BOT}`, 'cá ơi tin gì'.normalize('NFD'),
+  ])('yes: %s', t => expect(isAddressed(msg(t), BOT)).toBe(true));
+  it.each([
+    'tối nay ăn cá không', 'các bạn ơi', 'cả nhà ơi', 'cá nhân tui thấy ổn', 'cá độ là xấu', 'camant', 'ca làm tối nay', '/digest@otherbot', 'ok',
+  ])('no: %s', t => expect(isAddressed(msg(t), BOT)).toBe(false));
+  it('a reply to the bot counts, a reply to a person does not', () => {
+    const to = (username: string) => msg('còn tin nào nữa', { reply_to_message: msg('x', { from: { id: 1, username } }) });
+    expect(isAddressed(to(BOT), BOT)).toBe(true);
+    expect(isAddressed(to('ai_do'), BOT)).toBe(false);
+  });
+  it.each([[{}], [{ text: 'tối nay ăn cá không' }], [{ photo: [] }]])('sends nothing at all for %j', async m => {
+    const { say, calls } = setup();
+    await say(-5, 111, m);
+    expect(calls).toEqual([]);
+  });
+});
+
+describe('chat goes to Claude Code', () => {
+  it('starts chat.yml with the /model setting and reacts', async () => {
+    const { say, run, calls } = setup();
+    await say(-5, 222, { text: `@${BOT} hôm nay có gì` });
+    expect(run()).toMatchObject({ question: 'hôm nay có gì', chat_id: '-5', message_id: '7', photo: '', model: 'claude-opus-5-6', effort: 'medium' });
+    expect(run().prompt).toContain('(từ An)\nhôm nay có gì');
+    expect(calls.some(c => c.url.includes('setMessageReaction'))).toBe(true);
+    expect(calls.some(c => c.url.includes('sendMessage'))).toBe(false);
+  });
+  it('in private needs no name; the largest photo goes along', async () => {
+    const { say, run } = setup();
+    const size = (file_id: string) => ({ file_id, file_unique_id: file_id, width: 1, height: 1 });
+    await say(111, 111, { photo: [size('small'), size('big')] });
+    expect(run()).toMatchObject({ photo: 'big', chat_id: '111' });
+  });
+  it('sees the message the user points at', async () => {
+    const { say, run } = setup();
+    await say(-5, 111, { text: `@${BOT}`, reply_to_message: msg('https://x.vn/bai') });
+    expect(run().prompt).toContain('https://x.vn/bai');
+  });
+  it('says so when GitHub refuses', async () => {
+    const { say, calls } = setup(401);
+    await say(111, 111, { text: 'chào' });
+    expect(calls.find(c => c.url.includes('sendMessage'))?.body.text).toContain('401');
+    expect(calls.some(c => c.url.includes('setMessageReaction'))).toBe(false);
+  });
+  it('stays under the GitHub input limit with a full history', async () => {
+    const { say, run, kv } = setup();
+    kv.set('chat:111', JSON.stringify(Array.from({ length: 12 }, () => ({ role: 'assistant', text: 'ạ'.repeat(9000) }))));
+    await say(111, 111, { text: 'ạ'.repeat(4096), reply_to_message: msg('ạ'.repeat(4096)) });
+    expect(JSON.stringify(run()).length).toBeLessThan(65535);
+  });
+});
+
+describe('/chat-reply', () => {
+  it('sends the answer as a reply and remembers it for that chat', async () => {
+    const { reply, say, run, calls } = setup();
+    expect((await reply({ chat_id: '-5', message_id: '7', question: 'hỏi A', reply: 'đáp B' })).status).toBe(200);
+    expect(calls[0].body).toMatchObject({ chat_id: '-5', text: 'đáp B', reply_parameters: { message_id: 7 } });
+    await say(-5, 222, { text: 'cá ơi kể tiếp' });
+    expect(run().prompt).toContain('Người dùng: hỏi A\n\nCaman: đáp B');
+  });
+  it('a private chat never shows up in the group', async () => {
+    const { reply, say, run } = setup();
+    await reply({ chat_id: '111', question: 'chuyện riêng', reply: 'dạ' });
+    await say(-5, 111, { text: 'cá ơi kể tiếp' });
+    expect(run().prompt).not.toContain('chuyện riêng');
+  });
+  it('needs the secret', async () => {
+    const { reply, calls } = setup();
+    expect((await reply({ chat_id: '-5', question: 'q', reply: 'r' }, 'wrong')).status).toBe(403);
+    expect(calls).toEqual([]);
+  });
+});

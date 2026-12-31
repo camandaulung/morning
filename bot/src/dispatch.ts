@@ -62,6 +62,20 @@ export function postDispatch(env: Env, workflow: string, inputs: Record<string, 
   }, 10000);
 }
 
+// For runs a user started from Telegram: null when GitHub took it, else what to tell them.
+export async function startRun(env: Env, workflow: string, inputs: Record<string, string>): Promise<string | null> {
+  if (!env.GH_DISPATCH_TOKEN) return '⚠️ Bot chưa có GH_DISPATCH_TOKEN nên chưa gọi được GitHub.';
+  try {
+    const res = await postDispatch(env, workflow, inputs);
+    if (res.status === 204 || res.status === 200) return null;
+    console.error('[dispatch]', workflow, res.status, (await res.text().catch(() => '')).slice(0, 200));
+    return `😅 GitHub không nhận lệnh (HTTP ${res.status}). Anh/chị thử lại sau nhé.`;
+  } catch (e) {
+    console.error('[dispatch]', workflow, e);
+    return '😅 Không gọi được GitHub. Anh/chị thử lại sau nhé.';
+  }
+}
+
 export async function dispatchWorkflow(env: Env, plan: DispatchPlan, now: Date): Promise<string[]> {
   if (!env.GH_DISPATCH_TOKEN) {
     return ['GH_DISPATCH_TOKEN chưa set trên Worker — cron không dispatch được, chỉ còn GitHub schedule (trễ vài giờ).'];

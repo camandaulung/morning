@@ -1,0 +1,95 @@
+name: Chat from Telegram
+
+# Started by the bot (bot/src/handlers/chat-handler.ts). The repo and its logs are public:
+# messages, replies and ids stay in files on the runner, never in env, output or artifacts.
+"on":
+  workflow_dispatch:
+    inputs:
+      prompt:
+        type: string
+        required: true
+      question:
+        description: 'What the user wrote, for the chat history'
+        type: string
+        default: ''
+      photo:
+        description: 'Telegram file_id'
+        type: string
+        default: ''
+      chat_id:
+        type: string
+        required: true
+      message_id:
+        type: string
+        default: ''
+      # Keep in step with bot/src/edit-model.ts
+      model:
+        type: choice
+        options: ['claude-opus-5-6', 'claude-sonnet-5-6', 'claude-haiku-5-5', 'claude-fable-5-2']
+        default: 'claude-opus-5-6'
+      effort:
+        type: choice
+        options: ['low', 'medium', 'high', 'xhigh', 'max']
+        default: 'medium'
+
+permissions:
+  contents: read
+
+jobs:
+  chat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Install Claude Code
+        run: npm install -g --no-audit --no-fund @anthropic-ai/claude-code@2.1.358
+      - name: Get the photo
+        if: github.event.inputs.photo != ''
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          api="https://api.telegram.org"
+          path=$(jq '{file_id: .inputs.photo}' "$GITHUB_EVENT_PATH" |
+            curl -fsS -m 20 -H 'content-type: application/json' -d @- "$api/bot$TELEGRAM_BOT_TOKEN/getFile" | jq -r '.result.file_path')
+          curl -fsS -m 30 -o photo.jpg "$api/file/bot$TELEGRAM_BOT_TOKEN/$path"
+      # Read-only tools: no shell, no edits, and no secret here besides Claude's own token.
+      - name: Answer
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          MODEL: ${{ github.event.inputs.model }}
+          EFFORT: ${{ github.event.inputs.effort }}
+          TOOLS: Read,Grep,Glob,WebSearch,WebFetch
+        run: |
+          out="$RUNNER_TEMP/result.json"
+          if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ]; then
+            echo "Repo chưa có secret CLAUDE_CODE_OAUTH_TOKEN." > "$RUNNER_TEMP/why.txt"; exit 1
+          fi
+          jq -r '.inputs.prompt' "$GITHUB_EVENT_PATH" |
+            timeout 8m claude -p --model "$MODEL" --effort "$EFFORT" --restricted \
+              --tools "$TOOLS" --allowedTools "$TOOLS" --permission-prompts none \
+              --strict-mcp-config --disable-slash-commands --no-session-persistence --max-budget-usd 5 \
+              --system-prompt-file bot/chat-prompt.md --output-format json > "$out" 2> /dev/null || true
+          if ! jq -e '.is_error == false and (.result | length > 0)' "$out" > /dev/null 2>&1; then
+            jq -r '(.result // "Claude Code dừng giữa chừng.")[0:300]' "$out" > "$RUNNER_TEMP/why.txt" 2> /dev/null || true
+            exit 1
+          fi
+          jq -r '"\(.num_turns) turns, \(.duration_ms / 1000 | floor)s"' "$out"
+      # The Worker sends it (HTML, long messages) and keeps the chat history.
+      - name: Reply
+        env:
+          SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
+        run: |
+          jq -n --slurpfile event "$GITHUB_EVENT_PATH" --slurpfile out "$RUNNER_TEMP/result.json" \
+            '($event[0].inputs | {chat_id, message_id, question}) + {reply: $out[0].result}' |
+            curl -fsS -m 60 -o /dev/null -w 'worker: %{http_code}\n' -H 'content-type: application/json' \
+              -H "X-Telegram-Bot-Api-Secret-Token: $SECRET" --data-binary @- \
+              https://caman-bot.minhducdl87.workers.dev/chat-reply
+      - name: Say it failed
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          { echo "😅 Em chưa trả lời được, anh/chị thử lại sau nhé."; cat "$RUNNER_TEMP/why.txt" 2> /dev/null || true; } |
+            bash .github/edit-notify.sh

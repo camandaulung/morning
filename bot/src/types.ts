@@ -7,9 +7,6 @@ export interface Env {
   // Public vars (wrangler.toml [vars])
   BOT_USERNAME: string;
   SITE_BASE_URL: string;
-  GEMINI_MODEL: string;
-  OPENAI_CHAT_MODEL: string;
-  OPENAI_DEEP_MODEL: string;
   OPENAI_IMAGE_MODEL: string;
   OPENAI_STT_MODEL: string;
 
@@ -17,10 +14,8 @@ export interface Env {
   // identifying/sensitive lives here instead of [vars] in wrangler.toml.
   TELEGRAM_BOT_TOKEN: string;
   TELEGRAM_WEBHOOK_SECRET: string;
-  GEMINI_API_KEY: string;
   OPENAI_API_KEY: string;
   ALLOWED_CHAT_IDS: string;
-  JINA_API_KEY?: string;
 
   // GitHub Actions dispatch (cron trigger → morning.yml), see dispatch.ts.
   // GH_REPO is a public var; GH_DISPATCH_TOKEN is optional so the webhook

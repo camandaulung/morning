@@ -1,44 +1,59 @@
-// Free-text chat: Gemini agent with digest tools (reads the whole Cá Mặn store
-// on demand) + memory. Fallbacks: one-shot Gemini with prefetched context, then
-// OpenAI — the user always gets an answer grounded in the digest.
-import type { Env } from '../types';
-import { sendLongMessage, sendChatAction } from '../telegram';
+// Chat: the Worker only gathers context and starts chat.yml, where Claude Code answers.
+// The workflow hands the answer back to POST /chat-reply (deliverReply).
+import type { Env, Msg } from '../types';
+import type { TgMessage } from '../telegram-types';
+import { sendLongMessage, setReaction } from '../telegram';
 import { getHistory, appendHistory } from '../memory';
-import { geminiAgent, geminiChat } from '../llm/gemini';
-import { openaiChat } from '../llm/openai';
-import { systemPrompt } from '../llm/persona';
 import { retrieveContext, formatContextForPrompt, digestOverview } from '../rag';
-import { DIGEST_TOOL_DECLARATIONS, executeDigestTool } from '../digest-tools';
 import { loadDigest } from '../digest';
+import { startRun } from '../dispatch';
+import { currentModel } from '../edit-model';
 
 const PREFETCH_TOP_K = 10;
+const PHOTO_PROMPT = 'Mô tả ngắn gọn ảnh này. Nếu ảnh có chữ, trích lại phần quan trọng.';
+// GitHub takes 65,535 characters of inputs in total.
+const MAX_HISTORY_MSG = 1500;
+const MAX_CONTEXT = 12000;
 
-export async function handleChat(trimmed: string, chatId: number, userId: number, env: Env, token: string): Promise<void> {
-  const [history, data] = await Promise.all([
-    getHistory(env.STATE, userId),
-    loadDigest(env.SITE_BASE_URL),
+export interface ChatReply { chat_id: string; message_id?: string; question: string; reply: string }
+
+function historyText(history: Msg[]): string {
+  return history.map(m => `${m.role === 'user' ? 'Người dùng' : 'Caman'}: ${m.text.slice(0, MAX_HISTORY_MSG)}`).join('\n\n');
+}
+
+export async function handleChat(msg: TgMessage, text: string, env: Env, token: string): Promise<void> {
+  const chatId = msg.chat.id;
+  const quoted = msg.reply_to_message;
+  const quotedText = quoted?.text || quoted?.caption || '';
+  // Sizes are sorted, last = largest. "Cá ơi ảnh này là gì" may reply to someone's photo.
+  const photo = (msg.photo ?? quoted?.photo)?.at(-1)?.file_id ?? '';
+  const question = text || (photo ? PHOTO_PROMPT : 'Trả lời tin nhắn được trích.');
+
+  const [history, data, m] = await Promise.all([
+    getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env),
   ]);
   const now = new Date();
-  // Prefetch: likely-relevant items up front so simple questions need no tool call.
-  const prefetch = formatContextForPrompt(retrieveContext(data, trimmed, PREFETCH_TOP_K, now));
-  const system = systemPrompt(env.SITE_BASE_URL)
-    + `\n\nKHO TIN:\n${digestOverview(data, now)}`
-    + `\n\nGỢI Ý BAN ĐẦU (tin có thể liên quan, lấy sẵn từ kho — chưa đủ thì gọi tool):\n${prefetch}`;
+  const related = formatContextForPrompt(retrieveContext(data, question, PREFETCH_TOP_K, now)).slice(0, MAX_CONTEXT);
+  const prompt = [
+    `KHO TIN\n${digestOverview(data, now)}\nWeb: ${env.SITE_BASE_URL}`,
+    `TIN CÓ THỂ LIÊN QUAN (lấy sẵn từ kho, có thể không đúng ý hỏi)\n${related}`,
+    history.length ? `LỊCH SỬ CHAT\n${historyText(history)}` : '',
+    quotedText ? `TIN NHẮN ĐƯỢC TRÍCH LẠI\n${quotedText}` : '',
+    photo ? 'ẢNH GỬI KÈM: photo.jpg' : '',
+    `TIN NHẮN CẦN TRẢ LỜI${msg.from?.first_name ? ` (từ ${msg.from.first_name})` : ''}\n${question}`,
+  ].filter(Boolean).join('\n\n');
 
-  let reply = await geminiAgent(
-    env.GEMINI_API_KEY, env.GEMINI_MODEL, system, history, trimmed,
-    DIGEST_TOOL_DECLARATIONS, (name, args) => executeDigestTool(name, args, data, now),
-  );
-  if (!reply) {
-    await sendChatAction(token, chatId, 'typing').catch(() => {});
-    reply = await geminiChat(env.GEMINI_API_KEY, env.GEMINI_MODEL, system, history, trimmed);
-  }
-  if (!reply) {
-    // Gemini down/erroring — fall back to OpenAI so the user still gets an answer.
-    reply = await openaiChat(env.OPENAI_API_KEY, env.OPENAI_CHAT_MODEL, system, history, trimmed);
-  }
-  const finalReply = reply || '😅 Em đang hơi lag, thử lại giúp em nhé.';
+  const error = await startRun(env, 'chat.yml', {
+    prompt, question, photo, chat_id: String(chatId), message_id: String(msg.message_id), model: m.model, effort: m.effort,
+  });
+  if (error) await sendLongMessage(token, chatId, error);
+  // The answer takes about a minute: show at once that the message was seen.
+  else await setReaction(token, chatId, msg.message_id, '👀');
+}
 
-  await sendLongMessage(token, chatId, finalReply);
-  if (reply) await appendHistory(env.STATE, userId, trimmed, reply, history);
+export async function deliverReply(env: Env, r: ChatReply): Promise<void> {
+  const opts = Number(r.message_id)
+    ? { reply_parameters: { message_id: Number(r.message_id), allow_sending_without_reply: true } } : {};
+  await sendLongMessage(env.TELEGRAM_BOT_TOKEN, r.chat_id, r.reply, opts);
+  await appendHistory(env.STATE, r.chat_id, r.question, r.reply);
 }

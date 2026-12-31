@@ -117,6 +117,10 @@ export function sendChatAction(token: string, chatId: number | string, action = 
   return call(token, 'sendChatAction', { chat_id: chatId, action });
 }
 
+export function setReaction(token: string, chatId: number | string, messageId: number, emoji: string) {
+  return call(token, 'setMessageReaction', { chat_id: chatId, message_id: messageId, reaction: [{ type: 'emoji', emoji }] });
+}
+
 export async function getFileUrl(token: string, fileId: string): Promise<string | null> {
   const file = await call<{ file_path: string }>(token, 'getFile', { file_id: fileId });
   return file ? `https://api.telegram.org/file/bot${token}/${file.file_path}` : null;

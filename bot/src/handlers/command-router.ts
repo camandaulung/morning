@@ -1,20 +1,22 @@
 // Slash command dispatch table — loads digest at most once per command (M3)
 import type { Env, DigestData } from '../types';
+import type { TgMessage } from '../telegram-types';
 import { sendLongMessage, sendPhoto, sendPhotoBlob, esc } from '../telegram';
 import { loadDigest } from '../digest';
 import {
   cmdStart, cmdHelp, cmdDigest, cmdTopic, cmdWeek, cmdMonth,
-  cmdDeep, cmdImg, cmdClear,
+  cmdImg, cmdClear,
 } from '../commands';
 import { cmdDigestHere } from '../digest-chat';
 import { cmdModel } from '../edit-model';
 import { cmdEdit, cmdMerge } from '../repo-edit';
 
-const DIGEST_COMMANDS = new Set(['/digest', '/topic', '/week', '/month', '/deep']);
+const DIGEST_COMMANDS = new Set(['/digest', '/topic', '/week', '/month']);
 
 export async function routeCommand(
-  trimmedText: string, chatId: number, userId: number, env: Env, token: string,
+  trimmedText: string, msg: TgMessage, userId: number, env: Env, token: string,
 ): Promise<void> {
+  const chatId = msg.chat.id;
   const [rawCmd, ...rest] = trimmedText.split(/\s+/);
   const cmd = rawCmd.split('@')[0].toLowerCase();
   const arg = rest.join(' ');
@@ -29,12 +31,11 @@ export async function routeCommand(
   switch (cmd) {
     case '/start': reply = cmdStart(env); break;
     case '/help':  reply = cmdHelp(env); break;
-    case '/clear': reply = await cmdClear(env, userId); break;
+    case '/clear': reply = await cmdClear(env, chatId); break;
     case '/digest': reply = cmdDigest(data as DigestData); break;
     case '/topic':  reply = cmdTopic(data as DigestData, arg); break;
     case '/week':   reply = cmdWeek(data as DigestData); break;
     case '/month':  reply = cmdMonth(data as DigestData); break;
-    case '/deep':   reply = await cmdDeep(env, data as DigestData, arg); break;
     case '/img':    photo = await cmdImg(env, arg); break;
     case '/sua':    reply = await cmdEdit(env, chatId, userId, trimmedText.slice(rawCmd.length)); break;
     case '/nhantin': reply = await cmdDigestHere(env, chatId, userId); break;

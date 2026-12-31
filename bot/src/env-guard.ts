@@ -5,7 +5,6 @@ import type { Env } from './types';
 const REQUIRED_KEYS: (keyof Env)[] = [
   'TELEGRAM_BOT_TOKEN',
   'TELEGRAM_WEBHOOK_SECRET',
-  'GEMINI_API_KEY',
   'OPENAI_API_KEY',
   'ALLOWED_CHAT_IDS',
   'SITE_BASE_URL',

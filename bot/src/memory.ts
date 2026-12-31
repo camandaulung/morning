@@ -1,4 +1,4 @@
-// Per-user conversation memory + rate limit — both KV-backed
+// Per-chat conversation memory (a group shares one, private chats stay out of it) + per-user rate limit — both KV-backed
 import type { Msg } from './types';
 
 const HISTORY_TTL_SEC = 1800;    // 30 min idle → auto-expire
@@ -8,24 +8,23 @@ const RATE_MAX         = 60;      // 60 msgs / hour / user
 
 // ── History ──────────────────────────────────────────────────────────────────
 
-export async function getHistory(kv: KVNamespace, userId: number | string): Promise<Msg[]> {
-  const raw = await kv.get(`chat:${userId}`, 'json');
+export async function getHistory(kv: KVNamespace, chatId: number | string): Promise<Msg[]> {
+  const raw = await kv.get(`chat:${chatId}`, 'json');
   return Array.isArray(raw) ? (raw as Msg[]) : [];
 }
 
-// `history` optional: pass an already-fetched history to skip a redundant KV read.
 export async function appendHistory(
-  kv: KVNamespace, userId: number | string, userText: string, botText: string, history?: Msg[],
+  kv: KVNamespace, chatId: number | string, userText: string, botText: string,
 ): Promise<void> {
-  const cur = history ? [...history] : await getHistory(kv, userId);
+  const cur = await getHistory(kv, chatId);
   cur.push({ role: 'user', text: userText });
   cur.push({ role: 'assistant', text: botText });
   const trimmed = cur.slice(-HISTORY_MAX_MSGS);
-  await kv.put(`chat:${userId}`, JSON.stringify(trimmed), { expirationTtl: HISTORY_TTL_SEC });
+  await kv.put(`chat:${chatId}`, JSON.stringify(trimmed), { expirationTtl: HISTORY_TTL_SEC });
 }
 
-export async function clearHistory(kv: KVNamespace, userId: number | string): Promise<void> {
-  await kv.delete(`chat:${userId}`);
+export async function clearHistory(kv: KVNamespace, chatId: number | string): Promise<void> {
+  await kv.delete(`chat:${chatId}`);
 }
 
 // ── Rate limit ───────────────────────────────────────────────────────────────

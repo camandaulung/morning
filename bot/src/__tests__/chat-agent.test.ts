@@ -1,7 +1,5 @@
-import { describe, it, expect, vi, afterEach } from 'vitest';
+import { describe, it, expect } from 'vitest';
 import { retrieveContext, detectScope, fold, digestOverview } from '../rag';
-import { executeDigestTool } from '../digest-tools';
-import { geminiAgent } from '../llm/gemini';
 import type { DigestData } from '../types';
 
 // 2026-10-08 10:58 VN = 03:58 UTC
@@ -85,74 +83,3 @@ describe('rag — day scope + overview', () => {
   });
 });
 
-describe('digest tools', () => {
-  it('get_digest today returns all items of the latest card', () => {
-    const r = executeDigestTool('get_digest', { date: 'today' }, data, NOW) as { count: number; date: string };
-    expect(r).toMatchObject({ date: '2026-10-08', count: 3 });
-  });
-
-  it('get_digest with topic filter', () => {
-    const r = executeDigestTool('get_digest', { date: '2026-10-07', topic: 'github' }, data, NOW) as { items: { title: string; stars?: string }[] };
-    expect(r.items).toHaveLength(1);
-    expect(r.items[0].stars).toBe('25.8K+');
-  });
-
-  it('get_digest unknown date lists available dates', () => {
-    const r = executeDigestTool('get_digest', { date: '2026-01-01' }, data, NOW) as { available_dates: string[] };
-    expect(r.available_dates).toEqual(['2026-10-08', '2026-10-07']);
-  });
-
-  it('search_news finds older items by keyword', () => {
-    const r = executeDigestTool('search_news', { query: 'claude game' }, data, NOW) as { items: { url: string }[] };
-    expect(r.items[0].url).toBe('https://github.com/Donchitos/Claude-Code-Game-Studios');
-  });
-
-  it.each(['Tài chính', 'finance'])('search_news keeps only the requested topic (%s)', (topic) => {
-    const r = executeDigestTool('search_news', { query: 'giá vàng Microsoft', topic }, data, NOW) as { items: { topic: string }[] };
-    expect(r.items.length).toBeGreaterThan(0);
-    expect(r.items.every(i => i.topic === 'Tài chính')).toBe(true);
-  });
-
-  it('search_news ranks inside the topic, so a busy keyword elsewhere cannot push it out', () => {
-    const busy = Array.from({ length: 80 }, (_, i) => ({ title: `Tin mới số ${i}`, url: `https://x.vn/${i}` }));
-    const crowded = { ...data, daily: [{ date: '2026-10-08', entertainment: busy }, ...data.daily] } as typeof data;
-    const r = executeDigestTool('search_news', { query: 'tin mới', topic: 'finance' }, crowded, NOW) as { items: { topic: string }[] };
-    expect(r.items.length).toBeGreaterThan(0);
-    expect(r.items.every(i => i.topic === 'Tài chính')).toBe(true);
-  });
-
-  it('search_news with an unknown topic tells the model which topics exist', () => {
-    const r = executeDigestTool('search_news', { query: 'vàng', topic: 'công nghệ' }, data, NOW) as { count: number; available_topics: string[] };
-    expect(r.count).toBe(0);
-    expect(r.available_topics).toContain('Tech & Gadget');
-  });
-});
-
-describe('geminiAgent loop', () => {
-  afterEach(() => vi.unstubAllGlobals());
-
-  it('executes a function call then returns the final text', async () => {
-    const replies = [
-      { candidates: [{ content: { parts: [{ functionCall: { name: 'get_digest', args: { date: 'today' } }, thoughtSignature: 'sig' }] } }] },
-      { candidates: [{ content: { parts: [{ text: 'Sáng nay có 3 tin.' }] } }] },
-    ];
-    const bodies: any[] = [];
-    vi.stubGlobal('fetch', vi.fn(async (_url: string, init: RequestInit) => {
-      bodies.push(JSON.parse(String(init.body)));
-      return new Response(JSON.stringify(replies.shift()));
-    }));
-    const exec = vi.fn(() => ({ count: 3 }));
-    const out = await geminiAgent('k', 'm', 'sys', [], 'tin sáng nay', [], exec);
-    expect(out).toBe('Sáng nay có 3 tin.');
-    expect(exec).toHaveBeenCalledWith('get_digest', { date: 'today' });
-    // model turn echoed verbatim (thought signature kept) + function response sent back
-    const second = bodies[1].contents;
-    expect(second[1]).toEqual({ role: 'model', parts: [{ functionCall: { name: 'get_digest', args: { date: 'today' } }, thoughtSignature: 'sig' }] });
-    expect(second[2].parts[0].functionResponse).toEqual({ name: 'get_digest', response: { result: { count: 3 } } });
-  });
-
-  it('returns null on API error so the caller can fall back', async () => {
-    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ error: { message: 'quota' } }))));
-    expect(await geminiAgent('k', 'm', 'sys', [], 'hi', [], () => ({}))).toBeNull();
-  });
-});

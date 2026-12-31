@@ -1,40 +1,12 @@
-// OpenAI wrapper: chat (fallback + /deep), whisper (voice), image gen
-import type { Msg } from '../types';
+// OpenAI wrapper: whisper (voice), image gen
 import { fetchWithTimeout } from '../http';
 import { base64ToBytes } from '../binary';
 
-const CHAT_URL   = 'https://api.openai.com/v1/chat/completions';
 const IMAGE_URL  = 'https://api.openai.com/v1/images/generations';
 const AUDIO_URL  = 'https://api.openai.com/v1/audio/transcriptions';
 
-const CHAT_TIMEOUT_MS  = 20000;
 const IMAGE_TIMEOUT_MS = 30000; // image gen is slower than chat
 const AUDIO_TIMEOUT_MS = 20000;
-
-interface ChatMessage { role: string; content: string; }
-interface ChatResp { choices?: { message?: { content?: string } }[]; error?: { message: string }; }
-
-export async function openaiChat(
-  apiKey: string, model: string, system: string, history: Msg[], userText: string,
-): Promise<string | null> {
-  const messages: ChatMessage[] = [{ role: 'system', content: system }];
-  for (const m of history) messages.push({ role: m.role, content: m.text });
-  messages.push({ role: 'user', content: userText });
-
-  try {
-    const r = await fetchWithTimeout(CHAT_URL, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
-      body: JSON.stringify({ model, messages, temperature: 0.5, max_tokens: 1024 }),
-    }, CHAT_TIMEOUT_MS);
-    const j = await r.json() as ChatResp;
-    if (j.error) { console.error('[openai chat]', j.error.message); return null; }
-    return j.choices?.[0]?.message?.content?.trim() || null;
-  } catch (e) {
-    console.error('[openai chat] fetch error:', e);
-    return null;
-  }
-}
 
 interface ImageResp {
   data?: ({ url?: string; b64_json?: string })[];

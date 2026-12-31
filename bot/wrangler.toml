@@ -18,9 +18,6 @@ id = "REPLACE_WITH_KV_NAMESPACE_ID"
 [vars]
 BOT_USERNAME       = "ambitionvegetabot"
 SITE_BASE_URL      = "https://camandaulung.github.io/morning"
-GEMINI_MODEL       = "gemini-3.5-flash-lite"   # not the digest's model: free quota is per model
-OPENAI_CHAT_MODEL  = "gpt-4o-mini"
-OPENAI_DEEP_MODEL  = "gpt-4o"
 OPENAI_IMAGE_MODEL = "dall-e-3"
 OPENAI_STT_MODEL   = "whisper-1"
 GH_REPO            = "camandaulung/morning"
@@ -36,11 +33,9 @@ crons = ["0 2 * * *", "0 15 * * *"]
 # Secrets (set via: wrangler secret put NAME) — never commit real values
 #   TELEGRAM_BOT_TOKEN
 #   TELEGRAM_WEBHOOK_SECRET   (random string, also set in Telegram setWebhook)
-#   GEMINI_API_KEY
 #   OPENAI_API_KEY
 #   ALLOWED_CHAT_IDS          (comma-separated whitelist chat IDs — moved out of
 #                              [vars] since this repo is public)
-#   JINA_API_KEY              (optional, for URL summary)
 #   GH_DISPATCH_TOKEN         (optional — GitHub fine-grained PAT with Actions
 #                              read/write, used by the cron trigger to dispatch
 #                              morning.yml. Missing → cron logs an error and

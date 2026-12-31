@@ -38,6 +38,7 @@ export interface TgMessage {
   caption?: string;
   voice?: TgVoice;
   photo?: TgPhotoSize[];
+  reply_to_message?: TgMessage;
   // Service message: the group became a supergroup and got a new id
   migrate_to_chat_id?: number;
 }

@@ -1,6 +1,6 @@
 # 🐟 Caman — @ambitionvegetabot
 
-AI chatbot cho Cá Mặn Đau Lưng. Cloudflare Worker + Gemini + OpenAI.
+AI chatbot cho Cá Mặn Đau Lưng. Cloudflare Worker + Claude Code (GitHub Actions) + OpenAI for voice and images.
 
 Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 
@@ -8,27 +8,26 @@ Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 
 | Command | Handler | Model |
 |---|---|---|
-| Free text | Chat + RAG over 30-day digest (Gemini, falls back to OpenAI if Gemini fails) | Gemini 3.5 flash-lite → OpenAI gpt-4o-mini |
+| Free text | Claude Code reads the repo (whole digest store) and the web, answers in about a minute (`chat.yml`) | Claude Code, owner's plan |
 | `/start` `/help` | Menu | — |
 | `/digest` | Latest daily card | — |
 | `/topic <name>` | Filter 7 days by topic | — |
 | `/week` | Latest weekly card | — |
 | `/month` | Latest monthly card | — |
-| `/deep <question>` | Hard question | OpenAI gpt-4o |
 | `/img <prompt>` | Image gen (returns URL; code also handles base64 for gpt-image-1) | OpenAI dall-e-3 |
 | `/sua <request>` | Edit this repo on a side branch (`edit.yml`) | Claude Code, owner's plan |
 | `/duyet <code>` | Test and merge that branch into `main` | — |
-| `/model [name] [effort]` | Show or set the Claude model `/sua` uses, shared by both users (KV `edit_model`, default Opus 5.6 medium) | — |
+| `/model [name] [effort]` | Show or set the Claude model chat and `/sua` use, shared by both users (KV `edit_model`, default Opus 5.6 medium) | — |
 | `/nhantin` | Morning and evening digests and cron alerts go to this group; in a private chat: back to private messages | — |
 | `/clear` | Wipe history | — |
 | Voice message | STT → chat | OpenAI whisper-1 |
-| Photo | Describe/OCR content (caption becomes the question) | Gemini 3.5 flash-lite vision |
-| Bare URL | Fetch + summarize | Jina Reader + Gemini |
+| Photo | Same chat; caption becomes the question | Claude Code |
+| Bare URL | Same chat: read + summarize | Claude Code |
 
 Rate limit: 60 msg/hour/user (KV counter).
-Memory: last 6 turns, 30 min TTL.
-Long replies (digest/week/month/RAG/summary) are auto-split at Telegram's 4096-char limit.
-All outbound HTTP calls (Gemini/OpenAI/Jina/Telegram) use a timeout so the Worker never hangs.
+Memory: last 6 turns per chat (a group shares one), 30 min TTL.
+Long replies (digest/week/month/chat) are auto-split at Telegram's 4096-char limit.
+All outbound HTTP calls (OpenAI/GitHub/Telegram) use a timeout so the Worker never hangs.
 
 ## Setup (one time)
 
@@ -44,11 +43,10 @@ All outbound HTTP calls (Gemini/OpenAI/Jina/Telegram) use a timeout so the Worke
    topic - Filter theo chủ đề (tech|finance|...)
    week - Tổng kết tuần
    month - Tổng kết tháng
-   deep - Câu hỏi sâu (GPT-4o)
    img - Sinh ảnh
    sua - Nhờ Claude Code sửa repo
    duyet - Đưa bản sửa lên bản chính
-   model - Model Claude dùng cho /sua
+   model - Model Claude đang dùng
    nhantin - Gửi bản tin vào chat này
    clear - Xóa lịch sử chat
    ```
@@ -82,10 +80,8 @@ Copy the `id` output. This repo is **public**, so `wrangler.toml` only commits a
 ```bash
 npx wrangler secret put TELEGRAM_BOT_TOKEN
 npx wrangler secret put TELEGRAM_WEBHOOK_SECRET   # any random string, e.g. openssl rand -hex 16
-npx wrangler secret put GEMINI_API_KEY
 npx wrangler secret put OPENAI_API_KEY
 npx wrangler secret put ALLOWED_CHAT_IDS          # comma-separated whitelist chat IDs, e.g. "111111111,222222222"
-npx wrangler secret put JINA_API_KEY              # optional, only if you have paid Jina
 npx wrangler secret put GH_DISPATCH_TOKEN         # optional — see "Cron trigger" section below
 ```
 
@@ -119,7 +115,7 @@ curl "https://api.telegram.org/bot<TOKEN>/getWebhookInfo"
 Message the bot on Telegram:
 - `/start` → welcome
 - `/digest` → today's card
-- "AI có tin gì mới?" → Gemini chat with RAG
+- "AI có tin gì mới?" → 👀 on your message, then Claude's answer in about a minute
 - Send a URL → summarize
 - Send voice → STT + reply
 
@@ -168,6 +164,21 @@ Incident 2026-10-13: the previous PAT expired after 90 days; dispatch got 401
 and was only `console.error`'d, so runs drifted to GitHub's late schedule for
 12 days unnoticed. The alert path above exists because of that.
 
+## Chat
+
+The Worker cannot run Claude Code, so it reacts 👀 and starts `chat.yml` with the message, the
+chat history and likely related news. Claude Code (read-only tools + web, no shell) answers
+with `bot/chat-prompt.md`; the workflow posts the answer to `POST /chat-reply` (protected by
+`TELEGRAM_WEBHOOK_SECRET`), and the Worker sends it and stores the history. Messages and answers
+never go into the public logs. Usage counts against the owner's Claude plan.
+
+In a group the bot answers a whitelisted user only for: a command, an @mention, a reply to one
+of its messages, "caman" / "cá mặn" anywhere, or "cá" as the first word / "cá ơi"
+(`src/addressed.ts`). Voice messages in a group are only transcribed when they reply to the bot.
+
+Hearing its name without an @mention needs privacy mode off: @BotFather → `/setprivacy` →
+the bot → Disable, then remove the bot from the group and add it again.
+
 ## Where the digest goes
 
 `/nhantin` stores the group id in KV (`digest_chat`). `notify-telegram.py` asks the Worker
@@ -199,8 +210,7 @@ Needs `GH_DISPATCH_TOKEN` (below) and the repo secret `CLAUDE_CODE_OAUTH_TOKEN`
 - `CLOUDFLARE_API_TOKEN`
 - `CLOUDFLARE_ACCOUNT_ID`
 - `CF_KV_NAMESPACE_ID` — real STATE KV namespace id (injected into `wrangler.toml` placeholder at deploy time)
-- `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `GEMINI_API_KEY`, `OPENAI_API_KEY`, `ALLOWED_CHAT_IDS` — synced to the Worker as `wrangler secret`
-- `JINA_API_KEY` — optional
+- `TELEGRAM_BOT_TOKEN`, `TELEGRAM_WEBHOOK_SECRET`, `OPENAI_API_KEY`, `ALLOWED_CHAT_IDS` — synced to the Worker as `wrangler secret`
 - `GH_DISPATCH_TOKEN` — optional, powers the cron → GitHub Actions dispatch above
 
 ## Local dev
@@ -230,31 +240,28 @@ bot/
 ├── package.json
 ├── tsconfig.json
 ├── README.md              # this file
+├── chat-prompt.md         # who Caman is and how it answers (read by chat.yml)
 └── src/
     ├── index.ts           # entry: webhook shell only (health check, secret verify, JSON parse)
     ├── router.ts           # handleUpdate: gate → rate limit → normalize msg → dispatch
     ├── telegram-types.ts   # Telegram Update/Message/Chat/Voice/PhotoSize types
     ├── types.ts            # Env + DigestData interfaces
     ├── access.ts           # whitelist gate
+    ├── addressed.ts        # group: was the bot called?
     ├── env-guard.ts         # assertEnv() — validates required env/secrets at request start
     ├── cron-runner.ts        # scheduled() body: dispatch + 22h watchdog + Telegram alert to owner
-    ├── dispatch.ts           # planDispatch() (weekly/monthly by VN date) + dispatchWorkflow() → issues[]
+    ├── dispatch.ts           # planDispatch() (weekly/monthly by VN date) + dispatchWorkflow() → issues[]; startRun() for chat and /sua
     ├── http.ts              # fetchWithTimeout / fetchJson — used by every external call
-    ├── binary.ts             # base64 <-> bytes helpers
+    ├── binary.ts             # base64 → bytes
     ├── telegram.ts          # Telegram API wrapper (sendMessage/sendLongMessage/sendPhotoBlob)
     ├── digest.ts            # fetch cards/weekly/monthly from GH Pages
     ├── rag.ts               # RAG: extract top-k relevant items
     ├── memory.ts            # KV history + rate limit
-    ├── url-summary.ts       # Jina Reader → LLM summary
     ├── commands.ts          # slash command handlers
     ├── handlers/
     │   ├── voice-handler.ts     # STT flow
-    │   ├── photo-handler.ts     # vision describe/OCR flow
     │   ├── command-router.ts    # slash command dispatch table, loads digest once
-    │   ├── url-handler.ts       # bare-URL summary shortcut
-    │   └── chat-handler.ts      # free-text RAG + memory + OpenAI fallback
+    │   └── chat-handler.ts      # context + history → chat.yml, and /chat-reply back
     └── llm/
-        ├── persona.ts     # system prompt (Cá Mặn persona)
-        ├── gemini.ts      # Gemini 3.5 flash-lite chat + vision
-        └── openai.ts      # OpenAI chat + image + whisper
+        └── openai.ts      # OpenAI image + whisper
 ```

@@ -32,8 +32,8 @@ describe('/model', () => {
   it.each(['not json', '{"model":"retired","effort":"low"}'])('falls back to the default for %s', async stored => {
     expect((await currentModel(setup(stored))).model).toBe('claude-opus-5-6');
   });
-  it('the workflow offers the same choices', () => {
-    const yml = readFileSync('../.github/workflows/edit.yml', 'utf8');
+  it.each(['edit.yml', 'chat.yml'])('%s offers the same choices', file => {
+    const yml = readFileSync(`../.github/workflows/${file}`, 'utf8');
     for (const v of [...Object.values(MODELS).map(m => m.id), ...EFFORTS]) expect(yml).toContain(`'${v}'`);
   });
 });

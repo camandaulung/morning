@@ -8,7 +8,7 @@ import type { Env } from '../types';
 function setup() {
   const kv = new Map<string, string>();
   const env = {
-    TELEGRAM_BOT_TOKEN: 'bot', TELEGRAM_WEBHOOK_SECRET: 's', GEMINI_API_KEY: 'g', OPENAI_API_KEY: 'o',
+    TELEGRAM_BOT_TOKEN: 'bot', TELEGRAM_WEBHOOK_SECRET: 's', OPENAI_API_KEY: 'o',
     ALLOWED_CHAT_IDS: '111,222', SITE_BASE_URL: 'https://s.test',
     STATE: { get: async (k: string) => kv.get(k) ?? null, put: async (k: string, v: string) => { kv.set(k, v); }, delete: async (k: string) => { kv.delete(k); } },
   } as unknown as Env;

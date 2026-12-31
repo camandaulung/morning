@@ -5,12 +5,11 @@ import type { TgMessage, TgUpdate } from './telegram-types';
 import { getUpdateMessage } from './telegram-types';
 import { sendMessage, sendChatAction } from './telegram';
 import { isAllowed } from './access';
+import { isAddressed } from './addressed';
 import { followMigration } from './digest-chat';
 import { checkRateLimit } from './memory';
 import { transcribeVoice } from './handlers/voice-handler';
-import { handlePhoto } from './handlers/photo-handler';
 import { routeCommand } from './handlers/command-router';
-import { tryUrlSummary } from './handlers/url-handler';
 import { handleChat } from './handlers/chat-handler';
 
 export async function handleUpdate(update: TgUpdate, env: Env): Promise<void> {
@@ -46,6 +45,9 @@ async function dispatch(msg: TgMessage, chatId: number, userId: number, env: Env
     return;
   }
 
+  const inGroup = chatId !== userId;
+  if (inGroup && !isAddressed(msg, env.BOT_USERNAME)) return;
+
   // Rate limit
   const rl = await checkRateLimit(env.STATE, userId);
   if (!rl.ok) {
@@ -69,24 +71,17 @@ async function dispatch(msg: TgMessage, chatId: number, userId: number, env: Env
 
   // ── Command routing ──────────────────────────────────────────────────────
   if (trimmed.startsWith('/')) {
-    await routeCommand(trimmed, chatId, userId, env, token);
+    await routeCommand(trimmed, msg, userId, env, token);
     return;
   }
 
-  // ── Photo → vision describe/OCR (Q7) ────────────────────────────────────
-  if (msg.photo && msg.photo.length) {
-    await handlePhoto(msg, trimmed, env, token);
-    return;
-  }
-
-  if (!trimmed) {
+  // "@bot" alone is fine when it points at a photo or at another message.
+  const quoted = msg.reply_to_message;
+  if (!trimmed && !msg.photo && !(inGroup && text && (quoted?.text || quoted?.caption || quoted?.photo))) {
+    if (inGroup && !text) return; // a sticker or file sent as a reply to the bot
     await sendMessage(token, chatId, 'Em chỉ hiểu text/voice/ảnh. Gửi lại giúp em nhé.');
     return;
   }
 
-  // ── URL summary shortcut ─────────────────────────────────────────────────
-  if (await tryUrlSummary(trimmed, chatId, userId, env, token)) return;
-
-  // ── Free-text chat with RAG + memory ─────────────────────────────────────
-  await handleChat(trimmed, chatId, userId, env, token);
+  await handleChat(msg, trimmed, env, token);
 }
