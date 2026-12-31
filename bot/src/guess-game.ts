@@ -1,13 +1,13 @@
-// /doan — guess a number from 1 to 100. One game per chat (a group plays together), in KV.
+// /doan — guess a number from 1 to 9. One game per chat (a group plays together), in KV.
 import type { Env } from './types';
 
 interface Game { target: number; tries: number }
 
 const MIN = 1;
-const MAX = 100;
+const MAX = 9;
 const GAME_TTL_SEC = 86400;
 
-const HOW_TO = `/doan &lt;số&gt; để đoán, ví dụ /doan 50
+const HOW_TO = `/doan &lt;số&gt; để đoán, ví dụ /doan 5
 /doan thua để bỏ cuộc và xem đáp án`;
 
 const keyOf = (chatId: number) => `game:guess:${chatId}`;
@@ -15,7 +15,8 @@ const keyOf = (chatId: number) => `game:guess:${chatId}`;
 async function loadGame(env: Env, chatId: number): Promise<Game | null> {
   try {
     const g = JSON.parse((await env.STATE.get(keyOf(chatId))) || 'null') as Game | null;
-    if (g && Number.isInteger(g.target) && Number.isInteger(g.tries)) return g;
+    // A game saved with an older, wider range can hold a target nobody may guess: treat it as no game.
+    if (g && Number.isInteger(g.target) && g.target >= MIN && g.target <= MAX && Number.isInteger(g.tries)) return g;
   } catch (e) {
     console.error('[guess-game]', e);
   }
@@ -31,8 +32,8 @@ function newGame(): Game {
 }
 
 function rank(tries: number): string {
-  if (tries <= 4) return 'Anh/chị đoán rất giỏi, em xin bái phục!';
-  if (tries <= 7) return 'Phong độ ổn đó ạ!';
+  if (tries <= 2) return 'Anh/chị đoán rất giỏi, em xin bái phục!';
+  if (tries <= 4) return 'Phong độ ổn đó ạ!';
   return 'Đúng chất cá mặn đau lưng, chậm mà chắc ạ!';
 }
 
