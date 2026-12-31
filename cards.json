@@ -1,5 +1,283 @@
 [
   {
+    "date": "2026-12-31",
+    "dayLabel": "Thứ Năm",
+    "dateLabel": "31/12/2026",
+    "vietnam": [
+      {
+        "title": "🏦 Tổng tài sản Agribank chính thức chạm mốc 3 triệu tỷ đồng",
+        "desc": "Ngân hàng ghi nhận tổng tài sản đạt 3 triệu tỷ đồng (tương đương 110 tỷ USD) khi khép lại năm 2026.",
+        "detail": "Con số này giúp Agribank tiếp tục duy trì vị thế trong nhóm các ngân hàng thương mại có quy mô lớn nhất Việt Nam. Đây là kết quả từ nỗ lực tối ưu hóa hoạt động tín dụng và mở rộng mạng lưới khách hàng. Sự tăng trưởng này cũng tạo tiền đề vững chắc cho việc cung ứng vốn phục vụ nền kinh tế trong năm mới.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "31/12·VnExpress",
+        "url": "https://vnexpress.net/tong-tai-san-agribank-can-moc-3-trieu-ty-dong-5162042.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/30/1798645400909f8897ffffd0a2f66b-4849-8215-1798647347.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=GvUtIXiqRzkRM7Ocl2VxWQ"
+      },
+      {
+        "title": "❄️ Bắc Bộ đón không khí lạnh đúng đêm giao thừa năm mới",
+        "desc": "Đợt không khí lạnh bắt đầu tràn về Đông Bắc Bộ từ đêm nay, trong khi Nam Bộ tiếp tục duy trì thời tiết nắng nóng.",
+        "detail": "Người dân miền Bắc sẽ đón khoảnh khắc chuyển giao sang năm 2027 trong tiết trời se lạnh đặc trưng của những ngày cuối năm. Trong khi đó, khu vực Nam Bộ vẫn giữ nguyên nền nhiệt cao và nắng ráo suốt cả ngày lẫn đêm. Anh chị có kế hoạch ra đường đón năm mới nhớ chú ý mặc ấm nếu ở miền Bắc nhé.",
+        "tag": "society",
+        "tagLabel": "🏙️ XÃ HỘI",
+        "source": "31/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/thoi-tiet-hom-nay-31-12-khong-khi-lan-tran-ve-bac-bo-dem-cuoi-nam-nam-bo-nang-nong-100261230163612062.htm"
+      },
+      {
+        "title": "⚡ Địa phương tung chính sách hỗ trợ mạnh cho điện mặt trời mái nhà",
+        "desc": "Nhiều tỉnh thành đang triển khai gói hỗ trợ tài chính và kỹ thuật nhằm thúc đẩy làn sóng đầu tư điện mặt trời vào năm 2027.",
+        "detail": "Chính sách mới kỳ vọng sẽ tạo thêm cú hích lớn để các hộ gia đình và doanh nghiệp chủ động lắp đặt hệ thống năng lượng sạch. Việc hỗ trợ chi phí ban đầu giúp giảm áp lực tài chính đáng kể cho người dân khi muốn chuyển đổi xanh. Đây là bước đi thiết thực nhằm hiện thực hóa mục tiêu tiết kiệm năng lượng chung của cả nước.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "30/12·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/dia-phuong-dua-ho-tro-tien-kich-hot-them-song-dau-tu-lap-dien-mat-troi-mai-nha-100261230132241194.htm"
+      }
+    ],
+    "finance": [
+      {
+        "title": "📉 Thị trường chứng khoán ghi nhận kỷ lục buồn chưa từng có",
+        "desc": "Năm 2026 khép lại với chuỗi 4 tháng giảm liên tiếp cuối năm, đánh dấu mốc lần đầu xuất hiện trong lịch sử.",
+        "detail": "Áp lực điều chỉnh kéo dài từ quý III đã khiến nhiều nhà đầu tư trải qua một năm giao dịch đầy thử thách và biến động. Dù vậy, giới phân tích kỳ vọng đây sẽ là bước đệm để thị trường tìm điểm cân bằng mới trong quý đầu năm sau. Việc quản trị rủi ro và giữ dòng tiền mặt linh hoạt tiếp tục là chiến lược được ưu tiên lúc này.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "31/12·CafeF",
+        "url": "https://cafef.vn/ky-luc-buon-lan-dau-xuat-hien-tren-thi-truong-chung-khoan-viet-nam-188261230221256965.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798643456848-17986434571921765068613.jpg"
+      },
+      {
+        "title": "💼 Một tập đoàn Việt lần đầu cán mốc doanh thu 1 triệu tỷ đồng",
+        "desc": "Doanh nghiệp này ghi nhận mức lãi ước tính hơn 4 tỷ USD trong năm, nộp ngân sách gần 500 tỷ đồng mỗi ngày.",
+        "detail": "Mức doanh thu kỷ lục này khẳng định quy mô vận hành khổng lồ và sức bật mạnh mẽ của những cánh chim đầu đàn trên thương trường Việt. Khoản đóng góp lớn vào ngân sách nhà nước cũng cho thấy hiệu quả kinh doanh thực chất giữa nhiều biến động kinh tế. Thành quả này tạo nguồn cảm hứng lớn cho cộng đồng doanh nghiệp trong nước hướng tới 2027.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "31/12·CafeBiz",
+        "url": "https://cafebiz.vn/lan-dau-tien-1-doanh-nghiep-viet-nam-dat-doanh-thu-1-trieu-ty-dong-moi-ngay-lai-gan-330-ty-dong-176261231065050612.chn",
+        "image": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/30/avatar1798674597459-1798674597910144746728.jpg"
+      },
+      {
+        "title": "🪙 Hưng Yên chuẩn bị thanh tra hàng loạt doanh nghiệp kinh doanh vàng",
+        "desc": "Kế hoạch thanh tra 6 doanh nghiệp vàng sẽ diễn ra trong quý III/2027 với thời kỳ xem xét kéo dài 3 năm.",
+        "detail": "Động thái này nhằm siết chặt quản lý thị trường vàng, phòng chống rửa tiền và đảm bảo nghĩa vụ nộp ngân sách nhà nước. Các cơ quan chức năng sẽ tập trung kiểm tra tính minh bạch trong hoạt động giao dịch và nguồn gốc sản phẩm. Đây là tín hiệu tiếp theo cho thấy sự quản lý ngày càng chặt chẽ đối với thị trường kim loại quý.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "30/12·CafeF",
+        "url": "https://cafef.vn/hung-yen-sap-thanh-tra-6-doanh-nghiep-kinh-doanh-vang-thoi-ky-xem-xet-keo-dai-3-nam-188261230221048379.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/30/avatar1798643433711-1798643443268703750999.jpeg"
+      }
+    ],
+    "tech": [
+      {
+        "title": "🤖 YouTuber tạo doanh thu 180.000 USD nhờ giao toàn bộ kênh cho AI",
+        "desc": "Hệ thống gồm 7 AI agent tự động lo từ kịch bản, dựng phim đến tối ưu SEO, mang về lợi nhuận khủng mỗi tháng.",
+        "detail": "Câu chuyện đang thu hút sự chú ý lớn khi chứng minh khả năng tự động hóa toàn diện của các tác nhân trí tuệ nhân tạo hiện đại. Thay vì cần một ê-kíp sản xuất lớn, một cá nhân giờ đây có thể vận hành trơn tru cả một kênh truyền thông số. Xu hướng này đang mở ra góc nhìn hoàn toàn mới về năng suất lao động trong kỷ nguyên số.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "31/12·GenK",
+        "url": "https://genk.vn/youtuber-nhat-ban-giao-ca-kenh-cho-7-ai-agent-tu-lam-mang-ve-180000-usd-moi-thang-ai-dang-thay-doi-cach-san-xuat-noi-dung-nhu-the-nao-165261231072107231.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/31/avatar1798676456665-179867645698985866018.jpg"
+      },
+      {
+        "title": "🚀 Trực thăng do Việt Nam tự chế tạo lần đầu bay thử thành công",
+        "desc": "Mẫu máy bay trực thăng VT-H1 do các kỹ sư Viettel nghiên cứu và thiết kế đã thực hiện chuyến cất cánh đầu tiên.",
+        "detail": "Sự kiện này đánh dấu một bước tiến quan trọng của ngành công nghiệp quốc phòng và công nghệ cao trong nước. Việc làm chủ toàn bộ quy trình thiết kế và chế tạo phương tiện bay phức tạp thể hiện năng lực chuyên môn vượt trội của đội ngũ kỹ sư Việt. Đây là niềm tự hào lớn khép lại năm công nghệ nhiều dấu ấn.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "31/12·VnExpress",
+        "url": "https://vnexpress.net/truc-thang-do-viet-nam-che-tao-lan-dau-bay-thu-thanh-cong-5162040.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/31/vt-jpeg-1798673444-3060-1798673687.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=vtakYcA3hhOooqZWE4uG8Q"
+      },
+      {
+        "title": "⭐ Trình làng dòng máy dịch cầm tay hỗ trợ 34 thứ tiếng không cần mạng",
+        "desc": "Thiết bị Pocketalk Z của Nhật Bản có giá 899 USD, cho phép dịch thuật mượt mà mà không cần kết nối internet.",
+        "detail": "Sản phẩm mới hướng đến nhóm khách hàng thường xuyên di chuyển quốc tế và làm việc trong môi trường đa ngôn ngữ. Nhờ khả năng xử lý offline, người dùng có thể giao tiếp tự tin ở bất cứ đâu mà không lo vấn đề sóng 4G hay Wi-Fi. Đây hứa hẹn là món phụ kiện đắc lực cho những chuyến công tác nước ngoài trong năm mới.",
+        "tag": "review",
+        "tagLabel": "⭐ REVIEW",
+        "source": "31/12·Tinh tế",
+        "url": "https://tinhte.vn/thread/may-dich-pocketalk-z-dich-34-thu-tieng-ma-khong-can-mang-gia-899-usd.4205436/"
+      }
+    ],
+    "trending": [
+      {
+        "title": "🛍️ Tiêu dùng ngược dịp cuối năm",
+        "desc": "Giới trẻ đang rộ mốt tiêu dùng ngược, có tiền nhưng không vội mua sắm dù hàng giảm giá sâu.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "30/12/2026·Kenh14",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONFNKMmN0NFZ1UUUzN1Fmd2xsdldHMEtvUnEyU3hmak1EWHZNNi1jRDhHNm1aY1N6YWhIbDlqSG5BMEwwSDM1WmdlZE52aDZwVHcyQXp0NEZyNjMwbms4OGRTdXh2aUozVFhuQ0R4Qkd0cXRvRmFpb2ZCYm55YkhwdU03UUFPSkV2emRCcVVUTjMxR0pfbGtEVXpoUGlITE9pSlBfVkNhNnp4WDVhRlBybUlNUmhFTm1SVHpvWnRBWHBKQU5rRDNvZzRFTDZuWjlycmFLSHdwOWlGQlRsMmVOTUc2NFNnUQ?oc=5"
+      },
+      {
+        "title": "🎵 Bé gái Hà Nội gây sốt với clip đàn hát",
+        "desc": "Đoạn clip bé gái vừa đàn vừa hát ca khúc Một Lần Sau Cuối thu hút hơn 5 triệu view trên mạng xã hội.",
+        "tag": "music",
+        "tagLabel": "🎵 NHẠC",
+        "source": "31/12/2026·Kenh14",
+        "url": "https://kenh14.vn/be-gai-ha-noi-vua-dan-vua-hat-mot-lan-sau-cuoi-hut-hon-5-trieu-view-me-ke-ve-cuoc-song-sau-khi-len-xu-huong-215261231065950025.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/avatar1798674857348-1798674857948351331319.gif"
+      },
+      {
+        "title": "💰 Thưởng tết khủng bằng vàng cho nhân viên",
+        "desc": "Một công ty lớn vừa chi gần 390 tỷ đồng để tặng vàng tri ân nhân viên gắn bó lâu năm.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "30/12/2026·Kenh14",
+        "url": "https://kenh14.vn/cong-ty-chi-gan-390-ty-dong-tang-vang-cho-nhan-vien-gan-bo-lau-nam-21526123017251395.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/avatar1798626195678-179862619641421178293-0-81-628-1086-crop-1798626249366517238815.jpg"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "✈️ Cấm mang sạc dự phòng trên 100 Wh lên máy bay",
+        "desc": "Nhiều hãng hàng không lớn chính thức áp dụng quy định cấm sạc dự phòng trên 100 Wh từ ngày 1/1/2027.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/cac-hang-hang-khong-cam-sac-du-phong-tren-100-wh-tu-1-1-2027-5161784.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/30/sac-du-phong-tren-may-bayx3-17-5682-3916-1798610075.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KT3AYvHJYmmLh3DkE6WXew"
+      },
+      {
+        "title": "🏛️ 17 điểm du lịch Hà Nội mở cửa miễn phí vé",
+        "desc": "Hà Nội miễn phí vé tham quan tại 17 di tích lịch sử nổi tiếng nhân dịp Tết Dương lịch 2027.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/17-diem-du-lich-tai-ha-noi-mien-phi-ve-vao-cua-dip-tet-duong-2027-5161567.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/29/huy-1798543309-8637-1798543787.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=u0WxgL75xhEQZVSLvxvWYA"
+      },
+      {
+        "title": "🏨 Dịch vụ staycation cao cấp đắt khách đón năm mới",
+        "desc": "Nhiều người tại Hà Nội và TP.HCM chi tới gần 7 triệu đồng mỗi đêm để nghỉ dưỡng, ngắm pháo hoa tại khách sạn.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "31/12/2026·VnExpress",
+        "url": "https://vnexpress.net/staycation-o-khach-san-cao-cap-ha-noi-va-tp-hcm-don-nam-moi-5160933.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/29/1798448651969ad1232fbc6fc010a7-4333-7071-1798543601.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=cDjezSuK-jHN3Zrt2p_tKg"
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚽ Man Utd thắng thuyết phục Sunderland 2-0",
+        "desc": "Rashford tỏa sáng rực rỡ giúp Man Utd giành chiến thắng thứ hai liên tiếp tại Ngoại hạng Anh, vươn lên hạng 15.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "31/12/2026·VnExpress",
+        "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/ap26364704876137-1798669409-6099-1798669433.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fyn7DOzrFXQt-oCWocT4HA"
+      },
+      {
+        "title": "⚽ Arsenal ngược dòng ấn tượng trước Fulham",
+        "desc": "Arsenal đánh bại Fulham 2-1 để củng cố vững chắc ngôi đầu và nới rộng cách biệt với Man City lên 6 điểm.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "31/12/2026·VnExpress",
+        "url": "https://vnexpress.net/arsenal-bo-xa-man-city-o-ngoai-hang-anh-5162054.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/a-nh-ma-n-hi-nh-lu-c-179866700-3602-3099-1798667056.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Vt0NZPJaItdWTbKdgBaguQ"
+      },
+      {
+        "title": "♟️ Magnus Carlsen lập kỷ lục vô địch cờ chớp thế giới",
+        "desc": "Vua cờ Magnus Carlsen xuất sắc giành ngôi vương cờ chớp thế giới lần thứ 10 tại Istanbul.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "31/12/2026·VnExpress",
+        "url": "https://vnexpress.net/carlsen-vo-dich-co-chop-the-gioi-lan-thu-10-5162059.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/carlsen-1798670918-4340-1798670928.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Ie-5G1IQNiqcnlNqn87bOQ"
+      },
+      {
+        "title": "🎾 Djokovic lỡ phần thưởng khủng tại Six Kings Slam",
+        "desc": "Novak Djokovic để thua Lorenzo Musetti ở chung kết, bỏ lỡ cơ hội nhận khoản tiền thưởng kỷ lục 6 triệu USD.",
+        "tag": "tennis",
+        "tagLabel": "🎾 TENNIS",
+        "source": "31/12/2026·VnExpress",
+        "url": "https://vnexpress.net/djokovc-thua-musetti-lo-phan-thuong-6-trieu-usd-5162060.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/novakdjokovicsharesmessagedese-9414-3171-1798671235.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-q9CHhvEwE816MBkCZnDzA"
+      }
+    ],
+    "gaming": [
+      {
+        "title": "🎮 Shotcaller: MOBA Manager - Làm HLV LMHT cực cuốn",
+        "desc": "Tựa game mô phỏng quản lý đội tuyển eSports MOBA dành cho fan LMHT sắp chính thức ra mắt.",
+        "detail": "Khác với việc trực tiếp cầm tướng vào chiến trường, Shotcaller: MOBA Manager đưa bạn vào ghế HLV trưởng để trải nghiệm toàn bộ áp lực cấm/chọn và vận hành chiến thuật. Game thủ sẽ phụ trách cấm chọn tướng, xây dựng sơ đồ tác chiến, quản lý tâm lý tuyển thủ cho đến đàm phán hợp đồng chuyển nhượng. Đây là làn gió mới rất đáng mong đợi cho cộng đồng LMHT Việt Nam vốn rất đam mê khía cạnh phân tích chiến thuật.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "30/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNm81UkRiSm91Y0wtWDFIb1d1S3BnWkw3T1Y2UEkwdFNXNmVfenk4LVhSYVpid1BFLTJZTDBDUGE4a1k1UV9ydEJ0bnJFZ1lfWTlpYlRJSC13TmZTbXZZalc0cmF2RzNsSXlEbGVvSFdQVDBOMUZ5NHRZcG1ROFpxZEJWNmpNamhTaklESWsxTmdlMnlLV2RUNmNnaldPenFTZGFXamVseGpLZFExZHBjdTZHdS1aVWJydzg4b2xDMDRYeVBsTEtadDQ4elA2V21tUXB3cUNocFY3VF84U0haVkRobG53aTlkMENZ?oc=5"
+      },
+      {
+        "title": "🎮 Steam cân nhắc hủy chính sách refund 2 giờ vào năm 2027",
+        "desc": "Rò rỉ thông tin Valve đang xem xét thay đổi cơ chế hoàn tiền quen thuộc khiến cộng đồng xôn xao.",
+        "detail": "Quy định hoàn tiền trong vòng 2 giờ chơi vốn là tấm lá chắn giúp game thủ Valve trải nghiệm thử các tựa game mới trước khi chốt mua. Tuy nhiên, tin đồn mới nhất cho thấy Valve có thể điều chỉnh luật này vào năm 2027 nhằm bảo vệ các nhà phát triển game indie nhỏ lẻ khỏi tình trạng phá đảo game ngắn rồi trả lại. Mặc dù thông tin chưa được xác nhận chính thức, cộng đồng game thủ quốc tế đang dấy lên những luồng tranh cãi vô cùng gay gắt.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "31/12·Vietgame Asia",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkNLUWdsUzlEQUlycVlNMHJMd3BuVXRRM3o0a1BmcWlDOElIRHhSdjVXNmU1Uk0wTlNhaEM3REpvTEZMNnVVOExOTTRpOUpvMTRtaWM3c3NuU1R2aE5SUUVsLUFvaWllRWl2VnJpcWxKMG5xRE9uZ2lDb1RVczI2WEg5b0hhLTlp?oc=5"
+      },
+      {
+        "title": "🎮 GTA 6 thống trị tuyệt đối trong bảng tổng kết ngành game 2026",
+        "desc": "Siêu phẩm của Rockstar nuốt chửng mọi sự chú ý và làm chao đảo ngành công nghiệp game thế giới.",
+        "detail": "Bức tranh tổng kết ngành game năm 2026 chứng kiến sức ép khủng khiếp từ cái tên GTA 6 khi nó thu hút toàn bộ doanh thu lẫn sự quan tâm của thị trường toàn cầu. Nhiều hãng game lớn đã phải chủ động dời lịch phát hành để tránh va chạm trực diện với 'gã khổng lồ' này. Bất chấp sự chao đảo của nhiều studio vừa và nhỏ, sức hút của GTA 6 vẫn tạo nên kỷ lục doanh thu chưa từng có trong lịch sử ngành giải trí tương tác.",
+        "tag": "console",
+        "tagLabel": "🎮 CONSOLE",
+        "source": "30/12·Vietgame Asia",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CeDNFTzhpM2t2M2dsalJJRUtITIVEtLRWRlTFA1MUNVLWpCUEtKaDhzY2JITXVfSFlIcU5zMVV1YTZMU3dfOExsRy14WDZoYXpoLXJKRDlSWmYtRjFhdXFUT0d4MnA2T3c?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "⭐ Jun Vũ xuất sắc lọt Top Gương mặt đẹp nhất thế giới 2026",
+        "desc": "Nữ diễn viên 'Tháng năm rực rỡ' ghi tên mình vào bảng xếp hạng sắc đẹp uy tín toàn cầu năm nay.",
+        "detail": "Tạp chí TC Candler chính thức xướng tên Jun Vũ trong danh sách những gương mặt đẹp nhất thế giới năm 2026. Đây là quả ngọt xứng đáng cho hành trình nỗ lực không ngừng nghỉ của nữ diễn viên từ mác 'hot girl' sang diễn viên thực lực của điện ảnh Việt. Với gu thời trang tinh tế cùng thần thái ngày càng mặn mà, Jun Vũ tiếp tục khẳng định vị thế và sức hút khó cưỡng của mình trong lòng công chúng.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "31/12·VnExpress",
+        "url": "https://vnexpress.net/jun-vu-dien-vien-vao-top-guong-mat-dep-nhat-the-gioi-5161946.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/30/Dien-vien-Jun-Vu-73-jpeg-1798623459.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nmhFV88EWWOikMNhKyWc9g"
+      },
+      {
+        "title": "🎵 Làn Sóng Xanh nhìn lại hành trình kết nối ký ức nhạc Việt",
+        "desc": "Giải thưởng âm nhạc lâu đời nhất Việt Nam tiếp tục là gạch nối giữa các thế hệ nghệ sĩ và khán giả.",
+        "detail": "Khởi đầu từ những lá thư tay mộc mạc gửi qua đường bưu điện ở thập niên 90, Làn Sóng Xanh đã trải qua gần 3 thập kỷ đồng hành cùng đời sống âm nhạc Việt Nam. Những ngày cuối năm 2026, nhìn lại chặng đường này, giải thưởng vẫn giữ nguyên giá trị tôn vinh những sáng tạo đích thực và nâng bước các tài năng trẻ. Sự bền bỉ của Làn Sóng Xanh chính là tấm gương phản chiếu sự phát triển mạnh mẽ của Vpop.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "31/12·VnExpress",
+        "url": "https://vnexpress.net/lan-song-xanh-nhung-la-thu-tinh-gui-nhac-viet-5159426.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/31/editlansongxanh170487890294378-7748-5886-1798678554.webp?w=1200&h=0&q=100&dpr=1&fit=crop&s=-N0a2TsTIPu0s6T_IDwsyw"
+      },
+      {
+        "title": "⭐ NSƯT Chí Trung hé lộ lý do Tết 2027 khó có Táo Quân",
+        "desc": "Những biến động về nhân sự và sức khỏe dàn nghệ sĩ trụ cột khiến Táo Quân khó hẹn khán giả đêm Giao thừa.",
+        "detail": "Chia sẻ mới nhất từ NSƯT Chí Trung khiến nhiều khán giả không khỏi tiếc nuối khi ông nhận định chương trình Táo Quân Tết Đinh Mùi 2027 có nguy cơ vắng bóng. Việc đạo diễn Đỗ Thanh Hải chuyển công tác cùng tình hình sức khỏe của các nghệ sĩ gạo cội như NSND Quốc Khánh, Công Lý là rào cản lớn. Dù vậy, khán giả vẫn hy vọng sẽ có những món ăn tinh thần mới mẻ thay thế trong đêm đón năm mới.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "30/12·Kenh14",
+        "url": "https://kenh14.vn/nsut-chi-trung-noi-thang-tet-2027-vang-tao-quan-215261230213353313.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/30/avatar1798641156659-17986411571862030602442.webp"
+      },
+      {
+        "title": "🎬 Điện ảnh Việt 2027: Dòng phim lịch sử và chiến tranh lên ngôi",
+        "desc": "Dự báo xu hướng phòng vé năm tới cho thấy sự lên ngôi của các đề tài lịch sử trang trọng.",
+        "detail": "Sau một năm 2026 bùng nổ doanh thu, thị trường điện ảnh Việt Nam năm 2027 được dự báo sẽ có bước chuyển mình mạnh mẽ về mặt đề tài. Dòng phim chiến tranh và lịch sử đang được các nhà sản xuất đầu tư lớn, hứa hẹn mang đến những góc nhìn hoành tráng và giàu cảm xúc. Trong khi đó, dòng phim kinh dị vốn là thế mạnh lại trở thành ẩn số cạnh tranh gay gắt cho mốc doanh thu trăm tỷ.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "30/12·VnExpress",
+        "url": "https://vnexpress.net/phim-viet-nam-2027-the-loai-nao-len-ngoi-5161422.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/30/dac-cong-rung-sac-jpeg-1798613-8494-1640-1798613972.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=corgA7rhmxF_rBXQALt-Tg"
+      }
+    ],
+    "gamedev": [
+      {
+        "title": "🕹️ DeadInternetStudios/wet-pixels",
+        "name": "DeadInternetStudios/wet-pixels",
+        "url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "stars": "2.1K+",
+        "desc": "Bộ công cụ Python và agent skill tích hợp Claude Code giúp xử lý đồ họa Pixel Art kết hợp chiếu sáng 3D thời gian thực.",
+        "detail": "Wet-pixels mang đến giải pháp đỉnh cao cho các tựa game 2D/2.5D bằng cách tự động hóa pipeline thiết kế pixel art qua Claude AI agent. Tool hỗ trợ đổ bóng động, tích hợp hiệu ứng thời tiết tức thì ngay trong Godot engine và Aseprite. Đây là trợ thủ đắc lực giúp các nhà phát triển indie giảm hàng trăm giờ làm tay đồ họa mà vẫn giữ được tính thẩm mỹ cao.",
+        "reason": "Giải pháp AI cực mạnh tối ưu hóa công đoạn thiết kế Pixel Art và ánh sáng cho engine Godot.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 2.1K+ · GitHub"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "dayLabel": "Thứ Tư",
     "dateLabel": "30/12/2026",
@@ -12066,406 +12344,6 @@
     "finance": [],
     "sports": [],
     "gamedev": [],
-    "eveningDone": true,
-    "eveningNotified": true
-  },
-  {
-    "date": "2026-11-28",
-    "dayLabel": "Thứ Bảy",
-    "dateLabel": "28/11/2026",
-    "entertainment": [
-      {
-        "title": "🎵 Hoàng Thùy Linh và Đen Vâu ra mắt ca khúc song ca về hạnh phúc đôi lứa",
-        "desc": "Cặp đôi vừa chính thức trình làng tác phẩm âm nhạc mới mang tên 'Hầu quạt'. Ca khúc nhanh chóng gây bão mạng xã hội nhờ ca từ ngọt ngào về tình cảm gắn kết.",
-        "detail": "Sự kết hợp giữa Hoàng Thùy Linh và Đen Vâu trong bài hát mới gửi gắm thông điệp nhẹ nhàng về niềm vui được đồng hành cùng nhau qua năm tháng. Tác phẩm nhận về phản hồi nồng nhiệt từ khán giả cùng dàn bạn bè đồng nghiệp thân thiết trong làng giải trí. Đây tiếp tục là bước ngoặt khẳng định sự ăn ý đặc biệt trong âm nhạc lẫn hình ảnh của hai nghệ sĩ.",
-        "tag": "music",
-        "tagLabel": "🎵 MUSIC",
-        "source": "28/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/hoang-thuy-linh-den-vau-hat-ve-hanh-phuc-doi-lua-5149971.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/28/den-vau-hoang-thuy-linh-179584-9418-7299-1795846538.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=IRGLUdEMTyo83a-Q1iJBew"
-      },
-      {
-        "title": "🎬 'Trại Giam Hạnh Phúc' lập kỷ lục doanh thu 200 tỷ đồng sau một tuần",
-        "desc": "Bộ phim chiếu rạp cán mốc 200 tỷ đồng chỉ sau 7 ngày công chiếu chính thức. Tốc độ bán vé thần tốc đưa tác phẩm vào nhóm phim ăn khách hàng đầu năm 2026.",
-        "detail": "Dù thị trường điện ảnh cuối năm cạnh tranh gay gắt, tác phẩm vẫn giữ vững tỷ lệ lấp đầy rạp ở mức rất cao nhờ hiệu ứng truyền miệng tích cực. Doanh thu tăng vọt tạo nên cú hích lớn cho phòng vé nội địa trước thềm mùa phim lễ hội. Giới chuyên môn dự đoán phim sẽ tiếp tục thiết lập thêm nhiều cột mốc ấn tượng trong những tuần kế tiếp.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "28/11/2026 · Kênh 14",
-        "url": "https://kenh14.vn/trai-giam-hanh-phuc-pha-moc-200-ty-qua-than-toc-chung-mam-voi-phim-hot-nhi-2026-215261128110343698.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795838348773-1795838349608504174112-27-22-569-890-crop-1795838402904824648080.gif"
-      },
-      {
-        "title": "✨ Dàn mỹ nhân châu Á so kè phong cách tại Đêm hội Weibo",
-        "desc": "Chi Pu, Bạch Lộc cùng hàng loạt ngôi sao đình đám xuất hiện lộng lẫy trên thảm đen sự kiện. Nhan sắc và gu thời trang táo bạo của các khách mời lập tức chiếm sóng truyền thông.",
-        "detail": "Sự kiện quy tụ dàn nghệ sĩ tên tuổi khắp khu vực châu Á, tạo nên màn đọ sắc thu hút hàng triệu lượt bàn luận trên mạng xã hội xứ Trung và Việt Nam. Đại diện Việt Nam - Chi Pu ghi điểm nhờ vóc dáng cuốn hút bên cạnh những minh tinh quốc tế như Mai Davika hay Bạch Lộc. Thảm đỏ năm nay chứng kiến nhiều đột phá về phong cách trang phục từ dàn sao gạo cội lẫn gương mặt trẻ.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "28/11/2026 · Kênh 14",
-        "url": "https://kenh14.vn/tham-dendem-hoi-weibo-chi-pu-trung-tro-body-nuot-na-do-sac-gay-can-voi-mai-davika-va-dan-my-nhan-cbiz-215261128141618577.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/fotojet-2-1795854356674374064758-0-0-400-640-crop-17958543607631479166877.jpg"
-      },
-      {
-        "title": "🎬 Song Hye Kyo biến hóa lạ lẫm với tạo hình thập niên 1970",
-        "desc": "Nữ diễn viên gây chú ý khi diện trang phục công sở cổ điển và cắt tóc ngắn trong dự án 'Tantara'. Bối cảnh phim tái hiện giai đoạn hoàng kim của làng giải trí Hàn Quốc.",
-        "detail": "Dự án mới đưa khán giả quay về giai đoạn biến động 1960-1980 của giới nghệ thuật xứ kim chi. Tạo hình vừa công bố cho thấy Song Hye Kyo tiếp tục thử thách bản thân với phong cách chững chạc, giàu chiều sâu tâm lý. Người hâm mộ đang rất mong đợi sự lột xác của cô sau chuỗi vai diễn thành công vang dội trên màn ảnh nhỏ.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "28/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/tao-hinh-song-hye-kyo-o-phim-boi-canh-thap-nien-1970-5149894.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/28/hye2-1795835411-6930-1795835605.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=NZhtBTmvQFqunrOLQbb2rw"
-      },
-      {
-        "title": "👗 Phương Oanh giảm 4kg tự tin diện bodysuit tái xuất sàn runway",
-        "desc": "Nữ diễn viên bất ngờ sải bước catwalk trong trang phục jumpsuit mang hơi hướng retro sau một thập kỷ vắng bóng. Màn xuất hiện của bà mẹ hai con nhận được sự cổ vũ nồng nhiệt.",
-        "detail": "Để chuẩn bị cho màn trở lại sàn diễn thời trang, Phương Oanh đã tích cực tập luyện và siết 4 kg nhằm lấy lại chỉ số hình thể lý tưởng. Nữ diễn viên thể hiện những sải bước tự tin, tôn lên nét quyến rũ trong thiết kế ôm sát lấy cảm hứng từ thập niên 1970. Khoảnh khắc này lập tức lan truyền trên mạng xã hội, nhận về nhiều lời khen ngợi cho nỗ lực giữ gìn phong độ sắc vóc của cô.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "28/11/2026 · VnExpress",
-        "url": "https://vnexpress.net/phuong-oanh-dien-bodysuit-luoi-catwalk-5149848.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/28/ntt1163-1795834323-7154-1795834350.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=4rq8b0wUJU0Sl0fl5cFkJw"
-      },
-      {
-        "title": "🏆 Chi Pu thắng giải tại Đêm hội Weibo, đích thân Trương Bá Chi trao cúp",
-        "desc": "Chi Pu ẵm cúp Ca sĩ được yêu thích nhất năm tại sự kiện Weibo tổ chức ở Hong Kong. Khoảnh khắc chung khung hình cùng Trương Bá Chi nhanh chóng gây bão mạng xã hội.",
-        "detail": "Đây là bước tiến ấn tượng tiếp theo của giọng ca Việt Nam trên thị trường giải trí Hoa ngữ sau chuỗi thành công từ show truyền hình thực tế. Tại sự kiện, Chi Pu ghi điểm nhờ phong thái tự tin cùng gu thời trang sang trọng bên cạnh dàn sao đình đám châu Á. Sự ủng hộ nồng nhiệt của khán giả quốc tế khẳng định hướng đi 'xuất khẩu' hình ảnh nghệ sĩ Việt ra khu vực đang gặt hái quả ngọt rõ rệt.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "28/11·Kênh 14",
-        "url": "https://kenh14.vn/chi-pu-duoc-vinh-danh-tai-dem-hoi-weibo-truong-ba-chi-dich-than-trao-giai-21526112821330983.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795876191954-17958761927821539727214.gif",
-        "addedEvening": true
-      },
-      {
-        "title": "🎬 Khai mạc HANIFF 2026: Dàn sao hội ngộ rực rỡ trên thảm đỏ Hà Nội",
-        "desc": "Liên hoan Phim quốc tế Hà Nội lần thứ VIII chính thức khai màn quy tụ đông đảo nghệ sĩ điện ảnh. Cặp đôi Việt Anh - Quỳnh Nga và diễn viên Kaity Nguyễn trở thành tâm điểm chú ý của ống kính.",
-        "detail": "Sự kiện điện ảnh uy tín này đánh dấu sự trở lại của hàng loạt tác phẩm trong và ngoài nước cùng tranh tài ở thủ đô. Thảm đỏ tối 28/11 chứng kiến màn đổ bộ của nhiều thế hệ diễn viên tài năng với phong cách thời trang lộng lẫy. Bên cạnh các hoạt động chiếu phim và hội thảo chuyên môn, liên hoan phim năm nay tiếp tục là cầu nối quan trọng thúc đẩy hợp tác sản xuất điện ảnh khu vực.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "28/11·Kênh 14",
-        "url": "https://kenh14.vn/tham-do-hot-nhat-hom-nay-viet-anh-quynh-nga-dinh-nhu-sam-qua-dep-doi-kaity-nguyen-sao-gay-qua-vay-215261128214816878.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795877091125-17958770915951082375027.png",
-        "addedEvening": true
-      },
-      {
-        "title": "✈️ Dàn sao 'Anh trai' Hiếu Thứ Hai, Negav đổ bộ sân bay sang Mỹ lưu diễn",
-        "desc": "Hiếu Thứ Hai, Negav và Jsol gây chú ý với phong cách thời trang streetwear cực chất tại sân bay. Chuyến lưu diễn tại Mỹ hứa hẹn tiếp lửa cho làn sóng âm nhạc Gen Z trong cộng đồng kiều bào.",
-        "detail": "Sau hiệu ứng bùng nổ từ các chương trình âm nhạc thực tế trong nước, dàn nghệ sĩ trẻ đang tích cực mở rộng sức ảnh hưởng sang thị trường quốc tế. Xuất hiện tại sân bay Tân Sơn Nhất, các 'anh trai' chọn trang phục thoải mái, cá tính đậm chất hip hop nhưng không kém phần thời thượng. Lịch trình biểu diễn dày đặc ở hải ngoại cho thấy sức hút thương mại rất lớn của thế hệ nghệ sĩ giải trí mới.",
-        "tag": "music",
-        "tagLabel": "🎵 MUSIC",
-        "source": "28/11·VnExpress",
-        "url": "https://vnexpress.net/thoi-trang-san-bay-phong-khoang-cua-dan-sao-gen-z-5149950.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/28/Thoi-trang-san-bay-1-1795840423.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZN8WWhEmZB7RMfqlj9HnNg",
-        "addedEvening": true
-      },
-      {
-        "title": "🎨 18 kiệt tác hội họa Việt Nam hồi hương trưng bày tại TP HCM",
-        "desc": "Loạt tác phẩm quý giá của Bùi Xuân Phái, Lê Phổ, Vũ Cao Đàm và Tạ Tỵ vừa trở về từ Pháp. Toàn bộ tranh sẽ được trưng bày thường xuyên tại Bảo tàng Mỹ thuật TP HCM phục vụ công chúng.",
-        "detail": "Bộ sưu tập 18 bức tranh có giá trị nghệ thuật và lịch sử lớn, đại diện cho những thời kỳ rực rỡ của nền mỹ thuật hiện đại Việt Nam. Sau nhiều năm lưu lạc và nằm trong các bộ sưu tập tư nhân tại châu Âu, việc hồi hương các tác phẩm là nỗ lực rất lớn của giới chuyên môn và bảo tồn văn hóa. Sự kiện mở ra cơ hội hiếm có cho người yêu nghệ thuật trong nước chiêm ngưỡng tận mắt nguyên bản của các danh họa bậc thầy.",
-        "tag": "show",
-        "tagLabel": "📺 SHOW",
-        "source": "28/11·VnExpress",
-        "url": "https://vnexpress.net/loat-tranh-cua-danh-hoa-viet-hoi-huong-tu-phap-5147675.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/28/233a9516-1795853990.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=AmyYPtnV-GjIjQ3kdKrw7g",
-        "addedEvening": true
-      }
-    ],
-    "trending": [
-      {
-        "title": "📋 Rộ mốt lập 'danh sách không mua' mùa siêu sale",
-        "desc": "Thay vì săn sale bạt mạng, giới trẻ chuyển sang lập wishlist những món cấm mua để bảo vệ túi tiền cuối năm.",
-        "detail": "Trào lưu anti-haul và 'danh sách không mua' (no-buy list) đang lan rộng mạnh mẽ trên mạng xã hội dịp cận kề các đợt giảm giá lớn cuối năm. Thay vì gom mã giảm giá rồi chi tiêu mất kiểm soát, người trẻ tự đặt ra các quy tắc nghiêm ngặt như không mua mỹ phẩm dự phòng, đồ decor vô bổ hay quần áo chỉ mặc một lần. Đây là động thái phản ánh sự thay đổi lớn trong hành vi tiêu dùng, khi thế hệ trẻ ưu tiên tính thực dụng và quản lý tài chính cá nhân bền vững hơn là thỏa mãn cơn nghiện mua sắm tức thời.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "26/11·Kenh14.vn",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ016TVRiZEJibW9ULWd6YThIQm16Vlc1TXBQZlF4N0dCOHdQekVHZS11THM5RmhzTzUyV1czTDBRUkhHekFzSUN5b29xWDJTV0RrZHcwZWFnMjhzUF9nODJSU0pVVDNzaGNNaFV0cjl6d04zNC1vNXpObGNGQWFxR2ViaEV2Q0VNRFI0VTJRNDhSZGM2SnVNX0tjRHNpOHg1TGNvT3dFRTVsNE9xNS02UHVuYlBPUkQzX3I2WGFzS1ZHb0o5UzVtT2tDNG9VZ09aRUZhMzdIN3VaRUxX?oc=5"
-      },
-      {
-        "title": "💌 Đu trend khoe profile trong một bức ảnh để kiếm người yêu",
-        "desc": "Giới trẻ rần rần tóm tắt tính cách, sở thích và tiêu chuẩn bạn đời vào một layout ảnh duy nhất để thoát ế trước Tết.",
-        "detail": "Xu hướng tổng hợp toàn bộ 'hồ sơ năng lực tình duyên' vào một bức ảnh đồ họa ngắn gọn đang chiếm sóng khắp Facebook và TikTok. Không cần viết dài dòng, người tham gia chỉ cần liệt kê tuổi tác, nghề nghiệp, gu người yêu cùng vài nét tính cách nổi bật lên một tấm ảnh trực quan. Trào lưu này vừa mang tính giải trí, vừa là cách mở lời khéo léo để tìm kiếm nửa kia khi áp lực câu hỏi 'bao giờ lấy chồng/vợ' bắt đầu nóng lên vào dịp cuối năm.",
-        "tag": "challenge",
-        "tagLabel": "🎯 CHALLENGE",
-        "source": "25/11·2SAO",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzgzQmJUdkY1MDQ3TjFNYnlGZ0phT3d0bFpDcVlOemM2Wlh6N2xZZzh5UlRnY2Y2VWd5ck00R2RkV2ktNVpOMDNDelpJei1FMVBjUkEyUkZHSUtKNFBDaFRLYlRmeXdOTS1NQmxrUWxZdG9LZllEV1EwUlhJZE9TbU5qNEtPa2Zjak9Ea0NhejJQZFA2dlZVVUxHQUozeXVmekdPLURtcw?oc=5"
-      },
-      {
-        "title": "🐶 Sốt cặp chó làng AI 'Tám Lạng Nửa Cân' chiếm sóng mạng",
-        "desc": "Hai nhân vật chó cưng tạo bằng công nghệ AI thu hút hàng triệu lượt xem nhờ nội dung hài hước và nét vẽ đậm chất làng quê Việt.",
-        "detail": "Hình ảnh hai chú chó ta với tên gọi Tám Lạng và Nửa Cân do công nghệ trí tuệ nhân tạo (AI) tạo hình bất ngờ leo thẳng lên các thanh công cụ tìm kiếm tuần qua. Điểm khiến người xem thích thú là các thước phim tái hiện cuộc sống nông thôn vừa thân thương, vừa lồng ghép những màn tung hứng dí dỏm, biểu cảm sống động như thật. Hiện tượng này minh chứng cho làn sóng ứng dụng AI vào sáng tạo nội dung giải trí bản địa đang ngày càng chuyên nghiệp và dễ dàng chạm tới cảm xúc cộng đồng.",
-        "tag": "meme",
-        "tagLabel": "😂 MEME",
-        "source": "23/11·Kenh14.vn",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeG9ZRWlyZnFfbU04ZEc1ejJWbzNuWWNFdmM2LUg0VDVxU3VuelYxZ0ZKNmRVTkxwYkpQcjczWkJmOHVOTTR4RGtOWmp0OW12TVhhMkV1LXNiVnN1MzhYOFFJSkpBRlhXbWhFdkxIbWV0MHhVTy13N1oycDE2WXNDb2xxQjgySmVKRGpLSGlZc09IOHVyYi1pXzNpWjJfdUxVakRPWkxlbVhBSjZMeGtNek03QTNxZHJ6YXNKSmVsNFFUUQ?oc=5"
-      },
-      {
-        "title": "👗 Rủ nhau săn đồ sạp chú Sỹ thành điểm hẹn mua sắm hot",
-        "desc": "Một quầy quần áo bình dân bỗng chốc trở thành tụ điểm check-in và săn đồ quen thuộc của giới trẻ nhờ sức mạnh mạng xã hội.",
-        "detail": "Xuất phát từ những video ngắn chia sẻ trải nghiệm mua sắm mộc mạc và chân thành, sạp hàng bình dân của chú Sỹ đã biến thành hiện tượng mua sắm được lan truyền chóng mặt. Khách hàng trẻ không chỉ đến để lựa cho mình những bộ váy áo giá mềm mà còn vì sự thân thiện, ấm áp từ chủ sạp. Cơn sốt này tiếp tục cho thấy sức ảnh hưởng lớn của các nền tảng video ngắn trong việc vực dậy các mô hình kinh doanh truyền thống và tạo ra những điểm hẹn cộng đồng thú vị.",
-        "tag": "tiktok",
-        "tagLabel": "📱 TIKTOK",
-        "source": "26/11·Hoa học trò",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNnctMUhoQzUweUZfcWJKMHNKN09kRXZVV3JFODExZEhZbEJldUN4S0pUQUZJZXNQTzh3QU84SlhaT2xmZXRwQUVLMWUwdks0NFE5UEFYUjFLZmtSc29MeVpoMEdVRGduZTNsNlBUVkZ2OVQwMzJoMGQwMTE4VkE4ZVRYVE1uRzlLWmNUSlViRDVzd3YxOHJBYjN4Q0pNRi1JTW5JSk5Da2cxRmxiQzVDczlTVW03RlIwVjNLaXB0WlUzT2M?oc=5"
-      }
-    ],
-    "gaming": [
-      {
-        "title": "🔥 Hiệu ứng GTA 6 kích hoạt cơn sốt tải game GTA mobile cán mốc 2,3 triệu lượt",
-        "desc": "Sức nóng khủng khiếp từ GTA 6 đang lan tỏa mạnh mẽ sang mảng di động, kéo theo hàng loạt tựa game GTA cũ hồi sinh trên các kho ứng dụng.",
-        "detail": "Số liệu ghi nhận chỉ trong thời gian ngắn, các phiên bản GTA kinh điển trên nền tảng di động đã thu hút thêm 2,3 triệu lượt tải mới. Không ít game thủ trong lúc chờ đợi hoặc muốn trải nghiệm cảm giác hoài niệm đã tìm về những phần chơi quen thuộc. Đây là minh chứng rõ ràng cho sức mạnh thương hiệu khổng lồ của Rockstar Games đối với toàn bộ hệ sinh thái giải trí. Làn sóng này cũng góp phần thúc đẩy doanh thu bán lẻ và dịch vụ thuê bao di động tăng trưởng rõ rệt.",
-        "tag": "mobile",
-        "tagLabel": "📱 MOBILE",
-        "source": "28/11·Vietgame Asia",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOGZBTTd2QlBIY0hiM2gxNmQ4NTh4aHhSSHlONmcxMVYwR3dvYUQ4TEg3V2VmbmZWY1JRUlRuUWZkV3YyWGNtU0FudmFVTzdmVGZjRmdTZFFUV2tjMHFCRnlheDNkWmFTVGZRVjRaU3VTcFZFb2JJZWg1cTZLbkFlTERicjFFd05ldGVJ?oc=5"
-      },
-      {
-        "title": "🐉 Game hành động thần thoại Sơn Hải Kinh ấn định ngày phát hành trên Steam",
-        "desc": "Tựa game hành động đậm chất kỳ ảo vừa công bố lịch ra mắt chính thức trên PC, hiện đã cho phép game thủ tải bản demo chơi thử miễn phí.",
-        "detail": "Dự án lấy cảm hứng từ thế giới cổ thư huyền bí của phương Đông, tập trung vào lối chơi chặt chém nhịp độ cao cùng nền đồ họa sắc nét. Bản thử nghiệm mở sớm đã thu hút đông đảo sự chú ý từ cộng đồng đam mê thể loại hành động nhập vai trên Steam. Đội ngũ phát triển kỳ vọng sẽ mang đến một làn gió mới trong phân khúc game thần thoại giai đoạn cuối năm. Người chơi quan tâm có thể trực tiếp trải nghiệm phần mở đầu mà không tốn bất kỳ chi phí nào.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "28/11·GameK",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQaFRrdHpuaHFFN2RsS1RQakxlOS01a3JVdHBPd1UwbE9ucmxveTJ6Rl91WFk5SDJ0UGpaaEtVZ1JIcVBTSzRfOFRSTVBXaEszaDdhWTA3dDJZZ3gybTJsbEpJMXoyZ3VHelNzU0dlczRHbWRBdHQtYmtRT2JfajhWc2pzOURFbTI4TThSdTFMd3BSTVhoTFlVYjM3UWRkZFYwX2Y5b0h0M3I3d1VuYlRTUUV3Qk41YzBVQzRiSFFmMl8tSjJUNUZTM3h6ZzBXMHdPbXJta296eExFa1ZIRG0xQjBKVmltMFhIWEtVVUF2NA?oc=5"
-      },
-      {
-        "title": "🛡️ Án phạt cấm vĩnh viễn nguyên một team Liên Quân gây chấn động cộng đồng",
-        "desc": "Garena vừa ban hành lệnh trừng phạt mạnh tay chưa từng có đối với cả một đội tuyển do các vi phạm nghiêm trọng liên quan đến tính minh bạch thi đấu.",
-        "detail": "Quyết định xử phạt cấm tham gia vĩnh viễn khỏi toàn bộ hệ thống giải đấu chuyên nghiệp đã giáng đòn mạnh vào các hành vi tiêu cực trong làng thể thao điện tử. Ban tổ chức khẳng định không khoan nhượng trước bất kỳ toan tính gian lận hoặc dàn xếp kết quả nào nhằm giữ vững sân chơi công bằng. Vụ việc tạo nên làn sóng tranh luận gay gắt trong cộng đồng game thủ MOBA di động suốt những ngày qua. Đây cũng là hồi chuông cảnh tỉnh sâu sắc cho các tuyển thủ trẻ trước cám dỗ phi thể thao.",
-        "tag": "event",
-        "tagLabel": "🎪 EVENT",
-        "source": "27/11·GameK",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ1k1am9UeEQ2UlQ4QnlLZVJfeGhsUC1vd3V0a1h6UC05TVZwaXBESkxFbkNPSTFnZ2xXdHV3dndNLTExbTJkS2g2SFFLMWRjbDBDX1RYSjZWMWN4Wlo4ekpMZF9ENmtIUkF3SnJuWHpVTzFBWlpRZENhM2JmVnplejA1MG1hazRtbUtUd1RQc2pmNFFuUGJQR0pRNDI?oc=5"
-      },
-      {
-        "title": "🏆 Steam Awards 2026 chính thức mở bình chọn và kỷ niệm 10 năm với Hall of Fame",
-        "desc": "Giải thưởng thường niên uy tín của Valve đã mở cổng bình chọn cho game thủ toàn cầu, đồng thời giới thiệu hạng mục vinh danh huyền thoại đặc biệt.",
-        "detail": "Kỷ niệm một thập kỷ tổ chức, Steam Awards năm nay đánh dấu bước ngoặt khi lần đầu tiên ra mắt danh hiệu Hall of Fame dành cho các tác phẩm kinh điển. Game thủ có quyền đề cử và bỏ phiếu cho những trò chơi ấn tượng nhất trong năm trên hàng loạt hạng mục đa dạng. Sự kiện bình chọn diễn ra song song với đợt giảm giá quy mô lớn, tạo nên bầu không khí lễ hội sôi động khắp nền tảng. Kết quả chung cuộc sẽ phản ánh trực tiếp tiếng nói và sự ủng hộ của cộng đồng người chơi PC toàn cầu.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "25/11·Vietgame Asia",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0sxYUUyUnZlTU5zWUVTVGhIbHdtOXZkLTh0Tm14aUJzWGx3T0J4WWp4TFFtU2RWZzVlekNicy04dUhNRDRSYTNpMzR6ekZrV1JtQ2x2VUFqNFNoQnlMOHdGU3kzUmMtajZWLWtTNEt6QXd0MkpuWGM2TURmR2dQaWVFdkNrVVB2NXlGRFlyTXBDUGM?oc=5"
-      },
-      {
-        "title": "🦖 Monster Hunter Rise bất ngờ đổ bộ Netflix Games",
-        "desc": "Capcom bắt tay đưa siêu phẩm săn quái đình đám Monster Hunter Rise lên nền tảng di động qua dịch vụ thuê bao Netflix.",
-        "detail": "Người dùng có tài khoản Netflix giờ đây có thể trải nghiệm tựa game hành động đỉnh cao này ngay trên smartphone mà không phát sinh thêm chi phí. Đây là bước đi chiến lược mới của Capcom nhằm mở rộng tệp người chơi toàn cầu sau thành công rực rỡ trên console và PC. Việc tối ưu giao diện cảm ứng và hỗ trợ tay cầm rời hứa hẹn mang lại cảm giác săn quái mượt mà không thua kém bản gốc. Động thái này cũng khẳng định tham vọng bành trướng mảng game cao cấp của gã khổng lồ phát trực tuyến Netflix.",
-        "tag": "mobile",
-        "tagLabel": "📱 MOBILE",
-        "source": "25/11·games.gg",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSGdqLW5udXVybFAwR2RkN2VtbU0yQzlac1RMQThKQkFGVWYwUW9ZcTlsRTkzMlBaWEpCVTBZX1RLS01zbjVzOElrdEtxX3RuMUh6MVZoNmR3NUxNV0lsdW1OR1JqOUl6d0VMdHd6X0d1NlFWUG50TEJtRkNfMGZsUjRwdmQ3ZDdTbUxCX2c5NGd2QWxGVUtiYlduZTNqRUstQnNTTkw3UlpkcU0?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "🐺 The Wolf Among Us Remastered chuẩn bị cập bến Nintendo Switch",
-        "desc": "Tác phẩm trinh thám huyền thoại The Wolf Among Us bản Remastered chính thức ấn định ra mắt hệ máy Switch ngày 29/11.",
-        "detail": "Game thủ Bắc Mỹ sẽ là những người đầu tiên được chạm tay vào phiên bản nâng cấp đồ họa của cuộc phiêu lưu đen tối cùng thám tử Bigby Wolf. Bản port mới này được tinh chỉnh tối ưu hóa tốc độ khung hình và tương thích hoàn hảo cả chế độ cầm tay lẫn dock trên Switch. Tựa game tiếp tục giữ trọn vẹn phong cách truyện tranh noir kinh điển từ hãng Telltale cùng cốt truyện điều tra ly kỳ đầy ám ảnh. Việc tái xuất này cũng hâm nóng sự chờ đợi của cộng đồng trước thềm phần hai sắp hoàn thiện.",
-        "tag": "console",
-        "tagLabel": "🎮 CONSOLE",
-        "source": "25/11·games.gg",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNEtReU1xLXNuemUtX0d0WllrTlhLWVhCZTVVbVBNblBlUWZXNXgwTTdGQmptOVdJR05DRlNmNGdMTjZ4R240aGZsQ0ZJSEkxV2l1SW5zTnZDekp3R1loeHlFaGY5NF9JQ1dXQTZERlFWZzlzZEdIcUkybW5zeW9OcWYweWhUeUx4VkpvUzNmRWlSMmxHY2pfd2FvTmMtWDk2dHBvZmtYMFhRNnIzWVRCVXRwUnp3V21rZlZGSHQ0U3J3MkZubno4NTQtTVlNeThMRHc?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "⚔️ Dragon Nest: Tái Hiện Kinh Điển chính thức ra mắt Open Beta",
-        "desc": "Tượng đài MMORPG Dragon Nest tái xuất trên mobile với loạt quà tặng khởi động trị giá lên đến 160 triệu đồng cho game thủ.",
-        "detail": "Tựa game đưa người chơi trở lại thế giới Althea quen thuộc với nguyên vẹn phong cách chặt chém non-target đỉnh cao từng làm mưa làm gió một thời. Đồ họa và hiệu ứng kỹ năng đã được làm mới hoàn toàn trên nền tảng di động nhưng vẫn giữ đúng linh hồn của bản gốc. Nhà phát hành tung chuỗi sự kiện Open Beta hoành tráng để hỗ trợ người chơi mới leo cấp và săn trang bị quý. Đây là cơ hội tuyệt vời để thế hệ game thủ kỳ cựu tìm lại ký ức một thời cùng bạn bè lập tổ đội săn rồng.",
-        "tag": "mobile",
-        "tagLabel": "📱 MOBILE",
-        "source": "26/11·Xemgame.com",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWGFCdU5ubXNfSkJSV3hxdmJoRTZId1c4TG1XUUJLSGtXWGpFVHJoUVQ1QmZ1MDY4NW11Y3JZTkQzM2tYeGEyS0wzZVVXbk1MLWFNU0tPTXQta084N3I5U1lwa0xkLWVDa05hclNOUktUdk56Z3p4SlhKb3B5dU5US2ZjVnE1cm5SbGd3LW9vQTQxcHN2bEtNXzdCVWxxOGVwWEQ1ek1PSmg?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "🥊 Melty Blood: Type Lumina lần đầu tiên hỗ trợ tính năng cross-play",
-        "desc": "Tựa game đối kháng 2D anime đình đám Melty Blood: Type Lumina vừa chính thức kích hoạt cross-play liên nền tảng.",
-        "detail": "Cộng đồng người chơi giữa PC, PlayStation, Xbox và Nintendo Switch giờ đây đã có thể trực tiếp giao lưu so tài trong cùng một hệ thống xếp hạng. Nâng cấp này giải quyết triệt để tình trạng phân mảnh cộng đồng bấy lâu, giúp rút ngắn đáng kể thời gian tìm trận. Đi kèm bản cập nhật là cơ chế rollback netcode được tối ưu thêm nhằm đảm bảo độ trễ thấp nhất trong các pha combo chuẩn xác. Bước tiến mới thổi làn gió mạnh mẽ giúp duy trì giải đấu và kết nối cộng đồng fighting game trên toàn thế giới.",
-        "tag": "console",
-        "tagLabel": "🎮 CONSOLE",
-        "source": "25/11·games.gg",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ1V2QzVzUk1LVmp6SmR1RHJMRkw4eXg5WWl5X2lVVHh1elpFOUFpa3NMd3BGVW1UUFh0eU5ZNU9fQ0RCQ1ZxVXZkSDVoNktwdDRpb0xJNUxTamxQck9hUTJwRDV1akV1WG5RU2E4eFU5ODByRWZvd21OZks2WmF1LTZ0NjVhUXhCdndSWDNsYkZpZUlhWHVOM2hFTm5SRzZELWVURl9rV3oxbG43LXRRSlo0Z1lPRG9DUXhmRjZzRHNqaGRZdHZ5cGw0V2FQZw?oc=5",
-        "addedEvening": true
-      }
-    ],
-    "lifestyle": [
-      {
-        "title": "🌿 Trải nghiệm tour chữa lành bằng y học cổ truyền tại TP HCM",
-        "desc": "Bệnh viện Y học cổ truyền TP HCM dành riêng một tòa nhà để du khách bấm huyệt, sao tẩm thảo dược và thưởng thức ẩm thực dưỡng sinh.",
-        "detail": "Mô hình kết hợp du lịch y tế độc đáo này giúp du khách tìm hiểu sâu về các bài thuốc dân gian, sâm Việt cũng như trải nghiệm cấy chỉ, bấm huyệt thư giãn. Không gian còn phục vụ các món ăn Nam Bộ được cá nhân hóa theo thể trạng từng người, kết hợp thưởng thức đờn ca tài tử. Đây là hướng đi mới mẻ cho xu hướng wellness nội đô, phù hợp cho những ai muốn xả stress dịp cuối tuần.",
-        "tag": "wellness",
-        "tagLabel": "🧘 WELLNESS",
-        "source": "28/11/2026·VnExpress",
-        "url": "https://vnexpress.net/du-lich-chua-lanh-bang-y-hoc-co-truyen-5149679.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/27/screenshot-at-1795768914-9321-1795768935.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=qAJ0HQYtoNyCRK8mn0sAHA"
-      },
-      {
-        "title": "🥩 Bỏ ngay thói quen ngâm thịt trực tiếp vào nước để rã đông",
-        "desc": "Thói quen ngâm thẳng thịt đông lạnh vào chậu nước hoặc xối nước nóng khiến vi khuẩn bùng phát và làm hao hụt dưỡng chất.",
-        "detail": "Khi tiếp xúc trực tiếp với nước, lớp ngoài của miếng thịt nhanh chóng ấm lên tạo môi trường lý tưởng cho vi khuẩn sinh sôi ồ ạt, trong khi phần lõi vẫn đóng băng. Nước cũng hòa tan và cuốn trôi các protein cùng khoáng chất hòa tan, khiến thớ thịt bị khô xác và mất vị ngọt tự nhiên khi nấu. Cách an toàn nhất là chuyển thịt xuống ngăn mát tủ lạnh từ đêm hôm trước hoặc bọc kín trong túi zip trước khi ngâm nước lạnh.",
-        "tag": "food",
-        "tagLabel": "🍜 FOOD",
-        "source": "28/11/2026·VnExpress",
-        "url": "https://vnexpress.net/co-nen-ngam-thit-truc-tiep-vao-nuoc-de-ra-dong-5149615.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/27/wm1-wm1-screenshot-at-1795760485-3365-1795760561.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=AiAjjc1cYuQGtev4b7j1lQ"
-      },
-      {
-        "title": "🏔️ Khám phá Gimmelwald - Ngôi làng cổ Thụy Sĩ không có vết bánh ô tô",
-        "desc": "Nằm cheo leo ở độ cao 1.300 m giữa dãy Alps, ngôi làng chỉ khoảng 100 dân này hoàn toàn cô lập với xe cơ giới và chỉ đến được bằng cáp treo.",
-        "detail": "Gimmelwald gìn giữ gần như nguyên vẹn nếp sống từ nhiều thế kỷ trước nhờ quy định cấm đường bộ dẫn lên làng nhằm bảo tồn cảnh quan tự nhiên. Du khách muốn ghé thăm buộc phải đi cáp treo hoặc đi bộ đường dài qua các triền núi xanh mướt. Đây là điểm đến lý tưởng cho những ai theo đuổi xu hướng du lịch chậm, muốn tách biệt hoàn toàn khỏi nhịp sống số và khói bụi đô thị.",
-        "tag": "travel",
-        "tagLabel": "✈️ TRAVEL",
-        "source": "28/11/2026·VnExpress",
-        "url": "https://vnexpress.net/ngoi-lang-co-khach-tham-quan-tiep-can-bang-cap-treo-5149633.html",
-        "image": "https://vcdn1-dulich.vnecdn.net/2026/11/27/67a3ee583275bdf2d0bf16f1-steil-4641-1285-1795764632.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=CAALCeIb-bf9nGTcz3AE8w"
-      },
-      {
-        "title": "🚶 Đi bộ mỗi ngày - Liều thuốc tự nhiên bảo vệ xương khớp tuổi trung niên",
-        "desc": "Duy trì thói quen đi bộ đều đặn giúp tăng cường mật độ khoáng của xương và bôi trơn các khớp hiệu quả.",
-        "detail": "Vận động với cường độ vừa phải như đi bộ tạo áp lực cơ học nhẹ nhàng kích thích tế bào tạo xương hoạt động, ngăn ngừa loãng xương sớm. Chuyển động nhịp nhàng này cũng kích thích tiết dịch khớp, giảm ma sát sụn và tăng cường sức bền cho các nhóm cơ hỗ trợ quanh đầu gối và hông. Người trung niên nên duy trì từ 30-45 phút mỗi ngày với giày đế êm để đạt hiệu quả tối ưu mà không gây quá tải khớp.",
-        "tag": "health",
-        "tagLabel": "💪 HEALTH",
-        "source": "28/11/2026·VnExpress",
-        "url": "https://vnexpress.net/loi-ich-cua-di-bo-voi-xuong-khop-5148753.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/25/dsc01408-jpg-1795592691-6894-1795592707.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZYzrk2RNdgICnnCQdJGefQ"
-      },
-      {
-        "title": "☕ 7 nguyên tắc uống cà phê giúp tăng tuổi thọ",
-        "desc": "Thói quen uống 2-3 tách cà phê đen mỗi ngày trước 14h mang lại nhiều lợi ích tim mạch và kéo dài tuổi thọ rõ rệt.",
-        "detail": "Để phát huy tối đa công dụng của caffeine, các chuyên gia khuyên tổng lượng nạp vào không vượt quá 300 mg mỗi ngày. Việc cắt giảm đường, sữa đặc hay kem béo công nghiệp giúp tránh nguy cơ kháng insulin và tích tụ mỡ nội tạng. Khung giờ trước 14h là lý tưởng để cơ thể đào thải kịp thời, không gây rối loạn nhịp sinh học hay mất ngủ ban đêm. Bạn nên chọn cà phê nguyên chất pha phin hoặc espresso thay vì các dòng hòa tan nhiều phụ gia.",
-        "tag": "health",
-        "tagLabel": "💪 HEALTH",
-        "source": "28/11·VnExpress",
-        "url": "https://vnexpress.net/7-meo-uong-ca-phe-giup-ban-song-tho-5149622.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/27/wm1-wm1-screenshot-at-1795761938-9131-1795762027.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Pz18L8e25c1T85iUnE_JRA",
-        "addedEvening": true
-      },
-      {
-        "title": "🥢 Ẩm thực Việt lọt top 10 nền ẩm thực ngon nhất thế giới",
-        "desc": "Việt Nam cùng Thái Lan và Malaysia là ba đại diện Đông Nam Á được tạp chí Anh Wanderlust vinh danh nhờ sự cân bằng hương vị.",
-        "detail": "Bảng xếp hạng đánh giá cao cách ẩm thực Việt Nam kết hợp hài hòa thảo mộc tươi, gia vị thanh nhẹ và nước dùng ninh công phu. Các món ăn đường phố như phở, bánh mì, bún chả không chỉ hấp dẫn về hương vị mà còn giữ được độ tươi mát, ít ngấy mỡ. Sự công nhận này tiếp tục khẳng định vị thế của du lịch ẩm thực nội địa trên bản đồ quốc tế. Du khách quốc tế ngày càng ưu tiên trải nghiệm văn hóa bản địa qua các quán ăn truyền thống ven đường.",
-        "tag": "food",
-        "tagLabel": "🍜 FOOD",
-        "source": "28/11·VnExpress",
-        "url": "https://vnexpress.net/10-quoc-gia-co-nen-am-thuc-ngon-nhat-the-gioi-5149493.html",
-        "image": "https://vcdn1-dulich.vnecdn.net/2026/11/27/wm1-9_1795334336-1795748970-1795748994.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=6B4ruIZERx0TlbX0g2yoUw",
-        "addedEvening": true
-      },
-      {
-        "title": "🫚 Mẹo dùng củ gừng tự nhiên trị ho và giữ ấm họng",
-        "desc": "Gừng tươi ngậm lát mỏng, nướng giã nhuyễn hay pha trà ấm là bài thuốc dân gian lành tính làm dịu nhanh cơn đau rát họng.",
-        "detail": "Hợp chất gingerol trong gừng có hoạt tính kháng viêm và kháng khuẩn tự nhiên, hỗ trợ làm tan đờm ứ đọng ở đường hô hấp. Khi thời tiết giao mùa chuyển lạnh, một cốc trà gừng ấm kết hợp chút mật ong trước khi ra ngoài giúp giữ thân nhiệt ổn định. Bạn cũng có thể nướng xém vỏ củ gừng rồi ngâm nước muối loãng súc họng để giảm kích ứng thanh quản. Lưu ý người có tiền sử đau dạ dày nặng hoặc chuẩn bị phẫu thuật không nên dùng gừng quá đậm đặc.",
-        "tag": "wellness",
-        "tagLabel": "🧘 WELLNESS",
-        "source": "28/11·VnExpress",
-        "url": "https://vnexpress.net/cach-dung-gung-lam-diu-ho-va-dau-hong-hieu-qua-5149716.html",
-        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/11/27/buoc-1795771518-2950-1795771567.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=BvuFfOomF-brj1iM9psh3Q",
-        "addedEvening": true
-      },
-      {
-        "title": "🗺️ Khám phá phố Song Wat - Điểm hẹn mới lạ tại Bangkok",
-        "desc": "Khu phố cổ Song Wat dọc bờ sông Chao Phraya đang trở thành điểm check-in nghệ thuật và cà phê thủ công hút khách giới trẻ.",
-        "detail": "Nằm sát khu Chinatown sầm uất, Song Wat giữ nét kiến trúc shophouse cổ kính đan xen các phòng tranh độc lập và quán cà phê phong cách retro. Nơi đây từng là trục giao thương sầm uất đầu thế kỷ 20, nay được cải tạo thành không gian sáng tạo đầy sức sống nhưng không xô bồ. Du khách có thể dễ dàng đi bộ dạo quanh, thưởng thức món tráng miệng truyền thống và ngắm các bức bích họa tường rực rỡ. Đây là lựa chọn thú vị cho những ai muốn khám phá Bangkok ở một góc nhìn thư thả và hoài niệm hơn.",
-        "tag": "travel",
-        "tagLabel": "✈️ TRAVEL",
-        "source": "28/11·VnExpress",
-        "url": "https://vnexpress.net/an-choi-o-con-pho-thu-vi-nhat-the-gioi-5147072.html",
-        "image": "https://vcdn1-dulich.vnecdn.net/2026/11/20/1795163178269-ac7ade999e86f7ae-9057-2635-1795163898.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TjfdcbPNguV9veko9OwaNA",
-        "addedEvening": true
-      }
-    ],
-    "vietnam": [],
-    "tech": [
-      {
-        "title": "🤖 ChatGPT trên Android sắp biến thành trợ lý ảo toàn năng",
-        "desc": "OpenAI đang thử nghiệm cấp quyền cho ChatGPT can thiệp trực tiếp vào Android để gọi điện thoại, gửi tin nhắn và đọc nội dung hiển thị trên màn hình.",
-        "detail": "Bản phân tích mã nguồn ứng dụng Android mới nhất cho thấy OpenAI muốn biến chatbot thành trợ lý điều khiển thiết bị thực thụ thay vì chỉ trả lời văn bản. Tính năng này cho phép AI 'nhìn' ngữ cảnh đang mở trên màn hình để hỗ trợ tác vụ ngay tức thì mà không cần copy paste thủ công. Với người dùng bận rộn, bước tiến này sẽ giải phóng đáng kể thao tác lặt vặt hàng ngày trên smartphone.",
-        "tag": "ai",
-        "tagLabel": "🤖 AI",
-        "source": "28/11·Tinh tế",
-        "url": "https://tinhte.vn/thread/openai-thu-nghiem-de-chatgpt-tren-android-goi-dien-nhan-tin-va-xem-man-hinh.4196455/"
-      },
-      {
-        "title": "📱 Khủng hoảng chip nhớ đè nặng Android, Apple chiếm 57% thị phần Mỹ",
-        "desc": "Thị trường smartphone Mỹ quý III/2026 giảm 9% lượng máy xuất xưởng, nhưng Apple vẫn giữ vững đỉnh bảng nhờ phân khúc cao cấp ít bị tổn thương.",
-        "detail": "Báo cáo mới nhất từ Counterpoint Research ghi nhận tình trạng thiếu hụt và tăng giá chip nhớ đang bóp nghẹt biên lợi nhuận của các dòng máy Android giá rẻ đến tầm trung. Ngược lại, người tiêu dùng có xu hướng dồn tiền mua thiết bị cao cấp dùng lâu dài, giúp 'nhà Táo' mở rộng thị phần áp đảo tại quê nhà. Điều này dự báo mặt bằng giá smartphone phổ thông năm tới sẽ còn biến động mạnh.",
-        "tag": "review",
-        "tagLabel": "⭐ REVIEW",
-        "source": "28/11·Tinh tế",
-        "url": "https://tinhte.vn/thread/apple-chiem-57-thi-phan-smartphone-my-khi-khung-hoang-chip-nho-bop-android-gia-re.4196465/"
-      },
-      {
-        "title": "🚀 Microsoft lý giải nguyên nhân trì hoãn ra mắt Windows 12",
-        "desc": "Đại diện phụ trách Windows khẳng định hãng vẫn còn nhiều việc phải hoàn thiện trên Windows 11 trước khi tính đến thế hệ hệ điều hành kế tiếp.",
-        "detail": "Thay vì vội vã tung ra một bản Windows hoàn toàn mới, Microsoft chọn tập trung vá lỗi, tối ưu hiệu năng nền tảng và tích hợp sâu các tiện ích AI Copilot vào phiên bản hiện tại. Quyết định này giúp các doanh nghiệp và người dùng văn phòng tránh được chu kỳ nâng cấp phần cứng tốn kém quá sớm. Đây là tin vui cho những ai mong muốn sự ổn định thay vì phải làm quen lại giao diện từ đầu.",
-        "tag": "launch",
-        "tagLabel": "🚀 LAUNCH",
-        "source": "28/11·GenK",
-        "url": "https://genk.vn/microsoft-len-tieng-ve-ly-do-chua-co-windows-12-165261128162311676.chn",
-        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/11/28/avatar1795857742558-1795857742819191805429.jpg"
-      }
-    ],
-    "finance": [],
-    "sports": [],
-    "gamedev": [
-      {
-        "title": "🕹️ htdt/godogen",
-        "name": "htdt/godogen",
-        "url": "https://github.com/htdt/godogen",
-        "stars": "7.4K+",
-        "desc": "Bộ kỹ năng chuyên dụng cho Claude Code, Codex và Antigravity giúp tạo game hoàn chỉnh trên các engine dựng hình 3D/2D phổ biến.",
-        "detail": "Dự án cung cấp bộ skill tối ưu cho các coding agent tương tác trực tiếp với engine như Babylon.js, Bevy và Godot. Tool hỗ trợ sinh logic màn chơi, gắn vật lý và render asset mượt mà từ prompt tự nhiên. Cực kỳ thích hợp cho lập trình viên muốn thử nghiệm phong cách dev game bằng AI agent tự hành.",
-        "reason": "Repo hot nhất mảng Claude Code cho game dev hiện nay, giúp rút ngắn thời gian dựng prototype từ vài ngày xuống vài giờ.",
-        "tag": "claude",
-        "tagLabel": "🤖 CLAUDE",
-        "source": "⭐ 7.4K+ · GitHub"
-      },
-      {
-        "title": "🕹️ nexu-io/opengame",
-        "name": "nexu-io/opengame",
-        "url": "https://github.com/nexu-io/opengame",
-        "stars": "2.6K+",
-        "desc": "Nền tảng Super Game Agent biến hơn 20 agent như Claude Code, Codex hay DeepSeek thành một studio làm game hoàn chỉnh.",
-        "detail": "Hệ thống đi kèm hơn 100 template game viral có sẵn để phối lại (remix) và phát hành nhanh chóng. Hỗ trợ kết nối song song nhiều agent với từng vai trò riêng biệt từ lập trình gameplay đến cân bằng thông số. Lựa chọn tuyệt vời cho các team nhỏ hoặc solo dev muốn tối ưu năng suất làm game web và casual.",
-        "reason": "Giải pháp toàn diện biến Claude Code và DeepSeek thành một pipeline sản xuất game khép kín, đang tăng sao chóng mặt.",
-        "tag": "claude",
-        "tagLabel": "🤖 CLAUDE",
-        "source": "⭐ 2.6K+ · GitHub"
-      },
-      {
-        "title": "🕹️ EL4CTEO/blender-skills",
-        "name": "EL4CTEO/blender-skills",
-        "url": "https://github.com/EL4CTEO/blender-skills",
-        "stars": "3.0K+",
-        "desc": "Workflow Blender 5.3 chuyên nghiệp được đóng gói thành Agent Skill cho Claude Code, Codex và Cursor.",
-        "detail": "Tập hợp các script Python tự động hóa toàn bộ pipeline 3D từ tạo model, trải UV, nướng texture PBR đến gắn xương (rigging) và xuất file. Tương thích sâu với API của Blender 5.3 thông qua lệnh gọi từ Claude hoặc Cursor. Cực kỳ hữu ích cho technical artist và indie dev cần chuẩn hóa tài nguyên 3D nhanh gọn.",
-        "reason": "Cầu nối hoàn hảo giữa Claude Code và Blender 5.3, giải quyết nút thắt cổ chai lớn nhất trong khâu sản xuất asset 3D.",
-        "tag": "claude",
-        "tagLabel": "🤖 CLAUDE",
-        "source": "⭐ 3.0K+ · GitHub"
-      },
-      {
-        "title": "🕹️ youichi-uda/godot-mcp-pro",
-        "name": "youichi-uda/godot-mcp-pro",
-        "url": "https://github.com/youichi-uda/godot-mcp-pro",
-        "stars": "651",
-        "desc": "Máy chủ MCP mạnh mẽ bổ sung 162 công cụ điều khiển Godot 4 chuyên sâu dành cho Claude và Cursor.",
-        "detail": "Hỗ trợ can thiệp sâu vào Scene, Animation, hệ thống vật lý 3D, Particle, Shader và giả lập thao tác input ngay trong runtime. Tích hợp sẵn tính năng phân tích hiệu năng và viết unit test tự động bằng GDScript. Phù hợp cho các studio đang chuyển dịch sang Godot 4 muốn dùng Claude để điều khiển editor.",
-        "reason": "Hệ thống MCP cho Godot 4 toàn diện nhất hiện tại với 162 tool bao quát từ khâu dựng hình đến kiểm thử logic.",
-        "tag": "mcp",
-        "tagLabel": "🔌 MCP",
-        "source": "⭐ 651 · GitHub"
-      },
-      {
-        "title": "🕹️ danielwh2/sprite-stacking",
-        "name": "danielwh2/sprite-stacking",
-        "url": "https://github.com/danielwh2/sprite-stacking",
-        "stars": "1.1K+",
-        "desc": "Skill cho Claude Code giúp biến 4 góc nhìn pixel art 2D thành mô hình giả 3D có thể xoay tự do trong game.",
-        "detail": "Kỹ thuật xếp lớp sprite (sprite stacking) được tự động hóa hoàn toàn thông qua Claude Code, Codex và Cursor. Giúp tạo hiệu ứng chiều sâu bắt mắt cho các game retro góc nhìn top-down mà không cần tạo model 3D thật. Phù hợp cho các họa sĩ pixel art và dev game indie muốn làm game đồ họa phong cách 2.5D độc đáo.",
-        "reason": "Giải pháp cực nhẹ và sáng tạo để tạo asset giả 3D từ ảnh pixel art đơn giản bằng trợ lý code Claude.",
-        "tag": "asset",
-        "tagLabel": "🎨 ASSET",
-        "source": "⭐ 1.1K+ · GitHub"
-      }
-    ],
     "eveningDone": true,
     "eveningNotified": true
   }
