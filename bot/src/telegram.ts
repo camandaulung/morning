@@ -75,32 +75,6 @@ function splitByLines(text: string, maxLen: number): string[] {
   return chunks;
 }
 
-export function sendPhoto(token: string, chatId: number | string, photoUrl: string, caption = '') {
-  return call(token, 'sendPhoto', { chat_id: chatId, photo: photoUrl, caption, parse_mode: 'HTML' });
-}
-
-// gpt-image-1 only returns b64_json (no URL) — Telegram's JSON sendPhoto only
-// accepts an HTTP URL or file_id, so b64 images must go through multipart
-// upload instead.
-export async function sendPhotoBlob(
-  token: string, chatId: number | string, bytes: Uint8Array, caption = '', mimeType = 'image/png',
-): Promise<unknown> {
-  try {
-    const form = new FormData();
-    form.append('chat_id', String(chatId));
-    form.append('caption', caption);
-    form.append('parse_mode', 'HTML');
-    form.append('photo', new Blob([bytes], { type: mimeType }), 'image.png');
-    const r = await fetchWithTimeout(`${API}${token}/sendPhoto`, { method: 'POST', body: form }, TG_TIMEOUT_MS);
-    const j = await r.json() as TgResp;
-    if (!j.ok) console.error('[tg] sendPhoto(blob) fail:', j.description);
-    return j.ok ? (j.result ?? null) : null;
-  } catch (e) {
-    console.error('[tg] sendPhoto(blob) fetch error:', e);
-    return null;
-  }
-}
-
 export async function getWebhookUrl(token: string): Promise<string | null> {
   const info = await call<{ url: string }>(token, 'getWebhookInfo', {});
   return info ? info.url : null;

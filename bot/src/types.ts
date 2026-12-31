@@ -7,7 +7,6 @@ export interface Env {
   // Public vars (wrangler.toml [vars])
   BOT_USERNAME: string;
   SITE_BASE_URL: string;
-  OPENAI_IMAGE_MODEL: string;
   OPENAI_STT_MODEL: string;
 
   // Secrets (wrangler secret put NAME) — repo is public, so anything

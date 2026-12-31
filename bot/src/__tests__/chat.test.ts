@@ -72,6 +72,17 @@ describe('chat goes to Claude Code', () => {
     await say(111, 111, { photo: [size('small'), size('big')] });
     expect(run()).toMatchObject({ photo: 'big', chat_id: '111' });
   });
+  it('/img is a chat request, with the photo it points at', async () => {
+    const { say, run } = setup();
+    await say(-5, 111, { text: '/img thêm nón', reply_to_message: msg('', { photo: [{ file_id: 'p', file_unique_id: 'p', width: 1, height: 1 }] }) });
+    expect(run()).toMatchObject({ question: 'Vẽ ảnh: thêm nón', photo: 'p', user_id: '111' });
+  });
+  it.each([['/help', 'Caman'], ['/img', 'Cú pháp'], ['/model', 'Opus 5.6'], ['/xyz', '/xyz']])('%s is answered by the Worker itself', async (text, part) => {
+    const { say, run, calls } = setup();
+    await say(111, 111, { text });
+    expect(calls.find(c => c.url.includes('sendMessage'))?.body.text).toContain(part);
+    expect(run()).toBeUndefined();
+  });
   it('sees the message the user points at', async () => {
     const { say, run } = setup();
     await say(-5, 111, { text: `@${BOT}`, reply_to_message: msg('https://x.vn/bai') });
@@ -104,6 +115,13 @@ describe('/chat-reply', () => {
     await reply({ chat_id: '111', question: 'chuyện riêng', reply: 'dạ' });
     await say(-5, 111, { text: 'cá ơi kể tiếp' });
     expect(run().prompt).not.toContain('chuyện riêng');
+  });
+  it.each([['222', true], ['999', false]])('an edit asked by user %s starts edit.yml: %s', async (user_id, starts) => {
+    const { reply, calls } = setup();
+    await reply({ chat_id: '-5', user_id, question: 'đổi màu', reply: 'dạ', edit: 'đổi màu nút sang xanh' });
+    const edit = calls.find(c => c.url.includes('edit.yml'));
+    expect(!!edit).toBe(starts);
+    if (starts) expect(edit?.body.inputs).toMatchObject({ action: 'edit', request: 'đổi màu nút sang xanh', chat_id: '-5' });
   });
   it('needs the secret', async () => {
     const { reply, calls } = setup();

@@ -8,6 +8,7 @@ import { retrieveContext, formatContextForPrompt, digestOverview } from '../rag'
 import { loadDigest } from '../digest';
 import { startRun } from '../dispatch';
 import { currentModel } from '../edit-model';
+import { cmdEdit } from '../repo-edit';
 
 const PREFETCH_TOP_K = 10;
 const PHOTO_PROMPT = 'Mô tả ngắn gọn ảnh này. Nếu ảnh có chữ, trích lại phần quan trọng.';
@@ -15,7 +16,7 @@ const PHOTO_PROMPT = 'Mô tả ngắn gọn ảnh này. Nếu ảnh có chữ, t
 const MAX_HISTORY_MSG = 1500;
 const MAX_CONTEXT = 12000;
 
-export interface ChatReply { chat_id: string; message_id?: string; question: string; reply: string }
+export interface ChatReply { chat_id: string; user_id?: string; message_id?: string; question: string; reply: string; edit?: string | null }
 
 function historyText(history: Msg[]): string {
   return history.map(m => `${m.role === 'user' ? 'Người dùng' : 'Caman'}: ${m.text.slice(0, MAX_HISTORY_MSG)}`).join('\n\n');
@@ -44,7 +45,8 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
   ].filter(Boolean).join('\n\n');
 
   const error = await startRun(env, 'chat.yml', {
-    prompt, question, photo, chat_id: String(chatId), message_id: String(msg.message_id), model: m.model, effort: m.effort,
+    prompt, question, photo, chat_id: String(chatId), user_id: String(msg.from?.id ?? ''),
+    message_id: String(msg.message_id), model: m.model, effort: m.effort,
   });
   if (error) await sendLongMessage(token, chatId, error);
   // The answer takes about a minute: show at once that the message was seen.
@@ -55,5 +57,12 @@ export async function deliverReply(env: Env, r: ChatReply): Promise<void> {
   const opts = Number(r.message_id)
     ? { reply_parameters: { message_id: Number(r.message_id), allow_sending_without_reply: true } } : {};
   await sendLongMessage(env.TELEGRAM_BOT_TOKEN, r.chat_id, r.reply, opts);
-  await appendHistory(env.STATE, r.chat_id, r.question, r.reply);
+  let said = r.reply;
+  if (r.edit) {
+    // Same path and same permission check as /sua: a draft branch, live only after /duyet.
+    const note = await cmdEdit(env, Number(r.chat_id), Number(r.user_id), r.edit);
+    await sendLongMessage(env.TELEGRAM_BOT_TOKEN, r.chat_id, note);
+    said += `\n[Đã gửi yêu cầu sửa: ${r.edit}]`;
+  }
+  await appendHistory(env.STATE, r.chat_id, r.question, said);
 }

@@ -2,7 +2,6 @@
 import type { Env, DigestData, DigestItem } from './types';
 import { esc } from './telegram';
 import { clearHistory } from './memory';
-import { openaiImage } from './llm/openai';
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -57,7 +56,8 @@ Chat với em ở đây là Claude Code trả lời, mất khoảng 1 phút. Tro
 Có thể gửi:
 • Voice message → em transcribe rồi trả lời
 • Link → em đọc và tóm tắt
-• Ảnh, có thể kèm câu hỏi
+• Ảnh kèm câu hỏi, hoặc nhờ em chế ảnh đó
+• "Sửa web giúp..." → em làm bản nháp, anh/chị /duyet mới lên
 
 Xem web: ${env.SITE_BASE_URL}`;
 }
@@ -136,15 +136,6 @@ export function cmdMonth(data: DigestData): string {
     lines.push('');
   }
   return lines.join('\n');
-}
-
-// ── /img <prompt> — OpenAI image ─────────────────────────────────────────────
-
-export async function cmdImg(env: Env, prompt: string): Promise<{ imageUrl?: string; imageBytes?: Uint8Array; error?: string }> {
-  if (!prompt.trim()) return { error: 'Cú pháp: /img mô tả ảnh muốn sinh' };
-  const result = await openaiImage(env.OPENAI_API_KEY, env.OPENAI_IMAGE_MODEL, prompt);
-  if (result.url || result.bytes) return { imageUrl: result.url, imageBytes: result.bytes };
-  return { error: `😅 Sinh ảnh thất bại: ${result.error || 'không rõ nguyên nhân'}` };
 }
 
 // ── /clear ───────────────────────────────────────────────────────────────────

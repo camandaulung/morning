@@ -55,7 +55,7 @@ Hệ thống bản tin tự động hàng ngày (Morning Digest) + chatbot Teleg
 ### 2. **Chatbot "Caman"** (Cloudflare Worker + TypeScript)
 - **Repo**: `bot/` folder — chi tiết xem `bot/README.md`.
 - **Commands**: `/start` `/help` `/digest` `/topic` `/week` `/month` `/deep` (GPT-4o) `/img` (image gen) `/clear` + voice (STT) + URL summarize.
-- **LLM**: Claude Code trên GitHub Actions (chat, ảnh, link; `chat.yml`), gpt-image-1 (`/img`), whisper-1 (voice).
+- **LLM**: Claude Code trên GitHub Actions (chat, ảnh, link; `chat.yml`), gpt-image-2.6-flare (vẽ, chế ảnh), whisper-1 (voice).
 - **State**: Cloudflare KV — memory 6 turns (TTL 30 min), rate-limit 60 msg/giờ.
 - **Private**: whitelist 2 chat IDs (Anh + Anh Lê).
 

@@ -1,43 +1,9 @@
-// OpenAI wrapper: whisper (voice), image gen
+// OpenAI wrapper: whisper (voice)
 import { fetchWithTimeout } from '../http';
-import { base64ToBytes } from '../binary';
 
-const IMAGE_URL  = 'https://api.openai.com/v1/images/generations';
 const AUDIO_URL  = 'https://api.openai.com/v1/audio/transcriptions';
 
-const IMAGE_TIMEOUT_MS = 30000; // image gen is slower than chat
 const AUDIO_TIMEOUT_MS = 20000;
-
-interface ImageResp {
-  data?: ({ url?: string; b64_json?: string })[];
-  error?: { message: string };
-}
-
-// error carries the OpenAI failure reason so the caller can surface it
-// (private bot → owners want to see why, not a generic message).
-export interface ImageResult { url?: string; bytes?: Uint8Array; error?: string; }
-
-// dall-e-3 returns a url; gpt-image-1 returns b64_json only — decode to raw
-// bytes so the caller can upload via multipart sendPhoto (data URIs unsupported).
-export async function openaiImage(apiKey: string, model: string, prompt: string): Promise<ImageResult> {
-  try {
-    const r = await fetchWithTimeout(IMAGE_URL, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
-      body: JSON.stringify({ model, prompt, n: 1, size: '1024x1024' }),
-    }, IMAGE_TIMEOUT_MS);
-    const j = await r.json() as ImageResp;
-    if (j.error) { console.error('[openai image]', j.error.message); return { error: j.error.message }; }
-    const d = j.data?.[0];
-    if (d?.url) return { url: d.url };
-    if (d?.b64_json) return { bytes: base64ToBytes(d.b64_json) };
-    return { error: 'OpenAI trả về rỗng (không có url/b64)' };
-  } catch (e) {
-    console.error('[openai image] fetch error:', e);
-    const isAbort = e instanceof Error && e.name === 'AbortError';
-    return { error: isAbort ? 'timeout (>30s)' : (e instanceof Error ? e.message : String(e)) };
-  }
-}
 
 interface WhisperResp { text?: string; error?: { message: string }; }
 

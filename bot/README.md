@@ -14,14 +14,14 @@ Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 | `/topic <name>` | Filter 7 days by topic | — |
 | `/week` | Latest weekly card | — |
 | `/month` | Latest monthly card | — |
-| `/img <prompt>` | Image gen (returns URL; code also handles base64 for gpt-image-1) | OpenAI dall-e-3 |
+| `/img <prompt>` | Same chat: draw a picture | Claude Code + gpt-image-2.6-flare (`.github/chat_image.py`) |
 | `/sua <request>` | Edit this repo on a side branch (`edit.yml`) | Claude Code, owner's plan |
 | `/duyet <code>` | Test and merge that branch into `main` | — |
 | `/model [name] [effort]` | Show or set the Claude model chat and `/sua` use, shared by both users (KV `edit_model`, default Opus 5.6 medium) | — |
 | `/nhantin` | Morning and evening digests and cron alerts go to this group; in a private chat: back to private messages | — |
 | `/clear` | Wipe history | — |
 | Voice message | STT → chat | OpenAI whisper-1 |
-| Photo | Same chat; caption becomes the question | Claude Code |
+| Photo | Same chat; caption is the question, or how to change the photo | Claude Code |
 | Bare URL | Same chat: read + summarize | Claude Code |
 
 Rate limit: 60 msg/hour/user (KV counter).
@@ -172,6 +172,10 @@ with `bot/chat-prompt.md`; the workflow posts the answer to `POST /chat-reply` (
 `TELEGRAM_WEBHOOK_SECRET`), and the Worker sends it and stores the history. Messages and answers
 never go into the public logs. Usage counts against the owner's Claude plan.
 
+Claude answers with `.github/chat-schema.json`: `reply`, plus `image` when a picture is wanted
+(drawn by a later step, paid by `OPENAI_API_KEY`) and `edit` when a change to this repo is
+wanted (the Worker then does what `/sua` does; only `/duyet` makes it live).
+
 In a group the bot answers a whitelisted user only for: a command, an @mention, a reply to one
 of its messages, "caman" / "cá mặn" anywhere, or "cá" as the first word / "cá ơi"
 (`src/addressed.ts`). Voice messages in a group are only transcribed when they reply to the bot.
@@ -252,8 +256,7 @@ bot/
     ├── cron-runner.ts        # scheduled() body: dispatch + 22h watchdog + Telegram alert to owner
     ├── dispatch.ts           # planDispatch() (weekly/monthly by VN date) + dispatchWorkflow() → issues[]; startRun() for chat and /sua
     ├── http.ts              # fetchWithTimeout / fetchJson — used by every external call
-    ├── binary.ts             # base64 → bytes
-    ├── telegram.ts          # Telegram API wrapper (sendMessage/sendLongMessage/sendPhotoBlob)
+    ├── telegram.ts          # Telegram API wrapper (sendMessage/sendLongMessage)
     ├── digest.ts            # fetch cards/weekly/monthly from GH Pages
     ├── rag.ts               # RAG: extract top-k relevant items
     ├── memory.ts            # KV history + rate limit
@@ -263,5 +266,5 @@ bot/
     │   ├── command-router.ts    # slash command dispatch table, loads digest once
     │   └── chat-handler.ts      # context + history → chat.yml, and /chat-reply back
     └── llm/
-        └── openai.ts      # OpenAI image + whisper
+        └── openai.ts      # whisper
 ```

@@ -1,13 +1,14 @@
 // Slash command dispatch table — loads digest at most once per command (M3)
 import type { Env, DigestData } from '../types';
 import type { TgMessage } from '../telegram-types';
-import { sendLongMessage, sendPhoto, sendPhotoBlob, esc } from '../telegram';
+import { sendLongMessage, esc } from '../telegram';
 import { loadDigest } from '../digest';
 import {
   cmdStart, cmdHelp, cmdDigest, cmdTopic, cmdWeek, cmdMonth,
-  cmdImg, cmdClear,
+  cmdClear,
 } from '../commands';
 import { cmdDigestHere } from '../digest-chat';
+import { handleChat } from './chat-handler';
 import { cmdModel } from '../edit-model';
 import { cmdEdit, cmdMerge } from '../repo-edit';
 
@@ -26,7 +27,6 @@ export async function routeCommand(
   const data: DigestData | null = DIGEST_COMMANDS.has(cmd) ? await loadDigest(env.SITE_BASE_URL) : null;
 
   let reply: string | null = null;
-  let photo: { imageUrl?: string; imageBytes?: Uint8Array; error?: string } | null = null;
 
   switch (cmd) {
     case '/start': reply = cmdStart(env); break;
@@ -36,7 +36,10 @@ export async function routeCommand(
     case '/topic':  reply = cmdTopic(data as DigestData, arg); break;
     case '/week':   reply = cmdWeek(data as DigestData); break;
     case '/month':  reply = cmdMonth(data as DigestData); break;
-    case '/img':    photo = await cmdImg(env, arg); break;
+    case '/img':
+      if (arg) { await handleChat(msg, `Vẽ ảnh: ${arg}`, env, token); return; }
+      reply = 'Cú pháp: /img mô tả ảnh. Muốn chế ảnh có sẵn: gửi ảnh kèm lời nhờ, hoặc trả lời tấm ảnh đó.';
+      break;
     case '/sua':    reply = await cmdEdit(env, chatId, userId, trimmedText.slice(rawCmd.length)); break;
     case '/nhantin': reply = await cmdDigestHere(env, chatId, userId); break;
     case '/model':  reply = await cmdModel(env, userId, arg); break;
@@ -45,13 +48,7 @@ export async function routeCommand(
       reply = `❓ Không nhận diện lệnh <code>${esc(cmd)}</code>. Gõ /help để xem menu.`;
   }
 
-  if (photo?.imageBytes) {
-    await sendPhotoBlob(token, chatId, photo.imageBytes, `🎨 <i>${esc(arg)}</i>`);
-  } else if (photo?.imageUrl) {
-    await sendPhoto(token, chatId, photo.imageUrl, `🎨 <i>${esc(arg)}</i>`);
-  } else if (photo?.error) {
-    await sendLongMessage(token, chatId, photo.error);
-  } else if (reply) {
+  if (reply) {
     await sendLongMessage(token, chatId, reply);
   }
 }

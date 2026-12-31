@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "reply": { "type": "string", "description": "Câu trả lời gửi vào Telegram, định dạng HTML của Telegram" },
+    "image": {
+      "type": "object",
+      "description": "Chỉ có khi người dùng nhờ vẽ hoặc chế ảnh",
+      "properties": {
+        "prompt": { "type": "string", "description": "Mô tả ảnh cho model vẽ, tiếng Anh, chữ trong ảnh giữ nguyên tiếng Việt trong ngoặc kép" },
+        "use_photo": { "type": "boolean", "description": "true: sửa trên ảnh gửi kèm; false: vẽ mới" }
+      },
+      "required": ["prompt", "use_photo"],
+      "additionalProperties": false
+    },
+    "edit": { "type": "string", "description": "Chỉ có khi người dùng nhờ sửa web, bot hay bản tin: yêu cầu đầy đủ cho Claude Code" }
+  },
+  "required": ["reply"],
+  "additionalProperties": false
+}

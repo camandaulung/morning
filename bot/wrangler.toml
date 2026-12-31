@@ -18,7 +18,6 @@ id = "REPLACE_WITH_KV_NAMESPACE_ID"
 [vars]
 BOT_USERNAME       = "ambitionvegetabot"
 SITE_BASE_URL      = "https://camandaulung.github.io/morning"
-OPENAI_IMAGE_MODEL = "dall-e-3"
 OPENAI_STT_MODEL   = "whisper-1"
 GH_REPO            = "camandaulung/morning"
 WORKER_URL         = "https://caman-bot.minhducdl87.workers.dev"

@@ -19,6 +19,9 @@ name: Chat from Telegram
       chat_id:
         type: string
         required: true
+      user_id:
+        type: string
+        default: ''
       message_id:
         type: string
         default: ''
@@ -38,7 +41,7 @@ permissions:
 jobs:
   chat:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v5
         with:
@@ -56,6 +59,7 @@ jobs:
           curl -fsS -m 30 -o photo.jpg "$api/file/bot$TELEGRAM_BOT_TOKEN/$path"
       # Read-only tools: no shell, no edits, and no secret here besides Claude's own token.
       - name: Answer
+        id: answer
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           MODEL: ${{ github.event.inputs.model }}
@@ -70,26 +74,34 @@ jobs:
             timeout 8m claude -p --model "$MODEL" --effort "$EFFORT" --restricted \
               --tools "$TOOLS" --allowedTools "$TOOLS" --permission-prompts none \
               --strict-mcp-config --disable-slash-commands --no-session-persistence --max-budget-usd 5 \
-              --system-prompt-file bot/chat-prompt.md --output-format json > "$out" 2> /dev/null || true
-          if ! jq -e '.is_error == false and (.result | length > 0)' "$out" > /dev/null 2>&1; then
+              --system-prompt-file bot/chat-prompt.md --output-format json \
+              --json-schema "$(cat .github/chat-schema.json)" > "$out" 2> /dev/null || true
+          if ! jq -e '.is_error == false and (.structured_output.reply | length > 0)' "$out" > /dev/null 2>&1; then
             jq -r '(.result // "Claude Code dừng giữa chừng.")[0:300]' "$out" > "$RUNNER_TEMP/why.txt" 2> /dev/null || true
             exit 1
           fi
+          jq -r '"image=\(.structured_output.image != null)"' "$out" >> "$GITHUB_OUTPUT"
           jq -r '"\(.num_turns) turns, \(.duration_ms / 1000 | floor)s"' "$out"
-      # The Worker sends it (HTML, long messages) and keeps the chat history.
+      # The Worker sends it (HTML, long messages), keeps the chat history and starts an edit.
       - name: Reply
         env:
           SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
         run: |
           jq -n --slurpfile event "$GITHUB_EVENT_PATH" --slurpfile out "$RUNNER_TEMP/result.json" \
-            '($event[0].inputs | {chat_id, message_id, question}) + {reply: $out[0].result}' |
+            '($event[0].inputs | {chat_id, user_id, message_id, question}) + ($out[0].structured_output | {reply, edit})' |
             curl -fsS -m 60 -o /dev/null -w 'worker: %{http_code}\n' -H 'content-type: application/json' \
               -H "X-Telegram-Bot-Api-Secret-Token: $SECRET" --data-binary @- \
               https://caman-bot.minhducdl87.workers.dev/chat-reply
+      - name: Draw
+        if: steps.answer.outputs.image == 'true'
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 .github/chat_image.py "$GITHUB_EVENT_PATH" "$RUNNER_TEMP/result.json" photo.jpg "$RUNNER_TEMP/why.txt"
       - name: Say it failed
         if: failure()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
-          { echo "😅 Em chưa trả lời được, anh/chị thử lại sau nhé."; cat "$RUNNER_TEMP/why.txt" 2> /dev/null || true; } |
+          { echo "😅 Em chưa làm xong, anh/chị thử lại sau nhé."; cat "$RUNNER_TEMP/why.txt" 2> /dev/null || true; } |
             bash .github/edit-notify.sh
