@@ -1,5 +1,284 @@
 [
   {
+    "date": "2027-01-01",
+    "dayLabel": "Thứ Sáu",
+    "dateLabel": "01/01/2027",
+    "vietnam": [
+      {
+        "title": "🚦 Hà Nội dùng camera AI phạt xe vi phạm vùng phát thải thấp",
+        "desc": "Từ năm mới, Hà Nội bắt đầu ứng dụng camera AI tại các cửa ngõ vùng phát thải thấp để nhận dạng biển số và ghi hình phương tiện vi phạm.",
+        "detail": "Hệ thống camera thông minh sẽ tự động đối chiếu dữ liệu đăng kiểm, cấp phép ra vào của ô tô xe máy để phát hiện các xe không đủ điều kiện lưu thông vào nội đô. Giải pháp này nhằm hiện thực hóa mục tiêu giảm thiểu ô nhiễm không khí, ép các phương tiện cũ kỹ phải dần rời khỏi khu vực trung tâm. Người đi làm tại Thủ đô cần sớm cập nhật quy định để tránh những khoản phạt nguội bất ngờ khi qua các cửa ngõ này.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "01/01/2027·VnExpress",
+        "url": "https://vnexpress.net/ha-noi-se-dung-camera-ai-phat-hien-xe-vi-pham-vung-phat-thai-thap-5162219.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2027/01/01/233a2500-1798746280-9439-1798746296.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=j-1dYUzWjrEsmi3TMI6-GQ"
+      },
+      {
+        "title": "💸 Hàng loạt thay đổi về thuế và phí có hiệu lực từ hôm nay",
+        "desc": "Nhiều mặt hàng trở lại mức thuế VAT 10%, trong khi rượu bia, thuốc lá và nước ngọt có đường chính thức chịu thêm thuế tiêu thụ đặc biệt.",
+        "detail": "Bước sang tháng 1/2027, các chính sách tài chính mới bắt đầu chi phối mạnh mẽ đến túi tiền của người dân và doanh nghiệp. Ưu đãi giảm thuế VAT trước đó đã khép lại, đẩy nhiều nhóm hàng thiết yếu quay về mốc 10%. Bên cạnh đó, các mặt hàng không khuyến khích tiêu dùng như rượu, bia, thuốc lá và nước ngọt có dịch vụ chứa đường đều bị siết chặt sắc thuế mới. Đây là lúc các hộ gia đình cần cân đối lại chi tiêu sinh hoạt khi áp lực giá cả đầu năm đang nhích lên.",
+        "tag": "tax",
+        "tagLabel": "💸 THUẾ",
+        "source": "01/01/2027·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/tu-hom-nay-1-1-2027-hang-loat-chinh-sach-thue-thay-doi-nguoi-dan-can-biet-100261231215233774.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/mua-sam-tet-le-thanh-17713294155371559974530-0-0-668-1069-crop-17987283235921093922509.jpg"
+      },
+      {
+        "title": "📜 Thêm hai ngày nghỉ phép và quyền lợi mới cho người lao động",
+        "desc": "Năm 2027 mở màn với chính sách tăng thêm hai ngày nghỉ hưởng nguyên lương và cơ chế bảo vệ trực tiếp cho người lao động.",
+        "detail": "Luật sửa đổi được Quốc hội thông qua tháng 11/2026 bổ sung hai ngày nghỉ lễ hưởng nguyên lương là 27/7 và 24/11, nâng tổng số lên 13 ngày mỗi năm, áp dụng từ 1/3/2027. Người đi làm ngày lễ được trả ít nhất 300% lương, chưa kể lương ngày lễ. Người lao động có hợp đồng còn được trực tiếp báo tai nạn lao động cho cơ quan nhà nước hoặc công đoàn. Ngoài ra, từ 1/2 đến hết năm 2027, mức đóng của doanh nghiệp vào quỹ tai nạn lao động, bệnh nghề nghiệp giảm từ 0,5% xuống 0,3%.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "01/01/2027·VnExpress",
+        "url": "https://vnexpress.net/chinh-sach-moi-tac-dong-truc-tiep-den-lao-dong-nam-2027-5161746.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/11JPG-1798601546-5850-1798601672.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=eyXaam7znWPehjsXSYWalQ"
+      }
+    ],
+    "finance": [
+      {
+        "title": "📈 VinaCapital dự báo VN-Index tăng 10-13% trong năm 2027",
+        "desc": "Quỹ đầu tư lớn kỳ vọng thị trường chứng khoán Việt Nam năm nay sẽ tăng trưởng tương ứng với đà hồi phục lợi nhuận doanh nghiệp.",
+        "detail": "Sau một năm 2026 đầy thử thách và biến động mạnh, giới phân tích từ VinaCapital đưa ra góc nhìn lạc quan hơn cho chu kỳ đầu tư mới. Với nền tảng định giá đã về mức hấp dẫn sau nhịp điều chỉnh sâu, VN-Index được kỳ vọng bứt phá trong biên độ 10-13%. Dòng tiền của nhà đầu tư cá nhân có xu hướng thận trọng hơn nhưng dòng vốn tổ chức vẫn âm thầm tìm kiếm các cổ phiếu có nền tảng cơ bản vững chắc. Đây là thời điểm thích hợp để tái cơ cấu danh mục dài hạn thay vì lướt sóng ngắn hạn.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "01/01/2027·CafeF",
+        "url": "https://cafef.vn/du-bao-bat-ngo-ve-chung-khoan-188270101062044792.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798759165724-17987591659472089454986.webp"
+      },
+      {
+        "title": "🪙 Giá vàng thế giới khép lại năm cũ ở mốc 3.576 USD/ounce",
+        "desc": "Kim loại quý bất ngờ vọt tăng 50 USD trong phiên cuối năm trước khi bước sang năm giao dịch mới nhiều thách thức.",
+        "detail": "Lúc 0h30 ngày 1/1/2027, giá vàng thế giới ở mức 3.576 USD/ounce, tương đương khoảng 113 triệu đồng/lượng, thấp hơn chừng 37% so với đỉnh hồi cuối tháng 1/2026. Năm 2026 là năm vàng giảm mạnh nhất kể từ 2013, trong bối cảnh USD tăng hơn 8,8% và Fed giữ quan điểm cứng rắn. Thị trường đặt cược khoảng 85% khả năng Fed tăng lãi suất trong tháng 1/2027. Trong nước, vàng miếng SJC chốt ngày 31/12 ở giá bán 133,1 triệu đồng/lượng.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "01/01/2027·Tuổi Trẻ",
+        "url": "https://tuoitre.vn/gia-vang-the-gioi-tang-50-usd-ounce-truoc-khi-ket-thuc-nam-2026-100270101010043988.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/vang-5-8-1-17987395522051568122434-0-0-838-1340-crop-17987395589922083503649.jpg"
+      },
+      {
+        "title": "₿ Việt Nam chính thức áp dụng biểu mẫu báo cáo tài sản mã hóa",
+        "desc": "Động thái quản lý mới liên quan trực tiếp đến số dư và giao dịch crypto của nhà đầu tư chính thức có hiệu lực từ hôm nay.",
+        "detail": "Nghị định 447/2026/NĐ-CP, hiệu lực từ 1/1/2027, đưa tài sản mã hóa vào thống kê cán cân thanh toán quốc tế và trạng thái đầu tư quốc tế. Biểu 3.21 theo dõi số dư đầu kỳ, giá trị mua, bán, biến động khác và số dư cuối kỳ, tính bằng triệu đồng. Bộ Tài chính báo cáo Ngân hàng Nhà nước hàng quý, trong 45 ngày sau kỳ báo cáo; nhà đầu tư cá nhân không phải tự nộp. Trước đó, ngày 24/12/2026, sàn SCEX trở thành đơn vị đầu tiên được cấp phép thí điểm.",
+        "tag": "crypto",
+        "tagLabel": "₿ CRYPTO",
+        "source": "01/01/2027·CafeF",
+        "url": "https://cafef.vn/tu-hom-nay-1-1-viet-nam-ap-dung-quy-dinh-moi-ve-tai-san-ma-hoa-lien-quan-truc-tiep-den-so-du-va-giao-dich-cua-nha-dau-tu-188261231235034004.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/31/avatar1798735806770-17987358073202051832680.jpg"
+      }
+    ],
+    "tech": [
+      {
+        "title": "🤖 Samsung ra mắt kính thông minh tích hợp AI nặng chỉ 41g",
+        "desc": "Mẫu kính AI mang tên Intelligent Eyewear chính thức ra mắt toàn cầu tại CES 2027 với thiết kế nhẹ hơn tới 13 lần so với các thế hệ kính thực tế hỗn hợp cũ.",
+        "detail": "Theo Seoul Economic Daily, Samsung đã bán Intelligent Eyewear tại Hàn Quốc và Mỹ từ ngày 10/12/2026, và sẽ giới thiệu ra toàn cầu ở CES 2027, khai mạc ngày 6/1 tại Las Vegas. Kính giá 650.000-700.000 won, pin dùng 9 giờ mỗi lần sạc, bộ nhớ 64GB, có 30 thiết kế nhờ hợp tác với Gentle Monster và Warby Parker. Để so sánh, kính thực tế hỗn hợp Galaxy XR công bố tại CES 2026 nặng tới 545g. Hãng cũng đang phát triển phiên bản kế tiếp có màn hình.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "01/01/2027·Tinh Tế",
+        "url": "https://tinhte.vn/thread/ces27-kinh-ai-nhe-hon-13-lan-samsung-dua-mau-41g-ra-toan-cau.4205704/"
+      },
+      {
+        "title": "⚠️ Cảnh báo mã độc tinh vi nhắm vào người dùng iPhone tại Việt Nam",
+        "desc": "Chiến dịch tấn công mạng toàn cầu đang lợi dụng các trang web giải trí lậu để cài mã độc cuỗm sạch mật khẩu và ví tiền số trên iPhone.",
+        "detail": "Giới bảo mật vừa phát đi cảnh báo đỏ khi phát hiện mã độc ngụy trang dưới các biểu tượng thương hiệu lớn âm thầm xâm nhập thiết bị Apple. Kẻ gian đã khai thác các lỗ hổng từ hơn 100 trang web xem phim và đọc sách trực tuyến để tiêm mã độc vào hàng nghìn máy tại hơn 90 quốc gia, bao gồm cả Việt Nam. Người dùng tuyệt đối không nhấp vào các liên kết lạ, tránh cấp quyền truy cập trình duyệt đáng ngờ và bật ngay các tính năng bảo mật nâng cao. Việc bảo vệ tài khoản cá nhân và ví điện tử trên điện thoại cần được đặt lên hàng đầu.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "01/01/2027·GenK",
+        "url": "https://genk.vn/bao-dong-do-cho-nguoi-dung-iphone-tai-viet-nam-ma-doc-nup-bong-logo-nike-va-facebook-dang-am-tham-cuom-sach-mat-khau-lan-vi-tien-so-165270101085010854.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2027/1/1/avatar1798768079982-17987680803481803591310.jpg"
+      },
+      {
+        "title": "📉 Giá RAM DDR5 và chip NAND Flash bất ngờ quay đầu giảm sâu",
+        "desc": "Thị trường linh kiện máy tính ghi nhận nhịp hạ nhiệt đáng chú ý khi giá RAM giảm gần 10% và bộ nhớ flash rớt hơn 20%.",
+        "detail": "Sau chuỗi ngày dài tăng giá phi mã do tình trạng thiếu hụt chip nhớ toàn cầu phục vụ cho hạ tầng AI, thị trường phần cứng cuối cùng cũng có tín hiệu tích cực. Giá hợp đồng của linh kiện DDR5 và ổ cứng thể rắn đã bắt đầu hạ nhiệt, giúp giảm bớt gánh nặng tài chính cho những ai đang có nhu cầu ráp máy mới hoặc nâng cấp góc làm việc. Đây là thời điểm hợp lý để dân văn phòng và game thủ cân nhắc sắm sửa dàn PC cấu hình cao mà không lo bị đội chi phí quá nhiều.",
+        "tag": "deal",
+        "tagLabel": "💸 DEAL",
+        "source": "01/01/2027·Tinh Tế",
+        "url": "https://tinhte.vn/thread/gia-ram-ddr5-bat-ngo-giam-gan-10-nand-flash-giam-hon-20-sau-thoi-gian-dai-tang-gia.4205761/"
+      }
+    ],
+    "trending": [
+      {
+        "title": "📸 Trend 'AI đi xem thời trang' gây bão",
+        "desc": "Trào lưu sử dụng AI ghép ảnh bản thân ngồi hàng ghế đầu tại các fashion show quốc tế đang rầm rộ khắp mạng xã hội.",
+        "detail": "Trào lưu mang tên AI Fashion Show lấy cảm hứng từ đoạn fancam Lisa (BLACKPINK) nháy mắt trước ống kính tại một sự kiện của Bvlgari năm 2024. Người chơi tìm mẫu CapCut qua TikTok, tải lên ảnh rõ mặt, đủ sáng, rồi chờ ứng dụng dựng video. NSƯT Thanh Hiền, Hoa hậu Quế Anh, Á hậu Thảo Nhi Lê và Doãn Hải My đều đã tham gia. Người dùng được khuyến nghị đọc kỹ chính sách quyền riêng tư và xin phép trước khi dùng ảnh của người khác.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "30/12/2026·Phụ nữ Mới",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdXdvQXJKSVdNQUJXRVkxM1BoUFRoNGg4UnJJUFV5NW1oRHJ1T25ualpqM1ROZFB6LVZ0SzlNOHByZGhSWk9GMjBrSWpKSEJZMFdpRUt3TlQ3NW9NWjRTTGxmWDJ5bVVyNWZUUk5tZUN2ZGt6NkdSTnJXX0V0eTJrTjlFbHFVWjgyWWl0Z2pCWDM5WHVLZDBKZnA5SjUyeHVXbS03Ml9oTWNMTWZvcEo3LWhScEFjaXZiVHFoSnUwdGpWcVdGdjJLWk01STBQVzduZ0x3?oc=5"
+      },
+      {
+        "title": "🧹 Người trẻ ở lại dọn rác xuyên đêm giao thừa",
+        "desc": "Hành động đẹp của các bạn trẻ tại TP.HCM nhặt rác dọn sạch phố xá ngay sau khi sự kiện countdown kết thúc nhận mưa lời khen.",
+        "detail": "Đêm giao thừa, tình nguyện viên Hội Yêu Rác ở lại thu gom rác tại công viên bến Bạch Đằng, công viên văn hóa Đầm Sen và công viên bờ sông Thủ Thiêm, những nơi đông người xem pháo hoa, nghe nhạc. Đại diện hội là chị Lê Thị Thiên Lý, nhóm đã duy trì việc làm này qua nhiều năm. Người tham gia được phát bao tay, dụng cụ gắp và được dặn dè chừng mảnh thủy tinh, kim tiêm. Nguyễn Quốc Thái, một tình nguyện viên, cho biết số bao chuẩn bị không đủ so với lượng rác.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "01/01/2027·Báo Thanh Niên",
+        "url": "https://thanhnien.vn/rac-ngap-cong-vien-sau-giao-thua-nguoi-tre-tphcm-tinh-nguyen-o-lai-don-dep-xuyen-dem-185270101030151697.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/31/tnw-17987450370382001956839656466291278796845423189085f759cdf02268a9cba929be33adc87408-17987468472152026634159-40-0-838-1276-crop-179874726405689494858.jpg"
+      },
+      {
+        "title": "🔔 Hệ thống cảnh báo liên gia giá rẻ tại TP.HCM",
+        "desc": "Mô hình bộ cảnh báo PCCC liên gia sáng tạo giúp giảm chi phí từ 90 triệu xuống 9 triệu đồng đang thu hút chú ý.",
+        "detail": "Tối 30/12, khu phố 30, phường An Phú Đông ra mắt hệ thống do Đoàn Thanh niên phường phát triển, theo ý tưởng của Bí thư Đoàn Nguyễn Đức Vinh. Khi một hộ kích hoạt, tín hiệu báo cháy hoặc sự cố an ninh được phát chung cho cả hẻm, không cần lắp chuông từng nhà hay kéo dây dọc hẻm, và có thể điều khiển qua điện thoại. Chi phí cho 30 hộ chỉ khoảng 9 triệu đồng. Đã có thêm 3 khu dân cư đặt hàng.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "31/12/2026·Báo Thanh Niên",
+        "url": "https://thanhnien.vn/doc-dao-he-thong-canh-bao-lien-gia-o-tphcm-mot-lan-kich-hoat-ca-hem-nhan-tin-hieu-185261230102136107.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/30/tnw-dsc06589-17986429583011034360299-0-201-1440-2505-crop-17986434509671811424743.jpg"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "🏥 4 cơ sở bệnh viện lớn ở vùng xa TP.HCM đồng loạt vận hành",
+        "desc": "Các cơ sở mới tại Côn Đảo, Phú Mỹ, Bà Rịa và Hồ Tràm đi vào hoạt động từ đầu năm 2027 giúp nâng cao chất lượng y tế vùng xa.",
+        "detail": "Bước sang năm 2027, ngành y tế TP.HCM đón tin vui khi 4 cơ sở mới của các bệnh viện lớn (Nhân dân 115, Nhân dân Gia Định, Phạm Ngọc Thạch và Đa khoa khu vực Thủ Đức) đồng loạt vận hành tại Côn Đảo, Phú Mỹ, Bà Rịa và Hồ Tràm. Điều này giúp người dân vùng xa và khu vực lân cận tiếp cận dịch vụ khám chữa bệnh chuyên sâu chất lượng cao mà không cần di chuyển xa vào trung tâm. Đồng thời, từ năm 2027, người từ đủ 75 tuổi cũng được ưu tiên trong khám chữa bệnh BHYT.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "01/01/2027·VnExpress",
+        "url": "https://vnexpress.net/4-co-so-benh-vien-lon-o-vung-xa-tp-hcm-dong-loat-van-hanh-dau-nam-2027-5162527.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/02e93d13bd60b00-c4d3c2222f7c-1-3214-8661-1798764380.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=WyduaqD8yLRXtbe0-TvDcg"
+      },
+      {
+        "title": "✈️ 5 điểm đến du lịch mở màn ấn tượng cho năm 2027",
+        "desc": "Băng tuyết Hokkaido, cao nguyên đá Hà Giang mùa hoa đào hay Phú Quốc nắng ráo là gợi ý hàng đầu cho chuyến đi đầu năm.",
+        "detail": "Kỳ nghỉ đầu năm mới luôn là thời điểm lý tưởng để nạp lại năng lượng sau một năm bận rộn. Các travel blogger Việt gợi ý 5 tọa độ trải nghiệm hấp dẫn nhất hiện tại bao gồm: ngắm mùa hoa đào nở rực rỡ tại cao nguyên đá Hà Giang, tận hưởng nắng ấm biển xanh tại Phú Quốc hay trải nghiệm tuyết phủ trắng xóa ở Hokkaido (Nhật Bản). Chuyến đi đầu năm không chỉ mang lại cảm giác tươi mới mà còn là dịp ghi lại những khoảnh khắc đáng nhớ cùng gia đình.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "01/01/2027·VnExpress",
+        "url": "https://vnexpress.net/5-diem-den-travel-blogger-viet-goi-y-khoi-hanh-dau-nam-2027-5161872.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/31/geminigeneratedimage99f20b23eb-2800-6831-1798707711.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=WUByECWQtqHO45JPkrx7RQ"
+      },
+      {
+        "title": "🔋 Quy định mới về mang pin máy ảnh và drone lên máy bay từ 2027",
+        "desc": "Từ 1/1/2027, hành khách được mang tối đa 18 viên pin rời chuẩn IATA, lưu ý kiểm tra chính sách riêng của từng hãng hàng không.",
+        "detail": "Từ 1/1/2027, theo quy định của IATA, mỗi khách được mang tối đa 18 viên pin rời loại không quá 100 Wh, giảm từ 20 viên, tính gộp pin máy ảnh, drone và pin khô. Pin trên 100 đến 160 Wh chỉ được mang 2 viên và phải được hãng chấp thuận, loại trên 160 Wh không được mang theo hành lý. Riêng Vietnam Airlines, theo thông tin tra cứu ngày 30/12, giới hạn 10 viên loại không quá 100 Wh. Pin rời phải để trong hành lý xách tay và che kín cực để tránh chập mạch.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "31/12/2026·VnExpress",
+        "url": "https://vnexpress.net/mang-pin-may-anh-drone-len-may-bay-the-nao-tu-1-1-2027-5161999.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/31/pin-drone-len-may-bay-17986347-4907-7570-1798650346.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=TbeSc6bljguLzWIW3n_wVw"
+      }
+    ],
+    "sports": [
+      {
+        "title": "✍️ Arsenal trói chân 'thần đồng' Max Dowman ngày tròn 17 tuổi",
+        "desc": "Pháo thủ chính thức trao bản hợp đồng chuyên nghiệp đầu tiên cho sao trẻ Max Dowman ngay trong ngày sinh nhật thứ 17.",
+        "detail": "Vào đúng ngày cuối năm 31/12, CLB Arsenal đã tặng quà sinh nhật tuyệt vời cho tiền vệ trẻ Max Dowman bằng một hợp đồng chuyên nghiệp dài hạn ngay khi anh tròn 17 tuổi. Dowman được đánh giá là một trong những tài năng trẻ triển vọng nhất của bóng đá Anh hiện tại. Động thái giữ chân kịp thời này giúp Pháo thủ bảo vệ viên ngọc quý trước sự dòm ngó từ các ông lớn châu Âu, trái ngược với cảnh Man Utd vừa mất tài năng 16 tuổi JJ Gabriel vào tay Real Madrid.",
+        "tag": "transfer",
+        "tagLabel": "🔄 CHUYỂN NHƯỢNG",
+        "source": "01/01/2027·VnExpress",
+        "url": "https://vnexpress.net/man-utd-mat-than-dong-vao-tay-real-arsenal-giu-chan-dowman-5162528.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2027/01/01/pmufm4yel5lvjeb24rqukvwml4-179-2928-9598-1798763809.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=pqzc-2AFZg94qPfVj3VvVw"
+      },
+      {
+        "title": "⚽ Tiền đạo Việt kiều Pháp khao khát cống hiến cho tuyển Việt Nam",
+        "desc": "Chân sút Aymeric Faurand-Tournaire của CLB Hà Nội bày tỏ niềm tự hào và ước mơ được khoác áo đội tuyển quốc gia Việt Nam.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "01/01/2027·Báo Tuổi Trẻ",
+        "url": "https://tuoitre.vn/cau-thu-viet-kieu-phap-cua-clb-ha-noi-khao-khat-thi-dau-cho-tuyen-viet-nam-100270101073231052.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/aymeric-1-17987634123131303584727-0-0-1600-2560-crop-17987634481881651820407.jpg",
+        "detail": "Aymeric Faurand-Tournaire sinh năm 2004 tại Pháp, có bố là người Việt được một gia đình Pháp nhận nuôi từ năm 1972. Trả lời Foot Mercato ngày 30/12, cầu thủ chạy cánh từng chơi ở Ligue 2 cho biết muốn gắn bó lâu dài với V-League và hướng tới suất lên tuyển. Sau lượt đi, anh có 4 bàn và 4 kiến tạo. CLB Hà Nội hiện được 24 điểm sau 13 trận, đứng trong top 4 và kém hai đội dẫn đầu 6 điểm."
+      },
+      {
+        "title": "📝 Hàng loạt siêu sao chính thức thành cầu thủ tự do từ ngày 1/1/2027",
+        "desc": "Ronaldo, De Bruyne, Van Dijk và Alisson có thể tự do đàm phán với CLB mới khi hợp đồng sắp đáo hạn vào mùa hè.",
+        "tag": "transfer",
+        "tagLabel": "🔄 CHUYỂN NHƯỢNG",
+        "source": "01/01/2027·VnExpress",
+        "url": "https://vnexpress.net/10-ngoi-sao-tro-thanh-cau-thu-tu-do-he-2027-5162375.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/31/Thumb-5x3-1798731593.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=-bw6CgiOGvs9G2ZUB3duEA",
+        "detail": "Những cầu thủ còn dưới 6 tháng hợp đồng được đàm phán với đội khác mà không cần CLB chủ quản cho phép, rồi ra đi miễn phí vào hè 2027. Ronaldo, sinh năm 1985, còn thiếu 8 bàn để chạm mốc 1.000 và vẫn để ngỏ khả năng gia hạn với Al Nassr thêm một năm. Tại Liverpool, Alisson đang thương lượng hợp đồng mới, còn Van Dijk được liên hệ với AC Milan. Danh sách đáng chú ý còn có Rudiger, Lisandro Martinez, Mitoma và Mateta."
+      }
+    ],
+    "gaming": [
+      {
+        "title": "🎁 PAYDAY 3",
+        "desc": "Epic Games Store tặng miễn phí game bắn súng cướp ngân hàng PAYDAY 3 trên PC. Nhận xong là giữ vĩnh viễn trong thư viện, hạn đến 7/1/2027.",
+        "detail": "Đợt tặng bắt đầu ngày 31/12/2026 và kết thúc lúc 11h sáng 7/1 theo giờ miền Đông Mỹ. Game phát hành năm 2023, cho phép 1-4 người phối hợp thực hiện các phi vụ tại New York. Đây là món quà khép lại chuỗi dịp lễ mà Epic đã tặng 15 game từ đầu tháng 12. PAYDAY 3 chưa đạt độ phổ biến như phần 2, trong khi Starbreeze dự định tiếp tục ra nội dung mới suốt năm 2027.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "31/12·ComicBook",
+        "url": "https://comicbook.com/gaming/news/epic-games-store-free-game-december-31-2026-payday-3/"
+      },
+      {
+        "title": "🔥 Arknights: Endfield 2.0",
+        "desc": "Bản cập nhật lớn The Pallid's End cập bến ngày 7/1/2027 với vùng đất mới Gypsosia và chế độ chiến đấu giới hạn Shattered Protocol. Người chơi đăng ký trước có thể nhận tổng cộng 2.000 Oroberyl.",
+        "detail": "Gypsosia đi kèm chương III của cốt truyện chính, còn người mới chỉ cần xong Chapter I Process I là được mở sớm khu vực này. Warfarin 6 sao lên banner từ 7/1 đến 28/1, sau đó đến lượt Namtch. Bản 2.0 cũng thêm Story Mode giúp đánh lại kẻ địch mạnh dễ thở hơn và tối ưu ray tracing trên PC. Trang đăng ký trước đóng lúc 20h UTC ngày 6/1, tức 3h sáng 7/1 giờ Việt Nam.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "31/12·Gaming Route",
+        "url": "https://gamingroute.com/arknights-endfield-2-0-release-date/"
+      },
+      {
+        "title": "🕵️ Thick as Thieves",
+        "desc": "Game lén lút Thick as Thieves, dự án đã bị hủy gắn với tên tuổi Warren Spector, được mở mã nguồn. Cộng đồng giờ có thể tự tay nối dài sự sống cho game.",
+        "detail": "OtherSide Entertainment đưa mã nguồn lên GitHub sau khi gỡ các tài nguyên của bên thứ ba, nên bản công khai thiếu một số phần so với bản trên Steam. Người đã sở hữu game vẫn chơi được qua Steam. Chế độ co-op trực tuyến tiếp tục hoạt động bằng kết nối ngang hàng. PC Gamer cho biết số phận của studio hiện vẫn chưa rõ.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "31/12·PC Gamer",
+        "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "💍 Hỷ sự mở bát 2027: Quân A.P và Lê Khanh tung ảnh cưới Châu Âu",
+        "desc": "Showbiz Việt vừa mở bát ngày 1/1/2027 bằng bộ ảnh cưới xịn xò tại Châu Âu của nam ca sĩ Quân A.P.",
+        "detail": "Loạt ảnh được thực hiện ở Châu Âu gần nửa năm trước, nhưng Quân A.P giữ kín đến khi bạn đời sẵn sàng mới công bố đúng thời khắc sang năm 2027. Cô dâu Lê Khanh sinh năm 1997, từng học Đại học Luật Hà Nội và đóng nữ chính MV \"3 Phải 6 Đừng\" của anh. Hai người gắn bó hơn một thập kỷ, từ thời đi học. Đám cưới dự kiến tổ chức ngày 20/2 tại Hà Nội và ngày 25/2 tại TPHCM.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "01/01 · Kênh14",
+        "url": "https://kenh14.vn/hy-su-mo-bat-2027-quan-ap-va-le-khanh-tung-tron-bo-anh-cuoi-sieu-xin-o-chau-au-215270101004019182.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/31/anh-man-hinh-2027-01-01-luc-001752-17987386850341285083333-0-0-753-1204-crop-1798738708215603573578.png"
+      },
+      {
+        "title": "🇨🇳 Trang Pháp gây sốt tại đại nhạc hội Countdown Trung Quốc",
+        "desc": "Trang Pháp tỏa sáng rực rỡ trên sân khấu đón năm mới của Trung Quốc cùng dàn sao đình đám châu Á.",
+        "detail": "Tối 31/12/2026, Trang Pháp góp mặt tại gala đón năm mới 2027 của đài Hồ Nam, chương trình quy tụ khoảng 60 ngôi sao Hoa ngữ như Huỳnh Hiểu Minh, Đặng Siêu, Hoa Thần Vũ. Ngay sau thời khắc đếm ngược, cô diễn cùng An Kỳ, Lý Tư Đan Ni và Viên Nhất Kỳ của Tỷ Tỷ Đạp Gió 2027, thể hiện See Tình và bản tiếng Trung của Cứ Chill Thôi. Theo Kênh14, cô là nghệ sĩ Việt thứ hai được mời diễn tại chương trình countdown lớn của Trung Quốc, sau Chi Pu.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "01/01 · Kênh14",
+        "url": "https://kenh14.vn/trang-phap-dien-show-countdown-trung-quoc-visual-dinh-chop-hat-2-sieu-hit-nhac-viet-va-duoc-uu-ai-chang-kem-chi-pu-215270101001749854.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/31/avatar1798737274099-17987372744761043841080.gif"
+      },
+      {
+        "title": "🎤 SOOBIN quẩy tất tay kết show Countdown TP.HCM",
+        "desc": "SOOBIN mang đến màn trình diễn đầy ấn tượng tại phố đi bộ Nguyễn Huệ để khép lại đại nhạc hội đón 2027.",
+        "detail": "Đêm 31/12, SOOBIN là nghệ sĩ biểu diễn cuối cùng trước giờ sang năm mới tại điểm cầu phố đi bộ Nguyễn Huệ. Nam ca sĩ xuất hiện với mái tóc bạch kim, mặc đồ hiệu và chuẩn bị trang phục riêng cho từng phần diễn. Điểm cầu này thuộc chương trình VTV Countdown 2027 chủ đề \"Việt Nam chào ngày mới\", truyền hình trực tiếp từ 22h, còn có Tóc Tiên, Trúc Nhân, Bùi Công Nam và (S)TRONG Trọng Hiếu.",
+        "tag": "show",
+        "tagLabel": "📺 SHOW",
+        "source": "01/01 · Kênh14",
+        "url": "https://kenh14.vn/soobin-ket-show-countdown-tai-tphcm-bang-mot-nui-tien-dao-ngoi-gay-soc-tat-tay-chung-minh-vi-the-215261231235721408.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/31/chrome-capture-2027-01-01-2-1798737010702316820058-0-0-720-1152-crop-17987371387211866357921.gif"
+      },
+      {
+        "title": "📺 'Làng nhiều chuyện' mở màn cho phim Việt giờ vàng 2027",
+        "desc": "NSƯT Thái Sơn và Anh Đào lần đầu kết hợp trong bộ phim truyền hình hài hước bối cảnh nông thôn.",
+        "detail": "Phim của đạo diễn Vũ Minh Trí lên sóng từ ngày 18/1, tiếp nối \"Căn nhà không mái che\". Chuyện phim diễn ra ở làng An Lạc, nơi mạng xã hội khiến việc mất gà hay mâu thuẫn gia đình cũng thành đề tài cả làng bàn tán. Thái Sơn vào vai Lợi, tổ trưởng tổ an ninh thôn, còn Anh Đào đóng Lộc; hai diễn viên chênh nhau 13 tuổi. Anh Đào phát hiện mang thai khi phim đã hoàn thành khoảng 80%.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "01/01 · Kênh14",
+        "url": "https://kenh14.vn/phim-viet-gio-vang-dau-tien-2027-215261231095455389.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/12/31/avatar1798685557932-17986855592451177241497-0-149-630-1157-crop-1798685574896116930565.webp"
+      }
+    ],
+    "gamedev": [
+      {
+        "title": "🕹️ vl4dt/godot-skills",
+        "name": "vl4dt/godot-skills",
+        "url": "https://github.com/vl4dt/godot-skills",
+        "stars": "61",
+        "desc": "Bộ 12 skill giúp AI coding agent làm game Godot 4.x, từ GDScript, C#, vật lý, animation đến UI, mạng và debug.",
+        "detail": "Nội dung đã bao phủ các tính năng của Godot 4.7 như xuất HDR, AreaLight3D và VirtualJoystick. Người dùng Claude Code, Codex CLI hoặc Cline chỉ cần chép thư mục skills vào thư mục skill của agent. Repo còn có MCP bridge tùy chọn viết bằng TypeScript, gồm 25 tool để soi scene, chạy scene và truy cập file. Dự án theo giấy phép MIT, hợp với dev Godot muốn agent viết code đúng phiên bản mới.",
+        "reason": "Gói skill gọn, dễ cài, giúp Claude Code nắm đúng API Godot 4.7.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 61 · GitHub"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "dayLabel": "Thứ Năm",
     "dateLabel": "31/12/2026",
@@ -12427,242 +12706,6 @@
         "addedEvening": true
       }
     ],
-    "sports": [],
-    "gamedev": [],
-    "eveningDone": true,
-    "eveningNotified": true
-  },
-  {
-    "date": "2026-11-29",
-    "dayLabel": "Chủ Nhật",
-    "dateLabel": "29/11/2026",
-    "entertainment": [
-      {
-        "title": "🎭 Nghệ sĩ Phi Điểu 93 tuổi tái ngộ Hồ Văn Cường trên sân khấu",
-        "desc": "Nghệ sĩ lão thành Phi Điểu vừa nhận lời diễn minh họa cho Hồ Văn Cường trong tiết mục 'Bà Năm' tại liveshow tối 28/11.",
-        "detail": "Màn kết hợp diễn ra tại đêm nhạc riêng mang tên 'Bước' của nam ca sĩ trẻ sau tròn một thập kỷ kể từ lần đầu hai bà cháu hợp tác. Dù đã ở tuổi 93, nghệ sĩ Phi Điểu vẫn giữ trọn nét diễn mộc mạc, xúc động khiến cả khán phòng rưng rưng nước mắt. Sự xuất hiện của nghệ sĩ gạo cội không chỉ nâng đỡ cảm xúc bài hát mà còn mang lại khoảnh khắc tri ân ấm áp của thế hệ trẻ với bậc tiền bối.",
-        "tag": "music",
-        "tagLabel": "🎵 MUSIC",
-        "source": "29/11·VnExpress",
-        "url": "https://vnexpress.net/nghe-si-phi-dieu-tai-ngo-ho-van-cuong-sau-10-nam-5150109.html",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/28/ho-van-cuong-1795884215-2945-1795884382.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=gruEu7dSPfGMn_TpPc2zxg"
-      },
-      {
-        "title": "🪐 Disney chốt lịch phát hành hai phần cuối của siêu bom tấn Avatar",
-        "desc": "Disney vừa chính thức ấn định kế hoạch ra rạp cho 'Avatar 4' vào năm 2029 và 'Avatar 5' vào năm 2031.",
-        "detail": "Kế hoạch này khẳng định quyết tâm của nhà Chuột trong việc hoàn thiện vũ trụ điện ảnh đồ sộ do James Cameron dày công xây dựng suốt hàng chục năm. Dù đối mặt với nhiều dấu hỏi về chi phí sản xuất khổng lồ và áp lực phòng vé toàn cầu, loạt phim vẫn là thương hiệu hái ra tiền kỷ lục. Việc giữ nguyên lộ trình phát hành dài hạn giúp người hâm mộ yên tâm về chất lượng kỹ xảo và cốt truyện được đầu tư tỉ mỉ.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "29/11·Kenh14",
-        "url": "https://kenh14.vn/chot-lich-ra-mat-hai-phan-cuoi-avatar-21526112817433526.html"
-      },
-      {
-        "title": "🔍 'You Can See Everything': Góc nhìn sắc lẹm về điểm mù niềm tin",
-        "desc": "Bộ phim mới khai thác đề tài tội phạm tinh vi cùng câu hỏi nhức nhối về sự thấu hiểu giữa con người trong thời đại số.",
-        "detail": "Tác phẩm xây dựng câu chuyện xoay quanh vỏ bọc tinh vi của một tỷ phú lừa đảo, nơi lòng tin trở thành vũ khí nguy hiểm nhất. Thông điệp cốt lõi đặt ra là việc hiểu một người không hề đồng nghĩa với việc bạn biết hết mọi góc khuất họ che giấu. Phim đang nhận về nhiều phản hồi tích cực nhờ nhịp phim dồn dập và kịch bản tâm lý chặt chẽ.",
-        "tag": "movie",
-        "tagLabel": "🎬 PHIM",
-        "source": "28/11·VnExpress",
-        "url": "https://vnexpress.net/giai-tri/phim/thu-vien-phim/you-can-see-everything-943",
-        "image": "https://vcdn1-giaitri.vnecdn.net/2026/11/26/mv5bnzazngm0mdutmwuwny00n2u4lt-2588-5712-1795687624.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JQbFQ7DZr5dZxRXcmlKWog"
-      },
-      {
-        "title": "🌪️ Cbiz xôn xao nghi vấn lộ ảnh riêng tư của Triệu Lộ Tư",
-        "desc": "Một trào lưu tin đồn bất ngờ bùng nổ trên mạng xã hội khiến các nền tảng phải lập tức chặn từ khóa và gỡ nội dung liên quan.",
-        "detail": "Sự việc bắt đầu lan truyền từ một đoạn video ngắn của một influencer, sau đó người này đã vội vã xóa bài khi dư luận dậy sóng. Các nền tảng mạng xã hội Trung Quốc đã nhanh chóng vào cuộc can thiệp kỹ thuật để ngăn chặn phát tán hình ảnh nhạy cảm nghi là sản phẩm chỉnh sửa giả mạo. Phía cộng đồng người hâm mộ đang bày tỏ sự lo lắng lớn cho hình ảnh và tâm lý của nữ diễn viên trẻ.",
-        "tag": "celeb",
-        "tagLabel": "⭐ CELEB",
-        "source": "28/11·Kenh14",
-        "url": "https://kenh14.vn/dang-nong-vu-trieu-lo-tu-nghi-lo-anh-nhay-cam-1-nu-influencer-voi-xoa-clip-cac-nen-tang-mxh-chan-phat-tan-khan-cap-215261128193900293.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/28/avatar1795869413208-179586941475547374699-0-0-400-640-crop-17958695016281499833124.gif"
-      }
-    ],
-    "trending": [
-      {
-        "title": "🎭 Nhân vật Philomena Cunk gây bão mạng xã hội với những câu hỏi 'ngây ngô'",
-        "desc": "Các đoạn phỏng vấn hài hước của phóng viên giả tưởng Philomena Cunk bỗng rầm rộ trở lại trên mạng xã hội Việt tuần này.",
-        "detail": "Philomena Cunk là nhân vật hư cấu do nữ diễn viên người Anh Diane Morgan thủ vai trong loạt phim tài liệu châm biếm nổi tiếng. Với phong cách mặt tỉnh bơ đặt ra những câu hỏi ngớ ngẩn trước các giáo sư lịch sử, các đoạn cắt phụ đề tiếng Việt đang thu hút hàng triệu lượt xem trên TikTok và Facebook. Trào lưu này được cư dân mạng hào hứng chia sẻ vì mang tính giải trí thông minh, tạo tiếng cười châm biếm duyên dáng.",
-        "tag": "meme",
-        "tagLabel": "😂 MEME",
-        "source": "29/11·Hoa học trò",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0tXeDJ6N01sNGxaQTBad01OU0hSVFNULV9fLVZRZjBRZlYwZ2RqYXM1QXpZdTdzQnRDLUk5MURMVVNERlh6dlZPaGl4a0lhT3lyTkJld0tvR1pBUWZZOXd5U0wyeEozbVg4ZVZFRno2X3lldU9hc0IwNjFHOHNYR3hPall5R05zVzhTV0RSbmhjcnQtVDE0WUhlVVIzbjhVYW91ZmJJMG5BWWR6d2FMbXE0azk?oc=5"
-      },
-      {
-        "title": "👨‍💼 Trưởng thôn 28 tuổi ở Phú Thọ gây sốt mạng với phong thái đĩnh đạc",
-        "desc": "Bài phát biểu lưu loát và câu chuyện vừa làm trưởng thôn vừa quản lý HTX của anh chàng sinh năm 1998 nhận bão tương tác tích cực.",
-        "detail": "Đoạn clip ghi lại bài phát biểu rõ ràng, đầy tự tin của một nam trưởng thôn mới 28 tuổi tại Tam Đảo, Phú Thọ nhanh chóng lọt top thịnh hành. Dân mạng không khỏi ấn tượng trước tinh thần trách nhiệm và tư duy quản lý hiện đại của một người trẻ dám gánh vác việc làng xã. Nhiều bình luận khen ngợi đây là hình mẫu Gen Z dấn thân cống hiến thực chất cho cộng đồng địa phương.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "26/11·Báo Dân Việt",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSXVCX1czVUpGUWFhdkR6eXdicUVudDZvWGhpSjUzcUppS3BPUVVvbUxhNEZndTBWX0dkcm5faXREUmdxdUdRWENFRkZYWC1Kb0lwQ05CTjRtUldCTkxHeHd5TkJnMTVrR0tCSEpUenFsMVdFcDMzZHlwUjExWXdMYnlUS0FrenVDd283Wk93VWh4ekpVbXlDZ25NUVRjcm1lX3RvQ1J1cGtDSVlCZUFBVGpzRkZyM1Q3UTktTUJYTlRIREhPdU05R0pwcUZwTkZ0Z2c?oc=5"
-      },
-      {
-        "title": "🐃 Chú trâu biết quỳ gối bước đi theo lệnh chủ ở Quảng Trị gây sốt mạng",
-        "desc": "Khoảnh khắc chú trâu ngoan ngoãn nghe lời chủ, quỳ gối di chuyển chậm rãi khiến cộng đồng mạng thích thú chia sẻ rầm rộ.",
-        "detail": "Đoạn video ghi lại cảnh người nông dân tại Quảng Trị hướng dẫn chú trâu của mình quỳ gối và di chuyển nhẹ nhàng nhận được lượng tương tác khổng lồ. Sự thông minh, hiểu ý người nuôi của chú trâu tạo nên cảm giác gần gũi, ấm áp của làng quê Việt Nam. Nhiều người ví đây là khoảnh khắc chữa lành mộc mạc giữa vô số nội dung ồn ào trên mạng xã hội hiện nay.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "28/11·Tuổi Trẻ",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFg1bGFsQW5MYlh6N1dWQjhFTWVRMmxWc0hTWEtEYUNiLWFrOXB0bU43MG0zVkNNT0VyRWpkTmNrUnRITjc4UWxUelhGMVJYUTJGLVdCYzU5SlJLU3VjTGdCWGFDOVdsZEJNV2VWX1haTjVUWnpzcVMwbG9paUQzQWd5NFV0STkxNURDYjRFQ0dQNmFva19OaFB4V0NTR2xrNUNyZHQtVnJTbWRUb0E?oc=5"
-      },
-      {
-        "title": "🛒 Trải nghiệm siêu thị 'bốc đồ rồi đi' không thu ngân hút khách tại TP.HCM",
-        "desc": "Mô hình mua sắm ứng dụng nhận diện AI tự động tính tiền đang khiến giới trẻ và dân văn phòng đổ xô tới trải nghiệm.",
-        "detail": "Khách hàng chỉ cần quét mã vào cửa, chọn món đồ mình thích rồi đi thẳng ra ngoài mà không phải chờ đợi quét mã tính tiền truyền thống. Hệ thống camera và cảm biến AI tự động ghi nhận giỏ hàng và trừ tiền trực tiếp qua ứng dụng chỉ sau vài giây. Trải nghiệm công nghệ tiện lợi này nhanh chóng trở thành chủ đề review cực hot trên TikTok cuối tuần qua.",
-        "tag": "tiktok",
-        "tagLabel": "📱 TIKTOK",
-        "source": "28/11·Thanh Niên",
-        "url": "https://thanhnien.vn/bat-ngo-sieu-thi-o-tphcm-lay-do-roi-di-khong-can-gap-thu-ngan-tinh-tien-185261128182910536.htm",
-        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/11/28/tnw-screenshot-2026-11-28-181002-17958645168471067955461-0-26-615-1010-crop-17958650963281188383393.jpg"
-      },
-      {
-        "title": "🥤 Cơn sốt trà sữa trong ly 'khổng lồ' cao nửa mét",
-        "desc": "Món trà sữa đựng trong chiếc ly cao tới 50cm đang làm mưa làm gió mạng xã hội, trở thành đạo cụ check-in yêu thích của giới trẻ.",
-        "detail": "Trào lưu này bắt nguồn từ các chuỗi đồ uống tại Trung Quốc và nhanh chóng phủ sóng TikTok cùng Facebook trong những ngày qua. Thay vì dung tích vừa vặn thông thường, các hàng quán sáng tạo phần bao bì siêu dài khiến người cầm phải 'ôm' hoặc xách mới hết. Ngoài hương vị trà sữa quen thuộc, điểm thu hút lớn nhất chính là hiệu ứng thị giác độc lạ, chụp ảnh sống ảo siêu nổi bật giữa đám đông.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "29/11·HTV",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWU5SbG5IXy1WTjBROFZkbmdQQXNONnU1REo0YVRDeHd5VUNDajl0dTRWWUY0bThkT0RBNUlOTEM4U0JhMjJlSmhKNC1pLUpVTDhORE8wbU55NmxZYUJITFlXWktuMTFSV2J0R2syWkFKVlJjM2RFZVROSG93MkVFcGxaZDF2Y0hKdDMxMU1yYXk2QjhQTGFKZWh3?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "🎯 Thuật ngữ 'Hobbymaxxing' và áp lực biến thú vui thành KPI",
-        "desc": "Khái niệm mới miêu tả tình trạng nhiều người biến các sở thích giải trí nhẹ nhàng thành cuộc chạy đua thành tích khốc liệt.",
-        "detail": "Hobbymaxxing ghép từ 'hobby' (thú vui) và 'maxxing' (tối đa hóa), phản ánh thực tế nhiều người dù chỉ chạy bộ, đọc sách hay đan len cũng tự gắn bảng xếp hạng và chỉ tiêu gắt gao. Thay vì thư giãn sau giờ làm việc, thời gian rảnh rỗi lại trở thành cuộc cạnh tranh xem ai đọc nhiều sách hơn hay chinh phục cự ly dài hơn để khoe mạng xã hội. Khái niệm này đang được chia sẻ rộng rãi, cảnh tỉnh dân công sở đừng tự bóp nghẹt niềm vui cá nhân.",
-        "tag": "viral",
-        "tagLabel": "🔥 VIRAL",
-        "source": "29/11·Kenh14",
-        "url": "https://kenh14.vn/hobbymaxxing-khi-so-thich-cung-tro-thanh-mot-cuoc-chay-dua-thanh-tich-215261129134944075.chn",
-        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2026/11/29/ngang-1795934889708449081154.png",
-        "addedEvening": true
-      },
-      {
-        "title": "🧼 Tặng nhau nước giặt, giấy vệ sinh ngày sinh nhật",
-        "desc": "Thay vì những món quà xa xỉ, giới trẻ rộ mốt tặng nhau đồ nhu yếu phẩm thực tế như can nước giặt hay thùng giấy ăn.",
-        "detail": "Trào lưu tặng quà sinh nhật mang tính 'chống lạm phát' này đang nhận được sự đồng cảm mạnh mẽ từ cộng đồng mạng. Trước áp lực kinh tế và lối sống tối giản, nhiều bạn trẻ thừa nhận họ thích nhận những món đồ dùng hàng ngày có giá trị thiết thực hơn là hoa hay quà đắt tiền nhưng bỏ xó. Xu hướng này vừa tạo tiếng cười hài hước khi 'đập hộp' quà tặng, vừa phản ánh phong cách sống thực tế hơn của thế hệ trẻ hiện nay.",
-        "tag": "tiktok",
-        "tagLabel": "📱 TIKTOK",
-        "source": "23/11·CafeF",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeG8zRFE1OXhZTXNJOTBxeV9nVHM4RXFuZ3owUG95dW1ULVNaM2cyTVJDbjRobzRXeGx2WHBSaU5maWtreXlNY1ZSaDJaUGFoSUV0dlVzYndVMkp2WWxRd2FYQWZzRURmZDFpb2luNUowdDhOUG85cEw4ZXh3R1o4eC1TdTE5eTUwVjRFLTd4Mko3UXJQV3J1SkdFVk9xMVBmQURCTnJuY2Zka1lrYlpUTWQxcWdBa2NxbFF2LXVkM2IxYXJoUXVTVG0wVHFwLXF5V29najJKcG9qNmtqZGV1N3ZvNGp6a1BSUlgxRUxQeEozV0FYcEVENHNwbw?oc=5",
-        "addedEvening": true
-      }
-    ],
-    "gaming": [
-      {
-        "title": "⚔️ Phantom Blade Zero gây tranh luận trái chiều sau các đợt trải nghiệm",
-        "desc": "Tựa game hành động phong cách võ hiệp u ám nhận nhiều phản hồi khen ngợi combat đã tay nhưng cốt truyện lại thiếu điểm nhấn đọng lại.",
-        "detail": "Nhiều game thủ đánh giá phần hành động và nhịp độ chiến đấu của Phantom Blade Zero thực sự rất đã tay với hoạt cảnh mượt mà. Tuy nhiên, thời lượng game kéo dài cùng nhịp phân bổ nội dung chưa hợp lý khiến người chơi cảm thấy mệt mỏi và dễ quên sạch tình tiết sau khi hoàn thành. Đây là lời cảnh báo để nhà phát triển tinh chỉnh lại khâu dẫn dắt trước khi game chính thức phát hành thương mại.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "28/11·m.gamek.vn",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS2I2eUR5MUcwbHVMX2RFR0Q4ay1YS0ZWSUdMaGZOZlNscm5sbThsYkgyb05EY0JYbUoxV1ZkMzY3SW9jWExSSWtDekRXOXNjRkY0T09hdG9nYlFkZGV5RWJaU0taWlhnQzdyLUNiaFlYSmY4eWhaNjkycmc2WWxWT0QzX2xYNkFoSU1zRmRqWnA3S1o0dHY3SU1CYW9VZzdFU0F5Y1BhYlZxNXdFZG50OG9tYldTVENGa0RyQk1UcE81OVBhWUhlOGFwTUxhWmJLbDRVaVZvMWlySWVheXVQRXpra1VWZw?oc=5"
-      },
-      {
-        "title": "🎬 Trào lưu game tương tác người thật miễn phí chuẩn bị đổ bộ Steam",
-        "desc": "Một tựa game FMV tương tác do diễn viên thật đóng sắp mở cửa miễn phí 100%, thu hút sự chú ý nhờ kịch bản kịch tính.",
-        "detail": "Dòng game FMV (Full Motion Video) tiếp tục trỗi dậy mạnh mẽ trên Steam với dự án mới được đầu tư kỹ lưỡng về mặt hình ảnh lẫn dàn diễn viên. Điểm đặc biệt là dự án sẽ cho trải nghiệm hoàn toàn miễn phí, mở ra nhiều nhánh rẽ quyết định số phận nhân vật. Thành công của thể loại này gần đây tại thị trường châu Á chứng minh sức hút không nhỏ của lối chơi kể chuyện kết hợp điện ảnh tương tác.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "28/11·m.gamek.vn",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcjEtR01IUFo4XzhGQUlQdnlCblg0YlQ0azNvOThNRXlqVHRnaE55dmRCZ2F0c1JyaUVwUUlQYllWU2l6cG8yQlMzR05wVVFrZnF0c3NkMUlMWFFnREkzQ2ZyZDNrcmpKanpxY2F0dFAzOE5VNTVPenE5enBDVGozaWc3NXY4b1J1bmh4bGYzajhSLVE4MHQ1UG9jZlZjbFY4OFhaQUMtYURUbU1oNVU1OThWTVZsS3EtQ0N5dUJJNTRGOWg3aVE1dWdfa1ZwWTRFazhzNkRWOG1EMVlwa2Q5VUhiYzdsc2lVVkJ2SEFRemI4d2JoeUs1b3JyUTU3UQ?oc=5"
-      },
-      {
-        "title": "💥 Kỷ lục chấn động: 683 triệu giờ chơi GTA 6 trên PS5 chỉ sau 4 ngày",
-        "desc": "Cộng đồng console thiết lập con số kỷ lục khi cày cuốc tới hơn 680 triệu giờ chơi Vice City trong chưa đầy một tuần.",
-        "detail": "Sức nóng khủng khiếp của GTA 6 tiếp tục được chứng minh qua dữ liệu thống kê từ hệ máy PlayStation 5 với 683 triệu giờ chơi chỉ trong 4 ngày đầu tiên. Con số không tưởng này cho thấy mức độ gắn kết và quy mô người chơi vượt xa mọi dự đoán của giới phân tích. Siêu phẩm của Rockstar không chỉ phá vỡ mọi tiền lệ về doanh số mà còn chiếm lĩnh toàn bộ thời gian giải trí của game thủ console tuần qua.",
-        "tag": "console",
-        "tagLabel": "🎮 CONSOLE",
-        "source": "25/11·Công Nghệ Việt",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTzN6cnJuMXpLQ3lmX2JvVU43eEJVUVZUOUJDMGNQc25lUFh4Xzh0WDBOaWhtQzdaSHM5bDQwR0wzRjM1dWRnWWY3cjdPbjRkQmFTNTJuMlU1T21NUnotdUMzWkpBelU2RDlPbmlCdWJXQVVLWnlaM3ROaEZvQTJIQkFiZF9aSGNGNFhWMi13VGhzUQ?oc=5"
-      },
-      {
-        "title": "🎵 The Binding of Isaac quyết định gỡ bỏ toàn bộ nhạc AI sau làn sóng phản đối",
-        "desc": "Nhà phát triển đã nhanh chóng lắng nghe cộng đồng và loại bỏ các đoạn âm thanh tạo bằng AI khỏi trò chơi.",
-        "detail": "Sau khi cộng đồng người hâm mộ lên tiếng kịch liệt về việc sử dụng nội dung âm nhạc do trí tuệ nhân tạo tạo ra, đội ngũ The Binding of Isaac đã chính thức rút lại toàn bộ phần âm thanh này. Động thái trên nhận được sự ủng hộ rộng rãi vì tôn trọng giá trị nghệ thuật nguyên bản do con người sáng tác. Đây là một bài học đắt giá cho các nhà làm game độc lập trong bối cảnh tranh cãi về bản quyền AI chưa có hồi kết.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "24/11·Vietgame Asia",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTXhlVjJ1VUtJNDlWZzRwdmYxMnRDWUZqQlcyeEFzeUFKb0FsTThJc000TTU4bXc4ekhvZW9UQ0pHWFJEeUlzeEVENXpYSHUyVDRQczVNYmhRMkFSZDctc2hHQmlac09FUmxnakxyU1RxWi1ZVjBZa1JTbXdieEhON2lxcGJwS095b2xKd1dhbHFxa0E?oc=5"
-      },
-      {
-        "title": "🏆 Where Winds Meet ẵm đề cử Game Mobile xuất sắc tại TGA 2026",
-        "desc": "Tựa game kiếm hiệp thế giới mở gây bất ngờ lớn khi lọt danh sách tranh giải tại The Game Awards 2026. Đây là bước tiến vượt bậc của bom tấn võ hiệp khi đặt chân lên nền tảng di động.",
-        "detail": "Where Winds Meet vốn gây tiếng vang lớn trên PC nhờ đồ họa mãn nhãn cùng hệ thống võ thuật tự do đậm chất điện ảnh. Việc chuyển thể mượt mà lên mobile và ngay lập tức nhận đề cử giải thưởng danh giá chứng minh năng lực tối ưu xuất sắc của đội ngũ phát triển. Đề cử này hứa hẹn sẽ thổi bùng cuộc cạnh tranh khốc liệt giữa các siêu phẩm nhập vai đồ họa cao trên smartphone.",
-        "tag": "mobile",
-        "tagLabel": "📱 MOBILE",
-        "source": "27/11·Techz.vn",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRHc5WDM3RWNwXzlGb0h3c0F6RWU4c05lb1B6MDNiXzNjem4xbXlUWVRnMUNxc0ZXNE9ZZGZsUUZEWGstQTRnZTlTWndiM2oyaHl3MFFZRVhnQzVlZVdtdnRFY3VmbVU2OHhnWjdobkRaaTB0TXBNLURPOEctWjYzNkh3aU1WZlQ2bnU2ZjNXd3ZXaHlwS2xtR04zbW05WmZuMVZJemFKQ0dVRndZZGRDNkQtcVNidzRBVmxjRA?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "⚔️ T1 bước vào mùa giải mới với bài toán nhân sự đầy cam go",
-        "desc": "Một trụ cột chủ lực của T1 được giới chuyên môn dự báo sẽ đối mặt với mùa thi đấu khó khăn bậc nhất sự nghiệp. Áp lực giữ vững ngôi vương sau kỳ chuyển nhượng biến động đang đè nặng lên vai đội tuyển.",
-        "detail": "Kỳ chuyển nhượng trước thềm mùa giải 2027 mang đến nhiều xáo trộn trong cấu trúc đội hình cũng như lối chơi chung của các đại diện LCK. Tuyển thủ được nhắc tới sẽ phải gánh vác trách nhiệm kết nối lối đánh khi các đối thủ cạnh tranh đều tăng cường lực lượng mạnh mẽ. Người hâm mộ đang rất mong chờ xem bản lĩnh của nhà vô địch sẽ được phát huy ra sao để vượt qua giai đoạn thử thách này.",
-        "tag": "event",
-        "tagLabel": "🎪 EVENT",
-        "source": "28/11·GameK",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObE16aWh3RGdHemg5U0syMmJzTTFuSnQ2SmJiWENyd2FmcDVZeTlGSjA0eUFKa1ZoMV81T0wzTW9EYWVtRWI5cktJS0JEdmpPcm9XS1k0OWJ3Z1hFUWwxdmNJcUEtTUlEWVBFTHg0SjI2OEhGOVpVUGRzR19majU0OWh1WGJZeGRfNlJWaXNZX3kzOFVjSHd2ZGFkbDYyeDh0RXd4a2pTZXNZLVJQSUdz?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "💸 Siêu phẩm nhập vai đồ họa khủng hạ giá sâu gần triệu đồng trên Steam",
-        "desc": "Cơ hội vàng cho game thủ nâng cấp thư viện game dịp cuối tuần khi một tựa game nhập vai thế giới mở đỉnh cao giảm giá mạnh, tiết kiệm tới 900.000 đồng.",
-        "detail": "Đợt xả hàng ưu đãi này thu hút lượng lớn người chơi nhờ mức giảm kỷ lục cho một tựa game chất lượng cao cả về đồ họa lẫn cốt truyện. Với bối cảnh rộng lớn và chiều sâu gameplay, đây là món hời đích thực cho những ai kiên nhẫn chờ đợt sale lớn cuối năm. Cộng đồng game thủ PC đang rủ nhau tranh thủ xuống tiền trước khi mức giá khuyến mãi kết thúc.",
-        "tag": "pc",
-        "tagLabel": "💻 PC",
-        "source": "29/11·GameK",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemdQbHhvUUdHSjFnZnRsRDlwZzNxNll4NkZxTkNRekZkWHhzTDRvaERhNkFVb1VMUWpHYk5Vc0llbmNVMkZhbkxOTEZLdTMtUG45NkhfemU2MHVMaVNOeTF4cmlvYUs2VGRBc2pKRFlmcl9lZm05S2ZjREtiWTBKU2h5cGJER2VXQ19OeFN0VU5uMkFLTVZ5a0NWQ3Z0Nkx1Rzk5NV9oaEdTdkZ2bWFIWFNOYUxBVEk3RG04LUZPN0xacE5QODd2V29WdW9TOWpiSllZYllrT3Y0a29SNXc?oc=5",
-        "addedEvening": true
-      },
-      {
-        "title": "🎮 App Store vinh danh loạt tựa game mang đậm bản sắc văn hóa Việt",
-        "desc": "Nhiều tựa game thuần Việt khai thác đề tài lịch sử và văn hóa dân gian vừa được Apple đưa lên vị trí nổi bật trên kho ứng dụng App Store.",
-        "detail": "Đây là sự công nhận ý nghĩa dành cho các studio phát triển game độc lập tại Việt Nam khi nỗ lực đưa yếu tố truyền thống vào các sản phẩm giải trí số. Những tựa game được giới thiệu không chỉ ghi điểm nhờ đồ họa mang phong cách tranh dân gian mà còn khéo léo lồng ghép các câu chuyện lịch sử, ẩm thực và danh lam thắng cảnh nước nhà. Sự hỗ trợ truyền thông này tạo động lực rất lớn cho các nhà làm game Việt tiếp tục khai phóng tiềm năng văn hóa bản địa.",
-        "tag": "mobile",
-        "tagLabel": "📱 MOBILE",
-        "source": "25/11·GenK",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNFRobDI5dU9odWwtSDc2emRFWER3MWROV0d1SkQ1Ml9NMFJNT0Z5Q2lFYTA2WW5QdVcwRnNqeS1vRm56UkxjcTJXOW9WSExSN0xmRW1NWWVXUG5ETk4tWGs4aVRPUUdfSmNRdTg4dWktVFU3MTkzLW5kWVJvN3JCenZ4eXJNSEdCZ2RPTU0zOWZGN3VMR0xzeVVpQndzLXM?oc=5",
-        "addedEvening": true
-      }
-    ],
-    "lifestyle": [],
-    "vietnam": [],
-    "tech": [
-      {
-        "title": "🔌 Ugreen ra mắt củ sạc 100W tích hợp dây rút và màn hình hiển thị",
-        "desc": "Mẫu sạc mới hỗ trợ cấp nguồn cùng lúc 3 thiết bị với công suất 100W, đi kèm cáp USB-C tự rút gọn gàng giá khoảng 2,64 triệu đồng.",
-        "detail": "Điểm cộng lớn nhất cho dân văn phòng hay di chuyển là thiết kế dây cáp tự rút tích hợp sẵn, giúp balo bớt mớ dây nhợ lộn xộn. Mặt trước củ sạc trang bị màn hình hiển thị công suất theo thời gian thực rất trực quan. Thiết bị hỗ trợ chuẩn sạc nhanh AVS mới nhất, tương thích tốt từ laptop văn phòng đến các dòng flagship đời mới.",
-        "tag": "launch",
-        "tagLabel": "🚀 LAUNCH",
-        "source": "29/11·GenK",
-        "url": "https://genk.vn/ugreen-ban-cu-sac-100w-gia-264-trieu-co-man-hinh-cap-usb-c-tu-rut-165261129170939224.chn",
-        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/11/29/avatar1795946910672-17959469109991887930511.jpg",
-        "addedEvening": true
-      },
-      {
-        "title": "🏢 Khởi công tổ hợp sản xuất chip bán dẫn và robot tại Hưng Yên",
-        "desc": "Geleximco bắt tay cùng tập đoàn Chery chính thức động thổ nhà máy sản xuất bán dẫn và robot tại KCN Hưng Phú.",
-        "detail": "Dự án đánh dấu bước tiến đáng chú ý của hạ tầng công nghệ cao ngay tại miền Bắc. Nhà máy tập trung vào các linh kiện bán dẫn và dây chuyền robot tự động hóa nhằm cung ứng cho chuỗi công nghiệp thông minh. Động thái này mở ra nhiều cơ hội việc làm chuyên môn cao cho kỹ sư Việt và gia tăng tỷ lệ nội địa hóa công nghệ.",
-        "tag": "launch",
-        "tagLabel": "🚀 LAUNCH",
-        "source": "29/11·VnExpress",
-        "url": "https://vnexpress.net/khoi-cong-nha-may-chip-ban-dan-va-robot-tai-hung-yen-5150263.html",
-        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/11/29/1795951970103ce43ca952591c945d-4211-5859-1795953933.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=HjdNCSsF6yTbCs_g-Xfaag",
-        "addedEvening": true
-      },
-      {
-        "title": "🤖 Startup Mỹ dừng bài kiểm tra tại nhà vì ứng viên lạm dụng AI",
-        "desc": "Startup Warp chuyển hẳn sang phỏng vấn thực chiến trực tiếp sau khi các bài test về nhà cho ra kết quả đồng màu do dùng AI.",
-        "detail": "Làn sóng ứng viên dùng AI giải đề tuyển dụng đang khiến nhiều bài test kỹ năng truyền thống mất dần giá trị đánh giá thực chất. Theo ban lãnh đạo Warp, phần lớn bài nộp từ xa đều tạo ra các sản phẩm y hệt nhau về tư duy và cấu trúc mã nguồn. Xu hướng phỏng vấn trực tiếp giải quyết vấn đề thực tế (live problem-solving) dự kiến sẽ trở lại thành tiêu chuẩn bắt buộc tại các công ty công nghệ.",
-        "tag": "ai",
-        "tagLabel": "🤖 AI",
-        "source": "29/11·VnExpress",
-        "url": "https://vnexpress.net/startup-bo-kiem-tra-tuyen-dung-tai-nha-vi-ung-vien-lam-dung-ai-5150187.html",
-        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/11/29/softwaredeveloper1177581590711-6749-3244-1795926351.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=qdUUppZq1UUaCAbmTDb6lw",
-        "addedEvening": true
-      }
-    ],
-    "finance": [],
     "sports": [],
     "gamedev": [],
     "eveningDone": true,
