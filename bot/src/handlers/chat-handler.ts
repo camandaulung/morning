@@ -30,6 +30,7 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
   // Sizes are sorted, last = largest. "Cá ơi ảnh này là gì" may reply to someone's photo.
   const photo = (msg.photo ?? quoted?.photo)?.at(-1)?.file_id ?? '';
   const question = text || (photo ? PHOTO_PROMPT : 'Trả lời tin nhắn được trích.');
+  const from = msg.from?.first_name ? `(từ ${msg.from.first_name})` : '';
 
   const [history, data, m, repo] = await Promise.all([
     getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env), currentRepo(env, chatId),
@@ -43,11 +44,13 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
     history.length ? `LỊCH SỬ CHAT\n${historyText(history)}` : '',
     quotedText ? `TIN NHẮN ĐƯỢC TRÍCH LẠI\n${quotedText}` : '',
     photo ? 'ẢNH GỬI KÈM: photo.jpg' : '',
-    `TIN NHẮN CẦN TRẢ LỜI${msg.from?.first_name ? ` (từ ${msg.from.first_name})` : ''}\n${question}`,
+    `TIN NHẮN CẦN TRẢ LỜI${from && ` ${from}`}\n${question}`,
   ].filter(Boolean).join('\n\n');
 
   const error = await startRun(env, 'chat.yml', repo, {
-    prompt, question, photo, chat_id: String(chatId), user_id: String(msg.from?.id ?? ''),
+    // Comes back in /chat-reply and is stored: the name tells people in a group apart.
+    prompt, question: from ? `${from} ${question}` : question,
+    photo, chat_id: String(chatId), user_id: String(msg.from?.id ?? ''),
     message_id: String(msg.message_id), model: m.model, effort: m.effort,
   });
   if (error) await sendLongMessage(token, chatId, error);

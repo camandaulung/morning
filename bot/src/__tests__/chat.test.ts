@@ -64,10 +64,28 @@ describe('chat goes to Claude Code', () => {
   it('starts chat.yml with the /model setting and reacts', async () => {
     const { say, run, calls } = setup();
     await say(-5, 222, { text: `@${BOT} hôm nay có gì` });
-    expect(run()).toMatchObject({ question: 'hôm nay có gì', chat_id: '-5', message_id: '7', photo: '', model: 'claude-opus-5-6', effort: 'medium' });
+    expect(run()).toMatchObject({ question: '(từ An) hôm nay có gì', chat_id: '-5', message_id: '7', photo: '', model: 'claude-opus-5-6', effort: 'medium' });
     expect(run().prompt).toContain('(từ An)\nhôm nay có gì');
     expect(calls.some(c => c.url.includes('setMessageReaction'))).toBe(true);
     expect(calls.some(c => c.url.includes('sendMessage'))).toBe(false);
+  });
+  it('the question carries the sender name for the history, the prompt names them once', async () => {
+    const { say, run, reply, calls } = setup();
+    await say(-5, 222, { text: `@${BOT} hôm nay có gì` });
+    const { question, prompt } = run();
+    expect(question).toBe('(từ An) hôm nay có gì');
+    expect(prompt).toContain('TIN NHẮN CẦN TRẢ LỜI (từ An)\nhôm nay có gì');
+    expect(prompt.split('(từ An)')).toHaveLength(2);
+    await reply({ chat_id: '-5', question, reply: 'dạ' });
+    calls.length = 0;
+    await say(-5, 222, { text: 'cá ơi kể tiếp' });
+    expect(run().prompt).toContain('Người dùng: (từ An) hôm nay có gì\n\nCaman: dạ');
+  });
+  it('without a first name the question stays as it was', async () => {
+    const { say, run } = setup();
+    await say(-5, 222, { text: `@${BOT} hôm nay có gì`, from: { id: 222 } });
+    expect(run().question).toBe('hôm nay có gì');
+    expect(run().prompt).toContain('TIN NHẮN CẦN TRẢ LỜI\nhôm nay có gì');
   });
   it('in private needs no name; the largest photo goes along', async () => {
     const { say, run } = setup();
@@ -78,7 +96,7 @@ describe('chat goes to Claude Code', () => {
   it('/img is a chat request, with the photo it points at', async () => {
     const { say, run } = setup();
     await say(-5, 111, { text: '/img thêm nón', reply_to_message: msg('', { photo: [{ file_id: 'p', file_unique_id: 'p', width: 1, height: 1 }] }) });
-    expect(run()).toMatchObject({ question: 'Vẽ ảnh: thêm nón', photo: 'p', user_id: '111' });
+    expect(run()).toMatchObject({ question: '(từ An) Vẽ ảnh: thêm nón', photo: 'p', user_id: '111' });
   });
   it.each([['/help', 'Caman'], ['/img', 'Cú pháp'], ['/model', 'Opus 5.6'], ['/xyz', '/xyz']])('%s is answered by the Worker itself', async (text, part) => {
     const { say, run, calls } = setup();
