@@ -1,5 +1,259 @@
 [
   {
+    "monthLabel": "Tháng 12/2026",
+    "fromDate": "2026-12-01",
+    "toDate": "2026-12-31",
+    "topNews": [
+      {
+        "title": "✈️ Đề xuất lùi khai thác thương mại sân bay Long Thành sang tháng 10/2027",
+        "desc": "Bộ Xây dựng và ACV vừa báo cáo Chính phủ xin dời mốc vận hành sân bay Long Thành thêm gần một năm so với kế hoạch ban đầu.",
+        "detail": "Kế hoạch ban đầu đặt mục tiêu đưa đại dự án vào khai thác thương mại từ ngày 24/12/2026. Tuy nhiên, do một số hạng mục thành phần và công trình phụ trợ chưa kịp hoàn tất đồng bộ, phương án mới đề xuất lùi mốc hoạt động chính thức sang tháng 10/2027. Việc điều chỉnh tiến độ này giúp đảm bảo an toàn kỹ thuật bay và hoàn thiện hạ tầng kết nối giao thông xung quanh trước khi đón dòng khách quốc tế.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "18/12·VnExpress",
+        "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/18/wm1-wm1-dji-d-1797591699-4309-1797591722.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Rvzc7tIWU6pAV0rnzksmMg",
+        "addedEvening": true
+      },
+      {
+        "title": "🏢 Hé lộ 5 cá nhân đứng sau thương vụ gom 3.790 căn hộ Thủ Thiêm hơn 18.300 tỷ",
+        "desc": "Công ty BĐS Solistia vừa trúng đấu giá lô 3.790 căn hộ tái định cư Thủ Thiêm với giá 18.313 tỷ đồng, được lập bởi nhóm 5 cá nhân tại Hà Nội và Hải Phòng.",
+        "detail": "Khu tái định cư Thủ Thiêm từng nhiều lần đấu giá bất thành trước khi tìm được bên mua trọn gói với quy mô vốn khổng lồ. Nhóm cổ đông sáng lập Solistia sở hữu mạng lưới liên kết tài chính đáng chú ý ở phía Bắc. Giới phân tích đánh giá thương vụ này sẽ tác động mạnh tới nguồn cung nhà ở cao cấp và tiến độ giải phóng dòng tiền tồn đọng tại khu đô thị mới Thủ Thiêm trong chu kỳ tới.",
+        "tag": "realestate",
+        "tagLabel": "🏠 BĐS",
+        "source": "12/12·CafeF",
+        "url": "https://cafef.vn/5-ca-nhan-o-ha-noi-hai-phong-dung-sau-thuong-vu-18313-ty-dong-mua-3790-can-ho-thu-thiem-18826121213442854.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/12/12/avatar1797057857287-1797057857629529610399.png"
+      },
+      {
+        "title": "🤖 Bill Gates cảnh báo AI khiến nhân viên văn phòng mất việc",
+        "desc": "Tỷ phú Bill Gates dự báo trí tuệ nhân tạo sẽ tạo ra cú sốc lớn cho thị trường lao động văn phòng trong 4 năm tới.",
+        "detail": "Trong nhận định mới đây, nhà đồng sáng lập Microsoft chỉ ra rằng làn sóng tự động hóa và các mô hình AI tạo sinh sẽ thay đổi hoàn toàn cách vận hành của các doanh nghiệp. Nhóm nhân sự trẻ ở các vị trí sơ cấp và trung cấp trong khối văn phòng sẽ là đối tượng chịu ảnh hưởng trực tiếp và rõ rệt nhất. Thay vì lo sợ mất việc hoàn toàn, chuyên gia khuyến nghị người lao động cần chủ động nâng cao kỹ năng sử dụng công cụ AI để chuyển dịch từ thao tác thủ công sang giám sát hệ thống. Đây là bước chuẩn bị sống còn để duy trì lợi thế cạnh tranh trong kỷ nguyên công nghệ số.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "27/12·GenK",
+        "url": "https://genk.vn/bill-gates-canh-bao-ai-se-khien-nhan-vien-van-phong-mat-viec-trong-4-nam-toi-16526122708322634.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/27/avatar1798335137670-17983351379081459664247.png"
+      },
+      {
+        "title": "☕ Sốt trào lưu uống cà phê sữa đá nhuyễn đóng bịch tuổi thơ",
+        "desc": "Món cà phê sữa đá xay nhuyễn đóng trong bịch nylon gợi nhớ ký ức học trò bất ngờ trở thành thức uống viral được giới trẻ săn lùng ráo riết.",
+        "detail": "Thay vì các ly nhựa tiện lợi hay cốc giữ nhiệt hiện đại, hình ảnh những bịch cà phê sữa đá nhuyễn buộc thun đơn sơ đang ngập tràn khắp các trang mạng xã hội. Trào lưu này đánh trúng tâm lý hoài niệm của thế hệ 8x, 9x đồng thời kích thích trí tò mò của Gen Z nhờ hương vị ngọt béo quen thuộc và mức giá cực kỳ bình dân chỉ từ mười mấy nghìn đồng. Nhiều xe đẩy vỉa hè ghi nhận tình trạng cháy hàng liên tục vào mỗi buổi sáng khi khách xếp hàng dài chờ mua. Sự bùng nổ này cho thấy xu hướng ẩm thực đường phố hoài cổ (retro) vẫn giữ sức hút cực lớn giữa nhịp sống đô thị tấp nập.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "14/12·Thanh Niên",
+        "url": "https://thanhnien.vn/co-gi-o-nhung-bich-ca-phe-sua-da-nhuyen-ma-thu-hut-nguoi-tre-185261214125314611.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/14/tnw-anhviber2026-12-1412-57-04-390-17972279247901038527809-653-0-1560-1451-crop-1797227991945170804437-17972280419771029307495.jpg"
+      },
+      {
+        "title": "✈️ Cấm mang sạc dự phòng trên 100 Wh lên máy bay",
+        "desc": "Nhiều hãng hàng không lớn chính thức áp dụng quy định cấm sạc dự phòng trên 100 Wh từ ngày 1/1/2027.",
+        "tag": "travel",
+        "tagLabel": "✈️ TRAVEL",
+        "source": "30/12/2026·VnExpress",
+        "url": "https://vnexpress.net/cac-hang-hang-khong-cam-sac-du-phong-tren-100-wh-tu-1-1-2027-5161784.html",
+        "image": "https://vcdn1-dulich.vnecdn.net/2026/12/30/sac-du-phong-tren-may-bayx3-17-5682-3916-1798610075.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=KT3AYvHJYmmLh3DkE6WXew"
+      },
+      {
+        "title": "💰 Barca từng từ chối đề nghị 250 triệu euro của PSG cho Yamal",
+        "desc": "Chủ tịch Joan Laporta tiết lộ đội bóng xứ Catalonia từng lắc đầu trước lời đề nghị khổng lồ từ PSG cho Lamine Yamal.",
+        "detail": "Theo Joan Laporta, Barcelona nhận được lời hỏi mua trị giá 250 triệu euro (khoảng 268 triệu USD) từ Paris Saint-Germain nhưng dứt khoát không nhả người. Đội bóng xem chân sút 19 tuổi là biểu tượng tương lai và tài sản vô giá không thể quy đổi ra tiền mặt. Quyết tâm này đang được đền đáp khi Yamal cùng hàng công Barca bùng nổ rực rỡ từ đầu mùa.",
+        "tag": "transfer",
+        "tagLabel": "🔄 CHUYỂN NHƯỢNG",
+        "source": "15/12/2026·VnExpress",
+        "url": "https://vnexpress.net/barca-tung-tu-choi-ban-yamal-cho-psg-5156152.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2026/12/14/yamal-jpeg-1797266586-4825-1797266648.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=h3f1ouEWyrGjmTO2q2WruQ"
+      },
+      {
+        "title": "⭐ Jun Vũ xuất sắc lọt Top Gương mặt đẹp nhất thế giới 2026",
+        "desc": "Nữ diễn viên 'Tháng năm rực rỡ' ghi tên mình vào bảng xếp hạng sắc đẹp uy tín toàn cầu năm nay.",
+        "detail": "Tạp chí TC Candler chính thức xướng tên Jun Vũ trong danh sách những gương mặt đẹp nhất thế giới năm 2026. Đây là quả ngọt xứng đáng cho hành trình nỗ lực không ngừng nghỉ của nữ diễn viên từ mác 'hot girl' sang diễn viên thực lực của điện ảnh Việt. Với gu thời trang tinh tế cùng thần thái ngày càng mặn mà, Jun Vũ tiếp tục khẳng định vị thế và sức hút khó cưỡng của mình trong lòng công chúng.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "31/12·VnExpress",
+        "url": "https://vnexpress.net/jun-vu-dien-vien-vao-top-guong-mat-dep-nhat-the-gioi-5161946.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/30/Dien-vien-Jun-Vu-73-jpeg-1798623459.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=nmhFV88EWWOikMNhKyWc9g"
+      },
+      {
+        "title": "🛰️ SpaceX định vị Việt Nam thành trung tâm sản xuất Starlink",
+        "desc": "Tập đoàn SpaceX hướng tới đưa Việt Nam trở thành trung tâm sản xuất thiết bị Internet vệ tinh Starlink quy mô khu vực và toàn cầu.",
+        "detail": "Đại diện tập đoàn bày tỏ kế hoạch mở rộng chuỗi cung ứng công nghệ cao sau khi lãnh đạo Chính phủ xem xét chủ trương thí điểm có kiểm soát dịch vụ Internet vệ tinh. Động thái này hứa hẹn kéo theo làn sóng đầu tư thiết bị phần cứng viễn thông, mở rộng cơ hội việc làm kỹ thuật cao cho lao động nội địa. Việc tham gia sâu vào chuỗi thiết bị Starlink còn củng cố vị thế của Việt Nam trong chuỗi cung ứng công nghệ vũ trụ và viễn thông thế hệ mới.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "05/12 · VnExpress",
+        "url": "https://vnexpress.net/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-5152572.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/04/wm31-wm31-base641796361732937538970-7313-9027-1796399368.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=ZqHYBigVsu1NzmgrK-lb1g"
+      },
+      {
+        "title": "📈 Việt Nam vươn lên vị trí thứ 2 ASEAN",
+        "desc": "Việt Nam vượt Singapore và Thái Lan trở thành nền kinh tế lớn thứ 2 ASEAN theo sức mua (PPP) trong năm 2026.",
+        "tag": "economy",
+        "tagLabel": "📈 CK",
+        "source": "26/12·CafeBiz",
+        "url": "https://cafebiz.vn/vuot-singapore-thai-lan-viet-nam-thanh-nen-kinh-te-lon-thu-2-asean-theo-suc-mua-17626122620221475.chn",
+        "image": "https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/26/avatar1798291267415-17982912864641261393110.png",
+        "addedEvening": true
+      },
+      {
+        "title": "🚀 iOS 27.3 ra mắt: Siri AI chính thức hỗ trợ tiếng Việt đầy đủ",
+        "desc": "Apple vừa tung bản cập nhật iOS 27.3, mang đến khả năng giao tiếp hoàn toàn bằng tiếng Việt cho Siri AI cùng giao diện Health mới. Bạn đã có thể ra lệnh giọng nói tự nhiên trên toàn bộ dải thiết bị Apple.",
+        "detail": "Bản cập nhật lớn này đưa kiến trúc Siri AI mới đến người dùng Việt Nam chỉ sau hai tháng triển khai toàn cầu. Không chỉ dừng ở các câu lệnh cơ bản, trợ lý ảo giờ đây hiểu ngữ cảnh hội thoại sâu hơn và tích hợp mượt mà vào ứng dụng Sức khỏe được thiết kế lại. Hệ sinh thái từ iPhone, Apple Watch cho tới Mac đều đồng bộ dữ liệu để tính toán tuổi thể lực chính xác hơn. Người dùng có thể cập nhật qua OTA ngay trong phần Cài đặt của thiết bị.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "15/12·VnExpress",
+        "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/15/a1-1797271697-9917-1797271727.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=fgSYQigUV9I4BAiRp-C5Rw"
+      }
+    ],
+    "topRepos": [
+      {
+        "title": "🕹️ CoplayDev/unity-mcp",
+        "name": "CoplayDev/unity-mcp",
+        "url": "https://github.com/CoplayDev/unity-mcp",
+        "stars": "17.0K+",
+        "desc": "Cầu nối thông minh kết nối trực tiếp trợ lý AI với Unity Editor để tự động hóa tác vụ. 🔌",
+        "detail": "Thư viện C# này cung cấp khả năng điều khiển toàn diện cho LLM để quản lý tài sản, chỉnh sửa cảnh và viết kịch bản trong Unity. Các lập trình viên có thể tiết kiệm hàng giờ thao tác thủ công nhờ khả năng tự động hóa mượt mà. Dự án tích hợp hoàn hảo với các môi trường quen thuộc như Claude, Cursor hay GitHub Copilot. Rất đáng thử cho các team indie muốn tăng tốc độ phát triển game trên nền tảng Unity.",
+        "reason": "Giúp tối ưu hóa năng suất làm việc với Unity Editor thông qua trợ lý AI thông minh.",
+        "tag": "mcp",
+        "tagLabel": "🔌 MCP",
+        "source": "⭐ 17.0K+ · GitHub"
+      },
+      {
+        "title": "🕹️ gamedev-skills/awesome-gamedev-agent-skills",
+        "name": "gamedev-skills/awesome-gamedev-agent-skills",
+        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "stars": "15.3K+",
+        "desc": "Bộ kỹ năng tự động hóa làm game cho coding agent, hỗ trợ tạo nguyên mẫu game hoàn chỉnh chỉ từ một prompt ban đầu.",
+        "detail": "Dự án cung cấp tới 82 skill chuyên biệt hỗ trợ 12 game engine khác nhau, bao gồm Bevy, Godot, Unity và Unreal. Điểm cốt lõi là workflow 'Game Loop' giúp Claude Code hoặc Cursor tự chọn engine phù hợp, viết mã, chạy thử nghiệm (playtest) và lặp lại sửa lỗi. Bộ router thông minh phân bổ đúng tác vụ từ logic, asset pipeline đến build tự động. Đây là công cụ cực kỳ lý tưởng cho solo dev hoặc technical designer muốn dựng nhanh prototype mà không tốn công setup boilerplate.",
+        "reason": "Giải pháp toàn diện giúp Claude Code và các AI agent can thiệp sâu vào toàn bộ chu trình phát triển game đa engine.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 15.3K+ · GitHub"
+      },
+      {
+        "title": "🕹️ patch-gg/pixelfx",
+        "name": "patch-gg/pixelfx",
+        "url": "https://github.com/patch-gg/pixelfx",
+        "stars": "11.2K+",
+        "desc": "Kho chứa 244 hiệu ứng pixel art viết hoàn toàn bằng code nhẹ tênh, đi kèm skill cho Claude Code để tự tạo hiệu ứng riêng.",
+        "detail": "Bộ thư viện cung cấp hàng trăm visual effect tối ưu hóa trên nền Canvas và sprite sheet, từ lửa cháy, chém kiếm tới nổ phép thuật. Điểm sáng là bộ kỹ năng tích hợp sẵn cho Claude Code, giúp prompt tạo hiệu ứng mới theo đúng phong cách pixel của dự án chỉ trong vài giây. Rất hợp cho các solo dev làm game 2D hoài niệm muốn đốt cháy giai đoạn làm VFX.",
+        "reason": "Giải quyết triệt để bài toán làm VFX pixel tốn thời gian bằng thư viện code nhẹ và workflow Claude Code trực tiếp.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 11.2K+ · GitHub"
+      },
+      {
+        "title": "🕹️ rehan-remade/universal-modder",
+        "name": "rehan-remade/universal-modder",
+        "url": "https://github.com/rehan-remade/universal-modder",
+        "stars": "10.3K+",
+        "desc": "Công cụ tích hợp Claude Code giúp mod hầu như mọi tựa game PC thông qua AI. 🤖",
+        "detail": "Dự án cung cấp bộ kỹ năng, công cụ và kết nối Model Context Protocol để trợ lý ảo hỗ trợ toàn diện việc tinh chỉnh game. Bạn có thể dùng AI để phân tích mã nguồn, tạo tài sản 3D, âm thanh hoặc kiểm tra trực tiếp trong game. Bộ công cụ hỗ trợ Python, phù hợp cho lập trình viên thích khám phá chiều sâu kỹ thuật game. Đây là bước tiến thú vị trong việc ứng dụng trí tuệ nhân tạo vào quy trình mod game cá nhân.",
+        "reason": "Công cụ đột phá giúp tự động hóa quá trình mod game PC bằng trợ lý AI Claude.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 10.3K+ · GitHub"
+      },
+      {
+        "title": "🕹️ EL4CTEO/blender-skills",
+        "name": "EL4CTEO/blender-skills",
+        "url": "https://github.com/EL4CTEO/blender-skills",
+        "stars": "8.6K+",
+        "desc": "Bộ kỹ năng Agent Skills biến Claude Code và Codex thành trợ lý 3D chuyên nghiệp cho Blender 5.3.",
+        "detail": "Dự án đóng gói các workflow chuẩn công nghiệp trong Blender thành kỹ năng tự động cho agent AI. Hỗ trợ toàn bộ chu trình mỹ thuật 3D từ dựng hình, trải UV, texture PBR, nướng texture cho đến gắn xương, làm hoạt họa và kiểm thử lỗi mô hình. Đây là trợ thủ đắc lực cho 3D artist và game dev muốn tự động hóa các tác vụ lặp đi lặp lại qua câu lệnh tự nhiên.",
+        "reason": "Giải phóng khối lượng công việc dựng hình và rig asset 3D nặng nhọc nhờ điều khiển Blender bằng Claude.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 8.6K+ · GitHub",
+        "addedEvening": true
+      },
+      {
+        "title": "🕹️ nexu-io/opengame",
+        "name": "nexu-io/opengame",
+        "url": "https://github.com/nexu-io/opengame",
+        "stars": "8.3K+",
+        "desc": "Agent siêu cấp hỗ trợ phát triển game tự động với AI, tương thích sâu với Claude Code, Unity và Unreal.",
+        "detail": "Repo cung cấp khung làm việc kết nối hơn 20 AI coding agent như Claude Code, Codex và DeepSeek trực tiếp vào Unity cùng Unreal Engine. Đi kèm là kho dữ liệu hơn 100 game viral để anh em phối ghép logic, hỗ trợ xuất bản thẳng lên TapTap hay WeChat mini-game. Các team indie muốn đẩy nhanh tốc độ prototype và phát hành game đa nền tảng không nên bỏ qua.",
+        "reason": "Bộ công cụ toàn diện giúp tích hợp Claude Code vào pipeline sản xuất game từ khâu code đến xuất bản.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 8.3K+ · GitHub",
+        "addedEvening": true
+      },
+      {
+        "title": "🕹️ HKUDS/Game-Anything",
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "stars": "5.8K+",
+        "desc": "Framework tạo và học tập qua game tự động dựa trên công nghệ LLM Agentic AI.",
+        "detail": "Dự án tập trung vào việc biến kiến thức thành các mini browser-game tương tác thông qua mô hình đa tác tử. Công cụ tận dụng JavaScript và web browser để sinh nhanh gameplay và logic giáo dục mà không đòi hỏi setup phức tạp. Thích hợp cho các team làm game edtech hoặc các dev muốn nghiên cứu prompt-to-game pipeline.",
+        "reason": "Hướng đi mới lạ trong việc ứng dụng LLM Agentic để sinh game phục vụ tương tác và giáo dục.",
+        "tag": "ai",
+        "tagLabel": "🧠 AI",
+        "source": "⭐ 5.8K+ · GitHub"
+      },
+      {
+        "title": "🕹️ IvanMurzak/Unity-MCP",
+        "name": "IvanMurzak/Unity-MCP",
+        "url": "https://github.com/IvanMurzak/Unity-MCP",
+        "stars": "4.8K+",
+        "desc": "Bộ công cụ MCP Server và CLI mạnh mẽ kết nối Unity Engine trực tiếp với Claude Desktop hoặc Claude Code.",
+        "detail": "Tool cho phép biến bất kỳ C# method nào thành tool AI chỉ bằng một dòng code, hỗ trợ vòng lặp AI develop - test khép kín. Dự án tối ưu token tốt và đi kèm CLI giúp setup cực nhanh trong dự án thực tế. Các lập trình viên Unity muốn để Claude tự viết script, debug hoặc chạy thử nghiệm trực tiếp trên editor nên dùng thử ngay.",
+        "reason": "Giải pháp MCP hoàn thiện và phổ biến hàng đầu hiện nay giúp Claude tương tác sâu vào Unity editor.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 4.8K+ · GitHub"
+      }
+    ],
+    "topGaming": [
+      {
+        "title": "🎯 Đột Kích tiếp tục đồng hành cùng EWC 2027",
+        "desc": "Tựa game bắn súng huyền thoại Đột Kích (Crossfire) chính thức xác nhận sự góp mặt tại Esports World Cup 2027.",
+        "detail": "Sau màn thể hiện thành công và nhận được sự quan tâm lớn từ cộng đồng esports toàn cầu, Đột Kích tiếp tục duy trì vị thế của mình tại đấu trường Esports World Cup 2027. Sự kiện này khẳng định sức sống bền bỉ của tựa game FPS kinh điển này trên bản đồ thể thao điện tử thế giới. Các đội tuyển Việt Nam hứa hẹn sẽ có thêm cơ hội cọ xát và tranh tài ở cấp độ quốc tế trong năm tới.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "25/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUkRjXzBOakdZRlBQWmd6V0FYWXNoa3kzZlFuQ1prS0dFUHBsOHNkbkpmYmFDbDRYVTdMR3Z5VmVzUVo4MUt1RWVCMVdmTGdMME5KVEpTVWhBblZKVGtfcVFoczZLYzZhcHZhV2QtVEM5UFRpM29oRlI1V3A1V2xZUWFjVHpZejJfZ3c?oc=5"
+      },
+      {
+        "title": "🔥 Path of Exile 2 bùng nổ với gần 630.000 người chơi cùng lúc trên Steam",
+        "desc": "Tựa game ARPG bom tấn Path of Exile 2 vừa thiết lập cột mốc ấn tượng khi chạm mốc gần 630.000 người chơi đồng thời ngay trong đợt phát hành phiên bản 1.0.",
+        "detail": "Đây là con số kỷ lục khẳng định sức hút mãnh liệt của thương hiệu chặt chém cày cuốc kinh điển này trước các đối thủ cùng phân khúc. Hệ thống kỹ năng sâu rộng, cơ chế chiến đấu cải tiến linh hoạt và chất lượng đồ họa nâng cấp rõ rệt đã giữ chân lượng lớn game thủ kỳ cựu lẫn tân thủ. Dù lượng truy cập khổng lồ gây áp lực đáng kể lên hệ thống máy chủ trong ngày đầu, phản hồi từ cộng đồng nhìn chung vẫn vô cùng tích cực.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "14/12/2026 · Vietgame Asia",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0ZfbWdqcVpYY2d5NUZFUWUta1d1ZWNqV0VEWVpEUFlyV1hhN2R4NTNWUjZyR1BTeEtHNXlTMFZqMHkwTExKWmU1RzZHRml6WUR1LXJnVWc5bkFUd1NZQ284bkwzZ211c216MzQtbHM1RHJhNGluQUJzVU40OGFsUDFYOWd4REsyM0tBd0tOZjZNTjJMSzQyQ3NaZFFhZw?oc=5"
+      },
+      {
+        "title": "🎮 Săn sale cuối năm trên Steam",
+        "desc": "Mùa giảm giá cuối năm đã chính thức khởi động với hàng loạt tựa game nhập vai giảm giá chạm đáy. 📉",
+        "detail": "Anh em game thủ đang có cơ hội sở hữu nhiều bom tấn RPG chất lượng với mức giá rẻ chưa từng thấy trên nền tảng Steam. Đây là thời điểm vàng để bổ sung vào thư viện những tựa game từng làm mưa làm gió mà chưa có dịp trải nghiệm. Chương trình ưu đãi kéo dài qua kỳ nghỉ lễ với số lượng tựa game tham gia cực kỳ phong phú. Các nhà phát hành lớn đều đồng loạt giảm giá sâu để tri ân cộng đồng dịp cuối năm.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "21/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR0dXZTVfU01seTl5dFVKdHFkSkZMZ1RPWkNNYjZoRUwyQjNhajV4NDc0VnViSWtlVUR4YzFkQ3FJczhoRHNvcTFFRnZ2ZEpZclVTRkdsSHZNQTNPQVBoTEtFUlZhRWFaTkRjVGtVeTBueFFJVmhaenduOUFqTWNTcXFVbFdxQVk1b2VOZDBIenNOVFp6alNxSmwzRVRIbkdnNEwxUmZEUndIMDlqRmg0UXpGekpTWlBmTjYzN1hnbmZqOEFtbXlQcFhfRGtJekhhNldfV1VjeTVPMkRzckY0YXpGVjRrNHJpeTZrQ3JkUHdHdw?oc=5"
+      },
+      {
+        "title": "🔥 Cuộc chiến nội bộ Riot nóng lên khi tựa game mới hụt hơi trước LMHT",
+        "desc": "Dù nhận mức đầu tư khổng lồ, dự án mới của Riot Games vẫn bị đàn anh Liên Minh Huyền Thoại lấn lướt hoàn toàn về độ phủ sóng tại các giải đấu lớn.",
+        "detail": "Sự chênh lệch thể hiện rõ qua sức hút và lượng người xem tại các sự kiện gần đây, nơi LMHT vẫn giữ vị thế độc tôn nhờ sức nóng từ các đội tuyển hàng đầu như BLG. Dù Riot liên tục rót tài nguyên và quảng bá rầm rộ, cộng đồng game thủ dường như vẫn dành trọn sự trung thành cho đấu trường Summoner's Rift. Đây là bài toán đau đầu cho ban lãnh đạo trong việc phân bổ ngân sách eSports thời gian tới.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "12/12·m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZEZmZmt4WVR4VzhVSU9iRlRyTnF0OU5kYzhrcHpyS3Jtb210bHcwZ3NFTjBzdElBUnJObEltOVZ3bFpUTmpPOThXWDMwSVBITElNNHJfVFJObW9acldwd3ZrYmI5N2ttTHZVZG44UXdnZlZoZHd0UGUtN2FpeEZRZGk3djlnRlNEaUJKZ2FLT3M4V2hzTm1Jd1pkaEYxRGhjRXpyRVRialZOdDhGVXp1dmUxeW9vRVlDZ3YwdQ?oc=5"
+      },
+      {
+        "title": "🛑 Steam siết chặt và từ chối các sự kiện demo thay thế Next Fest",
+        "desc": "Valve vừa đưa ra thông báo từ chối phê duyệt hàng loạt sự kiện demo của bên thứ ba do tình trạng quá tải nhân sự kiểm duyệt. Động thái này buộc các nhà phát triển game độc lập phải quay lại tập trung tối đa cho kỳ Steam Next Fest chính thức.",
+        "detail": "Sự bùng nổ của các sự kiện demo độc lập nhằm né tránh sức ép cạnh tranh tại Steam Next Fest đã tạo ra áp lực khổng lồ lên đội ngũ xét duyệt của Valve. Đại diện nền tảng cho biết nguồn lực kiểm định hiện không đủ để đáp ứng tiêu chuẩn chất lượng cho quá nhiều đợt thử nghiệm phát sinh. Quyết định cứng rắn này khiến nhiều studio indie phải tính toán lại lộ trình quảng bá sản phẩm trong thời gian tới. Giới phát triển giờ đây buộc phải cạnh tranh trực diện tại các khung thời gian chính thức do Steam ấn định.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "19/12/2026 · Vietgame Asia",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNblVydkUxOVhfRTRqR1ROanFTUmtHcmhGWFB1X1hQQ3hHVVJnVDhKb183X0dRVDdVVEdCLWZmUlNhdDVIME9UdGRyUm9CY2ZsaGo1ejlLS1hCUDdMMi10TGFuckhIejR6ck9oSTk4Z3NjbVdJNHRpcVdsbjh2MUtoVVRQc2RORUtVOGdIUG5FS1VzOExEaV9nMm1LTlhGaGNLaHFRY1NrNHlkSEpq?oc=5"
+      }
+    ]
+  },
+  {
     "monthLabel": "Tháng 11/2026",
     "fromDate": "2026-11-01",
     "toDate": "2026-11-30",
