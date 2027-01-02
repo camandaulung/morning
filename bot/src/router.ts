@@ -8,6 +8,7 @@ import { isAllowed } from './access';
 import { isAddressed } from './addressed';
 import { followMigration } from './digest-chat';
 import { moveHome, onReminderButton } from './home';
+import { listen } from './heard';
 import { onRepoButton } from './repos';
 import { checkRateLimit } from './memory';
 import { transcribeVoice } from './handlers/voice-handler';
@@ -54,7 +55,11 @@ async function dispatch(msg: TgMessage, chatId: number, userId: number, env: Env
   }
 
   const inGroup = chatId !== userId;
-  if (inGroup && !isAddressed(msg, env.BOT_USERNAME)) return;
+  if (inGroup && !isAddressed(msg, env.BOT_USERNAME)) {
+    // Never answer here, not even with an error.
+    await listen(env, msg).catch(e => console.error('[heard]', e));
+    return;
+  }
 
   // Rate limit
   const rl = await checkRateLimit(env.STATE, userId);

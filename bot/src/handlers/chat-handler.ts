@@ -10,6 +10,7 @@ import { startRun } from '../dispatch';
 import { currentModel } from '../edit-model';
 import { currentRepo, findRepo, REPOS } from '../repos';
 import { applyHome, homeText, vnTime, type HomeChanges } from '../home';
+import { heardText } from '../heard';
 import { cmdEdit } from '../repo-edit';
 
 const PREFETCH_TOP_K = 10;
@@ -33,8 +34,9 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
   const question = text || (photo ? PHOTO_PROMPT : 'Trả lời tin nhắn được trích.');
   const from = msg.from?.first_name ? `(từ ${msg.from.first_name})` : '';
 
-  const [history, data, m, repo, home] = await Promise.all([
+  const [history, data, m, repo, home, heard] = await Promise.all([
     getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env), currentRepo(env, chatId), homeText(env, chatId),
+    heardText(env, chatId).catch(e => { console.error('[heard]', e); return ''; }),
   ]);
   const now = new Date();
   const related = formatContextForPrompt(retrieveContext(data, question, PREFETCH_TOP_K, now)).slice(0, MAX_CONTEXT);
@@ -45,6 +47,7 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
     `KHO TIN\n${digestOverview(data, now)}\nWeb: ${env.SITE_BASE_URL}`,
     `TIN CÓ THỂ LIÊN QUAN (lấy sẵn từ kho, có thể không đúng ý hỏi)\n${related}`,
     history.length ? `LỊCH SỬ CHAT\n${historyText(history)}` : '',
+    heard ? `NGHE ĐƯỢC TRONG GROUP 1 NGÀY QUA (người nhà nói với nhau, không phải nhờ Caman)\n${heard}` : '',
     quotedText ? `TIN NHẮN ĐƯỢC TRÍCH LẠI\n${quotedText}` : '',
     photo ? 'ẢNH GỬI KÈM: photo.jpg' : '',
     `TIN NHẮN CẦN TRẢ LỜI${from && ` ${from}`}\n${question}`,

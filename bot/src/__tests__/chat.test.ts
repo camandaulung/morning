@@ -10,13 +10,15 @@ import type { TgMessage } from '../telegram-types';
 const BOT = 'ambitionvegetabot';
 
 function setup(github = 204) {
-  const kv = new Map<string, string>();
+  const kv = new Map<string, string>(), meta = new Map<string, unknown>();
   const env = {
     TELEGRAM_BOT_TOKEN: 'bot', TELEGRAM_WEBHOOK_SECRET: 's', OPENAI_API_KEY: 'o', BOT_USERNAME: BOT,
     ALLOWED_CHAT_IDS: '111,222', SITE_BASE_URL: 'https://s.test', GH_REPO: 'o/r', GH_DISPATCH_TOKEN: 'tok',
     STATE: {
       get: async (k: string, type?: string) => { const v = kv.get(k) ?? null; return v && type === 'json' ? JSON.parse(v) : v; },
-      put: async (k: string, v: string) => { kv.set(k, v); }, delete: async (k: string) => { kv.delete(k); },
+      put: async (k: string, v: string, o?: { metadata?: unknown }) => { kv.set(k, v); if (o?.metadata) meta.set(k, o.metadata); },
+      list: async ({ prefix }: { prefix: string }) => ({ keys: [...kv.keys()].filter(k => k.startsWith(prefix)).sort().map(name => ({ name, metadata: meta.get(name) })), list_complete: true }),
+      delete: async (k: string) => { kv.delete(k); },
     },
   } as unknown as Env;
   const calls: { url: string; body: any }[] = [];
@@ -159,6 +161,56 @@ describe('/chat-reply', () => {
       expect((await reply(r, key)).status).toBe(403);
     }
     expect(calls).toEqual([]);
+  });
+});
+
+describe('listening in the family group', () => {
+  const talk = async () => {
+    const t = setup();
+    t.kv.set('digest_chat', '-5');
+    await t.say(-5, 111, { message_id: 1, text: 'mai qua ngoại ăn giỗ nha' });
+    await t.say(-5, 222, { message_id: 2, text: 'ừa để tui mua trái cây' });
+    return t;
+  };
+  it('says nothing, and knows the talk when called', async () => {
+    const { say, run, calls } = await talk();
+    expect(calls).toEqual([]);
+    await say(-5, 111, { message_id: 3, text: 'cá ơi mua gì giờ' });
+    expect(run().prompt).toMatch(/An: mai qua ngoại ăn giỗ nha\n.*An: ừa để tui mua trái cây/);
+  });
+  it('keeps nothing from strangers, other groups, or private chats', async () => {
+    const { say, kv } = await talk();
+    await say(-5, 999, { message_id: 4, text: 'người lạ nói chuyện' });
+    await say(-6, 111, { message_id: 5, text: 'chuyện ở group khác' });
+    expect([...kv.keys()].filter(k => k.startsWith('heard:'))).toHaveLength(2);
+    await say(111, 111, { message_id: 6, text: 'kể nghe coi' });
+  });
+  it('the talk does not reach a private chat', async () => {
+    const { say, run } = await talk();
+    await say(111, 111, { text: 'kể nghe coi' });
+    expect(run().prompt).not.toContain('ngoại');
+  });
+  it('an edit replaces the line; only the newest talk that fits is sent', async () => {
+    const { say, run } = await talk();
+    await say(-5, 111, { message_id: 1, text: 'mốt mới qua ngoại' });
+    for (let i = 10; i < 60; i++) await say(-5, 111, { message_id: i, text: `${i} ${'ạ'.repeat(240)}` });
+    await say(-5, 111, { message_id: 99, text: 'cá ơi' });
+    const p = run().prompt as string;
+    expect(p).not.toContain('ăn giỗ');
+    expect(p).toContain('59 ạ');
+    expect(p).not.toContain('An: 10 ạ');
+  });
+  it('/nghe stops and erases, then resumes; /clear erases too', async () => {
+    const { say, kv } = await talk();
+    const heard = () => [...kv.keys()].filter(k => k.startsWith('heard:')).length;
+    await say(-5, 111, { text: '/nghe' });
+    await say(-5, 111, { message_id: 8, text: 'chuyện bí mật' });
+    expect(heard()).toBe(0);
+    await say(-5, 111, { text: '/nghe' });
+    await say(-5, 111, { message_id: 9, text: 'chuyện thường ngày' });
+    expect(heard()).toBe(1);
+    await say(-5, 111, { text: '/clear' });
+    expect(heard()).toBe(0);
   });
 });
 

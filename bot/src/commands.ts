@@ -1,6 +1,7 @@
 // Slash command handlers — return HTML reply text
 import type { Env, DigestData, DigestItem } from './types';
 import { esc } from './telegram';
+import { forget } from './heard';
 import { clearHistory } from './memory';
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
@@ -51,6 +52,7 @@ Lưng đau nhưng việc gì cũng cân. Gọi "cá ơi", tag em, hoặc trả l
 🛠️ <b>Việc nặng</b>
 • "Sửa web giúp...", "chế tấm này giúp"
 /repo /sua /duyet /model /img /nhantin /clear
+/nghe: bật hoặc tắt cho em nghe chuyện trong group
 /doan — chơi đoán số từ 1 đến 9
 
 ${env.SITE_BASE_URL}`;
@@ -136,5 +138,6 @@ export function cmdMonth(data: DigestData): string {
 
 export async function cmdClear(env: Env, chatId: number): Promise<string> {
   await clearHistory(env.STATE, chatId);
+  await forget(env, chatId);
   return '✅ Đã xóa lịch sử chat.';
 }

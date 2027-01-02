@@ -11,6 +11,7 @@
     { "command": "sua", "description": "Nhờ Claude Code sửa repo" },
     { "command": "duyet", "description": "Đưa bản sửa lên bản chính" },
     { "command": "model", "description": "Xem hoặc đổi model Claude" },
+    { "command": "nghe", "description": "Bật/tắt nghe chuyện trong group" },
     { "command": "nhantin", "description": "Gửi bản tin vào chat này" },
     { "command": "clear", "description": "Xóa lịch sử chat (sổ nhà vẫn giữ)" },
     { "command": "help", "description": "Em làm được gì" }

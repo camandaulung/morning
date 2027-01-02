@@ -12,6 +12,7 @@ import { handleChat } from './chat-handler';
 import { cmdModel } from '../edit-model';
 import { cmdGuess } from '../guess-game';
 import { cmdHome } from '../home';
+import { cmdListen } from '../heard';
 import { cmdRepo } from '../repos';
 import { cmdEdit, cmdMerge } from '../repo-edit';
 
@@ -46,6 +47,7 @@ export async function routeCommand(
     case '/sua':    reply = await cmdEdit(env, chatId, userId, trimmedText.slice(rawCmd.length)); break;
     case '/repo':   reply = await cmdRepo(env, chatId, arg); break;
     case '/nha':    reply = await cmdHome(env, chatId); break;
+    case '/nghe':   reply = await cmdListen(env, chatId); break;
     case '/nhantin': reply = await cmdDigestHere(env, chatId, userId); break;
     case '/model':  reply = await cmdModel(env, userId, arg); break;
     case '/duyet':  reply = await cmdMerge(env, chatId, userId, arg); break;

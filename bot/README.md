@@ -182,6 +182,10 @@ Caman's character and rules are in `bot/chat-prompt.md`. Besides `reply`, an ans
 `react`, `poll`, `note_add`/`note_remove` (notes that never expire) and `remind_add`/`remind_remove`.
 The Worker stores them and a cron sends due reminders every minute, with Done and Snooze buttons.
 
+Messages the two users send each other in the `/nhantin` group are kept one day
+(`src/heard.ts`, KV `heard:<chat>:<message>`) and given to Claude when the bot is called. `/nghe`
+turns that off and deletes them. Needs privacy mode off (see Chat).
+
 ## Several repos
 
 `/repo` shows buttons to pick the repo for chat, `/sua` and `/duyet` (KV `repo:<chat>`, list in
