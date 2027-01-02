@@ -1,5 +1,305 @@
 [
   {
+    "date": "2027-01-02",
+    "dayLabel": "Thứ Bảy",
+    "dateLabel": "02/01/2027",
+    "vietnam": [
+      {
+        "title": "📜 Lương tối thiểu đóng BHXH từ đầu năm",
+        "desc": "Từ 1/1/2027, mức tiền lương thấp nhất làm căn cứ đóng bảo hiểm xã hội bắt buộc đã tăng lên khoảng 4,04 đến 5,7 triệu đồng mỗi tháng tùy vùng.",
+        "detail": "Sự điều chỉnh này gắn liền với mức lương tối thiểu mới, ảnh hưởng trực tiếp đến nghĩa vụ tài chính hàng tháng của cả người lao động lẫn doanh nghiệp. Việc cập nhật đúng quy định giúp anh chị cân đối lại bài toán chi phí nhân sự và quyền lợi dài hạn. Khoảng mức từ 4,04 đến 5,7 triệu đồng yêu cầu các bộ phận nhân sự và kế toán phải rà soát lại hợp đồng lao động ngay từ kỳ lương đầu năm.",
+        "tag": "policy",
+        "tagLabel": "📜 CHÍNH SÁCH",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/tien-luong-lam-can-cu-dong-bhxh-doi-the-nao-tu-1-1-2027-5162242.html"
+      },
+      {
+        "title": "🚦 Mở lối hạ tầng giao thông phía Nam",
+        "desc": "Loạt dự án trọng điểm như mở rộng cao tốc TP HCM - Long Thành, Bến Lức - Long Thành và Vành đai 3 đang được đẩy nhanh tiến độ kết nối vùng.",
+        "detail": "Cao tốc Bến Lức - Long Thành, vốn 31.300 tỷ đồng, đã thông toàn tuyến sau 12 năm thi công, còn nút giao Rừng Sác nối tuyến này với Cần Giờ dự kiến thông xe ngày 15/1. Dự án mở rộng cao tốc TPHCM - Long Thành dài khoảng 22 km, khởi công tháng 8/2025, đã đạt chừng 81% khối lượng. Ở Vành đai 3, đoạn trên cao dài 17 km từ Tân Vạn đến Long Trường thông xe ngày 28/12/2026, giai đoạn đầu chỉ đón xe tải dưới 1,5 tấn và xe khách dưới 16 chỗ.",
+        "tag": "traffic",
+        "tagLabel": "🚦 GIAO THÔNG",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/nhung-tuyen-cao-toc-moi-mo-loi-ket-noi-phia-nam-5161297.html",
+        "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/30/collage-maker-jpeg-1798620942.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=c92gaKy0MtRkAyijl8ANRQ"
+      },
+      {
+        "title": "💼 Vietcombank ra mắt ứng dụng kiều hối từ Mỹ",
+        "desc": "Nền tảng EZMonex vừa chính thức ra mắt giúp khách hàng dễ dàng chuyển tiền trực tuyến từ Mỹ về Việt Nam với quy trình minh bạch.",
+        "detail": "EZMonex do VCB Money phát triển, phục vụ người gửi tại phần lớn các bang Mỹ có đông người Việt, trong phạm vi được cấp phép. Trước khi xác nhận, khách xem được tỷ giá, phí và số tiền đồng dự kiến đến tay người thân. Người nhận ở Việt Nam có thể lấy tiền qua tài khoản ngân hàng, tại điểm chi trả hoặc được giao tận nhà. Dịp ra mắt, ứng dụng tặng 50 USD EZ Credit để khấu trừ phí dịch vụ theo điều kiện chương trình.",
+        "tag": "economy",
+        "tagLabel": "💼 KINH TẾ",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/vietcombank-ra-mat-ung-dung-chuyen-tien-tu-my-ve-viet-nam-5162695.html",
+        "image": "https://vcdn1-kinhdoanh.vnecdn.net/2027/01/01/original-c189bb3f-d8b1e3f-b4e3-5489-1349-1798811523.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=2mWLrocH27WCrPsGWjIfnA"
+      }
+    ],
+    "finance": [
+      {
+        "title": "📈 Ưu tiên cải cách để hút vốn ngoại vào chứng khoán",
+        "desc": "Chủ tịch UBCKNN vừa chia sẻ định hướng nâng cao chất lượng thị trường nhằm giữ chân dòng vốn quốc tế dài hạn trong năm 2027.",
+        "detail": "Sau khi Việt Nam được FTSE Russell nâng hạng lên thị trường mới nổi thứ cấp, Chủ tịch UBCKNN Vũ Thị Chân Phương cho biết cần tăng nguồn hàng qua IPO gắn với niêm yết, thúc đẩy thoái vốn doanh nghiệp nhà nước và mở cửa cho doanh nghiệp FDI. Cơ quan này cũng hướng tới triển khai cơ chế đối tác bù trừ trung tâm, dùng dữ liệu lớn và AI để giám sát. Năm 2027, trọng tâm gồm hoàn thiện thể chế, phát triển nhà đầu tư tổ chức và tăng thanh tra, xử lý vi phạm.",
+        "tag": "stock",
+        "tagLabel": "📈 CK",
+        "source": "02/01·Cafef",
+        "url": "https://cafef.vn/chung-khoan-viet-nam-uu-tien-gi-de-hut-von-ngoai-188270102084323794.chn",
+        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2027/1/2/avatar1798854159772-1798854160584331635790.webp"
+      },
+      {
+        "title": "🪙 Vàng và USD bật tăng trong phiên cuối năm",
+        "desc": "Thị trường ghi nhận giá vàng thế giới và đồng USD đồng loạt tăng mạnh trong phiên giao dịch ngày 31/12 dưới áp lực lãi suất.",
+        "detail": "Chốt phiên 31/12/2026, vàng giao ngay tại New York tăng gần 1,5%, lên 3.578,7 USD/oz, còn Dollar Index đạt 107,45 điểm, cao nhất 22 tháng. Tính cả năm, vàng vẫn mất 17%, mạnh nhất kể từ 2013, trong khi chỉ số USD tăng khoảng 9,2%. Fed đã hai lần nâng lãi suất trong năm 2026, lên 4-4,25%, và thị trường định giá khoảng 85% khả năng tăng tiếp vào tháng 1/2027. Lợi suất trái phiếu Mỹ kỳ hạn 10 năm cũng lên 5,2%.",
+        "tag": "gold",
+        "tagLabel": "🪙 VÀNG",
+        "source": "01/01·VnEconomy",
+        "url": "https://vneconomy.vn/gia-vang-va-usd-dong-loat-tang-manh-trong-phien-cuoi-nam-2026.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2027/01/01/71278216175b4b3eb2dcabc88852be9a-148297.png?w=1200&h=630&mode=crop"
+      },
+      {
+        "title": "💵 Gia hạn chính sách giảm thuế xăng dầu",
+        "desc": "Chính phủ quyết định kéo dài thời hạn áp dụng ưu đãi thuế đối với mặt hàng xăng dầu đến hết ngày 31/3/2027.",
+        "detail": "Nghị quyết 54/2026/NQ-CP, hiệu lực từ 1/1/2027, giữ thuế nhập khẩu ưu đãi ở mức 0% và thuế bảo vệ môi trường 0 đồng/lít với các nhiên liệu thuộc diện áp dụng, riêng xăng còn hưởng thuế tiêu thụ đặc biệt 0%. Tuy nhiên, thuế giá trị gia tăng trở lại mức 10% sau thời gian được nới đến hết năm 2026. Ngân sách ước giảm thu khoảng 12.000 tỷ đồng, đổi lại kỳ vọng hạn chế biến động giá nhiên liệu dịp Tết Đinh Mùi trong bối cảnh rủi ro ở Trung Đông.",
+        "tag": "rate",
+        "tagLabel": "💵 LÃI SUẤT",
+        "source": "31/12·VnEconomy",
+        "url": "https://vneconomy.vn/gia-han-giam-thue-xang-dau-them-3-thang.htm",
+        "image": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/3014b6de63c34c9eabc68eac397cbc60-148120.webp?w=1200&h=630&mode=crop"
+      }
+    ],
+    "tech": [
+      {
+        "title": "🚀 Cốc Cốc ra mắt bản đồ số độc lập",
+        "desc": "Chỉ hai tuần sau khi về tay Tasco, Cốc Cốc chính thức tung ra bản thử nghiệm bản đồ số tích hợp dẫn đường có cảnh báo giao thông miễn phí.",
+        "detail": "Từ 0h ngày 1/1/2027, người dùng có thể tải miễn phí bản thử nghiệm Cốc Cốc Maps trên App Store và Google Play để tìm quán ăn, khách sạn, cây xăng, trạm sạc và đóng góp địa điểm, hình ảnh. Trước đó, ngày 18/12/2026, công ty con của Tasco là Lotus Digital Platform đã hoàn tất mua 100% vốn Cốc Cốc, giá trị không được công bố. Doanh nghiệp thành lập năm 2008 này kỳ vọng ứng dụng sẽ mở rộng thành hệ sinh thái đặt dịch vụ và thanh toán trên bản đồ.",
+        "tag": "launch",
+        "tagLabel": "🚀 LAUNCH",
+        "source": "02/01·GenK",
+        "url": "https://genk.vn/vua-ve-tay-tasco-coc-coc-ra-mat-ban-do-so-mien-phi-tham-vong-giu-chu-quyen-du-lieu-ban-do-viet-165270102082516145.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2027/1/2/avatar1798852749415-17988527496151550706083.jpg"
+      },
+      {
+        "title": "🤖 Tesla hé lộ robot Optimus Gen 3",
+        "desc": "Mẫu robot hình người thế hệ mới của Tesla được trình diễn với khả năng tự hành hoàn toàn từ đá bóng đến bê vác vật dụng gia đình.",
+        "detail": "Đoạn video công bố vào dịp cuối năm cho thấy những bước tiến vượt bậc về khả năng vận hành linh hoạt mà không cần con người điều khiển từ xa. Optimus Gen 3 có thể thực hiện các thao tác khéo léo như xoay bu-lông hay bê đồ nặng một cách mượt mà. Dù vẫn cần thêm thời gian để thương mại hóa rộng rãi, đây vẫn là cột mốc lớn trong ngành robot thông minh.",
+        "tag": "ai",
+        "tagLabel": "🤖 AI",
+        "source": "02/01·GenK",
+        "url": "https://genk.vn/tesla-ra-mat-robot-hinh-nguoi-optimus-gen-3-biet-da-bong-xoay-bu-long-be-vac-ghe-sofa-ma-khong-can-nguoi-dieu-khien-165270102081736152.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2027/1/2/avatar1798852520341-1798852520528689347012.jpg"
+      },
+      {
+        "title": "⭐ Trải nghiệm đồng hồ thể thao OPPO Watch 5",
+        "desc": "Mẫu smartwatch mới gây ấn tượng với thiết kế siêu mỏng nhẹ chỉ 25g, tích hợp đo lường chuyên sâu cho các môn như pickleball và pin dùng cả tuần.",
+        "detail": "OPPO Watch 5 được thiết kế tối ưu cho người dùng có lối sống năng động, đặc biệt là những ai đang duy trì thói quen tập luyện thể thao mỗi ngày. Trọng lượng siêu nhẹ giúp cổ tay không bị mỏi trong suốt các trận bóng dài hoặc khi ngủ để theo dõi chỉ số sức khỏe. Hơn nữa, thời lượng pin cả tuần giải quyết triệt để nỗi lo sạc pin liên tục của dân văn phòng bận rộn.",
+        "tag": "review",
+        "tagLabel": "⭐ REVIEW",
+        "source": "01/01·GenK",
+        "url": "https://genk.vn/trai-nghiem-oppo-watch-5-dong-ho-sieu-mong-nhe-cho-nguoi-muon-giam-mo-theo-doi-pickleball-cuc-chi-tiet-pin-dung-ca-tuan-165270101221625789.chn",
+        "image": "https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2027/1/1/ava1600x1000-1798816232707549019168.jpg"
+      }
+    ],
+    "trending": [
+      {
+        "title": "📹 Hiệu ứng camcorder và loạt trào lưu mở màn năm mới",
+        "desc": "Cộng đồng mạng đang rộ mốt quay clip 'Tiểu thuyết tình yêu' bằng filter máy quay cổ điển và biến hóa ảnh retro kiểu cô Ba Trà.",
+        "detail": "Filter màu máy quay phim thập niên 90 (camcorder) kết hợp nền nhạc ballad hoài niệm bỗng nhiên gây sốt mạnh mẽ trong giới trẻ những ngày đầu năm. Song song đó, xu hướng dùng AI tái hiện diện mạo quý cô Sài Gòn xưa cũng được nhiều bạn trẻ và người nổi tiếng hưởng ứng nhiệt tình. Đây là cách thế hệ số tìm về cảm giác mộc mạc, đậm chất điện ảnh để lưu giữ khoảnh khắc chuyển giao năm mới.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "02/01·Báo Tuổi Trẻ",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdzg1WFhfSURXVElodjRMZHJNMDlial9MVlJ5UnY4MDJybmM1NFhMd2V0WUNtSzVJZHJWTmd4aFpHS0QzNGJiZHZXWHZrNWpLblRwckFGVEdhYXZkWDFLU0FFdHI5cGUzRFlubEtsdVNJQUZ4bjdyQWV3RDNFbTl6MTY5d0FLU1JWcGo4WW5BRUwxbFpiZEV5QUE1OGIwbUxqbEwxQmxLSTJsOEgzRFdGUGRpWGNhanc5NEc0eXJuNHA3LWtMS21zby1vdjE3b2J0bi1ycGxEYw?oc=5"
+      },
+      {
+        "title": "🎶 Đưa dân ca quan họ vào ngày cưới hiện đại",
+        "desc": "Nhiều cặp đôi trẻ quyết định mời nghệ sĩ quan họ về hát đón khách, tạo điểm nhấn văn hóa độc đáo trong ngày trọng đại.",
+        "detail": "Thay vì các ban nhạc acoustic hay nhạc cụ phương Tây quen thuộc, không ít đám cưới của Gen Z và thế hệ 9x đầu năm nay lại vang lên làn điệu quan họ mượt mà. Khách mời vừa dự tiệc vừa thưởng thức nghệ thuật truyền thống trong không gian trang trọng, ấm cúng. Trào lưu này thể hiện xu hướng người trẻ ngày càng trân trọng giá trị bản sắc quê hương và khéo léo kết hợp vào đời sống hiện đại.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "01/01·Thanh Niên",
+        "url": "https://thanhnien.vn/nhieu-cap-doi-tre-dua-quan-ho-vao-le-an-hoi-dam-cuoi-185261230144312218.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/30/tt-1798620889190379196140-96-0-896-1280-crop-17986212072571538146991.jpg"
+      },
+      {
+        "title": "🥥 Mứt dừa sáp 380.000 đồng/kg 'lên ngôi' mùa lễ Tết",
+        "desc": "Những trái dừa sáp cơm lỏng vốn bị chê khó bán nay được chế biến thành món mứt đặc sản đắt hàng tại miền Tây.",
+        "detail": "Nắm bắt nhu cầu quà biếu Tết độc lạ, người dân tại Cầu Kè (Trà Vinh) đã tận dụng trái dừa sáp kém chuẩn để sên thành mứt dẻo thơm ngon. Món ăn này nhanh chóng tạo cơn sốt trên các nền tảng mạng xã hội nhờ hương vị béo ngậy tự nhiên và độ hiếm có. Mức giá dao động khoảng 380.000 đồng/kg nhưng các cơ sở sản xuất vẫn liên tục 'cháy hàng' phục vụ đơn đặt trước.",
+        "tag": "viral",
+        "tagLabel": "🔥 VIRAL",
+        "source": "01/01·Thanh Niên",
+        "url": "https://thanhnien.vn/bat-ngo-nhung-trai-dua-sap-bi-che-tro-thanh-mon-dac-san-380000-dong-kg-185270101093008456.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/1/tnw-anh-4-1798770300695558324340-202-0-1002-1280-crop-1798771187404375142697.jpg"
+      }
+    ],
+    "lifestyle": [
+      {
+        "title": "🔬 Thụy Điển thử nghiệm vaccine ngừa ung thư dạ dày",
+        "desc": "Các nhà khoa học phát triển loại vaccine kích thích kháng thể ngăn vi khuẩn HP bám vào niêm mạc, mở ra hy vọng phòng ngừa sớm.",
+        "detail": "Nhóm của giáo sư Thomas Borén tại Đại học Umeå, cùng các nhà khoa học Đại học Gothenburg và Viện Karolinska, công bố kết quả trên tạp chí Science Translational Medicine ngày 23/12/2026. Trên chuột, vaccine giúp giảm viêm dạ dày và bảo vệ hoàn toàn trước ung thư trong mô hình thực nghiệm, song chưa có dữ liệu trên người. Nghiên cứu cũng cho thấy mức kháng thể bảo vệ giữa các cá nhân có thể chênh tới 100 lần, người có mức thấp dễ bị loét và ung thư dạ dày hơn.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/thuy-dien-phat-trien-vaccine-chong-vi-khuan-hp-mo-huong-ngua-ung-thu-da-day-5162636.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/00-1798791142-9551-1798791404.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=qCqD_2mgDI8276sSkXG68g"
+      },
+      {
+        "title": "😴 Bí quyết chấm dứt tình trạng giật mình thức giấc giữa đêm",
+        "desc": "Điều chỉnh nhiệt độ phòng, duy trì đồng hồ sinh học cố định và hạn chế dùng thiết bị điện tử giúp duy trì giấc ngủ sâu.",
+        "detail": "Tình trạng thức giấc lúc 2-3 giờ sáng thường bắt nguồn từ căng thẳng, phòng ngủ quá ấm hoặc thói quen ăn uống sát giờ ngủ. Các chuyên gia khuyến nghị anh chị nên cố định giờ lên giường và thức dậy mỗi ngày, kết hợp bài tập thở giãn cơ trước khi ngủ khoảng 15 phút. Nếu vô tình tỉnh giấc, hãy tránh nhìn vào màn hình điện thoại hay đồng hồ để não bộ không bị kích thích, giúp dễ dàng thiếp đi trở lại.",
+        "tag": "wellness",
+        "tagLabel": "🧘 WELLNESS",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/lam-gi-han-che-tinh-giac-giua-dem-5162469.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/31/thuc-giac3-1798725303-5268-1798725325.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=zNuDmTcPic0b6QhyoTiD6g"
+      },
+      {
+        "title": "⚠️ Bệnh thận tiến triển âm thầm: Dấu hiệu chớ nên xem nhẹ",
+        "desc": "Thận có khả năng bù trừ rất cao khiến giai đoạn đầu hầu như không có triệu chứng rõ rệt, dễ bị người bệnh bỏ qua.",
+        "detail": "Khi một số nephron, tức đơn vị lọc máu, bị tổn thương, những nephron khỏe sẽ làm bù nên người bệnh vẫn thấy bình thường dù thận không hồi phục. Mệt mỏi, chán ăn, ngứa, chuột rút hay phù thường chỉ xuất hiện khi chất thải và dịch đã ứ lại, còn đau lưng không phải tín hiệu đáng tin cậy. Tiểu đường và tăng huyết áp là nguyên nhân phổ biến. Người mắc các bệnh này, bệnh tim hoặc có người nhà suy thận nên hỏi bác sĩ về việc kiểm tra thận định kỳ.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/vi-sao-benh-than-tien-trien-am-tham-5161929.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/30/qua-than-1798621769-8068-1798621779.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=AQPDai0OU8r-KYIFVA7A5Q"
+      },
+      {
+        "title": "🛡️ Cách phòng cúm mùa hiệu quả khi đi du lịch đầu năm",
+        "desc": "Giữ ấm cổ ngực, sát khuẩn tay thường xuyên và chủ động mang khẩu trang tại nơi đông người giúp bảo vệ chuyến đi trọn vẹn.",
+        "detail": "Theo bác sĩ Nguyễn Hoàng Anh Duy, Bệnh viện Đa khoa Tâm Anh TPHCM, đi máy bay, tàu xe và tụ tập đông người dịp lễ Tết làm tăng nguy cơ tiếp xúc virus cúm. Người đi nên tiêm vaccine sớm vì cơ thể cần khoảng hai tuần để tạo miễn dịch, người có bệnh nền cần mang đủ thuốc. Nếu phát bệnh trước ngày đi, nên cân nhắc hoãn chuyến. Khó thở, đau tức ngực, tím môi, lơ mơ hoặc co giật là những dấu hiệu cần cấp cứu.",
+        "tag": "health",
+        "tagLabel": "💪 HEALTH",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/cach-phong-cum-khi-di-du-lich-dip-le-tet-5162533.html",
+        "image": "https://vcdn1-suckhoe.vnecdn.net/2027/01/01/image001-1798765225-9870-1798765344.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=20gu90ws5yPGO335L0pkgA"
+      }
+    ],
+    "sports": [
+      {
+        "title": "⚽ Al Nassr thua cay đắng Al Hilal 0-1, Ronaldo sút trúng xà ngang",
+        "desc": "Cristiano Ronaldo có ngày ra quân đầu năm 2027 đáng quên khi sút chạm xà rồi rời sân sớm, chứng kiến Al Nassr bị đối thủ bỏ xa 6 điểm.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "02/01·VnExpress",
+        "url": "https://vnexpress.net/ronaldo-khoi-dau-nam-2027-bang-that-bai-5162729.html",
+        "image": "https://vcdn1-thethao.vnecdn.net/2027/01/02/a-nh-ma-n-hi-nh-lu-c-179883518-5401-4701-1798835198.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=XUyMy5Jo6EJhwmG-8Hy6vw",
+        "detail": "Trận derby thuộc vòng 17 Saudi Pro League ngày 1/1 tại sân Al Awwal Park được định đoạt bởi Sultan Mandash, người ghi bàn chỉ sáu phút sau khi vào thay Gabriel Martinelli. Ronaldo tung 6 cú sút, 2 lần trúng đích, rồi bị HLV Ange Postecoglou rút ra ở phút 82. Đây là thất bại sân nhà đầu tiên của Al Nassr tại giải mùa này, khiến đội dừng ở 40 điểm, xếp thứ hai. Ronaldo vẫn có 992 bàn trong sự nghiệp, còn đội sẽ làm khách của Al Fateh ngày 7/1."
+      },
+      {
+        "title": "⚽ Ngoại hạng Anh đêm nay: Thử thách lớn chờ Man United tại sân Brighton",
+        "desc": "Sau 2 chiến thắng tại Old Trafford, Man United bước vào vòng 19 Ngoại hạng Anh với chuyến làm khách đầy cạm bẫy trước chủ nhà Brighton.",
+        "tag": "football",
+        "tagLabel": "⚽ BÓNG ĐÁ",
+        "source": "02/01·Báo Tuổi Trẻ",
+        "url": "https://tuoitre.vn/du-doan-ti-so-ngoai-hang-anh-brighton-se-keo-man-united-tro-lai-mat-dat-100261231231340349.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/31/afp20261208d9wf4n2v1highresfbleurc1manutdleipzig-17981872427421893486497-0-76-1336-2214-crop-17987329482421843491459.jpg",
+        "detail": "Trận đấu trên sân Amex bắt đầu lúc 19h30 ngày 2/1 theo giờ Việt Nam. Brighton đang đứng thứ ba với 34 điểm, bất bại 6 trận liên tiếp và mới thủng lưới 3 bàn sau 8 trận sân nhà. Đội của HLV Mauricio Pochettino xếp thứ 15 với 17 điểm, không ghi được bàn nào trong 5 chuyến xa nhà gần nhất và mất tiền vệ Andrey Santos do án treo giò. Siêu máy tính Opta đánh giá khả năng thắng của chủ nhà là 60,4%, so với 18,8% của Man United."
+      },
+      {
+        "title": "🎾 Đơn vị Việt Nam sở hữu bản quyền ATP Tour 3 mùa liên tiếp",
+        "desc": "Khán giả trong nước sẽ được theo dõi trọn vẹn 55 giải quần vợt nam đỉnh cao thế giới mỗi mùa sau khi TV360 công bố gói bản quyền mới.",
+        "tag": "tennis",
+        "tagLabel": "🎾 TENNIS",
+        "source": "01/01·Báo Tuổi Trẻ",
+        "url": "https://tuoitre.vn/mot-don-vi-o-viet-nam-so-huu-ban-quyen-55-giai-quan-vot-dinh-cao-the-gioi-100270101094146004.htm",
+        "image": "https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2027/1/1/alexander-zverev-my-mo-rong-us-open-17893419704301134047956-33-0-1014-1569-crop-1798771137797696649197.jpg",
+        "detail": "Gói nội dung năm 2027 của TV360 gồm 54 giải thuộc ATP Tour cùng Úc mở rộng, một trong bốn giải Grand Slam. Riêng hệ thống ATP có 9 giải Masters 1000, 16 giải ATP 500, 27 giải ATP 250, ATP Finals dành cho tám tay vợt đơn xuất sắc nhất năm và Next Gen ATP Finals cho các tài năng trẻ. Brisbane International là sự kiện mở màn được đơn vị này phát sóng trong năm mới, trước những điểm hẹn lớn như Indian Wells, Monte-Carlo, Rome hay Thượng Hải."
+      },
+      {
+        "title": "🎱 Cơ thủ Trần Quyết Chiến đặt mục tiêu trở lại top đầu năm 2027",
+        "desc": "Sau chức vô địch World Cup tại Ai Cập cuối năm ngoái, Trần Quyết Chiến bước vào mùa giải mới với quyết tâm đưa carom 3 băng Việt Nam vào top 10 thế giới.",
+        "tag": "other",
+        "tagLabel": "🏆 KHÁC",
+        "source": "01/01·Thanh Niên",
+        "url": "https://thanhnien.vn/billiards-tran-quyet-chien-chinh-phuc-nhieu-san-khau-lon-nam-2027-tro-lai-top-dau-185270101151300548.htm",
+        "image": "https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2027/1/1/wccr3-43-2-1798791540486101497480-297-263-1357-1958-crop-1798791572592443106930.jpg",
+        "detail": "Cuối năm 2026, Trần Quyết Chiến thắng Torbjorn Blomdahl ở chung kết World Cup Hurghada, giành danh hiệu World Cup thứ 5 và vươn từ hạng 18 lên hạng 14 thế giới. Năm 2027, anh hướng đến chín sự kiện lớn của UMB, gồm giải đồng đội thế giới tại Đức vào tháng 2, bảy chặng World Cup và giải vô địch thế giới ở Ankara vào tháng 10. Trong đó, chặng World Cup tại TPHCM diễn ra vào tháng 5. Cơ thủ này từng là người Việt đầu tiên đứng số một thế giới vào giữa năm 2024."
+      }
+    ],
+    "gaming": [
+      {
+        "title": "⚔️ Solo Leveling: Ragnarok gây sốc với sự trở lại của Ngục Kép",
+        "desc": "Hậu truyện của Solo Leveling chính thức đưa địa điểm ác mộng Ngục Kép trở lại, hé lộ âm mưu tạo ra một Quân vương hoàn toàn mới. Chi tiết này hứa hẹn đẩy mạch truyện lên cao trào kịch tính hơn bao giờ hết.",
+        "detail": "Chương 79, chương khép lại năm 2026 của truyện, diễn ra chủ yếu tại Đền Cartenon, nơi Sung Jinwoo từng suýt chết dưới tay Tượng Thần. Kiến trúc sư mới được xác định là Harmakan chứ không phải Kandiaru như nhiều người đoán. Hắn muốn vượt qua di sản của Kandiaru, bắt tay với Sứ đồ của Itarim và dùng mana của các Quân vương để nuôi dưỡng sinh thể kế thừa. Mục tiêu là tạo ra những Quân vương mới đối đầu Jinwoo, bắt đầu bằng việc hạ con trai anh là Sung Suho.",
+        "tag": "event",
+        "tagLabel": "🎪 EVENT",
+        "source": "01/01 · m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTlJXWUdWa1JuQ0Y2Y3gzUjZXZGxTSzRTWTZmWjdGX2M1TVdLTENhZkN2WG1BaVYwU1g0RU93MUNTdzlxZC1BcXg1SXJqU1BZSUJDRWhfLUZ2V2tXQ2hHVVFXX2ZSNlFSeEtGX21NWVVrTVNvcmItcnR5TXRoYTROdXI5bndpUExEWjJaVlY0cVRmWFdKMmFwOGhlUjNaTFFyY2c5S29OLVRUQXRsMWVzNW1JVnFoMjVOUUVjWWd1ZnY1TEQyQ1lPaWdUTk4?oc=5"
+      },
+      {
+        "title": "🏆 Tân binh HLE vẫn chưa nguôi tiếc nuối tại CKTG",
+        "desc": "Dù mùa giải 2026 đã khép lại, các tài năng trẻ vừa gia nhập Hanwha Life Esports vẫn bày tỏ sự tiếc nuối khi nhớ về thất bại ở kỳ CKTG vừa qua. Quyết tâm phục thù đang được đẩy lên cao trước thềm mùa giải mới.",
+        "detail": "Sau một kỳ chuyển nhượng đầy biến động tại LCK, dàn nhân sự mới của HLE đang phải chịu áp lực rất lớn từ kỳ vọng của người hâm mộ. Những chia sẻ chân thành về giải đấu quốc tế vừa qua cho thấy khát khao khẳng định mình của các tân binh trước các cựu vương. Đội hình mới của HLE được giới chuyên môn đánh giá cao nhờ sự kết hợp giữa sức trẻ và kinh nghiệm. Họ đặt mục tiêu vô địch giải quốc nội để giành vé sớm đến các sự kiện quốc tế trong năm 2027.",
+        "tag": "pc",
+        "tagLabel": "💻 PC",
+        "source": "30/12 · m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOUNDeGc0Zi1JempfRG1vNGFERDhudGx0Qk9LVi1KaWdsSHQ2TW9qNTN2Z3dYQUR5djhYZG96UlpZYjc0SW1CRGczTWJmdUpFTnB3cUVUTzFzb2o0d3JCUXRTeXdQcExja2pybi1LX0toV1N0WHE2WDRBSEFHUkozSC1uTF9kYU5uVHlMSEhKRQ?oc=5"
+      },
+      {
+        "title": "⚔️ Dàn hậu duệ Solo Leveling nhận 3 vũ khí bóng tối bí ẩn",
+        "desc": "Phần tiếp theo Solo Leveling: Ragnarok vừa ra mắt 3 món vũ khí thuộc tính bóng tối cực mạnh dành riêng cho thế hệ hậu duệ. Loạt trang bị này hứa hẹn thay đổi hoàn toàn cục diện chiến đấu.",
+        "detail": "Ở chương 78, Sung Suho trang bị vũ khí cấp Hero, level 1 cho ba đồng minh trước khi họ vào Lâu đài Quỷ, nơi Cha Hae-in mở bằng chìa khóa Sung Jinwoo để lại. Esil nhận Thương Quỷ với 140 sức tấn công. Sirka dùng đoản đao Dao Băng, cộng 120 sức tấn công và 9 điểm nhanh nhẹn. Gray, trong vai trò đỡ đòn, được trao dây chuyền Nanh Máu có 80 phòng thủ. Cả ba món đều có tỷ lệ hiện thực hóa chỉ số 10%.",
+        "tag": "mobile",
+        "tagLabel": "📱 MOBILE",
+        "source": "01/01 · m.gamek.vn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHZNdUVtTkZDeE9TZUNENzk5QTZKLW5MTE01QjJSNE1UZ3p6WktUdUFPSVJxRjdxenVnUXJRSXJtRWZ1cnExeVYxT0I5akZXSWNIbVlwc1VZaXlJVDdYckVOUnVhMDlwUGh2MnZlWVFUcEdpOGZNLXY5Z2NmYmYxN3ZOazdGdU15RzJxVXY3ckt5ODZtREhwclRscUU1Szc2ZExxNjhCS2htZUVFXzRiY0VVV29UNWE1cUhjTUVuZVRGQ2cx?oc=5"
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "🚨 Dispatch khui tin Park Bo Young hẹn hò mỹ nam kém 4 tuổi",
+        "desc": "Truyền thông Hàn Quốc vừa rúng động trước thông tin 'em gái quốc dân' Park Bo Young đang trong mối quan hệ tình cảm lãng mạn với bạn diễn trẻ tuổi hơn. Tin tức này nhanh chóng chiếm sóng mạng xã hội đầu năm.",
+        "detail": "Dispatch tiếp tục giữ truyền thống công bố các cặp đôi ngôi sao đình đám vào dịp đầu năm mới. Hình ảnh hẹn hò kín đáo của nữ diễn viên sinh năm 1990 và chàng mỹ nam kém 4 tuổi ngay lập tức thu hút lượng tương tác khổng lồ từ netizen. Dù hai công ty quản lý chưa lên tiếng xác nhận chi tiết, khán giả phần lớn đều dành lời chúc phúc cho nhan sắc không tuổi của Park Bo Young. Đây được dự đoán sẽ là chủ đề buôn chuyện rôm rả nhất showbiz Hàn tuần này.",
+        "tag": "celeb",
+        "tagLabel": "⭐ CELEB",
+        "source": "02/01 · kenh14.vn",
+        "url": "https://kenh14.vn/hot-dispatch-tai-xuat-khui-em-gai-quoc-dan-park-bo-young-hen-ho-my-nam-kem-4-tuoi-21527010208434138.chn",
+        "image": "https://kenh14cdn.com/zoom/600_315/203336854389633024/2027/1/2/0ba26f3b-8091-4186-a685-7d886eba56ae-1798854131555587044167-0-0-500-800-crop-1798854137901687156652.png"
+      },
+      {
+        "title": "🎤 Rapper gen Z gốc Việt Đào Tử A1J khẳng định tài năng đa ngôn ngữ",
+        "desc": "Ở tuổi 27, cô gái gốc Việt Đào Tử A1J gây ấn tượng mạnh với phong cách viết nhạc đa ngữ, phản ánh chân thực góc nhìn đa văn hóa của giới trẻ. Âm nhạc của cô đang thổi làn gió mới vào cộng đồng hip-hop.",
+        "detail": "Đào Tử A1J thu hút sự chú ý khi kết hợp nhuần nhuyễn tiếng Việt, tiếng Anh và chất liệu âm nhạc hiện đại trong các sáng tác của mình. Câu chuyện trưởng thành giữa hai nền văn hóa Đông - Tây được cô kể lại bằng giai điệu mộc mạc nhưng giàu cảm xúc. Không chỉ dừng lại ở vai trò sáng tác, cô còn tự tay tham gia vào khâu sản xuất và định hình phong cách biểu diễn. Đây là gương mặt nghệ sĩ trẻ đầy tiềm năng được kỳ vọng sẽ tiến xa trên thị trường âm nhạc quốc tế.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "02/01 · vnexpress.net",
+        "url": "https://vnexpress.net/dao-tu-a1j-rapper-gen-z-da-nang-5154122.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/dao-tu-a1j6332-1798814488-1332-1798814697.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=dYWziyrOCfhn-yEXpOp99w"
+      },
+      {
+        "title": "🎬 Phim hành động 18+ của Trần Bảo Sơn bất ngờ dời lịch chiếu",
+        "desc": "Dự án điện ảnh 'Trên con đường mới' do Trần Bảo Sơn sản xuất vừa thông báo hoãn ngày ra rạp để tìm thời điểm phát hành thích hợp hơn. Động thái này nhằm tránh né cuộc chiến phòng vé đầu năm quá khốc liệt.",
+        "detail": "Bộ phim gắn nhãn 18+ này được đầu tư kinh phí lớn với nhiều cảnh hành động nghẹt thở và kịch tính. Việc dời lịch chiếu được nhà sản xuất chia sẻ là để hoàn thiện thêm phần hậu kỳ cũng như lựa chọn điểm rơi phát hành hiệu quả nhất. Thị trường rạp chiếu đầu năm 2027 đang chứng kiến sự cạnh tranh gắt gao giữa các tác phẩm nội địa và phim ngoại. Khán giả yêu mến dòng phim giật gân của Trần Bảo Sơn sẽ phải kiên nhẫn chờ đợi thêm một thời gian nữa.",
+        "tag": "movie",
+        "tagLabel": "🎬 PHIM",
+        "source": "01/01 · vnexpress.net",
+        "url": "https://vnexpress.net/phim-18-cua-tran-bao-son-doi-lich-chieu-5161769.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/tran-bao-son-1798781033-9849-1798782051.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=EirL0DSuMXJBG58w2cffGg"
+      },
+      {
+        "title": "🎤 Huỳnh Hiểu Minh làm mới ca khúc Bến Thượng Hải đón 2027",
+        "desc": "Nam tài tử Huỳnh Hiểu Minh vừa khuấy động sân khấu đón năm mới khi trình diễn phiên bản phối mới của bản hit nhạc phim kinh điển 'Bến Thượng Hải'. Tiết mục nhanh chóng tạo nên làn sóng hoài niệm cho khán giả.",
+        "detail": "Từng ghi dấu ấn sâu đậm với vai Hứa Văn Cường năm 2007, sự trở lại của Huỳnh Hiểu Minh với bài hát này sau hai thập kỷ mang lại rất nhiều cảm xúc. Bản phối mới mang phong cách hiện đại, kết hợp dàn nhạc hoành tráng nhưng vẫn giữ trọn vẹn chất hào hùng của bản gốc. Màn trình diễn lọt top thảo luận trên mạng xã hội nhờ phong độ lịch lãm và giọng hát trầm ấm của nam diễn viên ở tuổi U50. Khán giả khen ngợi anh vẫn giữ được khí chất phong trần năm nào.",
+        "tag": "music",
+        "tagLabel": "🎵 MUSIC",
+        "source": "01/01 · vnexpress.net",
+        "url": "https://vnexpress.net/huynh-hieu-minh-hat-ben-thuong-hai-don-2027-5162627.html",
+        "image": "https://vcdn1-giaitri.vnecdn.net/2027/01/01/minh-1798789126-6492-1798789475.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=Up6kOiz3B0mq2CGADORecA"
+      }
+    ],
+    "gamedev": [
+      {
+        "title": "🕹️ 0x0funky/agent-sprite-forge",
+        "name": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "stars": "16.7K+",
+        "desc": "Bộ kỹ năng AI hỗ trợ Claude Code tạo asset game 2D tự động từ spritesheet nhân vật, hoạt ảnh cho tới tilemap hoàn chỉnh. Công cụ đắc lực giúp hiện thực hóa ý tưởng game trực tiếp trên trình duyệt.",
+        "detail": "Dự án được xây dựng dựa trên Python, cung cấp các agent skill tối ưu cho Claude Code và Codex để xử lý asset đồ họa 2D. Người dùng có thể yêu cầu agent vẽ pixel art, cắt sprite sheet hoạt họa và dựng tilemap môi trường chuẩn xác theo prompt. Repo còn hỗ trợ tạo khung mẫu game chạy ngay trên nền tảng web nhằm kiểm tra nhanh tài nguyên vừa tạo. Đây là công cụ cực kỳ hữu ích cho các solo dev hoặc artist muốn tăng tốc quy trình prototype game 2D.",
+        "reason": "Giải pháp AI agent chuyên dụng cho Claude Code giúp dev tự động hóa toàn bộ pipeline vẽ pixel art và dựng sprite 2D nhanh chóng.",
+        "tag": "claude",
+        "tagLabel": "🤖 CLAUDE",
+        "source": "⭐ 16.7K+ · GitHub"
+      }
+    ]
+  },
+  {
     "date": "2027-01-01",
     "dayLabel": "Thứ Sáu",
     "dateLabel": "01/01/2027",
@@ -12905,84 +13205,6 @@
     ],
     "tech": [],
     "finance": [],
-    "sports": [],
-    "gamedev": [],
-    "eveningDone": true,
-    "eveningNotified": true
-  },
-  {
-    "date": "2026-11-30",
-    "dayLabel": "Thứ Hai",
-    "dateLabel": "30/11/2026",
-    "entertainment": [],
-    "trending": [],
-    "gaming": [
-      {
-        "title": "🎯 Deadlock rục rịch kế hoạch cập bến hệ máy PS5 và Xbox Series X/S",
-        "desc": "Tựa game bắn súng MOBA đình đám của Valve đang được cộng đồng console ngóng đợi từng ngày với nhiều tín hiệu tích cực về các bản port.",
-        "detail": "Kể từ giai đoạn thử nghiệm kín gây bão trên PC, Deadlock liên tục nhận được câu hỏi về khả năng đặt chân lên console. Valve từng có tiền lệ đưa game lên máy console nhưng cách điều khiển kết hợp ngắm bắn tốc độ cao và dùng chiêu thức phức tạp sẽ đòi hỏi giải pháp tối ưu tay cầm rất kỹ lưỡng. Dù hãng chưa ấn định ngày cụ thể, việc cộng đồng liên tục mổ xẻ mã nguồn cho thấy khả năng game cập bến PS5 và Xbox sau khi bản PC hoàn thiện là rất khả thi.",
-        "tag": "console",
-        "tagLabel": "🎮 CONSOLE",
-        "source": "29/11·games.gg",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWTlreVU0Y2loRzRzMDRmeXNGTFZJeDdya1NtM1oyRzM3NGh0Y3FzT0xWMjB5eTZvLXI4X1pmMmJqRU9uek1NdmxEa081ZDI5aF9XeERzZmRfeDZzLVBTLTdFYUN5cnBReF9tUldEWExIN3ZPWnBzTGhTaXNhUjVJQTZDSFExZGNYQTJjU2FJX0VuYTFhRzRvekdnc2xMQkdmeUVkcUFR?oc=5"
-      },
-      {
-        "title": "🌊 Demon Tides chốt lịch trình làng đầu năm 2027 trên Switch 2 và PS5",
-        "desc": "Dự án hành động phiêu lưu mới gây chú ý khi xác nhận hỗ trợ nền tảng phần cứng thế hệ kế tiếp của Nintendo ngay từ ngày đầu phát hành.",
-        "detail": "Trò chơi được lên lịch ra mắt vào ngày 21/01/2027, trải rộng trên Switch hiện tại, Switch 2 và PS5. Việc các nhà phát triển đưa Switch 2 vào lộ trình phát hành chính thức tiếp tục củng cố thêm thông tin về vòng đời phần cứng mới sắp sửa bùng nổ. Tựa game hứa hẹn mang đến trải nghiệm đồ họa mượt mà cùng cơ chế khám phá thế giới ngập nước đầy kỳ bí.",
-        "tag": "console",
-        "tagLabel": "🎮 CONSOLE",
-        "source": "25/11·games.gg",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFhBOUxSTEdUR3lFSFQ1aEVqY1ZQUUZVLTItekJ5TjdzZXg3UlFfQXpjR0p2aFZkQUFKSEhIVXg1TFFGbWxyUXZYODdtRVJrbUpZQ28yY1JoLV9aa2Exd1h6eTJJZWlzcmppMGRQcVlBQzE3WjlveFd5aVdkMFpKSGJwemkwX2lSVVdudWlaRnNvcTVHdlJSZm9HRmRPTkpyOTlDUE1rZlVKanRHTDRjN29uVG9RODd1ZzU2QkR6QzNCaU9rWTVFZG9peUg?oc=5"
-      },
-      {
-        "title": "✨ STARDUST: Wish of Witch ấn định bản digital trên console vào giữa tháng 12",
-        "desc": "Tựa game phong cách anime huyền ảo chuẩn bị đổ bộ lên PS5 và hệ máy kế nhiệm Switch 2 với phiên bản tải kỹ thuật số.",
-        "detail": "Nhà phát hành công bố STARDUST: Wish of Witch sẽ chính thức mở bán digital từ ngày 14/12 tới đây. Với lối chơi nhập vai kết hợp yếu tố phép thuật nhiệm màu, trò chơi nhanh chóng thu hút tệp game thủ ưa chuộng phong cách JRPG truyền thống. Việc phát hành đồng thời trên PS5 và nền tảng máy chơi game thế hệ mới của Nintendo sẽ mở rộng tối đa tệp người chơi quốc tế ngay mùa mua sắm cuối năm.",
-        "tag": "console",
-        "tagLabel": "🎮 CONSOLE",
-        "source": "25/11·games.gg",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGJ2U1B5ek9FRUxhYWdTZTNab1djN1dQZkRpN01QX3lydERWY2twMFVMV3dnNjRYMzNQX3AwUEVobGxXdnNLVzQzQ1plcXRYUi02aXljSHV1QzlGN1RPVTkxSWxIY0lCc2VqWnR2eGdfUGxrNUt5NG9QN1MwSFVVc1p6STZxNzhFVmxMLUFsZEVTYUM0TzVtb2NHd2tZSXl3a2VBcXNKSnVLV09RbjlmQTAzUXA3Vi1SU2tjekZPS0o1c0FuTFdvUg?oc=5"
-      }
-    ],
-    "lifestyle": [],
-    "vietnam": [],
-    "tech": [],
-    "finance": [
-      {
-        "title": "📉 Thanh khoản HoSE tụt về đáy 19 tháng, dòng tiền thận trọng",
-        "desc": "Giá trị khớp lệnh trên sàn HoSE trong phiên cuối tháng 11 chỉ đạt hơn 8.100 tỷ đồng, mức thấp kỷ lục kể từ đầu năm 2025.",
-        "detail": "Dù định giá của nhiều nhóm cổ phiếu trụ cột đã rơi về vùng hấp dẫn sau các nhịp điều chỉnh, tâm lý bên mua vẫn cực kỳ dè dặt khiến thanh khoản sụt giảm mạnh. Thị trường thiếu vắng các nhóm ngành dẫn dắt rõ rệt, trong khi nhà đầu tư cá nhân có xu hướng giữ tỷ trọng tiền mặt cao để chờ đợi tín hiệu vĩ mô mới. Với anh chị đang tích lũy tài sản, giai đoạn thanh khoản kiệt quệ này là thời điểm phù hợp để quan sát, lên danh sách cổ phiếu cơ bản tốt thay vì vội vã lướt sóng ngắn hạn.",
-        "tag": "stock",
-        "tagLabel": "📈 CK",
-        "source": "30/11·CafeF",
-        "url": "https://cafef.vn/tien-vao-chung-khoan-mat-hut-thanh-khoan-roi-xuong-thap-nhat-19-thang-chuyen-gi-dang-xay-ra-188261130162236942.chn",
-        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1779719703514-17797197040682017799819-1796030333448140007191-0-0-399-638-crop-1796030337750583644615.jpg",
-        "addedEvening": true
-      },
-      {
-        "title": "🏠 Novaland tiếp tục bảo lãnh tín dụng gần 2.200 tỷ đồng cho hai công ty con",
-        "desc": "Novaland phê duyệt bảo lãnh cho BĐS Trường Tây vay tối đa hơn 1.532 tỷ đồng và Phát triển Đất Việt vay 645 tỷ đồng.",
-        "detail": "Động thái này nhằm đảm bảo nguồn vốn triển khai các dự án trọng điểm và tái cấu trúc dòng tiền cho các đơn vị thành viên trong hệ sinh thái. Sau giai đoạn tái cấu trúc gắt gao, việc tiếp tục thu xếp hạn mức tín dụng quy mô nghìn tỷ cho thấy các đối tác tài chính vẫn đang hỗ trợ doanh nghiệp duy trì vận hành. Đối với nhà đầu tư BĐS và cổ đông, diễn biến dòng tiền tại các doanh nghiệp địa ốc lớn vẫn là chỉ báo cốt lõi cần theo sát trước khi ra quyết định giải ngân.",
-        "tag": "realestate",
-        "tagLabel": "🏠 BĐS",
-        "source": "30/11·CafeF",
-        "url": "https://cafef.vn/novaland-bao-lanh-cho-hai-cong-ty-con-vay-gan-2200-ty-188261130201932446.chn",
-        "image": "https://cafefcdn.com/zoom/600_315/203337114487263232/2026/11/30/avatar1796044741209-1796044741567760623393.webp",
-        "addedEvening": true
-      },
-      {
-        "title": "🪙 Vàng SJC ghìm giá quanh 136 triệu đồng dù giá thế giới áp sát 3.700 USD/oz",
-        "desc": "Giá vàng miếng SJC đi ngang 3 phiên liên tiếp ở mức 131 - 136 triệu đồng/lượng, duy trì chênh lệch với giá quốc tế tới gần 20 triệu đồng/lượng.",
-        "detail": "Trong khi giá vàng thế giới tiếp đà phục hồi mạnh và hướng tới mốc 3.700 USD/oz nhờ lực mua ròng của các ngân hàng trung ương, thị trường trong nước lại phản ứng khá trầm lắng. Tính chung từ đầu tháng 11, vàng miếng SJC đã hạ khoảng 4 triệu đồng/lượng ở chiều bán ra, thu hẹp một phần biên độ trước đó. Biên độ chênh lệch mua - bán và khoảng cách lớn với giá quốc tế tiếp tục là rủi ro cần tính toán kỹ nếu anh chị có ý định gom vàng vật chất lúc này.",
-        "tag": "gold",
-        "tagLabel": "🪙 VÀNG",
-        "source": "30/11·VnEconomy",
-        "url": "https://vneconomy.vn/gia-vang-sjc-dung-im-3-phien-trong-khi-gia-the-gioi-tang.htm",
-        "image": "https://premedia.vneconomy.vn/files/uploads/2026/08/11/024a47bd4cc74c00b94fafd2f8e1be6e-111489.jpg?w=1200&h=630&mode=crop",
-        "addedEvening": true
-      }
-    ],
     "sports": [],
     "gamedev": [],
     "eveningDone": true,
