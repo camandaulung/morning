@@ -44,10 +44,12 @@ const msg = (text: string, extra: Partial<TgMessage> = {}): TgMessage => ({ mess
 
 describe('called in a group', () => {
   it.each([
+    'Tối nay ăn j cá?', 'tối nay ăn gì hả cá', 'giờ sao cá', 'thôi cá nói coi', 'ăn gì giờ cá, đói quá', 'con cá ơi',
     'cá ơi hôm nay có gì', 'Cá, tóm tắt đi', 'cá', 'ê cá coi giúp', 'hôm nay có gì cá ơi', 'CÁ MẶN đâu rồi', 'nhờ caman xem', 'Caman?',
     `@${BOT} chào`, `hỏi @${BOT} thử`, '/digest', `/digest@${BOT}`, 'cá ơi tin gì'.normalize('NFD'),
   ])('yes: %s', t => expect(isAddressed(msg(t), BOT)).toBe(true));
   it.each([
+    'mua cá về kho', 'hay ăn cá', 'nhà có cá không', 'tính cách cá nhân', 'chiều nay cá lóc nướng', 'tôm với cá',
     'tối nay ăn cá không', 'các bạn ơi', 'cả nhà ơi', 'cá nhân tui thấy ổn', 'cá độ là xấu', 'camant', 'ca làm tối nay', '/digest@otherbot', 'ok',
   ])('no: %s', t => expect(isAddressed(msg(t), BOT)).toBe(false));
   it('a reply to the bot counts, a reply to a person does not', () => {

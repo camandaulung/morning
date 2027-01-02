@@ -170,7 +170,7 @@ Chat and `/sua` can use the skills of four public Anthropic plugins (design, pro
 productivity, data), fetched at a fixed commit by `.github/get-plugins.sh`.
 
 In a group the bot answers a whitelisted user only for: a command, an @mention, a reply to one
-of its messages, "caman" / "cá mặn" anywhere, or "cá" as the first word / "cá ơi"
+of its messages, "caman" / "cá mặn" anywhere, or "cá" used as a name, not as a fish
 (`src/addressed.ts`). Voice messages in a group are only transcribed when they reply to the bot.
 
 Hearing its name without an @mention needs privacy mode off: @BotFather → `/setprivacy` →
