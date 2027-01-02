@@ -27,7 +27,7 @@ WORKER_URL         = "https://caman-bot.minhducdl87.workers.dev"
 # the generation work itself — GitHub Actions cron stays the source of truth
 # (backup), this is just a more reliable wake-up call.
 [triggers]
-crons = ["0 2 * * *", "0 15 * * *"]
+crons = ["0 2 * * *", "0 15 * * *", "* * * * *"]   # the last one sends reminders (src/home.ts)
 
 # Secrets (set via: wrangler secret put NAME) — never commit real values
 #   TELEGRAM_BOT_TOKEN

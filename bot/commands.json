@@ -1,0 +1,18 @@
+{
+  "commands": [
+    { "command": "nha", "description": "Sổ nhà và lời nhắc" },
+    { "command": "digest", "description": "Bản tin hôm nay" },
+    { "command": "topic", "description": "Tin theo chủ đề (tech, finance...)" },
+    { "command": "week", "description": "Tổng kết tuần" },
+    { "command": "month", "description": "Tổng kết tháng" },
+    { "command": "img", "description": "Vẽ ảnh" },
+    { "command": "doan", "description": "Chơi đoán số" },
+    { "command": "repo", "description": "Chọn repo để chat và sửa" },
+    { "command": "sua", "description": "Nhờ Claude Code sửa repo" },
+    { "command": "duyet", "description": "Đưa bản sửa lên bản chính" },
+    { "command": "model", "description": "Xem hoặc đổi model Claude" },
+    { "command": "nhantin", "description": "Gửi bản tin vào chat này" },
+    { "command": "clear", "description": "Xóa lịch sử chat (sổ nhà vẫn giữ)" },
+    { "command": "help", "description": "Em làm được gì" }
+  ]
+}

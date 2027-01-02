@@ -92,14 +92,20 @@ export function sendChatAction(token: string, chatId: number | string, action = 
 }
 
 export function setReaction(token: string, chatId: number | string, messageId: number, emoji: string) {
-  return call(token, 'setMessageReaction', { chat_id: chatId, message_id: messageId, reaction: [{ type: 'emoji', emoji }] });
+  return call(token, 'setMessageReaction', { chat_id: chatId, message_id: messageId, reaction: emoji ? [{ type: 'emoji', emoji }] : [] });
+}
+
+export function sendPoll(token: string, chatId: number | string, question: string, options: string[]) {
+  return call(token, 'sendPoll', {
+    chat_id: chatId, question: question.slice(0, 300), options: options.slice(0, 12).map(o => ({ text: o.slice(0, 100) })), is_anonymous: false,
+  });
 }
 
 export function answerCallback(token: string, id: string, text: string) {
   return call(token, 'answerCallbackQuery', { callback_query_id: id, text });
 }
 
-export function editMessage(token: string, chatId: number | string, messageId: number, text: string, keyboard: unknown) {
+export function editMessage(token: string, chatId: number | string, messageId: number, text: string, keyboard?: unknown) {
   return call(token, 'editMessageText', { chat_id: chatId, message_id: messageId, text, parse_mode: 'HTML', reply_markup: keyboard });
 }
 

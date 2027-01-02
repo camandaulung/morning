@@ -72,6 +72,17 @@ jobs:
       - run: mv .caman-tools "$RUNNER_TEMP/tools"
       - name: Install Claude Code
         run: npm install -g --no-audit --no-fund @anthropic-ai/claude-code@2.1.358
+      # "typing..." lasts 5 seconds, so repeat it until the job ends (3 minutes at most).
+      - name: Show typing
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          body=$(jq -c '{chat_id: .inputs.chat_id, action: "typing"}' "$GITHUB_EVENT_PATH")
+          (for _ in $(seq 40); do
+            [ ! -e "$RUNNER_TEMP/answered" ] || break
+            curl -s -m 4 -o /dev/null -H 'content-type: application/json' -d "$body" "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendChatAction" || true
+            sleep 4.5
+          done) > /dev/null 2>&1 &
       - name: Get the photo
         if: github.event.inputs.photo != ''
         env:
@@ -111,8 +122,9 @@ jobs:
       # The Worker sends it (HTML, long messages), keeps the chat history and starts an edit.
       - name: Reply
         run: |
+          touch "$RUNNER_TEMP/answered"
           jq -n --slurpfile event "$GITHUB_EVENT_PATH" --slurpfile out "$RUNNER_TEMP/result.json" \
-            '($event[0].inputs | {chat_id, user_id, message_id, question, reply_key, repo: (.key // "")}) + ($out[0].structured_output | {reply, edit})' |
+            '($event[0].inputs | {chat_id, user_id, message_id, question, reply_key, repo: (.key // "")}) + ($out[0].structured_output | {reply, edit, react, poll, note_add, note_remove, remind_add, remind_remove})' |
             curl -fsS -m 60 -o /dev/null -w 'worker: %{http_code}\n' -H 'content-type: application/json' \
               --data-binary @- \
               https://caman-bot.minhducdl87.workers.dev/chat-reply

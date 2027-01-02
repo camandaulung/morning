@@ -1,8 +1,8 @@
 // Per-chat conversation memory (a group shares one, private chats stay out of it) + per-user rate limit — both KV-backed
 import type { Msg } from './types';
 
-const HISTORY_TTL_SEC = 1800;    // 30 min idle → auto-expire
-const HISTORY_MAX_MSGS = 12;      // 6 turns (user + bot pairs)
+const HISTORY_TTL_SEC = 86400;   // 1 day idle → auto-expire
+const HISTORY_MAX_MSGS = 20;      // 10 turns (user + bot pairs)
 const RATE_WINDOW_SEC  = 3600;
 const RATE_MAX         = 60;      // 60 msgs / hour / user
 

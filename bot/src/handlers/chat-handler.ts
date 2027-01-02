@@ -2,22 +2,23 @@
 // The workflow hands the answer back to POST /chat-reply (deliverReply).
 import type { Env, Msg } from '../types';
 import type { TgMessage } from '../telegram-types';
-import { sendLongMessage, setReaction } from '../telegram';
+import { sendLongMessage, sendPoll, setReaction } from '../telegram';
 import { getHistory, appendHistory } from '../memory';
 import { retrieveContext, formatContextForPrompt, digestOverview } from '../rag';
 import { loadDigest } from '../digest';
 import { startRun } from '../dispatch';
 import { currentModel } from '../edit-model';
 import { currentRepo, findRepo, REPOS } from '../repos';
+import { applyHome, homeText, vnTime, type HomeChanges } from '../home';
 import { cmdEdit } from '../repo-edit';
 
 const PREFETCH_TOP_K = 10;
 const PHOTO_PROMPT = 'Mô tả ngắn gọn ảnh này. Nếu ảnh có chữ, trích lại phần quan trọng.';
 // GitHub takes 65,535 characters of inputs in total.
-const MAX_HISTORY_MSG = 1500;
-const MAX_CONTEXT = 12000;
+const MAX_HISTORY_MSG = 800;
+const MAX_CONTEXT = 8000;
 
-export interface ChatReply { chat_id: string; user_id?: string; message_id?: string; question: string; reply: string; edit?: string | null; repo?: string; reply_key: string }
+export interface ChatReply extends HomeChanges { chat_id: string; user_id?: string; message_id?: string; question: string; reply: string; edit?: string | null; react?: string | null; poll?: { question: string; options: string[] } | null; repo?: string; reply_key: string }
 
 function historyText(history: Msg[]): string {
   return history.map(m => `${m.role === 'user' ? 'Người dùng' : 'Caman'}: ${m.text.slice(0, MAX_HISTORY_MSG)}`).join('\n\n');
@@ -32,12 +33,14 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
   const question = text || (photo ? PHOTO_PROMPT : 'Trả lời tin nhắn được trích.');
   const from = msg.from?.first_name ? `(từ ${msg.from.first_name})` : '';
 
-  const [history, data, m, repo] = await Promise.all([
-    getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env), currentRepo(env, chatId),
+  const [history, data, m, repo, home] = await Promise.all([
+    getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env), currentRepo(env, chatId), homeText(env, chatId),
   ]);
   const now = new Date();
   const related = formatContextForPrompt(retrieveContext(data, question, PREFETCH_TOP_K, now)).slice(0, MAX_CONTEXT);
   const prompt = [
+    `BÂY GIỜ: ${vnTime(now.getTime())} (giờ Việt Nam)`,
+    home,
     `REPO ĐANG CHỌN: ${repo.label} (${repo.name})`,
     `KHO TIN\n${digestOverview(data, now)}\nWeb: ${env.SITE_BASE_URL}`,
     `TIN CÓ THỂ LIÊN QUAN (lấy sẵn từ kho, có thể không đúng ý hỏi)\n${related}`,
@@ -61,12 +64,24 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
 export async function deliverReply(env: Env, r: ChatReply): Promise<void> {
   const opts = Number(r.message_id)
     ? { reply_parameters: { message_id: Number(r.message_id), allow_sending_without_reply: true } } : {};
-  await sendLongMessage(env.TELEGRAM_BOT_TOKEN, r.chat_id, r.reply, opts);
-  let said = r.reply;
+  const token = env.TELEGRAM_BOT_TOKEN;
+  // A failure here must not cost the answer itself.
+  const done = await applyHome(env, r.chat_id, r).catch(e => {
+    console.error('[home]', e);
+    return ['⚠️ Em chưa ghi được vào sổ, anh/chị nhắn lại giúp em.'];
+  });
+  let said = [r.reply, done.join('\n')].filter(Boolean).join('\n\n');
+  await sendLongMessage(token, r.chat_id, said, opts);
+  // Takes the 👀 away, or swaps it for the mood of the answer.
+  if (Number(r.message_id)) await setReaction(token, r.chat_id, Number(r.message_id), r.react || '');
+  if (r.poll && r.poll.options.length > 1) {
+    await sendPoll(token, r.chat_id, r.poll.question, r.poll.options);
+    said += `\n[Đã mở bình chọn: ${r.poll.question}]`;
+  }
   if (r.edit) {
     // Same path and same permission check as /sua: a draft branch, live only after /duyet.
     const note = await cmdEdit(env, Number(r.chat_id), Number(r.user_id), r.edit, findRepo(r.repo || '') ?? REPOS[0]);
-    await sendLongMessage(env.TELEGRAM_BOT_TOKEN, r.chat_id, note);
+    await sendLongMessage(token, r.chat_id, note);
     said += `\n[Đã gửi yêu cầu sửa: ${r.edit}]`;
   }
   await appendHistory(env.STATE, r.chat_id, r.question, said);

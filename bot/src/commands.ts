@@ -35,33 +35,25 @@ function fmtItem(it: DigestItem, meta?: { emoji: string }): string {
 // ── /start /help ──────────────────────────────────────────────────────────────
 
 export function cmdStart(env: Env): string {
-  return `🐟 <b>Cá Mặn Đau Lưng</b>
+  return `🐟 <b>Caman, quản gia nhà mình đây</b>
+Lưng đau nhưng việc gì cũng cân. Gọi "cá ơi", tag em, hoặc trả lời tin của em.
 
-Em là <b>Caman</b>, trợ lý digest cho anh/chị.
+🏠 <b>Trong nhà</b>
+• "Nhớ giúp mật khẩu wifi khách là..."
+• "8h tối nhắc đổ rác", "mùng 5 hằng tháng nhắc tiền điện"
+• "Tối nay ăn gì, mở bình chọn đi"
+/nha: sổ nhà và lời nhắc
 
-Chat với em ở đây là Claude Code trả lời, mất khoảng 1 phút. Trong group: tag em, trả lời tin của em, hoặc gọi "cá ơi", "cá mặn", "caman".
+🌏 <b>Ngoài phố</b>
+• Hỏi gì cũng được, gửi link hay ảnh cũng xong
+/digest /week /month, /topic ${TOPIC_NAMES}
 
-/digest — bảng tin hôm nay
-/topic ${TOPIC_NAMES}
-/week — tổng kết tuần
-/month — tổng kết tháng
-/img &lt;prompt&gt; — sinh ảnh
-/sua &lt;yêu cầu&gt; — Claude Code sửa repo đang chọn
-/duyet &lt;mã&gt; — đưa bản sửa lên bản chính
-/repo — chọn repo để chat và sửa
-/model — xem hoặc đổi model Claude
-/nhantin — gửi bản tin sáng và tối vào chat đang gõ lệnh
+🛠️ <b>Việc nặng</b>
+• "Sửa web giúp...", "chế tấm này giúp"
+/repo /sua /duyet /model /img /nhantin /clear
 /doan — chơi đoán số từ 1 đến 9
-/clear — xóa lịch sử chat
-/help — menu
 
-Có thể gửi:
-• Voice message → em transcribe rồi trả lời
-• Link → em đọc và tóm tắt
-• Ảnh kèm câu hỏi, hoặc nhờ em chế ảnh đó
-• "Sửa web giúp..." → em làm bản nháp, anh/chị /duyet mới lên
-
-Xem web: ${env.SITE_BASE_URL}`;
+${env.SITE_BASE_URL}`;
 }
 
 export function cmdHelp(env: Env): string { return cmdStart(env); }

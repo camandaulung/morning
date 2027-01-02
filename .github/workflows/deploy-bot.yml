@@ -127,3 +127,12 @@ jobs:
             exit 0
           fi
           echo "::error::setWebhook failed and webhook is not registered"; exit 1
+
+      # The "/" menu in Telegram
+      - name: Set the command menu
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -fsS -m 20 -H 'content-type: application/json' -d @bot/commands.json \
+            "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/setMyCommands"

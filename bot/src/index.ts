@@ -8,12 +8,18 @@ import { handleUpdate } from './router';
 import { digestChat } from './digest-chat';
 import { deliverReply, type ChatReply } from './handlers/chat-handler';
 import { checkReplyKey } from './reply-key';
+import { MINUTE_CRON, runReminders } from './home';
 import { runCron } from './cron-runner';
 
 export default {
   // Cron trigger (Kiểu A): 9h VN (morning) + 22h VN (evening) — dispatch
   // morning.yml + alert owner on failure (see cron-runner.ts). Never throws.
+  // Every minute: reminders (home.ts).
   async scheduled(event: ScheduledEvent, env: Env, ctx: ExecutionContext): Promise<void> {
+    if (event.cron === MINUTE_CRON) {
+      ctx.waitUntil(runReminders(env, event.scheduledTime).catch(e => console.error('[reminders]', e)));
+      return;
+    }
     ctx.waitUntil(runCron(env, event.cron, new Date(event.scheduledTime)));
   },
 

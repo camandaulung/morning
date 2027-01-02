@@ -7,6 +7,7 @@ import { sendMessage, sendChatAction } from './telegram';
 import { isAllowed } from './access';
 import { isAddressed } from './addressed';
 import { followMigration } from './digest-chat';
+import { moveHome, onReminderButton } from './home';
 import { onRepoButton } from './repos';
 import { checkRateLimit } from './memory';
 import { transcribeVoice } from './handlers/voice-handler';
@@ -15,7 +16,8 @@ import { handleChat } from './handlers/chat-handler';
 
 export async function handleUpdate(update: TgUpdate, env: Env): Promise<void> {
   if (update.callback_query) {
-    await onRepoButton(env, update.callback_query);
+    const press = update.callback_query.data?.startsWith('rem:') ? onReminderButton : onRepoButton;
+    await press(env, update.callback_query);
     return;
   }
   const msg = getUpdateMessage(update);
@@ -23,6 +25,7 @@ export async function handleUpdate(update: TgUpdate, env: Env): Promise<void> {
 
   if (msg.migrate_to_chat_id) {
     await followMigration(env, msg.chat.id, msg.migrate_to_chat_id);
+    await moveHome(env, msg.chat.id, msg.migrate_to_chat_id);
     return;
   }
 

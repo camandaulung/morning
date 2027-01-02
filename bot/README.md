@@ -18,6 +18,7 @@ Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 | `/sua <request>` | Edit this repo on a side branch (`edit.yml`) | Claude Code, owner's plan |
 | `/duyet <code>` | Test and merge that branch into `main` | — |
 | `/model [name] [effort]` | Show or set the Claude model chat and `/sua` use, shared by both users (KV `edit_model`, default Opus 5.6 medium) | — |
+| `/nha` | Household notes and reminders of this chat (`src/home.ts`, KV `notes:<chat>` and `reminders`) | — |
 | `/nhantin` | Morning and evening digests and cron alerts go to this group; in a private chat: back to private messages | — |
 | `/doan [number\|thua]` | Guess a number from 1 to 9, one game per chat (KV, 24h TTL); `thua` gives up | — |
 | `/clear` | Wipe history | — |
@@ -26,7 +27,7 @@ Private bot: only the Telegram accounts listed in the `ALLOWED_CHAT_IDS` secret.
 | Bare URL | Same chat: read + summarize | Claude Code |
 
 Rate limit: 60 msg/hour/user (KV counter).
-Memory: last 6 turns per chat (a group shares one), 30 min TTL.
+Memory: last 10 turns per chat (a group shares one), 1 day TTL.
 Long replies (digest/week/month/chat) are auto-split at Telegram's 4096-char limit.
 All outbound HTTP calls (OpenAI/GitHub/Telegram) use a timeout so the Worker never hangs.
 
@@ -36,23 +37,7 @@ All outbound HTTP calls (OpenAI/GitHub/Telegram) use a timeout so the Worker nev
 
 1. Chat với [@BotFather](https://t.me/BotFather) → `/newbot` → username `ambitionvegetabot`
 2. Copy bot token → dùng bước 4
-3. `/setcommands` → paste:
-   ```
-   start - Bắt đầu
-   help - Menu
-   digest - Bảng tin hôm nay
-   topic - Filter theo chủ đề (tech|finance|...)
-   week - Tổng kết tuần
-   month - Tổng kết tháng
-   img - Sinh ảnh
-   sua - Nhờ Claude Code sửa repo
-   duyet - Đưa bản sửa lên bản chính
-   repo - Chọn repo để chat và sửa
-   model - Model Claude đang dùng
-   nhantin - Gửi bản tin vào chat này
-   doan - Chơi đoán số từ 1 đến 9
-   clear - Xóa lịch sử chat
-   ```
+3. The `/` menu comes from `bot/commands.json`, set on every deploy
 
 ### 2. Install wrangler + login
 
@@ -190,6 +175,12 @@ of its messages, "caman" / "cá mặn" anywhere, or "cá" as the first word / "c
 
 Hearing its name without an @mention needs privacy mode off: @BotFather → `/setprivacy` →
 the bot → Disable, then remove the bot from the group and add it again.
+
+## The butler
+
+Caman's character and rules are in `bot/chat-prompt.md`. Besides `reply`, an answer may hold
+`react`, `poll`, `note_add`/`note_remove` (notes that never expire) and `remind_add`/`remind_remove`.
+The Worker stores them and a cron sends due reminders every minute, with Done and Snooze buttons.
 
 ## Several repos
 

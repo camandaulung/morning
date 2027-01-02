@@ -131,6 +131,14 @@ describe('/chat-reply', () => {
     await say(-5, 222, { text: 'cá ơi kể tiếp' });
     expect(run().prompt).toContain('Người dùng: hỏi A\n\nCaman: đáp B');
   });
+  it('swaps the 👀, opens a poll, and the next prompt knows the notes', async () => {
+    const { reply, say, run, calls } = setup();
+    await reply({ chat_id: '-5', message_id: '7', question: 'q', reply: 'dạ', react: '🫡', poll: { question: 'Ăn gì', options: ['Phở', 'Bún'] }, note_add: ['ghét hành'] });
+    expect(calls.find(c => c.url.includes('setMessageReaction'))?.body.reaction).toEqual([{ type: 'emoji', emoji: '🫡' }]);
+    expect(calls.find(c => c.url.includes('sendPoll'))?.body.options).toEqual([{ text: 'Phở' }, { text: 'Bún' }]);
+    await say(-5, 222, { text: 'cá ơi' });
+    expect(run().prompt).toContain('ghét hành');
+  });
   it('a private chat never shows up in the group', async () => {
     const { reply, say, run } = setup();
     await reply({ chat_id: '111', question: 'chuyện riêng', reply: 'dạ' });
