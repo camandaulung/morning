@@ -68,8 +68,8 @@ describe('chat goes to Claude Code', () => {
   it('starts chat.yml with the /model setting and reacts', async () => {
     const { say, run, calls } = setup();
     await say(-5, 222, { text: `@${BOT} hôm nay có gì` });
-    expect(run()).toMatchObject({ question: '(từ An) hôm nay có gì', chat_id: '-5', message_id: '7', photo: '', model: 'claude-opus-5-6', effort: 'medium' });
-    expect(run().prompt).toContain('(từ An)\nhôm nay có gì');
+    expect(run()).toMatchObject({ question: '(từ chị Mèo) hôm nay có gì', chat_id: '-5', message_id: '7', photo: '', model: 'claude-opus-5-6', effort: 'medium' });
+    expect(run().prompt).toContain('(từ chị Mèo)\nhôm nay có gì');
     expect(calls.some(c => c.url.includes('setMessageReaction'))).toBe(true);
     expect(calls.some(c => c.url.includes('sendMessage'))).toBe(false);
   });
@@ -77,19 +77,19 @@ describe('chat goes to Claude Code', () => {
     const { say, run, reply, calls } = setup();
     await say(-5, 222, { text: `@${BOT} hôm nay có gì` });
     const { question, prompt } = run();
-    expect(question).toBe('(từ An) hôm nay có gì');
-    expect(prompt).toContain('TIN NHẮN CẦN TRẢ LỜI (từ An)\nhôm nay có gì');
-    expect(prompt.split('(từ An)')).toHaveLength(2);
+    expect(question).toBe('(từ chị Mèo) hôm nay có gì');
+    expect(prompt).toContain('TIN NHẮN CẦN TRẢ LỜI (từ chị Mèo)\nhôm nay có gì');
+    expect(prompt.split('(từ chị Mèo)')).toHaveLength(2);
     await reply({ chat_id: '-5', question, reply: 'dạ' });
     calls.length = 0;
     await say(-5, 222, { text: 'cá ơi kể tiếp' });
-    expect(run().prompt).toContain('Người dùng: (từ An) hôm nay có gì\n\nCaman: dạ');
+    expect(run().prompt).toContain('Người dùng: (từ chị Mèo) hôm nay có gì\n\nCaman: dạ');
   });
-  it('without a first name the question stays as it was', async () => {
+  it('is called by the house name even with no Telegram name', async () => {
     const { say, run } = setup();
     await say(-5, 222, { text: `@${BOT} hôm nay có gì`, from: { id: 222 } });
-    expect(run().question).toBe('hôm nay có gì');
-    expect(run().prompt).toContain('TIN NHẮN CẦN TRẢ LỜI\nhôm nay có gì');
+    expect(run().question).toBe('(từ chị Mèo) hôm nay có gì');
+    expect(run().prompt).toContain('TIN NHẮN CẦN TRẢ LỜI (từ chị Mèo)\nhôm nay có gì');
   });
   it('in private needs no name; the largest photo goes along', async () => {
     const { say, run } = setup();
@@ -100,7 +100,7 @@ describe('chat goes to Claude Code', () => {
   it('/img is a chat request, with the photo it points at', async () => {
     const { say, run } = setup();
     await say(-5, 111, { text: '/img thêm nón', reply_to_message: msg('', { photo: [{ file_id: 'p', file_unique_id: 'p', width: 1, height: 1 }] }) });
-    expect(run()).toMatchObject({ question: '(từ An) Vẽ ảnh: thêm nón', photo: 'p', user_id: '111' });
+    expect(run()).toMatchObject({ question: '(từ anh Red) Vẽ ảnh: thêm nón', photo: 'p', user_id: '111' });
   });
   it.each([['/help', 'Caman'], ['/img', 'Cú pháp'], ['/model', 'Opus 5.6'], ['/xyz', '/xyz']])('%s is answered by the Worker itself', async (text, part) => {
     const { say, run, calls } = setup();
@@ -178,7 +178,7 @@ describe('listening in the family group', () => {
     const { say, run, calls } = await talk();
     expect(calls).toEqual([]);
     await say(-5, 111, { message_id: 3, text: 'cá ơi mua gì giờ' });
-    expect(run().prompt).toMatch(/An: mai qua ngoại ăn giỗ nha\n.*An: ừa để tui mua trái cây/);
+    expect(run().prompt).toMatch(/anh Red: mai qua ngoại ăn giỗ nha\n.*chị Mèo: ừa để tui mua trái cây/);
   });
   it('keeps nothing from strangers, other groups, or private chats', async () => {
     const { say, kv } = await talk();
@@ -200,7 +200,7 @@ describe('listening in the family group', () => {
     const p = run().prompt as string;
     expect(p).not.toContain('ăn giỗ');
     expect(p).toContain('59 ạ');
-    expect(p).not.toContain('An: 10 ạ');
+    expect(p).not.toContain('anh Red: 10 ạ');
   });
   it('/nghe stops and erases, then resumes; /clear erases too', async () => {
     const { say, kv } = await talk();

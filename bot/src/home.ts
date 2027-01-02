@@ -4,6 +4,7 @@ import type { Env } from './types';
 import type { TgCallback } from './telegram-types';
 import { sendMessage, answerCallback, editMessage, esc } from './telegram';
 import { isAllowed } from './access';
+import { callName } from './people';
 
 export const MINUTE_CRON = '* * * * *';
 export const REPEATS = ['once', 'daily', 'weekdays', 'weekly', 'monthly', 'yearly'] as const;
@@ -140,8 +141,9 @@ export async function onReminderButton(env: Env, cb: TgCallback, now = Date.now(
     return;
   }
   if (what === 'done') {
+    const who = callName(cb.from, env.ALLOWED_CHAT_IDS);
     await answerCallback(token, cb.id, 'Giỏi! 🐟');
-    await editMessage(token, msg.chat.id, msg.message_id, `✅ <s>${esc(text)}</s>${cb.from.first_name ? ` (${esc(cb.from.first_name)})` : ''}`);
+    await editMessage(token, msg.chat.id, msg.message_id, `✅ <s>${esc(text)}</s>${who && ` (${esc(who)})`}`);
     return;
   }
   const r = await addReminder(env, String(msg.chat.id), now + (what === '60' ? 60 : 10) * MIN, text, 'once');

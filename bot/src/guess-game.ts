@@ -32,7 +32,7 @@ function newGame(): Game {
 }
 
 function rank(tries: number): string {
-  if (tries <= 2) return 'Anh/chị đoán rất giỏi, em xin bái phục!';
+  if (tries <= 2) return 'Đoán rất giỏi, em xin bái phục!';
   if (tries <= 4) return 'Phong độ ổn đó ạ!';
   return 'Đúng chất cá mặn đau lưng, chậm mà chắc ạ!';
 }
@@ -42,16 +42,16 @@ export async function cmdGuess(env: Env, chatId: number, arg: string): Promise<s
 
   if (!word) {
     const running = await loadGame(env, chatId);
-    if (running) return `🎯 Ván đang chạy, anh/chị đã đoán ${running.tries} lượt.\n\n${HOW_TO}`;
+    if (running) return `🎯 Ván đang chạy, đã đoán ${running.tries} lượt.\n\n${HOW_TO}`;
     await saveGame(env, chatId, newGame());
-    return `🎯 <b>Đoán số</b>\n\nEm vừa nghĩ ra một số từ ${MIN} đến ${MAX}, mời anh/chị đoán.\n\n${HOW_TO}`;
+    return `🎯 <b>Đoán số</b>\n\nEm vừa nghĩ ra một số từ ${MIN} đến ${MAX}, mời cả nhà đoán.\n\n${HOW_TO}`;
   }
 
   if (word === 'thua') {
     const running = await loadGame(env, chatId);
-    if (!running) return 'Chưa có ván nào đang chạy ạ. Anh/chị gõ /doan để bắt đầu nhé.';
+    if (!running) return 'Chưa có ván nào đang chạy ạ, gõ /doan để bắt đầu nhé.';
     await env.STATE.delete(keyOf(chatId));
-    return `Đáp án là <b>${running.target}</b>, anh/chị đã đoán ${running.tries} lượt. Gõ /doan để chơi ván mới nhé.`;
+    return `Đáp án là <b>${running.target}</b>, đã đoán ${running.tries} lượt. Gõ /doan để chơi ván mới nhé.`;
   }
 
   const guess = /^\d+$/.test(word) ? Number(word) : NaN;
@@ -64,10 +64,10 @@ export async function cmdGuess(env: Env, chatId: number, arg: string): Promise<s
 
   if (guess === game.target) {
     await env.STATE.delete(keyOf(chatId));
-    return `🎉 Chúc mừng anh/chị đoán trúng! Đáp án là <b>${game.target}</b>, tổng cộng ${game.tries} lượt.\n${rank(game.tries)}\n\nGõ /doan để chơi ván mới nhé.`;
+    return `🎉 Chúc mừng, đoán trúng rồi! Đáp án là <b>${game.target}</b>, tổng cộng ${game.tries} lượt.\n${rank(game.tries)}\n\nGõ /doan để chơi ván mới nhé.`;
   }
 
   await saveGame(env, chatId, game);
   const hint = guess < game.target ? 'lớn hơn' : 'nhỏ hơn';
-  return `Số cần tìm <b>${hint}</b> ${guess} ạ. Anh/chị đã đoán ${game.tries} lượt.`;
+  return `Số cần tìm <b>${hint}</b> ${guess} ạ. Đã đoán ${game.tries} lượt.`;
 }

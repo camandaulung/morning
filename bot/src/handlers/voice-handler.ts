@@ -21,7 +21,7 @@ export async function transcribeVoice(msg: TgMessage, env: Env, token: string): 
   const audioBlob = await (await fetchWithTimeout(fileUrl, {}, AUDIO_FETCH_TIMEOUT_MS)).blob();
   const t = await openaiTranscribe(env.OPENAI_API_KEY, env.OPENAI_STT_MODEL, audioBlob, 'voice.ogg');
   if (!t) {
-    await sendLongMessage(token, chatId, '😅 Không nghe rõ voice, anh/chị gõ text giúp em nhé.');
+    await sendLongMessage(token, chatId, '😅 Không nghe rõ voice, gõ text giúp em nhé.');
     return { stop: true };
   }
 

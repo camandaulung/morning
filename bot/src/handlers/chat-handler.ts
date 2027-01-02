@@ -11,6 +11,7 @@ import { currentModel } from '../edit-model';
 import { currentRepo, findRepo, REPOS } from '../repos';
 import { applyHome, homeText, vnTime, type HomeChanges } from '../home';
 import { heardText } from '../heard';
+import { callName } from '../people';
 import { cmdEdit } from '../repo-edit';
 
 const PREFETCH_TOP_K = 10;
@@ -32,7 +33,8 @@ export async function handleChat(msg: TgMessage, text: string, env: Env, token: 
   // Sizes are sorted, last = largest. "Cá ơi ảnh này là gì" may reply to someone's photo.
   const photo = (msg.photo ?? quoted?.photo)?.at(-1)?.file_id ?? '';
   const question = text || (photo ? PHOTO_PROMPT : 'Trả lời tin nhắn được trích.');
-  const from = msg.from?.first_name ? `(từ ${msg.from.first_name})` : '';
+  const name = callName(msg.from, env.ALLOWED_CHAT_IDS);
+  const from = name && `(từ ${name})`;
 
   const [history, data, m, repo, home, heard] = await Promise.all([
     getHistory(env.STATE, chatId), loadDigest(env.SITE_BASE_URL), currentModel(env), currentRepo(env, chatId), homeText(env, chatId),
@@ -71,7 +73,7 @@ export async function deliverReply(env: Env, r: ChatReply): Promise<void> {
   // A failure here must not cost the answer itself.
   const done = await applyHome(env, r.chat_id, r).catch(e => {
     console.error('[home]', e);
-    return ['⚠️ Em chưa ghi được vào sổ, anh/chị nhắn lại giúp em.'];
+    return ['⚠️ Em chưa ghi được vào sổ, nhắn lại giúp em nhé.'];
   });
   let said = [r.reply, done.join('\n')].filter(Boolean).join('\n\n');
   await sendLongMessage(token, r.chat_id, said, opts);

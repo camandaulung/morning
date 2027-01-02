@@ -139,5 +139,5 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
-          { echo "😅 Em chưa làm xong, anh/chị thử lại sau nhé."; cat "$RUNNER_TEMP/why.txt" 2> /dev/null || true; } |
+          { echo "😅 Em chưa làm xong, lát thử lại giúp em nhé."; cat "$RUNNER_TEMP/why.txt" 2> /dev/null || true; } |
             bash "$RUNNER_TEMP/tools/.github/edit-notify.sh"

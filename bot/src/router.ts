@@ -41,7 +41,7 @@ export async function handleUpdate(update: TgUpdate, env: Env): Promise<void> {
     await dispatch(msg, chatId, userId, env, token);
   } catch (e) {
     console.error('[router] dispatch error:', e);
-    await sendMessage(token, chatId, '😅 Có lỗi xảy ra, anh/chị thử lại sau nhé.').catch(() => {});
+    await sendMessage(token, chatId, '😅 Có lỗi xảy ra, lát thử lại giúp em nhé.').catch(() => {});
   }
 }
 
@@ -64,7 +64,7 @@ async function dispatch(msg: TgMessage, chatId: number, userId: number, env: Env
   // Rate limit
   const rl = await checkRateLimit(env.STATE, userId);
   if (!rl.ok) {
-    await sendMessage(token, chatId, '⏱️ Anh/chị đã hỏi hơi nhiều, nghỉ ngơi tí em cũng nghỉ 🐟 (60 msg/giờ). Chờ 1 lát nhé.');
+    await sendMessage(token, chatId, '⏱️ Cả nhà hỏi hơi nhiều rồi, nghỉ ngơi tí em cũng nghỉ 🐟 (60 msg/giờ). Chờ 1 lát nhé.');
     return;
   }
 

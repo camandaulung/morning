@@ -95,7 +95,7 @@ describe('reminders', () => {
     await tap(222, 'rem:10');
     expect((await getReminders(env, '-5'))[0]).toMatchObject({ at: NOW + 600_000, text: 'đổ <rác>' });
     await tap(222, 'rem:done');
-    expect(sent.at(-1)).toMatchObject({ method: 'editMessageText', body: { text: '✅ <s>đổ &lt;rác&gt;</s> (An)' } });
+    expect(sent.at(-1)).toMatchObject({ method: 'editMessageText', body: { text: '✅ <s>đổ &lt;rác&gt;</s> (chị Mèo)' } });
   });
   it('the minute cron sends reminders and never starts a digest', async () => {
     const { env, sent, remind } = setup();

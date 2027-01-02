@@ -77,10 +77,10 @@ export async function startRun(env: Env, workflow: 'chat.yml' | 'edit.yml', repo
     if (res.status === 204 || res.status === 200) return null;
     console.error('[dispatch]', workflow, res.status, (await res.text().catch(() => '')).slice(0, 200));
     if (!isHome(repo) && [403, 404].includes(res.status)) return `🔌 Em chưa nối xong với ${repo.label}: GH_DISPATCH_TOKEN chưa có quyền trên repo ${RUNNER}, hoặc repo đó chưa có run.yml.`;
-    return `😅 GitHub không nhận lệnh (HTTP ${res.status}). Anh/chị thử lại sau nhé.`;
+    return `😅 GitHub không nhận lệnh (HTTP ${res.status}). Lát thử lại giúp em nhé.`;
   } catch (e) {
     console.error('[dispatch]', workflow, e);
-    return '😅 Không gọi được GitHub. Anh/chị thử lại sau nhé.';
+    return '😅 Không gọi được GitHub. Lát thử lại giúp em nhé.';
   }
 }
 

@@ -4,6 +4,7 @@ import type { Env } from './types';
 import type { TgMessage } from './telegram-types';
 import { digestChat } from './digest-chat';
 import { vnTime } from './home';
+import { callName } from './people';
 
 const TTL_SEC = 86400;
 const MAX_TEXT = 250;   // key metadata holds 1024 bytes, a Vietnamese letter takes up to 3
@@ -19,7 +20,7 @@ export async function listen(env: Env, msg: TgMessage): Promise<void> {
   const chatId = msg.chat.id;
   if (text.length < 4 || text.startsWith('/')) return;
   if (await digestChat(env) !== String(chatId) || await env.STATE.get(offKey(chatId))) return;
-  const metadata: Heard = { from: (msg.from?.first_name || '?').slice(0, 30), text: text.slice(0, MAX_TEXT), at: msg.date };
+  const metadata: Heard = { from: (callName(msg.from, env.ALLOWED_CHAT_IDS) || '?').slice(0, 30), text: text.slice(0, MAX_TEXT), at: msg.date };
   await env.STATE.put(prefix(chatId) + String(msg.message_id).padStart(12, '0'), '', { expirationTtl: TTL_SEC, metadata });
 }
 

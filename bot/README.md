@@ -159,7 +159,7 @@ chat history and likely related news. Claude Code (read-only tools + web, no she
 with `bot/chat-prompt.md`; the workflow posts the answer to `POST /chat-reply` (with a key
 signed for that chat), and the Worker sends it and stores the history. Messages and answers
 never go into the public logs. Usage counts against the owner's Claude plan.
-The history keeps each sender's first name so the bot can tell people in a group apart; how to
+The history keeps what each sender is called (`bot/src/people.ts`, by their place in `ALLOWED_CHAT_IDS`); how to
 address a specific person is written in the XƯNG HÔ section of `bot/chat-prompt.md`.
 
 Claude answers with `.github/chat-schema.json`: `reply`, plus `image` when a picture is wanted
